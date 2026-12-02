@@ -3,7 +3,7 @@ id: S42081
 aliases: [S42081]
 kind: theorem
 title: reduction - a square-root rate kappa at error 2^(-Ak) gives chi_delta(T^n) >= n^gamma for every gamma < kappa / sqrt(2 A log2 15), so WTE (S42080) implies S41800
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S41583-oai26-price-robustness
@@ -12,7 +12,7 @@ assumes: [S42080]
 concludes: [S41800]
 related: [S41583, S41584, S42082, S42083]
 proofs: [attacks/auto-S41583-oai26-price-robustness/01-wte-dictionary.md]
-referees: []
+referees: [attacks/auto-S41583-oai26-price-robustness/02-referee-S42081.md, attacks/auto-S41583-oai26-price-robustness/04-referee-S42081.md]
 superseded_by:
 tags: [reduction, T-state, lower-bound, approximate-rank, error-reduction, auto-S41583]
 lean:
@@ -38,3 +38,4 @@ Not a new lower bound: no known result gives a positive square-root rate at expo
 ## History
 
 - 2026-12-02 created and proved by agent B (pull request 18). Not refereed.
+- 2026-12-02 two independent fresh-context referees (`02-referee-S42081.md`, `04-referee-S42081.md` in the round directory): both Correct. Minor remark from both: the proof file states Theorem A through the liminf rate, the card with a fixed $\kappa$; the translation is immediate. Status set to refereed.

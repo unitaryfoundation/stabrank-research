@@ -13,7 +13,7 @@ The 114 cards of [[object-S0001]] tagged `t-state` (case ignored), by effective 
 - [[S41810-Q-improve-the-exact-T-exponent|S41810]] **open** Improve the explicit lower bound on the exact T-rank exponent to 0.014 (question, priority goal)
 - [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]] **open** Conj WTE - square-root rate at exponentially small error - chi_(2^(-Ak))(T^k) >= 2^(C sqrt k) with C > 2 sqrt(2 A log2 15) (conjecture, priority high)
 
-## Proved, not refereed (30)
+## Proved, not refereed (27)
 
 - [[S0005-chi-T2-T3|S0005]] **proved** chi(T^2)=2, chi(T^3)=3 (computation)
 - [[S0013-chi-T7-le-9|S0013]] **proved** chi(T^7) <= 9 (theorem, declared refereed)
@@ -42,11 +42,8 @@ The 114 cards of [[object-S0001]] tagged `t-state` (case ignored), by effective 
 - [[S41816-mod2-triorthogonal-punctured-glue-exponent-record|S41816]] **proved** Mod-2 triorthogonal p=9 punctured-glue gives exact T-rank exponent at least 145521018466/10809760770219 (theorem, declared refereed)
 - [[S41820-catalysis-immunity-and-seed-conversion-barriers|S41820]] **proved** Catalysis-immunity of the binary partial-swap wall and magic-seed conversion barriers for c_T (theorem, declared refereed)
 - [[S41822-exponential-exact-stabilizer-rank-of-binary-dicke-states|S41822]] **proved** Exponential exact stabilizer rank of explicit binary Dicke states and non-partial-swap c_T >= 0.00574596 (theorem, declared refereed)
-- [[S42081-reduction-WTE-implies-fixed-error-goal-forward-exponent-dictionary|S42081]] **proved** reduction - a square-root rate kappa at error 2^(-Ak) gives chi_delta(T^n) >= n^gamma for every gamma < kappa / sqrt(2 A log2 15), so WTE (S42080) implies S41800 (theorem)
-- [[S42082-converse-polynomial-rank-at-constant-error-caps-the-square-root-rate-at-exponential-error|S42082]] **proved** converse dictionary - chi_delta(T^n) <= n^beta for large n gives chi_(2^(-Ak))(T^k) <= 2^(kappa sqrt k) for every kappa > beta sqrt(2 A log2 15) (proposition)
-- [[S42083-reduction-TE-implies-WTE|S42083]] **proved** reduction - TE (S41583) implies WTE (S42080) with A = B (theorem)
 
-## Refereed (73)
+## Refereed (76)
 
 - [[S0002-cat-state|S0002]] **refereed** cat_m (even part of T^m, QPG) (definition)
 - [[S0003-unit-rank|S0003]] **refereed** unit rank nu (Pauli-pair rank) (definition)
@@ -121,6 +118,9 @@ The 114 cards of [[object-S0001]] tagged `t-state` (case ignored), by effective 
 - [[S41812-sharp-capture-implies-explicit-exact-exponent|S41812]] **refereed** Sharp span capture would give an exact exponent of at least 0.2284 (theorem)
 - [[S41819-SA-T-holds-for-all-2D-spans-and-all-n-le-6|S41819]] **refereed** Subadditive capture SA_T holds for all 2-dimensional stabilizer spans (all n) and all spans at n <= 6 (theorem)
 - [[S42004-reduction-RG-implies-superpolynomial-fixed-error-rank-for-a-general-witness|S42004]] **refereed** reduction - RG (S41575) with any witness gives chi_(delta/2)(T^m) >= rho^floor(m / (A log^4 m)), hence the fixed-error goal S41800 (theorem)
+- [[S42081-reduction-WTE-implies-fixed-error-goal-forward-exponent-dictionary|S42081]] **refereed** reduction - a square-root rate kappa at error 2^(-Ak) gives chi_delta(T^n) >= n^gamma for every gamma < kappa / sqrt(2 A log2 15), so WTE (S42080) implies S41800 (theorem)
+- [[S42082-converse-polynomial-rank-at-constant-error-caps-the-square-root-rate-at-exponential-error|S42082]] **refereed** converse dictionary - chi_delta(T^n) <= n^beta for large n gives chi_(2^(-Ak))(T^k) <= 2^(kappa sqrt k) for every kappa > beta sqrt(2 A log2 15) (proposition)
+- [[S42083-reduction-TE-implies-WTE|S42083]] **refereed** reduction - TE (S41583) implies WTE (S42080) with A = B (theorem)
 
 ## Deprecated: withdrawn statements (5)
 

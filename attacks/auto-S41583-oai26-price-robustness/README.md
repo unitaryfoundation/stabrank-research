@@ -81,7 +81,10 @@ Result instead: the tiny-error route needs much less than TE. With S41581, a rat
 $\log\chi_{2^{-Ak}}(T^{\otimes k})\ge C\sqrt k$ with $C>2\sqrt{2A\log_215}$ already gives S41800, and
 the converse shows that this square-root scale is the exact counterpart of polynomial rank at
 constant error. File `01-wte-dictionary.md`; cards S42080 (WTE, stated), S42081 (WTE implies
-S41800), S42082 (converse), S42083 (TE implies WTE). Two referees started on S42081.
+S41800), S42082 (converse), S42083 (TE implies WTE). Referees: S42081 Correct twice
+(`02-referee-S42081.md`, `04-referee-S42081.md`), S42083 Correct (`03`), S42082 Correct (`05`).
+Attempts lines added to S41583 (three, stalled) and S41800 (reduced). Pull request marked ready.
+Further work on TE or WTE is a new claim.
 
 Old plan (superseded): decide between (a) TR for $F_E$ at a unit tensor or GHZ network (is the network rank of a
 neighbour of $\langle r\rangle^{\otimes N}$ at least $r^{N(1-o(1))}$?), which would at least show that

@@ -3119,9 +3119,9 @@ digraph ledger {
   S42006 [label="S42006\nbarrier for degree-k rank methods - a k-linear map to matrices has rank at least ((N+1)/(2N))^k B_k on some product of k stabilizer states, B_k its largest rank on product vectors; so R_k < 2^k C_k and the count chi^k >= R_k / C_k certifies at most rank 2", fillcolor="#b7e4b7", color="#2e7d32"];
   S42007 [label="S42007\nQ - can a symmetric degree-k rank method certify stabilizer rank 3 - is R_k / C_k^sym ever above k + 1 for a linear map on Sym^k", fillcolor="#ffffff", color="#616161"];
   S42080 [label="S42080\nConj WTE - square-root rate at exponentially small error - chi_(2^(-Ak))(T^k) >= 2^(C sqrt k) with C > 2 sqrt(2 A log2 15)", fillcolor="#ffffff", color="#616161"];
-  S42081 [label="S42081\nreduction - a square-root rate kappa at error 2^(-Ak) gives chi_delta(T^n) >= n^gamma for every gamma < kappa / sqrt(2 A log2 15), so WTE (S42080) implies S41800", fillcolor="#bcd8f5", color="#1565c0"];
-  S42082 [label="S42082\nconverse dictionary - chi_delta(T^n) <= n^beta for large n gives chi_(2^(-Ak))(T^k) <= 2^(kappa sqrt k) for every kappa > beta sqrt(2 A log2 15)", fillcolor="#bcd8f5", color="#1565c0"];
-  S42083 [label="S42083\nreduction - TE (S41583) implies WTE (S42080) with A = B", fillcolor="#bcd8f5", color="#1565c0"];
+  S42081 [label="S42081\nreduction - a square-root rate kappa at error 2^(-Ak) gives chi_delta(T^n) >= n^gamma for every gamma < kappa / sqrt(2 A log2 15), so WTE (S42080) implies S41800", fillcolor="#b7e4b7", color="#2e7d32"];
+  S42082 [label="S42082\nconverse dictionary - chi_delta(T^n) <= n^beta for large n gives chi_(2^(-Ak))(T^k) <= 2^(kappa sqrt k) for every kappa > beta sqrt(2 A log2 15)", fillcolor="#b7e4b7", color="#2e7d32"];
+  S42083 [label="S42083\nreduction - TE (S41583) implies WTE (S42080) with A = B", fillcolor="#b7e4b7", color="#2e7d32"];
   S0001 -> S0002;
   S0001 -> S0003;
   S0001 -> S0004;

@@ -3,7 +3,7 @@ id: S42082
 aliases: [S42082]
 kind: proposition
 title: converse dictionary - chi_delta(T^n) <= n^beta for large n gives chi_(2^(-Ak))(T^k) <= 2^(kappa sqrt k) for every kappa > beta sqrt(2 A log2 15)
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S41583-oai26-price-robustness
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S42080, S42081, S41583]
 proofs: [attacks/auto-S41583-oai26-price-robustness/01-wte-dictionary.md]
-referees: []
+referees: [attacks/auto-S41583-oai26-price-robustness/05-referee-S42082.md]
 superseded_by:
 tags: [T-state, approximate-rank, error-reduction, barrier, auto-S41583]
 lean:
@@ -38,3 +38,4 @@ Use as a barrier: if $\chi_\delta(T^{\otimes n})=n^{2+o(1)}$, then no lower boun
 ## History
 
 - 2026-12-02 created and proved by agent B (pull request 18). Not refereed.
+- 2026-12-02 referee (`attacks/auto-S41583-oai26-price-robustness/05-referee-S42082.md`, fresh-context subagent): Correct. Status set to refereed.

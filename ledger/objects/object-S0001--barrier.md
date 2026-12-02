@@ -8,7 +8,7 @@ The 191 cards of [[object-S0001]] tagged `barrier` (case ignored), by effective 
 
 - [[S42007-Q-can-a-symmetric-degree-k-rank-method-certify-rank-three|S42007]] **open** Q - can a symmetric degree-k rank method certify stabilizer rank 3 - is R_k / C_k^sym ever above k + 1 for a linear map on Sym^k (question)
 
-## Proved, not refereed (69)
+## Proved, not refereed (68)
 
 - [[S33193-code-steps-at-W-products-independent|S33193]] **proved** code steps at W_a x W_b, corrected - independent R-side X-parts of distance 2 give gamma(a,b) >= gamma(a,b-m) + k; at a = 3, rate above 5/6 fails for infinitely many b (proposition, priority archived)
 - [[S33440-L-side-counting-fakes-code-multiset-and-product-multiset|S33440]] **proved** L-side counting fakes - every stabilizer bra kills the same fraction of all 2^j-codes, and every hyperplane misses more than half of the stabilizer states of the odd space (proposition, priority archived)
@@ -78,9 +78,8 @@ The 191 cards of [[object-S0001]] tagged `barrier` (case ignored), by effective 
 - [[S41651-binomial-truncation-around-a-stabilizer-state-bounds-the-tiny-radius-rate|S41651]] **proved** stabilizer truncation near a stabilizer state - chi at error Pr[Bin(N, 1-f) > K]^(1/2) of Psi^N is at most sum_(k<=K) binom(N,k) r_1^k, which bounds the pair (B, rho) of TR_chi for every witness (proposition)
 - [[S41820-catalysis-immunity-and-seed-conversion-barriers|S41820]] **proved** Catalysis-immunity of the binary partial-swap wall and magic-seed conversion barriers for c_T (theorem, declared refereed)
 - [[S41823-general-R-ramond-hankel-cholesky-tower-and-C-splitting-collapse|S41823]] **proved** General-R logarithmic Ramond Hankel-Cholesky tower to 1/4 and universal multi-way C-splitting collapse (theorem, declared refereed, inherited)
-- [[S42082-converse-polynomial-rank-at-constant-error-caps-the-square-root-rate-at-exponential-error|S42082]] **proved** converse dictionary - chi_delta(T^n) <= n^beta for large n gives chi_(2^(-Ak))(T^k) <= 2^(kappa sqrt k) for every kappa > beta sqrt(2 A log2 15) (proposition)
 
-## Refereed (92)
+## Refereed (93)
 
 - [[S0176-bounded-level-carry-shadows-cheap|S0176]] **refereed** bounded-level carry shadows are polynomially cheap: quadric level sets have rho_2 <= r/2 + 2, so the shadow sees depth only at doubly exponential cost (proposition, priority archived)
 - [[S0207-termwise-projection-vacuous-hidden-eigenvectors|S0207]] **refereed** termwise projection never contradicts minimality by counting; dependences are hidden eigenvectors (proposition, priority archived)
@@ -174,6 +173,7 @@ The 191 cards of [[object-S0001]] tagged `barrier` (case ignored), by effective 
 - [[S42001-orthogonal-unitary-flattenings-certify-at-most-rank-two|S42001]] **refereed** barrier - a flattening by Hilbert-Schmidt orthogonal unitaries (Paulis included) has rank at least D(N+1)/(N+D) on some stabilizer state, so it certifies at most stabilizer rank 2 (NORM-BASED) (proposition)
 - [[S42002-linear-rank-methods-certify-at-most-stabilizer-rank-two|S42002]] **refereed** barrier for linear rank methods - every linear map from n-qubit vectors to matrices has rank at least (1 + 1/N) R/2 on some stabilizer state, R its largest rank, so no flattening certifies stabilizer rank 3 (NORM-BASED) (theorem)
 - [[S42006-multilinear-rank-methods-ratio-below-two-to-the-k|S42006]] **refereed** barrier for degree-k rank methods - a k-linear map to matrices has rank at least ((N+1)/(2N))^k B_k on some product of k stabilizer states, B_k its largest rank on product vectors; so R_k < 2^k C_k and the count chi^k >= R_k / C_k certifies at most rank 2 (theorem)
+- [[S42082-converse-polynomial-rank-at-constant-error-caps-the-square-root-rate-at-exponential-error|S42082]] **refereed** converse dictionary - chi_delta(T^n) <= n^beta for large n gives chi_(2^(-Ak))(T^k) <= 2^(kappa sqrt k) for every kappa > beta sqrt(2 A log2 15) (proposition)
 
 ## Refuted: do not state these again (3)
 

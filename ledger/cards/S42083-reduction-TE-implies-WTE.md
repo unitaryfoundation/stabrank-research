@@ -3,7 +3,7 @@ id: S42083
 aliases: [S42083]
 kind: theorem
 title: reduction - TE (S41583) implies WTE (S42080) with A = B
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S41583-oai26-price-robustness
@@ -12,7 +12,7 @@ assumes: [S41583]
 concludes: [S42080]
 related: [S42081, S41584]
 proofs: [attacks/auto-S41583-oai26-price-robustness/01-wte-dictionary.md]
-referees: []
+referees: [attacks/auto-S41583-oai26-price-robustness/03-referee-S42083.md]
 superseded_by:
 tags: [reduction, T-state, approximate-rank, auto-S41583]
 lean:
@@ -36,3 +36,4 @@ It places WTE between TE and the fixed-error goal: TE implies WTE, and WTE impli
 ## History
 
 - 2026-12-02 created and proved by agent B (pull request 18). Not refereed.
+- 2026-12-02 referee (`attacks/auto-S41583-oai26-price-robustness/03-referee-S42083.md`, fresh-context subagent): Correct. Status set to refereed.
