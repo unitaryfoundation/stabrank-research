@@ -84,12 +84,12 @@ _no live card lists it in `uses`_
 ## Reductions
 
 - into it: [[S40650-reduction-S4580-tau-subexponential-implies-FID-fs-gamma|S40650]] **refereed** reduction - positive answer to S4580 (tau(V) <= 2^(O(s^c)), c < 1/2) implies FID_fs_c (S40648) (theorem); assumes [[S4580-Q-tau-subexponential-in-root-s|S4580]]
-- into it: [[S40889-reduction-FID-lin-gamma-implies-FID-fs-gamma-and-E-AND|S40889]] **proved** reduction - FID_lin_gamma (S40888) implies both FID_fs_gamma (S40648, hence exact S0023 and S39404) and E-AND_A (S39784) with A = 1/gamma (theorem, priority high, declared refereed); assumes [[S40888-Conj-FID-lin-gamma-linear-shift-fidelity-exponent-below-half|S40888]]
+- into it: [[S40889-reduction-FID-lin-gamma-implies-FID-fs-gamma-and-E-AND|S40889]] **refereed** reduction - FID_lin_gamma (S40888) implies both FID_fs_gamma (S40648, hence exact S0023 and S39404) and E-AND_A (S39784) with A = 1/gamma (theorem, priority high); assumes [[S40888-Conj-FID-lin-gamma-linear-shift-fidelity-exponent-below-half|S40888]]
 - out of it: [[S40649-reduction-FID-fs-gamma-implies-exact-S0023-and-QUP-gamma|S40649]] **refereed** reduction - FID_fs_gamma (S40648) implies both exact S0023 (superquadratic chi(T^n)) and QUP_gamma / AND_(2+eps) (S39404) (theorem, priority high); assumes [[S40648-Conj-FID-fs-gamma-full-support-stabilizer-fidelity-exponent-below-half|S40648]]; concludes [[S0023-Conj-superquadratic|S0023]] [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]]
 
 ## Related
 
-- [[S0023-Conj-superquadratic|S0023]] **proved** Superquadratic exact stabilizer rank of T powers (theorem)
+- [[S0023-Conj-superquadratic|S0023]] **refereed** Superquadratic exact stabilizer rank of T powers (theorem)
 - [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]] **open** Conj QUP_gamma - support uncertainty with exponent gamma < 1/2, def_D(g) <= C ph_D(g)^gamma for every phase sum; equivalently fs(|0^l>) >= (l/C')^(1/gamma) (superquadratic AND) (conjecture, priority high)
 - [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] **open** Conj EXT_gamma - the optimal rank-extent function satisfies log2 S_opt(k) <= C k^gamma for some gamma < 1/2 (conjecture, priority high)
 - [[S4394-full-support-extent-dp-and-regime-ii-runs|S4394]] **refereed** Full-support extent obeys the dynamic program B_DP, constant 4 unconditionally, and constant 2 sqrt(2) on Regime I/II elimination runs (theorem, priority high)
@@ -99,21 +99,22 @@ _no live card lists it in `uses`_
 - [[S39980-norm-profile-of-W-m-against-points|S39980]] **refereed** norm profile of W_m against points - peak 2^m/m, full-support fidelity m 2^(-m), full-support and Clifford extent at most sqrt(m), so every scalar is at most its value on a point of m bits (proposition)
 - [[S40885-exact-diagonal-3-design-and-constant-moment-fidelity-barrier-for-full-support-phases|S40885]] **refereed** Exact diagonal 3-design and constant-moment fidelity barrier for full-support Z4-quadratic phases P_fs (theorem, priority high)
 - [[S40888-Conj-FID-lin-gamma-linear-shift-fidelity-exponent-below-half|S40888]] **open** Conj FID_lin_gamma - every unit vector in the span of s full-support phases correlates at level 2^(-C s^gamma) (gamma < 1/2) with some linear shift chi_d phi_j of one of the s generators (conjecture, priority high)
-- [[S41001-gram-matrix-barrier-pauli-energy-equivalence-and-linear-shift-fidelity-for-FID-fs|S41001]] **proved** Gram-matrix barrier, exact Pauli-energy equivalence for FID_fs_gamma, and linear-shift fidelity F_lin linked to E-AND (corrected replacement for S40886) (theorem, priority high)
-- [[S41162-projected-fidelity-extent-sdp-duality-fid-ext-separation-and-qubit-reduction|S41162]] **proved** Projected Fidelity-Extent-SDP duality, exponential separation between projected SDP (FID) and full SDP (EXT) at dim V = 1, and qubit reduction for EXT, FID_fs, and FID_lin (theorem, priority high, declared refereed)
-- [[S41163-pauli-energy-support-geometry-image-span-bound-and-lp-averaging-barriers|S41163]] **proved** Pauli-energy support geometry, image-span fidelity bound, and self-dual LP, Kerdock span-average, and S4541 coefficient-weighted barriers (theorem, priority high, declared refereed)
-- [[S41164-explicit-polynomial-separations-between-F-lin-and-F-fs|S41164]] **proved** Explicit polynomial separations between F_lin(Phi; f) and F_fs(f) - s^(-log_3 4) on F2^(2t) and quadratic s^(-2) on F2^(6t) from S4532 (proposition, declared refereed)
+- [[S41162-projected-fidelity-extent-sdp-duality-fid-ext-separation-and-qubit-reduction|S41162]] **refereed** Projected Fidelity-Extent-SDP duality, exponential separation between projected SDP (FID) and full SDP (EXT) at dim V = 1, and qubit reduction for EXT, FID_fs, and FID_lin (theorem, priority high)
+- [[S41163-pauli-energy-support-geometry-image-span-bound-and-lp-averaging-barriers|S41163]] **refereed** Pauli-energy support geometry, image-span fidelity bound, and self-dual LP, Kerdock span-average, and S4541 coefficient-weighted barriers (theorem, priority high)
+- [[S41164-explicit-polynomial-separations-between-F-lin-and-F-fs|S41164]] **refereed** Explicit polynomial separations between F_lin(Phi; f) and F_fs(f) - s^(-log_3 4) on F2^(2t) and quadratic s^(-2) on F2^(6t) from S4532 (proposition)
 - [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] **open** Conj SRE_gamma - every unit vector of stabilizer rank at most s obeys the degree-4 Bell-projector / Gowers-U3 bound Psi_2(|f>) >= 2^(-C s^gamma) for some gamma < 1/2 (conjecture, priority high)
+- [[S42129-inside-span-witness-barrier-pauli-energy-and-linear-shift-fidelity-for-FID-fs|S42129]] **refereed** Inside-span witness barrier, exact Pauli-energy equivalence for FID_fs_gamma, and linear-shift fidelity F_lin linked to E-AND (corrects the last sentence of clause 1 of S41001) (theorem, priority high)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
 - [[S40886-gram-matrix-barrier-pauli-energy-equivalence-and-linear-shift-fidelity-for-FID-fs|S40886]] **deprecated** Gram-matrix barrier, exact Pauli-energy equivalence for FID_fs_gamma, and linear-shift fidelity F_lin linked to E-AND (theorem, priority high), superseded by [[S41001-gram-matrix-barrier-pauli-energy-equivalence-and-linear-shift-fidelity-for-FID-fs|S41001]]
+- [[S41001-gram-matrix-barrier-pauli-energy-equivalence-and-linear-shift-fidelity-for-FID-fs|S41001]] **deprecated** Gram-matrix barrier, exact Pauli-energy equivalence for FID_fs_gamma, and linear-shift fidelity F_lin linked to E-AND (corrected replacement for S40886) (theorem, priority high), superseded by [[S42129-inside-span-witness-barrier-pauli-energy-and-linear-shift-fidelity-for-FID-fs|S42129]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2274 cards; by this card's tags: [[object-S0001--full-support|full-support]] (157)
+- [[object-S0001]] stabilizer rank chi and the T state: 2336 cards; by this card's tags: [[object-S0001--full-support|full-support]] (159), [[object-S0001--exponent|exponent]] (38)
 

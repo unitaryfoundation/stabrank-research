@@ -12,7 +12,7 @@ The 39 cards of [[object-S0001]] tagged `restricted-class` (case ignored), by ef
 - [[S34736-Q-linear-group-lemma-bounded-multiplicity|S34736]] **open** LG(K) - is every combination of stabilizer states that vanishes on the weights 7, 11, ... and has every such point in at most K supports nonzero on at most C(K) times (number of terms) weight-3 points? (question, priority parked)
 - [[S34820-Q-linear-group-lemma-polynomial-constants|S34820]] **open** LG with polynomial constants - is there alpha < 2 with a cancelling group of E-multiplicity at most K nonzero on at most C_0 K^alpha |G| weight-3 points, for every K (question, priority parked, inherited)
 
-## Proved, not refereed (11)
+## Proved, not refereed (7)
 
 - [[S33710-shortened-odd-Hamming-counting-cap-at-most-lengths|S33710]] **proved** shortened odd Hamming terms - the covering-plus-slice counting LP for D^n_3 has value below 2n at every length n outside four values per dyadic block (theorem, priority archived)
 - [[S34190-singleton-class-layer-2-sharp-thresholds|S34190]] **proved** singleton-class layer 2 with the sharp degree bound - h_2(n) >= n for even n >= 6, >= n + 1 for odd n >= 7, h_3(n) >= n for even n >= 8; h_2(4) = 3, h_2(5) = 5 (theorem, priority archived)
@@ -21,12 +21,8 @@ The 39 cards of [[object-S0001]] tagged `restricted-class` (case ignored), by ef
 - [[S34791-cleaning-number-one-step-floor-2mu-minus-6|S34791]] **proved** one doubling or merge step never beats 2 mu - 6 - the constructions of S34343(d) and S34582(b) give at least 2 mu - 6 cleaners, and at least 13 at mu = 9 (lemma, priority archived, inherited)
 - [[S34821-LG-polynomial-implies-PG|S34821]] **proved** reduction - LG with constants C_0 K^alpha implies N(K) <= C_0 K^(1+alpha), i.e. PG(1+alpha); with S34740 this gives chi(D^n_3) >= (binom(n,3)/C_0)^(1/(1+alpha)) (theorem, priority archived)
 - [[S34880-block-sieve-sharing-bound-and-one-block-scheme|S34880]] **proved** block-sieve schemes - with every cleaner active on at most K blocks, the cleaners number at least (1/K) sum over B of chi(1_{E_|B|}); the one-block scheme has K = 1 and |T| <= chi(D^n_3) + 4, so sharing says nothing about c*_3 (proposition, priority archived)
-- [[S35262-E-components-must-be-polynomially-large|S35262]] **proved** E-components of polynomial size are forced - a decomposition of D^n_3 whose E-components have at most L terms has at least C(n,3)/(384 L^2) terms; at layer 2, at least C(n,2)/(32 L) (theorem, priority archived, declared refereed)
-- [[S35267-support-form-class-bounds-and-features|S35267]] **proved** class bounds for weight-k support vectors - bounded dimension, junk budget, bounded degree, bounded E-components and (NORM-BASED) bounded coefficient mass are linear; a construction with support K^(3/2) needs degree sqrt(K)/6, E-components K^(1/4)/20 and terms of dimension K^(1/6) (proposition, priority archived, declared refereed)
-- [[S35501-junk-budget-exponent-two-third-layer|S35501]] **proved** junk budget one power lower at the third layer - a combination vanishing on E is nonzero on at most (9/2)|T|(log2(1 + B/|T|) + 7)^2 triples (theorem, priority archived, declared refereed)
-- [[S35502-junk-budget-exponent-one-second-layer|S35502]] **proved** junk budget one power lower at the second layer - binom(n,2) <= 8|T|(log2(1 + B2/|T|) + 5), and decompositions of D^n_2 have sum of (d_s + 1) >= (n^2 - 1)/8 (theorem, priority archived, declared refereed)
 
-## Refereed (22)
+## Refereed (26)
 
 - [[S33562-weight-3-traces-and-class-bounds|S33562]] **refereed** weight-3 traces of stabilizer terms and class bounds for chi(D^n_3) - bounded reach, bounded dimension, bounded column classes (theorem, priority archived)
 - [[S33563-odd-Hamming-terms-extremal-singleton-class|S33563]] **refereed** odd Hamming terms - the singleton-class stabilizer states with the most weight-3 points; full reach, every slice served; chi >= n - 2 in the singleton class (theorem, priority archived)
@@ -47,8 +43,12 @@ The 39 cards of [[object-S0001]] tagged `restricted-class` (case ignored), by ef
 - [[S34737-LG-implies-bounded-multiplicity-cubic|S34737]] **refereed** reduction - LG(K) implies every decomposition of D^n_3 with E-multiplicity at most K has at least binom(n,3)/C(K) terms (so LG(2) answers S34557 and gives P(n) = Omega(n^3)); LG with C(K) <= C_0 K^alpha gives chi(D^n_3) >= c n^(3/(1+alpha)) (theorem, priority archived)
 - [[S34762-seven-block-sieve-schemes-ceiling-15-planar-cleaners|S34762]] **refereed** 7-block sieve schemes - junk points are Sidon; with cleaners of dimension <= 2 at most 15 triples per term (tight), with dimension <= 3 at most 140/9; with cleaners avoiding weight 3, below 35/2 (theorem, priority archived)
 - [[S34763-junk-transfer-and-block-restriction-for-sieve-schemes|S34763]] **refereed** cleaning cost - any r-term covering family of D^n_3 has cleaning cost chi(D^n_3) +- r (Hamming large sets cost chi +- (n-2)); in a block-sieve scheme the cleaners active on a block B number >= chi(D^|B|_3) - 2 (proposition, priority archived)
+- [[S35262-E-components-must-be-polynomially-large|S35262]] **refereed** E-components of polynomial size are forced - a decomposition of D^n_3 whose E-components have at most L terms has at least C(n,3)/(384 L^2) terms; at layer 2, at least C(n,2)/(32 L) (theorem, priority archived)
+- [[S35267-support-form-class-bounds-and-features|S35267]] **refereed** class bounds for weight-k support vectors - bounded dimension, junk budget, bounded degree, bounded E-components and (NORM-BASED) bounded coefficient mass are linear; a construction with support K^(3/2) needs degree sqrt(K)/6, E-components K^(1/4)/20 and terms of dimension K^(1/6) (proposition, priority archived)
 - [[S35305-junk-budget-second-layer|S35305]] **refereed** layer-2 junk budget - a covering term with J points of weight 6, 10, ... has even part of dimension <= log2(1+J) + 4; so binom(n,2) <= (|T|/2)(log2(1 + B/|T|) + 6)^2, and E-free terms hold at most 11 pairs (theorem, priority archived)
 - [[S35312-star-ladder|S35312]] **refereed** the star ladder - layer-k star numbers P_k(m) satisfy P_0(m) = m - 3, P_(k-1)(m-1) <= P_k(m) <= sum_p P_(k-1)(m-p) <= binom(m-3,k+1), chi(D^m_k) <= 2 P_k(m) + 2, and P_1(m) = m - 4 for m <= 7 (proposition, priority archived)
+- [[S35501-junk-budget-exponent-two-third-layer|S35501]] **refereed** junk budget one power lower at the third layer - a combination vanishing on E is nonzero on at most (9/2)|T|(log2(1 + B/|T|) + 7)^2 triples (theorem, priority archived)
+- [[S35502-junk-budget-exponent-one-second-layer|S35502]] **refereed** junk budget one power lower at the second layer - binom(n,2) <= 8|T|(log2(1 + B2/|T|) + 5), and decompositions of D^n_2 have sum of (d_s + 1) >= (n^2 - 1)/8 (theorem, priority archived)
 - [[S41600-TE-for-restricted-classes-of-stabilizer-functions-by-product-relations|S41600]] **refereed** TE for restricted classes - spans of fewer than exponentially many stabilizer functions with small supports, low diagonal-free phase rank, many disjoint local stabilizers or many tensor factors stay at sup distance sin(pi/8)^m from tau_m (theorem)
 
 ## Deprecated: withdrawn statements (1)

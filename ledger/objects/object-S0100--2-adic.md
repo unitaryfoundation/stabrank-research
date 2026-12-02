@@ -19,7 +19,7 @@ The 180 cards of [[object-S0100]] tagged `2-adic` (case ignored), by effective s
 - [[S1363-Q-dyadic-coefficient-floor-for-the-layer|S1363]] **open** are cheap e_min-attaining decompositions of 1_{Lambda_k} dyadic, and do they obey a coefficient floor min |b_l| >= 2^(-o(n^(1-2/k)))? (question, priority parked)
 - [[S1765-Q-unions-of-layers-depth-le-2|S1765]] **open** is every rank-attaining span of every union of layers of depth <= 2, and does e_min(t_S) = 2 force a unique (hence S_n-invariant) rank-attaining span (question, priority parked)
 
-## Proved, not refereed (13)
+## Proved, not refereed (12)
 
 - [[S0720-emin-layer-4-2-is-0|S0720]] **proved** e_min(1_{Lambda_2}) = 0 on F_2^4 (theorem, priority archived, declared refereed)
 - [[S0721-emin-layer-5-2-is-2|S0721]] **proved** e_min(1_{Lambda_2}) = 2 on F_2^5 (theorem, priority archived, declared refereed)
@@ -31,11 +31,10 @@ The 180 cards of [[object-S0100]] tagged `2-adic` (case ignored), by effective s
 - [[S0767-emin-layer-7-2-at-least-2|S0767]] **proved** e_min(1_{Lambda_2}) >= 2 on F_2^7 whatever chi(D^7_2) is, and = 2 if chi(D^7_2) = 6 (theorem, priority archived, declared refereed)
 - [[S1144-deep-decompositions-of-D2-small-n|S1144]] **proved** exactly verified decompositions of 1_{Lambda_2} with lattice depth 4 - 5, 6, 6 pieces at n = 5, 6, 7 (shallow optimum 2, 3, 5 or 6; the n = 7 one is rigid and matches chi(D^7_2) <= 6); 7 pieces at n = 8 (computation, priority archived, declared refereed)
 - [[S1181-chi-D72-five-forces-deep-span|S1181]] **proved** if chi(D^7_2) = 5 then e_min(1_{Lambda_2}) >= 3 on 7 qubits and every rank-attaining span has a_max >= 3 with four basis terms in the top three levels; so e_min = 2 at (7,2) iff chi(D^7_2) = 6 (theorem, priority archived, declared refereed)
-- [[S1304-T-state-depth-ground-truth-n2-3-5-6-7|S1304]] **proved** pi-adic depth of the known optimal T-state decompositions - n=2 (unique) 0, n=3 (all 16) 3, n=5 and n=6 (QPG-derived) 2, n=7 rank 9 (SA and recursion) 5 (computation, declared refereed)
 - [[S1628-deep-rank-attaining-layer-span-exists-at-7-2|S1628]] **proved** at (7,2) a rank-attaining span of 1_{Lambda_2} with e_min(V,t) >= 3 exists unconditionally (depth >= 3 if chi = 5, the depth-4 span of S1144 if chi = 6); none at n = 5, 6 (proposition, priority archived, declared refereed)
 - [[S1763-symmetric-target-few-decompositions-depth-le-2|S1763]] **proved** a symmetric target with fewer than n optimal decompositions and chi < n has every rank-attaining span of depth <= 2 (n >= 5) (proposition, priority archived, declared refereed)
 
-## Refereed (116)
+## Refereed (117)
 
 - [[S0101-nakayama-lattice-maximal-basis|S0101]] **refereed** Nakayama: a lattice-maximal stabilizer basis exists, so e_min(V,t) = min{e : varpi^e t in L_S(V)} (theorem, priority high)
 - [[S0104-tensor-subadditivity-exchange-depth|S0104]] **refereed** tensor sub-additivity: e_min(V1 x V2, t1 x t2) <= e_min(V1,t1) + e_min(V2,t2), same for a_max (proposition, priority archived)
@@ -118,6 +117,7 @@ The 180 cards of [[object-S0100]] tagged `2-adic` (case ignored), by effective s
 - [[S1300-pi-adic-depth-of-T-state-decompositions|S1300]] **refereed** pi-adic depth d_pi and e_min_pi of decompositions of the unnormalised T state t_n over Z[zeta_8] (definition)
 - [[S1301-T-depth-is-twice-cat-pair-depth-minus-parity-bit|S1301]] **refereed** T-state depth = twice the varpi-depth of the cat pair (cat_n, C_1 cat_n) minus a parity bit; pi-adic Smith exponents are twice the R-exponents (proposition)
 - [[S1302-layer-classes-from-T-decompositions-depth-plus-six|S1302]] **refereed** T-state depth versus layer depth - layers give T-depth at most twice their depth; a T decomposition gives the mod-8 layer classes in a 4M+4 span with varpi-depth at most d/2 + 6 (proposition)
+- [[S1304-T-state-depth-ground-truth-n2-3-5-6-7|S1304]] **refereed** pi-adic depth of the known optimal T-state decompositions - n=2 (unique) 0, n=3 (all 16) 3, n=5 and n=6 (QPG-derived) 2, n=7 rank 9 (SA and recursion) 5 (computation)
 - [[S1305-T4-depth-complete-e-min-zero|S1305]] **refereed** all 225 rank-4 spans and 449 optimal decompositions of T^4 - e_min_pi(t_4) = 0 (121 spans with L_S = L_V), the rest 2; presented depths 0,2,4,6 (computation)
 - [[S1306-cat6-cat7-depth-one|S1306]] **refereed** the QPG decomposition of cat_6 and the induced optimal decomposition of cat_7 have e_min = 1 (exponents [0,0,2] and [0^4,2,2]; 3 and 6 rays) (computation)
 - [[S1360-gram-smith-budget|S1360]] **refereed** Gram-Smith budget - 2^l(B) divides det G = sum_X N(det S[X]); l(B) + log2 #X + log2(1/det Ghat) <= sum_l d_l (proposition, priority archived)

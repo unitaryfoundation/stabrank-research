@@ -12,7 +12,7 @@ The 35 cards of [[object-S0004]] tagged `restricted-class` (case ignored), by ef
 - [[S34520-Conj-singleton-class-second-layer-weak|S34520]] **open** weak HW_2 - decompositions of D^n_2 by stabilizer states without directions of weight at most 2 need n + f(n) terms with f unbounded (conjecture, priority parked, inherited)
 - [[S34586-Q-cleaning-number-on-the-line-2mu-minus-6|S34586]] **open** is rho(mu) <= 2 mu - 6 for all mu >= 4 - a yes refutes S34345 and caps the single-hull window route at its threshold (question, priority parked, inherited)
 
-## Proved, not refereed (8)
+## Proved, not refereed (7)
 
 - [[S33710-shortened-odd-Hamming-counting-cap-at-most-lengths|S33710]] **proved** shortened odd Hamming terms - the covering-plus-slice counting LP for D^n_3 has value below 2n at every length n outside four values per dyadic block (theorem, priority archived)
 - [[S34190-singleton-class-layer-2-sharp-thresholds|S34190]] **proved** singleton-class layer 2 with the sharp degree bound - h_2(n) >= n for even n >= 6, >= n + 1 for odd n >= 7, h_3(n) >= n for even n >= 8; h_2(4) = 3, h_2(5) = 5 (theorem, priority archived)
@@ -21,9 +21,8 @@ The 35 cards of [[object-S0004]] tagged `restricted-class` (case ignored), by ef
 - [[S34790-cleaning-number-rho-7-at-least-6|S34790]] **proved** rho(7) >= 6 - five stabilizer states avoiding the units cannot span the indicator of the odd vectors of weight at least 3 in F_2^7 (theorem, priority archived, inherited)
 - [[S34791-cleaning-number-one-step-floor-2mu-minus-6|S34791]] **proved** one doubling or merge step never beats 2 mu - 6 - the constructions of S34343(d) and S34582(b) give at least 2 mu - 6 cleaners, and at least 13 at mu = 9 (lemma, priority archived, inherited)
 - [[S34880-block-sieve-sharing-bound-and-one-block-scheme|S34880]] **proved** block-sieve schemes - with every cleaner active on at most K blocks, the cleaners number at least (1/K) sum over B of chi(1_{E_|B|}); the one-block scheme has K = 1 and |T| <= chi(D^n_3) + 4, so sharing says nothing about c*_3 (proposition, priority archived)
-- [[S35262-E-components-must-be-polynomially-large|S35262]] **proved** E-components of polynomial size are forced - a decomposition of D^n_3 whose E-components have at most L terms has at least C(n,3)/(384 L^2) terms; at layer 2, at least C(n,2)/(32 L) (theorem, priority archived, declared refereed)
 
-## Refereed (20)
+## Refereed (21)
 
 - [[S33562-weight-3-traces-and-class-bounds|S33562]] **refereed** weight-3 traces of stabilizer terms and class bounds for chi(D^n_3) - bounded reach, bounded dimension, bounded column classes (theorem, priority archived)
 - [[S33563-odd-Hamming-terms-extremal-singleton-class|S33563]] **refereed** odd Hamming terms - the singleton-class stabilizer states with the most weight-3 points; full reach, every slice served; chi >= n - 2 in the singleton class (theorem, priority archived)
@@ -43,6 +42,7 @@ The 35 cards of [[object-S0004]] tagged `restricted-class` (case ignored), by ef
 - [[S34737-LG-implies-bounded-multiplicity-cubic|S34737]] **refereed** reduction - LG(K) implies every decomposition of D^n_3 with E-multiplicity at most K has at least binom(n,3)/C(K) terms (so LG(2) answers S34557 and gives P(n) = Omega(n^3)); LG with C(K) <= C_0 K^alpha gives chi(D^n_3) >= c n^(3/(1+alpha)) (theorem, priority archived)
 - [[S34763-junk-transfer-and-block-restriction-for-sieve-schemes|S34763]] **refereed** cleaning cost - any r-term covering family of D^n_3 has cleaning cost chi(D^n_3) +- r (Hamming large sets cost chi +- (n-2)); in a block-sieve scheme the cleaners active on a block B number >= chi(D^|B|_3) - 2 (proposition, priority archived)
 - [[S35230-layer-2-junk-budget-tradeoff|S35230]] **refereed** layer-2 junk budget - a decomposition of D^n_2 with total junk B on weights 6, 10, ... has binom(n,2) <= (|T|/2)(log2(1 + B/|T|) + 6)^2; junk-free decompositions need binom(n,2)/11 terms (theorem, priority archived)
+- [[S35262-E-components-must-be-polynomially-large|S35262]] **refereed** E-components of polynomial size are forced - a decomposition of D^n_3 whose E-components have at most L terms has at least C(n,3)/(384 L^2) terms; at layer 2, at least C(n,2)/(32 L) (theorem, priority archived)
 - [[S35305-junk-budget-second-layer|S35305]] **refereed** layer-2 junk budget - a covering term with J points of weight 6, 10, ... has even part of dimension <= log2(1+J) + 4; so binom(n,2) <= (|T|/2)(log2(1 + B/|T|) + 6)^2, and E-free terms hold at most 11 pairs (theorem, priority archived)
 - [[S35312-star-ladder|S35312]] **refereed** the star ladder - layer-k star numbers P_k(m) satisfy P_0(m) = m - 3, P_(k-1)(m-1) <= P_k(m) <= sum_p P_(k-1)(m-p) <= binom(m-3,k+1), chi(D^m_k) <= 2 P_k(m) + 2, and P_1(m) = m - 4 for m <= 7 (proposition, priority archived)
 

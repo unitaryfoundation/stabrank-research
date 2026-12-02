@@ -1,0 +1,22 @@
+# uv run --with numpy python -u scripts/run_capped.py --gib 3 attacks/auto-S42094-half-k7/half_cost7.py 6   (check)
+k=6 d=0: 1 subspaces, 1 distinct zero sets so far
+k=6 d=1: 63 subspaces, 33 distinct zero sets so far
+k=6 d=2: 651 subspaces, 373 distinct zero sets so far
+k=6 d=3: 1395 subspaces, 3094 distinct zero sets so far
+k=6 d=4: 651 subspaces, 7313 distinct zero sets so far
+k=6 d=5: 6 subspaces, 8828 distinct zero sets so far
+k=6 d=6: 1 subspaces, 8828 distinct zero sets so far
+k=6: 1187223 functions (symmetry-reduced), 8828 distinct quotient zero sets, cost histogram {0: 1, 1: 2954, 2: 4992, 3: 881}, max 3; witness g=0, Z=[6, 10, 12, 18, 20, 24, 34, 36, 40, 48]
+[run_capped] done, peak RSS 0.13 GiB, exit 0
+# uv run --with numpy python -u scripts/run_capped.py --gib 4 attacks/auto-S42094-half-k7/half_cost7.py 7
+k=7 d=0: 1 subspaces, 1 distinct zero sets so far
+k=7 d=1: 127 subspaces, 65 distinct zero sets so far
+k=7 d=2: 2667 subspaces, 1357 distinct zero sets so far
+k=7 d=3: 11811 subspaces, 25203 distinct zero sets so far
+k=7 d=4: 11811 subspaces, 106324 distinct zero sets so far
+k=7 d=5: 2667 subspaces, 348402 distinct zero sets so far
+k=7 d=6: 7 subspaces, 350051 distinct zero sets so far
+k=7 d=7: 1 subspaces, 350051 distinct zero sets so far
+k=7: 131721495 functions (symmetry-reduced), 350051 distinct quotient zero sets, cost histogram {0: 1, 1: 42737, 2: 301396, 3: 5917}, max 3; witness g=0, Z=[12, 13, 20, 21, 24, 25, 36, 37, 40, 41, 48, 49, 68, 69, 72, 73, 80, 81, 96, 97]
+[run_capped] done, peak RSS 0.25 GiB, exit 0
+(progress lines "costed N" omitted)
