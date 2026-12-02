@@ -25,4 +25,9 @@ S42040 (merged in PR #16) is the case $\phi=T$ of the refereed [[S4550]] (round 
 
 ## Log
 
-- run 2: claim opened.
+- run 2: claim opened (PR #29). S42040 deprecated, `superseded_by: S4550`; S42041 now uses S4550.
+- Sector method, generalised: one needs per qubit $K_1|_{L_j}\succeq q_JJ+q_II$ with $q_J+q_I=\xi$ ($L_j$ the letters used at qubit $j$). Then $\mathrm{cap}\le\min(RF^n,(q_J+q_I/2)^{-n})$. $K_1=\mathbf 1\mathbf 1^T+\bar cc^T$ has rank 2, so $|L_j|\ge3$ is impossible. For $|L_j|=2$ the $2\times2$ condition is $(|c_a|^2-\kappa)(|c_b|^2-\kappa)\ge|1-q_J+\bar c_ac_b|^2$: it holds for the top pair (S41670) and for orthogonal pairs, and fails for top with a non-orthogonal middle or bottom letter (left side $0$, right side $>0$). So even two-letter dictionaries such as $\{|0\rangle,|{+i}\rangle\}^{\otimes n}$ (ω-frame) are open by this method.
+- Torus form: with $p(z)=\sum_A\mu_A\prod_j(1+c_{A_j}z_j)$, $\|y\|^2=\mathbb E_z|p(z)|^2$ for $z_j$ iid from any mean-zero distribution on the unit circle, and the target is $p(0)=\sum\mu$. SA_T for products: $\mathbb E|p|^2\ge\xi^m|p(0)|^2/R$.
+- Dual form: $\mathrm{cap}=\min\{\|h\|^2:\langle x_A|h\rangle=1\ \forall A\in S\}$. An induction on the last qubit ($h=\hat v\otimes h_0+\hat v^\perp\otimes h_1$) closes when that qubit carries a single letter (factor $1/(1+|c_a|^2)\le F$) and when every word appears with both letters ($W=\mathbb C^2\otimes W'$, uses $1/2\le F$). With disjoint letter classes the cross term $\langle h_a|h_b\rangle$ of the dual-basis witness is uncontrolled: stalled.
+- Search 1, `product_search.py` (random start, $T_0=0.05$): best ratios $0.68$ ($m=8,R=4$), $0.77$ ($10,4$), $0.59$ ($12,6$); the annealer is poor at large $R$ (ratio $0.01$ at $(16,32)$, never reaching top-letter sets). Search 2 restarts from top letters at $T_0=0.005$.
+- Search 1 launched: $(m,R)\in\{(8,4),(8,6),(10,4),(10,8),(12,6),(12,12),(14,8),(14,20),(16,12),(16,32)\}$, 20000 steps, 4 restarts, seed 7.
