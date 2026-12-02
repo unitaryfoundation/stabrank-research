@@ -29,3 +29,8 @@ S43146-S43185 (reserved in the claim pull request).
   - **Optimality of $\mathcal L_1$ within the tried families.** With Li's inequality, EPR pieces are optimal at $b=1$, which is $\mathcal L_1$. $1_A$-generic sums of $\langle2,2,r\rangle$ pieces would reach the S43104 cap, but Strassen's equations force $|G|\ge3R$, and they then give only half of $\mathcal L_1$'s gain.
   - **Open.** $1_A$-degenerate targets at $b\ge2$.
   - **Next.** Search the two-qubit Pauli configurations of $T\otimes T$ for such targets, then card S43146 (question) and a reduction to S43105.
+- 2026-12-02 run 25: `02-thresholds-and-koszul.md` and `koszul.py`.
+  - **The bar.** 0.07 needs the gain factor $c\ge0.4219$, against $a=0.4150$. That means the ratio $|G|/S\le2^{0.578b}$.
+  - **Koszul bounds close most candidates.** The two-qubit $\langle2,2,5\rangle$ mixture (both identifications tested) and the middle layers at $b=2,3,4$ are all closed.
+  - **Still open.** Four-qubit layers 1 to 3: $\underline R\ge70$ against the 69 needed for 0.07 and the 70.9 of $\mathcal L_1^{\otimes4}$.
+  - **Pattern.** Border rank is at least $(3/2)^bS$ in every case computed.
