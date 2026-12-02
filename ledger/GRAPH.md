@@ -3050,23 +3050,23 @@ graph LR
   S41560["S41560 Exact stabilizer-code capture laws for W-towers, pure Dicke states, and T^(x)n, plus sharpened multi-code hull capture of W_m (corrects S41440)"]:::proved
   S41561["S41561 spectral points on a party set, spectral distance d_phi, the tensors E_ab and G, the spaces V_j, asymptotic rank"]:::refereed
   S41562["S41562 OAI26 Euclidean prices, planar case - a spectral point whose spectral distances are the Euclidean distances divided by the half-perimeter of the hull"]:::proved
-  S41563["S41563 OAI26 exact extension - a spectral point extends by one party whose weighted distances to the old parties equal the best exponent of the point on weighted formats"]:::proved
-  S41564["S41564 OAI26 midpoint uniqueness - two parties that are both spectral midpoints of a and b are at spectral distance zero"]:::proved
+  S41563["S41563 OAI26 exact extension - a spectral point extends by one party whose weighted distances to the old parties equal the best exponent of the point on weighted formats"]:::refereed
+  S41564["S41564 OAI26 midpoint uniqueness - two parties that are both spectral midpoints of a and b are at spectral distance zero"]:::refereed
   S41565["S41565 strict-gap spectral point (Liu-Zhou Claim 1) - EPR pairs cost at most 2^(2/3) and some tensor of format 2^j x 2^j x 2^j has value above 2^j"]:::proved
-  S41566["S41566 reduction - the three OAI26 statements (S41562, S41563, S41564) imply the strict-gap spectral point S41565 (equilateral triangle with the midpoint of a side)"]:::proved
+  S41566["S41566 reduction - the three OAI26 statements (S41562, S41563, S41564) imply the strict-gap spectral point S41565 (equilateral triangle with the midpoint of a side)"]:::refereed
   S41567["S41567 tripartite stabilizer normal form (Bravyi-Fattal-Gottesman) - local Cliffords bring a three-register stabilizer state to EPR pairs, GHZ states and local qubits"]:::refereed
   S41568["S41568 spectral rank bound - if EPR pairs cost at most 2^(2/3) then phi(s) ≤ 2^(n/3) on stabilizer states and chi(psi) ≥ 2^(-n/3) phi(psi)"]:::refereed
-  S41569["S41569 reduction - the strict-gap spectral point S41565 implies c_T › 0, with c_T ≥ log2(2^(-j) phi(Psi)) / (4 (2^(3j) - 1)) (Liu-Zhou Theorem 1, transfer through S0307)"]:::proved
+  S41569["S41569 reduction - the strict-gap spectral point S41565 implies c_T › 0, with c_T ≥ log2(2^(-j) phi(Psi)) / (4 (2^(3j) - 1)) (Liu-Zhou Theorem 1, transfer through S0307)"]:::refereed
   S41570["S41570 Exponential exact stabilizer rank of T powers (Liu-Zhou), c_T › 0"]:::proved
-  S41571["S41571 reduction - c_T › 0 (S41570) implies the exact form of the goal S0023"]:::proved
+  S41571["S41571 reduction - c_T › 0 (S41570) implies the exact form of the goal S0023"]:::refereed
   S41572["S41572 spectral points are at most the three-party asymptotic rank - the bound S41568 needs asymptotic rank above 2^(n/3), and S41565 gives a d x d x d tensor of asymptotic rank above d"]:::proved
   S41573["S41573 the spectral rank bound S41568 is vacuous on symmetric states - tripartite rank at most (n/3+1)^2 and binom(k+2,2) for D^n_k, so the bound is below 1 for n ≥ 18"]:::proved
-  S41574["S41574 chi(D^n_k) ≥ chi(D^(2m)_m) ≥ chi(T^m)/(m+1) ≥ 2^(c_T m)/(m+1) with m = min(k, n-k) - what c_T › 0 gives at every Dicke layer"]:::proved
+  S41574["S41574 chi(D^n_k) ≥ chi(D^(2m)_m) ≥ chi(T^m)/(m+1) ≥ 2^(c_T m)/(m+1) with m = min(k, n-k) - what c_T › 0 gives at every Dicke layer"]:::refereed
   S41575["S41575 Conj RG - robust strict gap - a spectral point with EPR values at most 2^(2/3) that stays above (2^j rho)^N on a delta-ball around Psi^N"]:::open
   S41576["S41576 reduction - RG (S41575) implies chi_delta(Psi^N) ≥ rho^N and chi_(delta/2)(T^m) ≥ rho^N for m ≥ tau_(delta/2)(Psi^N), hence both forms of S0023"]:::refereed
   S41577["S41577 delta-preserving transfer - chi_(delta_1)(T^m) ≥ chi_(delta_1 + eps)(psi) for every unit psi and m ≥ tau_eps(psi), the eps-approximate T-count"]:::refereed
-  S41578["S41578 barrier - a minorant of log2 phi linear in the three marginal entropies is at most (H_A + H_B + H_C)/3 ≤ n/3, the stabilizer cap, so the Fannes route to a robust gap sees nothing"]:::proved
-  S41579["S41579 Liouville transfer - if chi(T^n) › r then every span of r stabilizer states is at distance ≥ 2^(-n(r+1)) from T^n, so chi_delta(T^n) ≥ min(chi(T^n), ceil(log2(1/delta)/n) - 1)"]:::proved
+  S41578["S41578 barrier - a minorant of log2 phi linear in the three marginal entropies is at most (H_A + H_B + H_C)/3 ≤ n/3, the stabilizer cap, so the Fannes route to a robust gap sees nothing"]:::refereed
+  S41579["S41579 Liouville transfer - if chi(T^n) › r then every span of r stabilizer states is at distance ≥ 2^(-n(r+1)) from T^n, so chi_delta(T^n) ≥ min(chi(T^n), ceil(log2(1/delta)/n) - 1)"]:::refereed
   S41580["S41580 one level of distillation error reduction - from v on 15k qubits a vector w on k qubits with chi(w) ≤ chi(v), the same in-plane coefficients, and off-plane error at most sqrt(56)/n times that of v"]:::refereed
   S41581["S41581 error reduction for T powers - chi_(delta_l)(T^m) ≤ 2 chi_delta(T^(15^l m)) with delta_l = O(delta n^(-l)), so constant delta and delta = n^(-C) have the same polynomial exponent"]:::refereed
   S41582["S41582 reduction - a robust fixed-layer Dicke bound at delta = n^(-C) gives chi_delta(T^M) = Omega((M / log M)^beta) at every constant delta ≤ 1/4, so S0046 implies the approximate form of S0023"]:::refereed
@@ -3085,7 +3085,7 @@ graph LR
   S41647["S41647 properties of the robust regularised stabilizer rank chi~^flat - TR_chi iff chi~^flat › 1 (TE is chi~^flat(T) › 1), subadditive, power-multiplicative, monotone under rank-nonincreasing contractions, bounded below by 2^(-j) phi^flat"]:::refereed
   S41648["S41648 two-party model at exponentially small radius - distance from psi_lambda^N to rank at most sum_(k≤K) binom(N,k) is Pr[Bin(N,lambda) › K]^(1/2), and rank c^N is reached at radius 2^(-BN) exactly for B below B* = half the relative entropy D(kappa_c, lambda)"]:::refereed
   S41650["S41650 quantum functionals are exponentially lower semicontinuous - within tau (norm of g Psi / norm of g)^N of Psi^N, log F^theta is at least N (E^theta(g Psi normalised) - 2 tau log d) - 1, hence (F^theta)^flat = F^theta (given the literature inputs)"]:::refereed
-  S41651["S41651 stabilizer truncation near a stabilizer state - chi at error Pr[Bin(N, 1-f) › K]^(1/2) of Psi^N is at most sum_(k≤K) binom(N,k) r_1^k, which bounds the pair (B, rho) of TR_chi for every witness"]:::proved
+  S41651["S41651 stabilizer truncation near a stabilizer state - chi at error Pr[Bin(N, 1-f) › K]^(1/2) of Psi^N is at most sum_(k≤K) binom(N,k) r_1^k, which bounds the pair (B, rho) of TR_chi for every witness"]:::refereed
   S41658["S41658 Zariski dichotomy at exponentially small radius - sublevel sets of phi^flat and chi~^flat are Zariski closed, so TR_phi is generic or empty in V_j, TR_chi at one state of any kind is equivalent to TE, and TR_phi at one tensor implies TE"]:::refereed
   S41660["S41660 rational points of the plane span(T^m, (ZT)^m) - a stabilizer span meets the plane in 0, the plane, or a Q(i)-rational line, and a span containing a plane vector off the two cat axes has at least chi(T^m)/2 generators"]:::refereed
   S41668["S41668 Conj PC_gamma (REFUTED) - every linearly independent family of R stabilizer states has smallest Gram eigenvalue at least exp(-R^gamma) for some gamma ‹ 1/2"]:::refuted
@@ -3145,6 +3145,14 @@ graph LR
   S42162["S42162 Ball-cover synthesis below 1.6415 T per qubit would give c_T › 0.014"]:::deprecated
   S42163["S42163 Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298134K)"]:::proved
   S42164["S42164 Ball-cover synthesis below 1.6415 T per qubit would give c_T › 0.014 (corrected constant)"]:::proved
+  S42165["S42165 OAI26 Theorem 1.2 over C - spectral flats of every finite dimension exist (the unrefereed input of the Euclidean prices)"]:::proved
+  S42200["S42200 directional-degree certificate - if the k-th power of psi is at distance more than sqrt(1-(1-delta^2)^k) from J_(k,d) = span of s^(d+1) y over stabilizer s, then chi_delta(psi) ≥ k/d"]:::refereed
+  S42201["S42201 a nonzero homogeneous sextic vanishes at every n-qubit stabilizer state, for every n (from the 6-copy anti-identity of Gross-Nezami-Walter)"]:::refereed
+  S42202["S42202 Conj DD - for k = n^C and d = k / n^(2+eps), the k-th power of T^n is at distance at least n^(-l) from J_(k,d)"]:::open
+  S42203["S42203 reduction - Conjecture DD (S42202) implies S41800, via the directional-degree certificate and error reduction for T powers"]:::refereed
+  S42204["S42204 the directional-degree certificate has no constant ceiling - J_(k,d) is a proper subspace whenever (d+1) log(1+(N-1)/k) › log |Stab_n|, so nonzero certificates exist with k/d up to (1-o(1)) (N-1)/ln|Stab_n|"]:::refereed
+  S42205["S42205 Conj DD' - the least nonzero eigenvalue of the stabilizer fat-point frame sum_s Pi_(s^(d+1) Sym^(k-d-1)) is at least 2^(-c n (d+1)) with c ‹ log2(1/cos^2(pi/8)), at k = n^C, d = k / n^(2+eps)"]:::open
+  S42206["S42206 reduction - Conjecture DD' (S42205, spectral gap of the stabilizer fat-point frame) implies Conjecture DD (S42202), by a frame bound with the stabilizer fidelity of T^n"]:::refereed
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -32612,9 +32620,13 @@ graph LR
   S41444 -.-> S41560
   S0001 -.-> S41561
   S41561 --> S41562
+  S41563 --> S41562
+  S41564 --> S41562
+  S42165 --> S41562
   S41563 -.-> S41562
   S41564 -.-> S41562
   S41565 -.-> S41562
+  S41801 -.-> S41562
   S41561 --> S41563
   S41562 -.-> S41563
   S41564 -.-> S41563
@@ -32950,6 +32962,9 @@ graph LR
   S41673 -.-> S41800
   S41811 -.-> S41800
   S41561 --> S41801
+  S41563 --> S41801
+  S41564 --> S41801
+  S42165 --> S41801
   S41562 -.-> S41801
   S41801 --> S41802
   S41803 -.-> S41802
@@ -33321,6 +33336,49 @@ graph LR
   S42162 -.-> S42164
   S42161 ==> S42164
   S42164 ==> S41810
+  S41561 --> S42165
+  S41562 -.-> S42165
+  S41563 -.-> S42165
+  S41564 -.-> S42165
+  S41801 -.-> S42165
+  S0001 --> S42200
+  S0040 --> S42200
+  S42006 -.-> S42200
+  S42007 -.-> S42200
+  S42002 -.-> S42200
+  S42201 -.-> S42200
+  S42202 -.-> S42200
+  S41800 -.-> S42200
+  S0001 --> S42201
+  S42200 -.-> S42201
+  S42204 -.-> S42201
+  S0001 --> S42202
+  S42200 --> S42202
+  S41800 -.-> S42202
+  S42204 -.-> S42202
+  S42205 -.-> S42202
+  S0001 --> S42203
+  S0040 --> S42203
+  S42200 --> S42203
+  S41581 --> S42203
+  S41577 --> S42203
+  S42206 -.-> S42203
+  S42202 ==> S42203
+  S42203 ==> S41800
+  S0001 --> S42204
+  S42200 --> S42204
+  S42006 -.-> S42204
+  S42007 -.-> S42204
+  S42002 -.-> S42204
+  S0001 --> S42205
+  S42200 --> S42205
+  S42202 -.-> S42205
+  S42206 -.-> S42205
+  S0001 --> S42206
+  S42200 --> S42206
+  S42203 -.-> S42206
+  S42205 ==> S42206
+  S42206 ==> S42202
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000

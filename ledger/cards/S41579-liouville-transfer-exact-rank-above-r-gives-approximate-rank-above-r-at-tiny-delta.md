@@ -3,14 +3,14 @@ id: S41579
 aliases: [S41579]
 kind: proposition
 title: Liouville transfer - if chi(T^n) > r then every span of r stabilizer states is at distance >= 2^(-n(r+1)) from T^n, so chi_delta(T^n) >= min(chi(T^n), ceil(log2(1/delta)/n) - 1)
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-26
 round: attacks/round64-spectral-point
 uses: [S0001, S0040]
 related: [S41570, S41575, S3601]
 proofs: [attacks/round64-spectral-point/02-approximate-rank.md]
-referees: []
+referees: [attacks/auto-S41569-referee-liu-zhou-chain/08-referee-S41579.md]
 superseded_by:
 tags: [T-state, lower-bound, approximate-rank, galois, liouville, round64]
 lean:
@@ -39,3 +39,4 @@ The mechanism (integrality, size, Galois conjugation) is that of round 48, lines
 ## History
 
 - 2026-11-26 created; not refereed.
+- 2026-12-02 referee (`attacks/auto-S41569-referee-liu-zhou-chain/08-referee-S41579.md`, fresh-context subagent, agent B's pull request 28): Correct. Minor: two one-line steps are left implicit (a real element of $\mathbb Z[\zeta]$ lies in $\mathbb Z[\sqrt2]$; the norm $\det G\cdot\sigma(\det G)$ is nonzero); the display holds under the "distance at most $\delta$" convention of [[S0040]] since $\lceil x\rceil-1<x$. Status set to refereed.

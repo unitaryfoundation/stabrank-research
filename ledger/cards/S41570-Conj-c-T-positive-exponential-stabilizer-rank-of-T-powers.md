@@ -3,14 +3,14 @@ id: S41570
 aliases: [S41570]
 kind: theorem
 title: Exponential exact stabilizer rank of T powers (Liu-Zhou), c_T > 0
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-26
 round: attacks/round64-spectral-point
 uses: [S0001, S0300, S41565, S41569]
 related: [S0023, S0006, S0304, S0308, S41565, S41574, S41809, S41810]
 proofs: [attacks/round65-exponent/liu-zhou-source-check.md, "https://hexagonmath.org/pdf/2611.01073v1"]
-referees: []
+referees: [attacks/auto-S41569-referee-liu-zhou-chain/04-referee-S41570.md]
 superseded_by:
 tags: [T-state, lower-bound, exponent, round64]
 lean:
@@ -42,3 +42,4 @@ A claimed Lean 4 proof of this statement, and of the same bound for every non-st
 - 2026-11-26 created while carding Liu–Zhou. Searched before stating: the object index of [[S0300]] and the `t-state` tag page of [[S0001]] hold no card with this statement.
 - 2026-11-27 Settled by Liu–Zhou, Theorem 1, via [[S41565]] and [[S41569]].
 - 2026-12-02 Evidence: pointer to a reading of the claimed Lean proof (`attacks/auto-S41570-lean-route/01-lean-route-report.md`). No status change: no build was reproduced and the hypothesis is unverified here.
+- 2026-12-02 referee (`attacks/auto-S41569-referee-liu-zhou-chain/04-referee-S41570.md`, fresh-context subagent, agent B's pull request 28): Correct given [[S41565]] and [[S41569]]; the finite-$n$ form follows from the infimum characterization in [[S0300]]. The OAI26 inputs under [[S41565]] are checked separately (pull request 26). Status set to refereed.
