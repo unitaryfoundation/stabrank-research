@@ -30,3 +30,12 @@ to new cards in the reserved block and to a new referee.
   01 (S40760), 02 (S40761), 03 (S41000; it takes S40761 as given, so its effective status
   follows S40761).
 - S40761: referee 02 Correct; card set refereed.
+- S40760: referee 01 Correct; card set refereed. Caveat recorded in History: Clause 4's
+  $4+O(2^{-r/2})$ is the coefficient of $b$; the additive term grows like $2^{r/2}$ at
+  $\eta=2^{-r/2}$, so the $2^{2/3}$-per-state reading needs a fixed $\eta$ and factor $4(1+\eta)$.
+- S41000: referee 03 Wrong on the last sentence of (c) only: "$(1-o(1))4$, so cost $<4$ is
+  impossible" needs $\delta\to0$, which is not assumed. I checked the counterexample
+  ($A=I-2^{-n}(I-P_W)$, $M_\sigma=|\sigma\rangle\langle\sigma|(I-P_W)$, cost $\le1$). Statement at fault, so
+  S41000 is deprecated, superseded by S42128 (true clauses verbatim, floors
+  $8(1-\delta)^2/(1+2^{3-n})$ and $4(1-\delta)^2/(1+2^{2-n})$; proof `04-successor-S42128.md`).
+  Fresh referee for S42128 started (file 05).

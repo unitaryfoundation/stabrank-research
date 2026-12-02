@@ -12,7 +12,7 @@ The 112 cards of [[object-S0001]] tagged `t-state` (case ignored), by effective 
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] **open** Superquadratic stabilizer rank of T powers at fixed error (conjecture, priority goal)
 - [[S41810-Q-improve-the-exact-T-exponent|S41810]] **open** Improve the explicit lower bound on the exact T-rank exponent to 0.014 (question, priority goal)
 
-## Proved, not refereed (27)
+## Proved, not refereed (26)
 
 - [[S0005-chi-T2-T3|S0005]] **proved** chi(T^2)=2, chi(T^3)=3 (computation)
 - [[S0013-chi-T7-le-9|S0013]] **proved** chi(T^7) <= 9 (theorem, declared refereed)
@@ -26,7 +26,6 @@ The 112 cards of [[object-S0001]] tagged `t-state` (case ignored), by effective 
 - [[S4584-chi-cat8|S4584]] **proved** chi(cat_8)=6 (theorem)
 - [[S33461-pencil-rank-equality-off-Q-i-T-state|S33461]] **proved** chi((|0> + t|1>) (x) W_b) = sigma(b) for every t outside Q(i) and every b; in particular for the T state, which is a worst case among one-qubit magic states next to W_b (proposition)
 - [[S35212-PG-below-three-halves-implies-goal|S35212]] **proved** reduction - PG below 3/2 (N(K) <= C_0 K^beta with beta < 3/2) implies chi(D^n_3) >= n^(2+eps), hence S0622 at k = 3 and the goal S0023 (theorem, priority high, inherited)
-- [[S40884-code-dimension-amplification-bottleneck-blocking-constant-gains-in-S4391-and-S4552|S40884]] **proved** Code-dimension amplification D^(2d - 1) blocks constant improvements in S4391 and S4552 from multi-cluster elimination (proposition, declared refereed, inherited)
 - [[S40889-reduction-FID-lin-gamma-implies-FID-fs-gamma-and-E-AND|S40889]] **proved** reduction - FID_lin_gamma (S40888) implies both FID_fs_gamma (S40648, hence exact S0023 and S39404) and E-AND_A (S39784) with A = 1/gamma (theorem, priority high, declared refereed)
 - [[S41560-exact-stabilizer-code-capture-laws-for-W-towers-Dicke-and-T-states-and-multi-code-hull-corrected|S41560]] **proved** Exact stabilizer-code capture laws for W-towers, pure Dicke states, and T^(x)n, plus sharpened multi-code hull capture of W_m (corrects S41440) (theorem, priority high)
 - [[S41569-reduction-strict-gap-spectral-point-implies-c-T-positive|S41569]] **proved** reduction - the strict-gap spectral point S41565 implies c_T > 0, with c_T >= log2(2^(-j) phi(Psi)) / (4 (2^(3j) - 1)) (Liu-Zhou Theorem 1, transfer through S0307) (theorem, priority high)
@@ -42,7 +41,7 @@ The 112 cards of [[object-S0001]] tagged `t-state` (case ignored), by effective 
 - [[S41820-catalysis-immunity-and-seed-conversion-barriers|S41820]] **proved** Catalysis-immunity of the binary partial-swap wall and magic-seed conversion barriers for c_T (theorem, declared refereed)
 - [[S41822-exponential-exact-stabilizer-rank-of-binary-dicke-states|S41822]] **proved** Exponential exact stabilizer rank of explicit binary Dicke states and non-partial-swap c_T >= 0.00574596 (theorem, declared refereed)
 
-## Refereed (75)
+## Refereed (76)
 
 - [[S0002-cat-state|S0002]] **refereed** cat_m (even part of T^m, QPG) (definition)
 - [[S0003-unit-rank|S0003]] **refereed** unit rank nu (Pauli-pair rank) (definition)
@@ -92,6 +91,7 @@ The 112 cards of [[object-S0001]] tagged `t-state` (case ignored), by effective 
 - [[S39264-UTG-on-T-power-bases-implies-chi-T-N-at-least-c-N-to-the-2-plus-eps-without-towers|S39264]] **refereed** UTG on T-power bases implies chi(T^(x)N) >= c N^(2+eps) directly, without towers; the cap makes UTG exactly goal strength (theorem)
 - [[S39566-EXT-gamma-implies-superquadratic-chi-T-n|S39566]] **refereed** reduction - EXT_gamma (S39565) gives chi(T^(x)n) >= (n log2(4 - 2 sqrt 2) / C)^(1/gamma), hence the goal S0023 (theorem, priority high)
 - [[S40649-reduction-FID-fs-gamma-implies-exact-S0023-and-QUP-gamma|S40649]] **refereed** reduction - FID_fs_gamma (S40648) implies both exact S0023 (superquadratic chi(T^n)) and QUP_gamma / AND_(2+eps) (S39404) (theorem, priority high)
+- [[S40884-code-dimension-amplification-bottleneck-blocking-constant-gains-in-S4391-and-S4552|S40884]] **refereed** Code-dimension amplification D^(2d - 1) blocks constant improvements in S4391 and S4552 from multi-cluster elimination (proposition, inherited)
 - [[S41167-reduction-SRE-gamma-implies-exact-S0023|S41167]] **refereed** reduction - SRE_gamma (S41166) implies exact S0023 (chi(T^n) >= (n log2(4/3) / C)^(1/gamma)) (theorem, priority high)
 - [[S41203-unconditional-general-entangled-bounds-for-W-tensor-Phi-beating-N-four-thirds-for-W-tower-tensor-magic|S41203]] **refereed** unconditional general-entangled bounds for W_a tensor Phi and W_m^(x)J tensor Phi breaking N^(4/3) up to N^(3/2)/log N for W-tower tensor magic and Dicke (NORM-BASED) (theorem, priority high)
 - [[S41401-direct-Psi-q-holder-dp-halving-S41165-and-beating-S4391-on-T-state|S41401]] **refereed** Direct Psi_q Holder DP - unconditional Sinha-Lovitz-free bounds halving S41165(4) to 4 sqrt(2 s log2(2s)) + 8 and beating S4391 on chi(T^n) by 65 percent via Psi_4 (theorem, priority high)

@@ -3,7 +3,7 @@ id: S40760
 aliases: [S40760]
 kind: theorem
 title: Exact 3-cluster symplectic elimination identity breaking the Sinha-Lovitz factor-2 barrier to 4^(1/3) = 2^(2/3) per state (corrected replacement for S40645)
-status: proved
+status: refereed
 priority: high
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S39481, S39690, S39692, S4391, S4394, S40645, S40761]
 proofs: [attacks/round62-dicke-beyond-32-25/07-beyond-sqrt-k-and-tau.md, attacks/round62-dicke-beyond-32-25/10-referee-07.md]
-referees: []
+referees: [attacks/auto-S40761-referee-multi-cluster-barrier/01-referee-S40760.md]
 superseded_by:
 tags: [block-elimination, multi-cluster, symplectic, extent, sinha-lovitz, NORM-BASED, round62]
 lean:
@@ -50,3 +50,4 @@ NORM-BASED. Corrected replacement for [[S40645]] (see `attacks/round62-dicke-bey
 ## History
 
 - 2026-11-25 created in round 62 by referee 10 as the corrected replacement for S40645.
+- 2026-12-02 refereed (agent C, PR 23): fresh referee, Correct (`attacks/auto-S40761-referee-multi-cluster-barrier/01-referee-S40760.md`). Caveat on reading Clause 4: "branching factor $4+O(2^{-r/2})$" is the coefficient of $b$ only. At $\eta=2^{-r/2}$ the additive term of Clause 3 is of order $2^{r/2}$, about $2^{n/4}$ for the example triples, which exceeds the extent of $T^{\otimes n}$; a fixed $\eta$ keeps it $O(1/\eta)$ but makes the factor $4(1+\eta)$. So "$4+o(1)$ with a bounded additive term" is not proved and is not claimed; cards that use Clause 4 as a per-state $2^{2/3}$ step must carry this trade-off. The proof does not invoke [[S2301]] or [[S4270]], although `uses` lists them.
