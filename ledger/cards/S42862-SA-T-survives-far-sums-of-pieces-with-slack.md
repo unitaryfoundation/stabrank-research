@@ -3,14 +3,14 @@ id: S42862
 aliases: [S42862]
 kind: theorem
 title: SA_T survives far sums - pieces with capture at most rho_j dim W_j F^n join to a span satisfying SA_T when lambda_min of the overlap matrix is at least the average rho; sums of far stabilizer codes
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S41673-far-clusters
 uses: [S4550, S42860, S42861]
 related: [S41673, S42041, S41819, S42863]
-proofs: [attacks/auto-S41673-far-clusters/01-far-clusters.md]
-referees: []
+proofs: [attacks/auto-S41673-far-clusters/README.md#01-far-clusters]
+referees: [attacks/auto-S41673-far-clusters/referees.md#02-referee-s42860-s42863]
 superseded_by:
 tags: [T-state, capture, approximate-rank, sparsification]
 lean:
@@ -23,7 +23,7 @@ Let $F=\cos^2(\pi/8)$, $\xi=1/F$, and let $W_1,\dots,W_r$ be nonzero subspaces o
 
 ## Description
 
-[[S42860]] with $\psi=T^{\otimes n}$. For codes, $\mathrm{cap}_{C_j}\le\xi^{D_j}F^n$ ([[S4550]]), so $\rho_j=(\xi/2)^{D_j}\le\xi/2=2-\sqrt2$; overlaps of codes come from [[S42861]]. Pieces may be mixed: single non-top stabilizer states ($\rho=\theta=12-8\sqrt2$, [[S41819]]), spans filling $\xi^{D}$ of their code ([[S42041]], $\rho\le1$), parts of codes with $\dim W_j\ge\xi^{D_j}/\rho_j$. So a counterexample to SA_T ([[S41673]]) cannot be split into far pieces that each satisfy SA_T with slack; the obstruction is local. Proof: `attacks/auto-S41673-far-clusters/01-far-clusters.md`, Section 3, Theorem C and Corollary E.
+[[S42860]] with $\psi=T^{\otimes n}$. For codes, $\mathrm{cap}_{C_j}\le\xi^{D_j}F^n$ ([[S4550]]), so $\rho_j=(\xi/2)^{D_j}\le\xi/2=2-\sqrt2$; overlaps of codes come from [[S42861]]. Pieces may be mixed: single non-top stabilizer states ($\rho=\theta=12-8\sqrt2$, [[S41819]]), spans filling $\xi^{D}$ of their code ([[S42041]], $\rho\le1$), parts of codes with $\dim W_j\ge\xi^{D_j}/\rho_j$. So a counterexample to SA_T ([[S41673]]) cannot be split into far pieces that each satisfy SA_T with slack; the obstruction is local. Proof: `attacks/auto-S41673-far-clusters/README.md#01-far-clusters`, Section 3, Theorem C and Corollary E.
 
 ## Evidence
 
@@ -32,3 +32,4 @@ Proof file, Sections 3 and 4.
 ## History
 
 - 2026-12-02 created by agent D (claim PR #85, ids S42860-S42899).
+- 2026-12-02 refereed Correct (`attacks/auto-S41673-far-clusters/referees.md#02-referee-s42860-s42863`); the referee confirmed that [[S4550]] covers every stabilizer code.

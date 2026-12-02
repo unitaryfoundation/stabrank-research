@@ -3,14 +3,14 @@ id: S42863
 aliases: [S42863]
 kind: theorem
 title: SA_T in every dimension d for spans of pairwise far stabilizer states, d(d-1) max overlap <= (d - #top)(1 - theta); distance 2 log2(d-1) + 3.3451 suffices
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S41673-far-clusters
-uses: [S41819, S42860, S42862]
+uses: [S41819, S42860, S42861, S42862]
 related: [S41673, S42042, S41670]
-proofs: [attacks/auto-S41673-far-clusters/01-far-clusters.md]
-referees: []
+proofs: [attacks/auto-S41673-far-clusters/README.md#01-far-clusters]
+referees: [attacks/auto-S41673-far-clusters/referees.md#02-referee-s42860-s42863]
 superseded_by:
 tags: [T-state, capture, approximate-rank, sparsification]
 lean:
@@ -25,7 +25,7 @@ then $W=\mathrm{span}(s_1,\dots,s_d)$ has dimension $d$ and $\mathrm{cap}_W(T^{\
 
 ## Description
 
-[[S42862]] with one-dimensional pieces, $\rho=1$ for top and $\rho=\theta$ for non-top states (Theorem 1.1 of the [[S41819]] proof file), and Gershgorin $\lambda\ge1-(d-1)t$. Overlaps of stabilizer states are $0$ or $2^{-m/2}$. So a $d$-dimensional counterexample to SA_T ([[S41673]]) has two non-orthogonal stabilizer states at distance below $2\log_2(d-1)+3.3451$; at $d=3$ this is $m\le5$. NORM-BASED. Proof: `attacks/auto-S41673-far-clusters/01-far-clusters.md`, Section 3, Corollary D.
+[[S42862]] with one-dimensional pieces, $\rho=1$ for top and $\rho=\theta$ for non-top states (Theorem 1.1 of the [[S41819]] proof file), and Gershgorin $\lambda\ge1-(d-1)t$. Overlaps of stabilizer states are $0$ or $2^{-m/2}$. So a $d$-dimensional counterexample to SA_T ([[S41673]]) has two non-orthogonal stabilizer states at distance below $2\log_2(d-1)+3.3451$; at $d=3$ this is $m\le5$. NORM-BASED. Proof: `attacks/auto-S41673-far-clusters/README.md#01-far-clusters`, Section 3, Corollary D.
 
 ## Evidence
 
@@ -34,3 +34,4 @@ Proof file, Corollary D.
 ## History
 
 - 2026-12-02 created by agent D (claim PR #85, ids S42860-S42899).
+- 2026-12-02 refereed Correct with minor fixes (`attacks/auto-S41673-far-clusters/referees.md#02-referee-s42860-s42863`): S42861 added to `uses` (the overlap formula behind the "In particular" sentence); the proof file's digits corrected to $3.345007$, which leaves the stated constant $3.3451$ valid.
