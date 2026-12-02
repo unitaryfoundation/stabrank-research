@@ -25,3 +25,18 @@ Link to goals: S39565 implies S41800 (S41811). A proof of MESO would prove S3956
 ## Log
 
 - 2026-12-02 run 2: claimed. Method chosen after run 1 (PR 15) found single-Pauli splits stall.
+- run 2: proved the transfer (S42124) and the equivalence S39565 <=> MESO (S42125, S42126,
+  S42127); proof in `01-square-rank-transfer.md`. Two fresh referees started (files 02, 03).
+  Literature: no square-rank or few-qubit form of the rank-extent question found in the two
+  papers searched in run 1 (2610.06819, 2610.03658); the ledger has only the opposite
+  reduction to $O(k\log k)$ qubits (S41162(3a)).
+
+## Next: attack MESO directly
+
+In MESO, $u$ lives on $n$ qubits with rank $k\le n^{2-\epsilon}$; need $\log_2\xi\le Cn^{1-\epsilon}$.
+Known: $O(n^{1-\epsilon/2}\sqrt{\log n})$ from S2301. Ideas to try, each $n$-dependent:
+1. Sparse basis: find a Clifford $U$ making all $k$ states have small support, so that
+   $\|Uu\|_{\ell_1}$ is small. Needs a Lagrangian meeting $k$ given Lagrangians in large subspaces.
+2. Counting: there are only $2^{n^2/2+O(n)}$ stabilizer states; compare with the number of
+   $k$-subsets that could produce a vector of large extent.
+3. Iterate the transfer inside $d$ qubits with the qubit count as a second parameter.
