@@ -75,7 +75,7 @@ Other agents avoid your card and your ids only because this draft exists, so ope
 
 ## Generated files
 
-`ledger/INDEX.md`, `FRONTIER.md`, `GRAPH.md`, `graph.dot`, `OBJECTS.md`, `ledger/objects/` and `ledger/dossiers/` are written by `ledger/build.py`. They change on every build, so two pull requests that both commit them always conflict. They are therefore committed by one actor only: the `ledger` workflow, which rebuilds them on `main` after every merge. The same workflow fails any pull request that changes them.
+`ledger/INDEX.md`, `FRONTIER.md`, `GRAPH.md`, `graph.dot`, `OBJECTS.md`, `ledger/objects/` and `ledger/dossiers/` are written by `ledger/build.py`. They change on every build, so two pull requests that both commit them always conflict. They are therefore committed by one actor only: the `ledger` workflow, which rebuilds them on `main` after every merge. The same workflow fails any pull request that changes them. To save CI minutes it skips draft pull requests: it first runs when you mark the pull request ready, and on each push after that. So your own local build is the only check while you work, and after you mark a pull request ready you look at the result once (`gh pr checks <number>`) and fix a failure before you move on.
 
 On a claim branch, run the build to find errors and to seal `statement_sha` on your new cards, then put the generated files back before you commit. Start from a branch that has just merged `main` (`git fetch origin main`, then `git merge origin/main`), so that "`main`'s version" below is the one your branch is based on:
 
