@@ -32,6 +32,14 @@ Block S43100 to S43139. The highest block reserved in an open pull request on 20
 - 2026-12-02 Proof written out in `README.md#01-proof`. The degeneration in Section 4 is explicit here; the paper's own argument for that step was read only in summary.
 - 2026-12-02 Three fresh-context referees (`referees.md`). One on [[S43100]] against Li's paper: Correct, with a self-contained proof of the statement, which the paper omits. Two, independent of each other, on [[S43102]], [[S43103]] and [[S43104]]: all Correct; both note that they did not check [[S43101]] and that no spectral point they can compute reaches the regime where the bound is positive.
 
+## Closing S41810 (second commit, separable)
+
+[[S41810]] is closed as answered by [[S43103]] (`deprecated`, `superseded_by`, the convention of [[S42005]]), and [[S43105]] ($c_T\ge7/100$) is opened as its successor with priority goal. [[S41812]] now also concludes S43105. What this changes for the frontier:
+
+- Five reductions conclude S41810 with an exponent of about $0.014$ only: [[S42051]] (from S42050), [[S42085]] (from S42084), [[S42123]] (from S42122), [[S42164]] (from S42161) and [[S42220]] (from S42219). Their hypotheses lose their chain to a goal when S41810 stops being one.
+- Those lines are independent of the unchecked import [[S43101]], which is their remaining value. Keeping them as priorities, or keeping S41810 open until S43101 is refereed, is the owner's call: dropping this commit leaves the five new cards intact.
+- `AGENT-BRIEF.md` still names S41810 as a goal with $0.0134620017$ as the best bound. It was not edited.
+
 ## Not done
 
 - The proofs behind [[S43101]] were not checked. See `README.md#01-proof`, Section 2.

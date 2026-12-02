@@ -9,7 +9,7 @@ date: 2026-11-27
 round: attacks/round65-exponent
 uses: [S0001, S0300]
 assumes: [S41673]
-concludes: [S41810]
+concludes: [S41810, S43105]
 related: [S41670, S41671, S41800, S41809]
 proofs: [attacks/round64-spectral-point/13-adversary.md]
 referees: [attacks/auto-S41812-referee/01-referee-S41812.md]
@@ -38,3 +38,4 @@ Round 64, Section 6 of `attacks/round64-spectral-point/13-adversary.md`, states 
 
 - 2026-11-27 Linked the conditional exact exponent in round 64 to the quantitative goal.
 - 2026-12-01 referee (`attacks/auto-S41812-referee/01-referee-S41812.md`): Correct. The three-line argument checked against S0001, S0300 and the Statement of S41673; $\log_2(4-2\sqrt2)=0.22845>0.2284$ recomputed; the conclusion matches both forms of S41810; the consequence $\chi(T^{\otimes n})\ge F^{-n}$ contradicts no known rank. Status set to refereed; `ledger/build.py` not yet re-run.
+- 2026-12-02 `concludes` extended to [[S43105]], the successor of [[S41810]] with benchmark $c_T\ge7/100$: the Statement gives $c_T>0.2284$, which is above it. The Statement is unchanged.
