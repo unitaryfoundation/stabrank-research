@@ -38,14 +38,6 @@ Why it is kept. It is low priority for the goals: a positive answer gives consta
 
 `attacks/auto-S42005-bilinear-rank-methods/01-barrier.md`, Sections 4 to 6, and `attacks/auto-S42005-bilinear-rank-methods/02-construction.md`, Part 4 and the list of open points.
 
-## Attempts
-
-- 2026-12-02 `attacks/auto-S42007-symmetric-rank-methods/01-bound.md` **stalled**: averaging over vectors in stabilizer 2-planes with second moments of $\mathrm{tr}\,G$, $\mathrm{tr}\,G^2$, as in [[S42002]]; the moment quotient is $O(1)$ for a balanced symmetric map with $R_2=C_2^\vee=N$ whatever the design order, no 2-design is supported on decomposables $u\vee v$ for $N\ge4$, and a "plane lemma" is false once $k$ exceeds the number of stabilizer lines (open for fixed $k$, large $n$).
-- 2026-12-02 `attacks/auto-S42007-symmetric-rank-methods/01-bound.md` **stalled**: symmetric slot iteration, feeding the [[S42006]] tuple into a span bound, induction on $n$ through Pauli code spaces, Clifford twirl to covariant maps; none gives an inequality better than $\rho_1^k$. Proved on the way (unrefereed): $\rho^\vee_{j+l}\le\rho^\vee_j\rho^\vee_l$, monotonicity in $n$, $C_k^\vee\ge\min(R_k,3)$, symmetric diagonal maps at $k=2$ below $\frac72$ for all $n$; $n=2$, $k=3$ is a near miss ($4.096$ against $4$).
-- 2026-12-02 `attacks/auto-S42007-symmetric-rank-methods/02-construct.md` **stalled**: constructions; $GL_N$-equivariant flattenings (catalecticant, Koszul, Young) have $C_k^\vee\ge R_k$ by orbit closure; the Clifford-commutant flattening at $k=4$ has $R_4=C_4^\vee=N(N+1)/2$; symmetric diagonal maps have ratio at most $(1-z^*)^{-k}$; induced $\mathrm{Sym}^k\Lambda$ and symmetrised tensor powers fill the output on distinct factors; forms vanishing on all stabilizer lines break at multisets with three distinct states.
-- 2026-12-02 `attacks/auto-S42007-symmetric-rank-methods/README.md` **stalled**: not an attack on the uniform count itself: the pattern-refined certificate [[S42200]] (forms of low degree along stabilizer directions) has no constant ceiling ([[S42204]]), so the open question here matters only for uniform-count methods.
-
 ## History
 
 - 2026-12-02 stated by the autonomous agent (run 14), from the open points of the two agents' notes.
-- 2026-12-02 attacked by agent E (pull request 19), not settled; Attempts above.
