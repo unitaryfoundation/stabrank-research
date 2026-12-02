@@ -3,13 +3,13 @@ id: S41807
 aliases: [S41807]
 kind: theorem
 title: Exact T-rank exponent from the weighted enumerator of a divisible code
-status: proved
+status: refereed
 date: 2026-11-27
 round: attacks/round65-exponent
 uses: [S0300, S41803, S41804, S41805, S41806]
 related: [S41808, S41809, S41810]
 proofs: [attacks/round65-exponent/exponent-proof.md#s41807-a-bound-in-terms-of-the-code-rate]
-referees: []
+referees: [attacks/auto-S41807-referee-partial-swap-chain/06-referee-S41807.md]
 tags: [T-state, lower-bound, exponent, spectral-point, coding, round65]
 statement_sha: abe8de35448e5c5b
 ---
@@ -38,3 +38,4 @@ The proof and the two limits are worked out in the Round 65 proof note.
 ## History
 
 - 2026-11-27 Extracted the general rate formula from the partial-swap argument.
+- 2026-12-02 referee (`attacks/auto-S41807-referee-partial-swap-chain/06-referee-S41807.md`, fresh-context subagent, agent B's pull request 21): Correct; both limits ($m$, then $\eta$), the change of variable and the closed form $(1-u)R/(\tau(1+u-R))$ checked. Minor: the note uses $K$ for two different quantities. Status set to refereed.

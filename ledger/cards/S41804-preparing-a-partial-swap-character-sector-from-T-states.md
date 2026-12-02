@@ -3,13 +3,14 @@ id: S41804
 aliases: [S41804]
 kind: lemma
 title: Preparing a partial-swap character sector from m(2K+L) T states
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-27
 round: attacks/round65-exponent
 uses: [S0001]
 related: [S41802, S41803, S41805]
 proofs: [attacks/round65-exponent/exponent-proof.md#s41804-postselected-clifford-preparation-of-the-phased-witness]
+referees: [attacks/auto-S41807-referee-partial-swap-chain/03-referee-S41804.md]
 tags: [T-state, lower-bound, stabilizer-map, round65]
 statement_sha: 776fd7b05b29f4e1
 ---
@@ -48,3 +49,4 @@ The polar form of $Q_i$ is the binary dot product on the even-weight subspace. I
 ## History
 
 - 2026-11-27 Recorded the character-space preparation from the project's partial-swap argument.
+- 2026-12-02 referee (`attacks/auto-S41807-referee-partial-swap-chain/03-referee-S41804.md`, fresh-context subagent, agent B's pull request 21): Correct. Minor: the Statement does not name the swaps $S_h$ of [[S41802]] as the operators whose simultaneous eigenspace is meant. Status set to refereed.
