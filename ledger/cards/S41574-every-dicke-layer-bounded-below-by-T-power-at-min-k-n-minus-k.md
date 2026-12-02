@@ -3,14 +3,14 @@ id: S41574
 aliases: [S41574]
 kind: proposition
 title: chi(D^n_k) >= chi(D^(2m)_m) >= chi(T^m)/(m+1) >= 2^(c_T m)/(m+1) with m = min(k, n-k) - what c_T > 0 gives at every Dicke layer
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-26
 round: attacks/round64-spectral-point
 uses: [S0001, S0004, S0300, S0304]
 related: [S41570, S41573, S0221, S0302, S0303, S0362, S0622, S41443]
 proofs: [attacks/round64-spectral-point/01-liu-zhou-analysis.md]
-referees: []
+referees: [attacks/auto-S41569-referee-liu-zhou-chain/06-referee-S41574.md]
 superseded_by:
 tags: [Dicke, transfer, T-state, lower-bound, exponent, round64]
 lean:
@@ -44,3 +44,4 @@ If $c_T>0$ ([[S41570]]; claimed by Liu and Zhou, conditional on [[S41562]], [[S4
 ## History
 
 - 2026-11-26 created; searched the object index of [[S0300]] first: [[S0304]] has the middle layer and $\chi(D^m_k)\le\chi(D^{2m}_m)$ for $k\le m$, [[S0221]] the maximum over layers, neither the bound at a given layer $(n,k)$. Not refereed.
+- 2026-12-02 referee (`attacks/auto-S41569-referee-liu-zhou-chain/06-referee-S41574.md`, fresh-context subagent, agent B's pull request 28): Correct, including $k=0$ and $k=n$. Minor: monotonicity of $\chi$ under the postselected projection is stated in prose rather than cited; the "fixed $k$" bullet of the Description relies on $\chi\ge1$, since $2^{c_Tk}/(k+1)$ is not monotone in $k$. Status set to refereed.

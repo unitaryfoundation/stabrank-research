@@ -17,7 +17,10 @@ $$R_k(\Phi)\ >\ (k+1)\,C_k^{\vee}(\Phi)\ ?$$
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/auto-S42005-bilinear-rank-methods`._
+- 2026-12-02 **stalled** `attacks/auto-S42007-symmetric-rank-methods/01-bound.md`: averaging over vectors in stabilizer 2-planes with second moments of $\mathrm{tr}\,G$, $\mathrm{tr}\,G^2$, as in [[S42002]]; the moment quotient is $O(1)$ for a balanced symmetric map with $R_2=C_2^\vee=N$ whatever the design order, no 2-design is supported on decomposables $u\vee v$ for $N\ge4$, and a "plane lemma" is false once $k$ exceeds the number of stabilizer lines (open for fixed $k$, large $n$).
+- 2026-12-02 **stalled** `attacks/auto-S42007-symmetric-rank-methods/01-bound.md`: symmetric slot iteration, feeding the [[S42006]] tuple into a span bound, induction on $n$ through Pauli code spaces, Clifford twirl to covariant maps; none gives an inequality better than $\rho_1^k$. Proved on the way (unrefereed): $\rho^\vee_{j+l}\le\rho^\vee_j\rho^\vee_l$, monotonicity in $n$, $C_k^\vee\ge\min(R_k,3)$, symmetric diagonal maps at $k=2$ below $\frac72$ for all $n$; $n=2$, $k=3$ is a near miss ($4.096$ against $4$).
+- 2026-12-02 **stalled** `attacks/auto-S42007-symmetric-rank-methods/02-construct.md`: constructions; $GL_N$-equivariant flattenings (catalecticant, Koszul, Young) have $C_k^\vee\ge R_k$ by orbit closure; the Clifford-commutant flattening at $k=4$ has $R_4=C_4^\vee=N(N+1)/2$; symmetric diagonal maps have ratio at most $(1-z^*)^{-k}$; induced $\mathrm{Sym}^k\Lambda$ and symmetrised tensor powers fill the output on distinct factors; forms vanishing on all stabilizer lines break at multisets with three distinct states.
+- 2026-12-02 **stalled** `attacks/auto-S42007-symmetric-rank-methods/README.md`: not an attack on the uniform count itself: the pattern-refined certificate [[S42200]] (forms of low degree along stabilizer directions) has no constant ceiling ([[S42204]]), so the open question here matters only for uniform-count methods.
 
 ## Chains to the goal and to milestones
 
@@ -41,6 +44,8 @@ _no live reduction card names it_
 
 - [[S42006-multilinear-rank-methods-ratio-below-two-to-the-k|S42006]] **refereed** barrier for degree-k rank methods - a k-linear map to matrices has rank at least ((N+1)/(2N))^k B_k on some product of k stabilizer states, B_k its largest rank on product vectors; so R_k < 2^k C_k and the count chi^k >= R_k / C_k certifies at most rank 2 (theorem)
 - [[S42002-linear-rank-methods-certify-at-most-stabilizer-rank-two|S42002]] **refereed** barrier for linear rank methods - every linear map from n-qubit vectors to matrices has rank at least (1 + 1/N) R/2 on some stabilizer state, R its largest rank, so no flattening certifies stabilizer rank 3 (NORM-BASED) (theorem)
+- [[S42200-directional-degree-certificate-for-approximate-stabilizer-rank|S42200]] **refereed** directional-degree certificate - if the k-th power of psi is at distance more than sqrt(1-(1-delta^2)^k) from J_(k,d) = span of s^(d+1) y over stabilizer s, then chi_delta(psi) >= k/d (theorem)
+- [[S42204-directional-degree-method-has-no-uniform-ceiling|S42204]] **refereed** the directional-degree certificate has no constant ceiling - J_(k,d) is a proper subspace whenever (d+1) log(1+(N-1)/k) > log |Stab_n|, so nonzero certificates exist with k/d up to (1-o(1)) (N-1)/ln|Stab_n| (proposition)
 
 ## Dead ends nearby
 
@@ -52,5 +57,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2267 cards; by this card's tags: [[object-S0001--barrier|barrier]] (192)
+- [[object-S0001]] stabilizer rank chi and the T state: 2274 cards; by this card's tags: [[object-S0001--barrier|barrier]] (193)
 

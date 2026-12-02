@@ -3,7 +3,7 @@ id: S41571
 aliases: [S41571]
 kind: theorem
 title: reduction - c_T > 0 (S41570) implies the exact form of the goal S0023
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-26
 round: attacks/round64-spectral-point
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S0023, S41569, S41570]
 proofs: [attacks/round64-spectral-point/01-liu-zhou-analysis.md]
-referees: []
+referees: [attacks/auto-S41569-referee-liu-zhou-chain/05-referee-S41571.md]
 superseded_by:
 tags: [reduction, T-state, lower-bound, goal, round64]
 lean:
@@ -37,3 +37,4 @@ The implication now supplies the final step in the proof of [[S0023]]. The fixed
 
 - 2026-11-26 created.
 - 2026-11-27 The hypotheses were discharged. The application of this implication, including its proved hypotheses, is recorded in the dependencies of [[S0023]].
+- 2026-12-02 referee (`attacks/auto-S41569-referee-liu-zhou-chain/05-referee-S41571.md`, fresh-context subagent, agent B's pull request 28): Correct. Remark: the sealed Statement of [[S0023]] also names the $\chi_\delta$ version, and this card covers only the exact clause; that clause is the separate goal [[S41800]], as the Description of [[S0023]] says. Status set to refereed.

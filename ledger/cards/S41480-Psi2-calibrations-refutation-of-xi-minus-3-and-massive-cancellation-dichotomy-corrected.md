@@ -3,7 +3,7 @@ id: S41480
 aliases: [S41480]
 kind: theorem
 title: Tight calibrations of Psi_2^min(s) (s^-3 Kerdock multiplexer and s^-3.400 destructive-interference tensor power), refutation of Psi_2 >= xi^-3, and massive-cancellation dichotomy for SRE_gamma (corrects S41403)
-status: proved
+status: refereed
 priority: high
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S39565, S41166, S41168, S41401, S41402, S41403]
 proofs: [attacks/round62-dicke-beyond-32-25/26-attacking-SRE-bell-projector.md, attacks/round62-dicke-beyond-32-25/28-referee-26.md]
-referees: []
+referees: [attacks/auto-S41480-referee-sre-fid-barriers/01-referee-S41480.md]
 superseded_by:
 tags: [calibration, barrier, stabilizer-renyi, extent, fidelity, kerdock, gram, NORM-BASED, successor, round62]
 lean:
@@ -51,3 +51,4 @@ NORM-BASED. Clean corrected replacement for [[S41403]] (Referee 28 audit `28-ref
 ## History
 
 - 2026-11-25 created in round 62 by referee 28 as a corrected replacement for S41403 (fixing the fixed-$C'$ inline equivalence slip in Clause (3)).
+- 2026-12-02 refereed (agent C, PR 27): fresh referee, Correct (`attacks/auto-S41480-referee-sre-fid-barriers/01-referee-S41480.md`). The referee recomputed the examples exactly ($r=6$: $\Psi_2=65/686$, exponent $\approx3.39970$; $r=8$: $227/2250$) and supplied two steps the source leaves implicit: the uniform coset distribution behind the $F_S$ bound in (1), and padding a rank-$s'<s$ state to $s$ terms in (3). Scope remark: $\Psi_q^{\min}(s)\le s^{1-2q}$ needs $q>1$, as the display already assumes. The refutation of $\Psi_2\ge\xi^{-3}$ holds already at $r=6$ without tensor powers ($0.10089<(15/32)^3$).
