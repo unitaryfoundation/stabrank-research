@@ -3,13 +3,14 @@ id: S41806
 aliases: [S41806]
 kind: proposition
 title: Tripartite stabilizer cap and transport to the partial-swap rectangle
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-27
 round: attacks/round65-exponent
 uses: [S0001, S41567, S41801, S41802, S41805]
 related: [S41568, S41569, S41803]
-proofs: [attacks/round65-exponent/exponent-proof.md#s41806-the-stabilizer-price-cap-and-two-copy-transport]
+proofs: [attacks/round65-exponent/exponent-proof.md#s41806-the-stabilizer-price-cap-and-two-copy-transport, attacks/round65-exponent/exponent-proof.md#s41807-a-bound-in-terms-of-the-code-rate]
+referees: [attacks/auto-S41807-referee-partial-swap-chain/05-referee-S41806.md]
 tags: [T-state, lower-bound, asymptotic-spectrum, round65]
 statement_sha: 9ba5c21a8f91e2a7
 ---
@@ -51,3 +52,4 @@ Choose the prepared $V_h$ given by [[S41805]] for this triangle. In an exact sta
 ## History
 
 - 2026-11-27 Recorded the finite-size inequality with the triangle scale, rectangle error and hash loss explicit.
+- 2026-12-02 referee (`attacks/auto-S41807-referee-partial-swap-chain/05-referee-S41806.md`, fresh-context subagent, agent B's pull request 21): Correct; the triangle cap, the transport distance for all four legs, the two-copy contraction and the final rank inequality checked, with [[S41567]] and [[S41801]] used within their hypotheses. Minor: the Statement takes $m$, $K$, $L$ and the character from [[S41804]] and [[S41805]], and the final inequality is derived at the start of the next section of the note, so that section was added to `proofs`. Status set to refereed.
