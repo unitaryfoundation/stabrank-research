@@ -50,6 +50,8 @@ against $\frac12F^{n-1}=\frac\xi2F^n$, a gain of $\xi/2<1$.
   nothing. Coordinates of the six one-qubit states and one entangled example computed: $g_U(s)$
   can exceed $1$ for entangled $s$, so no termwise bound $g_U(W)\le\sum_ig_U(s_i)$ with
   $g_U(s_i)\le1$ is available.
+- 2026-12-02 (run 22): Lemma 4 carded as S43500 (proved; novelty: only S41670 in the ledger
+  uses the sector expansion). Fresh referee started (`referees.md#01-referee-s43500`).
 
 # 01-split-lemma
 
