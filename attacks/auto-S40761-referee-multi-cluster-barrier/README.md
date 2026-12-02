@@ -39,3 +39,11 @@ to new cards in the reserved block and to a new referee.
   S41000 is deprecated, superseded by S42128 (true clauses verbatim, floors
   $8(1-\delta)^2/(1+2^{3-n})$ and $4(1-\delta)^2/(1+2^{2-n})$; proof `04-successor-S42128.md`).
   Fresh referee for S42128 started (file 05).
+- S42128: referee 05 Correct; card set refereed. All four claim cards are settled: S40760,
+  S40761, S42128 refereed; S41000 deprecated. Ready for review.
+
+## Not done
+
+Nothing on these cards. Their consequence for S39565 is unchanged: the multi-cluster
+code-valued recursions stay capped at $\gamma=\frac12$ (S40761, S42128), and S40760's
+$2^{2/3}$-per-state gain carries an additive term that must be paid at fixed $\eta$.

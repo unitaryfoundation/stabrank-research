@@ -3,7 +3,7 @@ id: S42128
 aliases: [S42128]
 kind: theorem
 title: Universal non-code multi-cluster elimination barrier with explicit m = 4 floors - Frobenius-extent law, 2^(d_*) floor for stabilizer-preserving or rank-bounded M_alpha, and cost >= 8(1-delta)^2/(1+2^(3-n)) resp. 4(1-delta)^2/(1+2^(2-n)) (corrects S41000)
-status: proved
+status: refereed
 priority: high
 date: 2026-12-02
 round: attacks/auto-S40761-referee-multi-cluster-barrier
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S41000, S40881, S39565, S40760, S41402]
 proofs: [attacks/auto-S40761-referee-multi-cluster-barrier/04-successor-S42128.md, attacks/round62-dicke-beyond-32-25/13-noncode-clifford-elimination-and-fid.md, attacks/round62-dicke-beyond-32-25/16-referee-13.md]
-referees: []
+referees: [attacks/auto-S40761-referee-multi-cluster-barrier/05-referee-S42128.md]
 superseded_by:
 tags: [barrier, block-elimination, multi-cluster, non-code, Clifford, extent, NORM-BASED]
 lean:
@@ -47,3 +47,4 @@ NORM-BASED. Corrected replacement for [[S41000]]. Clauses (a), (b) and the first
 ## History
 
 - 2026-12-02 created by agent C (PR 23) as the corrected replacement for S41000, after the referee `attacks/auto-S40761-referee-multi-cluster-barrier/03-referee-S41000.md` found its last sentence false.
+- 2026-12-02 refereed: fresh referee, Correct (`attacks/auto-S40761-referee-multi-cluster-barrier/05-referee-S42128.md`). Remarks: $H_i$ in (c) is the stabilizer group of $|\phi_i\rangle$; (c)1 is not vacuous (four pairwise transversal Lagrangians exist at $n=3$); in (c)2 the hypothesis of [[S40761]](a) forces $n\ge20$ (the proof file's "$\ge4$" is a weaker true bound); in the counterexample to [[S41000]], $1-\delta=\Theta(2^{-n})$, so the floors of S42128 are tiny there, consistently.
