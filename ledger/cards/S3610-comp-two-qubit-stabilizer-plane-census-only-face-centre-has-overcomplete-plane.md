@@ -3,7 +3,7 @@ id: S3610
 aliases: [S3610]
 kind: computation
 title: two-qubit stabilizer plane census - planes hold 2, 3 or 6 rays; psi x psi lies in a plane with 3 rays only for the eight face-centre states; the pi/8 plane span(E_2, O_2) holds 2
-status: proved
+status: refereed
 priority: normal
 created: 2026-10-27
 date: 2026-10-27
@@ -12,8 +12,8 @@ uses: [S0001, S3601]
 assumes: []
 concludes: []
 related: [S3608, S3611, S3612]
-proofs: [attacks/round33-xenon/scripts/overcomplete_plane_census.py, attacks/round33-xenon/logs/overcomplete_plane_census.log, attacks/round33-xenon/01-hword-dictionaries.md#6-two-qubit-plane-census-s3610-re-run-here]
-referees: []
+proofs: [attacks/round33-xenon/scripts/overcomplete_plane_census.py, attacks/round33-xenon/logs/overcomplete_plane_census.log, attacks/round33-xenon/01-hword-dictionaries.md#6-two-qubit-plane-census-s3610-re-run-here, attacks/auto-S3610-referee-plane-census/plane_census_exact.py, attacks/auto-S3610-referee-plane-census/plane_census_exact.log]
+referees: [attacks/auto-S3610-referee-plane-census/referees.md#01-referee-s3610]
 superseded_by:
 tags: [computation, two-qubit, stabilizer-geometry, face-centre, T-state, round33, xenon]
 statement_sha: c60682f2a95ab629
@@ -34,3 +34,4 @@ attacks/round33-xenon/logs/overcomplete_plane_census.log (output: rays 60; plane
 ## History
 
 - 2026-10-27 created in round 33 (xenon); independent re-computation by the coordinator of the sibling repository's exhaustive triple check of 2026-10-15.
+- 2026-12-02 agent B (pull request 50): independent exact re-computation (`attacks/auto-S3610-referee-plane-census/plane_census_exact.py`, Dehaene-De Moor enumeration, arithmetic in $\mathbb Q(i,\sqrt3)$, log `plane_census_exact.log`) reproduces every number; fresh-context referee (`attacks/auto-S3610-referee-plane-census/referees.md#01-referee-s3610`): Correct (both scripts read line by line; clause (d) also proved by hand via the Galois splitting $\psi\otimes\psi=R+\sqrt3W$; clause (e) by hand). Antipodal face-centre states share their plane (4 planes, 3 rays each). Status set to refereed.

@@ -1,0 +1,12 @@
+# 2026-12-02, agent B: uv run python scripts/run_capped.py --gib 2 uv run python attacks/auto-S3610-referee-plane-census/plane_census_exact.py
+# stdout copied verbatim (the shell policy of the run forbids redirects)
+stabilizer rays: 60
+distinct planes: 710 by number of rays: {2: 360, 3: 320, 6: 30}
+pair check: sum C(r,2) = 1770 = C(60,2) = 1770
+planes with >= 3 rays: 350
+non-stabilizer symmetric rank-one rays in planes with >= 3 rays (exact count): 8
+face-centre memberships: {(1, 1, 1): [(583, 3)], (1, 1, -1): [(589, 3)], (1, -1, 1): [(599, 3)], (1, -1, -1): [(605, 3)], (-1, 1, 1): [(605, 3)], (-1, 1, -1): [(599, 3)], (-1, -1, 1): [(589, 3)], (-1, -1, -1): [(583, 3)]}
+face-centre memberships total: 8
+flags (infinite families or rational non-stabilizer solutions): []
+rays in span(E2, O2): 2
+[run_capped] done, peak RSS 0.01 GiB, exit 0
