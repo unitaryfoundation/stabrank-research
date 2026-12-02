@@ -3,14 +3,14 @@ id: S41577
 aliases: [S41577]
 kind: lemma
 title: delta-preserving transfer - chi_(delta_1)(T^m) >= chi_(delta_1 + eps)(psi) for every unit psi and m >= tau_eps(psi), the eps-approximate T-count
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-26
 round: attacks/round64-spectral-point
 uses: [S0001, S0040]
 related: [S4233, S0302, S41576]
 proofs: [attacks/round64-spectral-point/02-approximate-rank.md]
-referees: []
+referees: [attacks/auto-S41584-referee/01-referee-S41577.md]
 superseded_by:
 tags: [transfer, T-state, approximate-rank, round64]
 lean:
@@ -38,3 +38,4 @@ The point of the averaging is that a single postselected branch has amplitude $2
 ## History
 
 - 2026-11-26 created; searched the object index of [[S0040]] first: [[S4233]] is the only transfer card there and its Statement is restricted to $D^n_k$. Not refereed.
+- 2026-12-01 referee (`attacks/auto-S41584-referee/01-referee-S41577.md`, fresh-context subagent): Correct. Gate-teleportation gadget recomputed for one $T$ gate (factor $2^{-1/2}$, phase $1$ or $e^{i\pi/4}$ in both outcomes); $\sum_bK_b^\dagger K_b=\mathbb 1$ needs a sum over the last outcome first, a sentence the proof file omits; the rescaling by $2^{t/2}$ is legitimate because S0040 allows a non-unit approximant; the hypothesis $\delta_1+\epsilon\le1$ is unused and harmless. Status set to refereed; `ledger/build.py` not yet re-run.

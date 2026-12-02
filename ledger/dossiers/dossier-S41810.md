@@ -46,7 +46,7 @@ _no live card lists it in `uses`_
 
 ## Reductions
 
-- into it: [[S41812-sharp-capture-implies-explicit-exact-exponent|S41812]] **proved** Sharp span capture would give an exact exponent of at least 0.2284 (theorem); assumes [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]]
+- into it: [[S41812-sharp-capture-implies-explicit-exact-exponent|S41812]] **refereed** Sharp span capture would give an exact exponent of at least 0.2284 (theorem); assumes [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]]
 
 ## Related
 
@@ -79,5 +79,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0300]] spanning number S(U), S(m); exponents c_T, c_sym, c_psi: 49 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2239 cards; by this card's tags: [[object-S0001--t-state|t-state]] (109)
+- [[object-S0001]] stabilizer rank chi and the T state: 2244 cards; by this card's tags: [[object-S0001--t-state|t-state]] (110)
 

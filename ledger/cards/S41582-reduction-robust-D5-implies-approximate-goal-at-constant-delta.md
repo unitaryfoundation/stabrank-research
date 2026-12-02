@@ -3,7 +3,7 @@ id: S41582
 aliases: [S41582]
 kind: theorem
 title: reduction - a robust fixed-layer Dicke bound at delta = n^(-C) gives chi_delta(T^M) = Omega((M / log M)^beta) at every constant delta <= 1/4, so S0046 implies the approximate form of S0023
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-26
 round: attacks/round64-spectral-point
@@ -12,7 +12,7 @@ assumes: [S0046]
 concludes: [S0023, S41800]
 related: [S0045, S41443]
 proofs: [attacks/round64-spectral-point/03-error-reduction-and-approximate-goal.md]
-referees: []
+referees: [attacks/auto-S41576-referee/01-referee-S41582.md]
 superseded_by:
 tags: [reduction, Dicke, transfer, T-state, approximate-rank, error-reduction, round64]
 lean:
@@ -39,3 +39,4 @@ It does not make [[S0046]] easier. The unconditional constant-$\delta$ Dicke bou
 
 - 2026-11-26 created. Not refereed.
 - 2026-11-27 Added [[S41800]] as the explicit fixed-error conclusion of this reduction.
+- 2026-12-02 referee (`attacks/auto-S41576-referee/01-referee-S41582.md`, fresh-context subagent): Correct, taking S4233, S41577 and S41581 as stated. Chain recomputed: $\delta_\ell<0.88\,m(n)^{-\ell}\le n^{-C}/2$ once $n^{\ell-C}\ge1.76$, so any integer $\ell>C$ works; the proof needs $M(n)\ge n$, which holds for the explicit T-count bound; the constant is independent of $\delta\le\frac14$. S0046 supplies the hypothesis under either reading of its "$\delta=n^{-O(1)}$". S0023 in `concludes` is now a proved theorem, so the live target is S41800. Status set to refereed; `ledger/build.py` not yet re-run.

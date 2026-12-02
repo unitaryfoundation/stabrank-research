@@ -35,7 +35,10 @@ Liu and Zhou, Theorem 1 (November 25 preprint). The strict-gap witness and the t
 
 `attacks/round64-spectral-point/01-liu-zhou-analysis.md`.
 
+A claimed Lean 4 proof of this statement, and of the same bound for every non-stabilizer qubit vector, is at `github.com/jackryan225/exponential-stabilizer-rank` (November 2026, not peer reviewed). `attacks/auto-S41570-lean-route/01-lean-route-report.md` is a reading of its sources, with no build reproduced. By that reading: the Lean statement matches this card and [[S0001]]; the route uses the same three ingredients as Liu and Zhou, with the planar prices ([[S41562]], in a stronger packaging) as its one hypothesis and the extension and midpoint steps taken from OpenAI's Lean library; and the tripartite normal form [[S41567]] is replaced by an elementary lemma. The report also records that the hypothesis is strong enough to imply a lower bound $\omega\ge3/\sqrt2$ on the exponent of matrix multiplication in OpenAI's own development, so this card stands or falls with a claim of that strength.
+
 ## History
 
 - 2026-11-26 created while carding Liu–Zhou. Searched before stating: the object index of [[S0300]] and the `t-state` tag page of [[S0001]] hold no card with this statement.
 - 2026-11-27 Settled by Liu–Zhou, Theorem 1, via [[S41565]] and [[S41569]].
+- 2026-12-02 Evidence: pointer to a reading of the claimed Lean proof (`attacks/auto-S41570-lean-route/01-lean-route-report.md`). No status change: no build was reproduced and the hypothesis is unverified here.

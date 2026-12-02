@@ -3,14 +3,14 @@ id: S41568
 aliases: [S41568]
 kind: lemma
 title: spectral rank bound - if EPR pairs cost at most 2^(2/3) then phi(s) <= 2^(n/3) on stabilizer states and chi(psi) >= 2^(-n/3) phi(psi)
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-26
 round: attacks/round64-spectral-point
 uses: [S0001, S41561, S41567]
 related: [S41565, S41569, S41572, S41573]
 proofs: [attacks/round64-spectral-point/01-liu-zhou-analysis.md, "literature: Liu, Zhou, An exponential lower bound on the exact stabilizer rank, hexagon:2611.01073v1 (2026-11-25), eq. (2)"]
-referees: []
+referees: [attacks/auto-S41576-referee/02-referee-S41568.md]
 superseded_by:
 tags: [asymptotic-spectrum, tensor, lower-bound, stabilizer-states, tripartite, round64]
 lean:
@@ -36,3 +36,4 @@ Reading. The bound is coefficient-free and pays $2^{n/3}$ up front, so it is non
 ## History
 
 - 2026-11-26 created; proof checked by the carding agent, not refereed. Effective status rests on the literature card [[S41567]].
+- 2026-12-02 referee (`attacks/auto-S41576-referee/02-referee-S41568.md`, fresh-context subagent): Correct, given [[S41567]], which the referee did not check against the Bravyi-Fattal-Gottesman paper. Invariance under invertible local maps, subadditivity in a common space, $\phi(G)\le2$, $\phi(s)\le2^{(2e+3g)/3}\le2^{n/3}$ and the tensor-power clause recomputed; only invertibility of the local maps is used, not that they are Clifford. Status set to refereed; the effective status stays at proved until S41567 has a referee. `ledger/build.py` not yet re-run.
