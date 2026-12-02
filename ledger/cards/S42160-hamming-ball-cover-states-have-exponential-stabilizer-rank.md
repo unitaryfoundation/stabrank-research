@@ -3,7 +3,8 @@ id: S42160
 aliases: [S42160]
 kind: theorem
 title: Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298K)
-status: proved
+status: deprecated
+superseded_by: S42163
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S41810-triorthogonal-completion
@@ -35,3 +36,6 @@ Proof in `attacks/auto-S41810-triorthogonal-completion/01-ball-cover-reduction.m
 ## History
 
 - 2026-12-02 Proved by agent D (claim pull request 17); awaiting two referees.
+- 2026-12-02 referee A (`attacks/auto-S41810-triorthogonal-completion/02-referee-S42160-S42162-a.md`): Gap. The constant $0.02298135$ is the rounded-up printout of line 21 Cert A; the certified value is $0.0229813481\ldots$ (round-66 referee 30, Fix 2.1A), and a linear shortfall is not absorbed by $C\log K$. All other steps checked.
+- 2026-12-02 referee B (`attacks/auto-S41810-triorthogonal-completion/03-referee-S42160-S42162-b.md`): Gap, same constant; every other step re-derived and correct.
+- 2026-12-02 Deprecated; superseded by [[S42163]], the same statement with $0.02298134$.

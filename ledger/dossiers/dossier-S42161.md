@@ -26,7 +26,7 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S42162-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014|S42162]] (proved) -> [[S41810-Q-improve-the-exact-T-exponent|S41810]]
+- to the goal, 1 hop: [[S42164-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014-corrected|S42164]] (proved) -> [[S41810-Q-improve-the-exact-T-exponent|S41810]]
 
 Proving it would settle: [[S41810-Q-improve-the-exact-T-exponent|S41810]] (`*`: only through a reduction that is not proved).
 
@@ -42,24 +42,25 @@ _no live card lists it in `uses`_
 
 ## Reductions
 
-- out of it: [[S42162-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014|S42162]] **proved** Ball-cover synthesis below 1.6415 T per qubit would give c_T > 0.014 (theorem); assumes [[S42161-Q-cheap-T-synthesis-of-a-hamming-ball-cover-state|S42161]]; concludes [[S41810-Q-improve-the-exact-T-exponent|S41810]]
+- out of it: [[S42164-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014-corrected|S42164]] **proved** Ball-cover synthesis below 1.6415 T per qubit would give c_T > 0.014 (corrected constant) (theorem); assumes [[S42161-Q-cheap-T-synthesis-of-a-hamming-ball-cover-state|S42161]]; concludes [[S41810-Q-improve-the-exact-T-exponent|S41810]]
 
 ## Related
 
 - [[S41810-Q-improve-the-exact-T-exponent|S41810]] **open** Improve the explicit lower bound on the exact T-rank exponent to 0.014 (question, priority goal)
 - [[S41822-exponential-exact-stabilizer-rank-of-binary-dicke-states|S41822]] **proved** Exponential exact stabilizer rank of explicit binary Dicke states and non-partial-swap c_T >= 0.00574596 (theorem, declared refereed)
-- [[S42160-hamming-ball-cover-states-have-exponential-stabilizer-rank|S42160]] **proved** Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298K) (theorem)
-- [[S42162-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014|S42162]] **proved** Ball-cover synthesis below 1.6415 T per qubit would give c_T > 0.014 (theorem)
+- [[S42163-hamming-ball-cover-states-have-exponential-stabilizer-rank-corrected|S42163]] **proved** Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298134K) (theorem)
+- [[S42164-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014-corrected|S42164]] **proved** Ball-cover synthesis below 1.6415 T per qubit would give c_T > 0.014 (corrected constant) (theorem)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S42160-hamming-ball-cover-states-have-exponential-stabilizer-rank|S42160]] **deprecated** Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298K) (theorem), superseded by [[S42163-hamming-ball-cover-states-have-exponential-stabilizer-rank-corrected|S42163]]
+- [[S42162-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014|S42162]] **deprecated** Ball-cover synthesis below 1.6415 T per qubit would give c_T > 0.014 (theorem), superseded by [[S42164-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014-corrected|S42164]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2250 cards; by this card's tags: [[object-S0001--t-state|t-state]] (113)
+- [[object-S0001]] stabilizer rank chi and the T state: 2252 cards; by this card's tags: [[object-S0001--t-state|t-state]] (115)
 

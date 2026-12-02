@@ -47,7 +47,7 @@ _no live card lists it in `uses`_
 ## Reductions
 
 - into it: [[S41812-sharp-capture-implies-explicit-exact-exponent|S41812]] **refereed** Sharp span capture would give an exact exponent of at least 0.2284 (theorem); assumes [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]]
-- into it: [[S42162-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014|S42162]] **proved** Ball-cover synthesis below 1.6415 T per qubit would give c_T > 0.014 (theorem); assumes [[S42161-Q-cheap-T-synthesis-of-a-hamming-ball-cover-state|S42161]]
+- into it: [[S42164-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014-corrected|S42164]] **proved** Ball-cover synthesis below 1.6415 T per qubit would give c_T > 0.014 (corrected constant) (theorem); assumes [[S42161-Q-cheap-T-synthesis-of-a-hamming-ball-cover-state|S42161]]
 
 ## Related
 
@@ -68,19 +68,20 @@ _no live card lists it in `uses`_
 - [[S0023-Conj-superquadratic|S0023]] **proved** Superquadratic exact stabilizer rank of T powers (theorem)
 - [[S0300-spanning-number-and-exponents|S0300]] **refereed** spanning number S(U), S(m); exponents c_T, c_sym, c_psi (definition)
 - [[S41821-ramond-collapsed-crossing-and-clifford-decoupling-to-dicke|S41821]] **proved** Ramond zero-mode collapsed crossing and pure-unitary Clifford reduction to a single binary Dicke state (theorem, declared refereed)
-- [[S42160-hamming-ball-cover-states-have-exponential-stabilizer-rank|S42160]] **proved** Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298K) (theorem)
 - [[S42161-Q-cheap-T-synthesis-of-a-hamming-ball-cover-state|S42161]] **open** Can a Hamming-ball cover state on K qubits be prepared from fewer than 1.6415K T states (question)
+- [[S42163-hamming-ball-cover-states-have-exponential-stabilizer-rank-corrected|S42163]] **proved** Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298134K) (theorem)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S42160-hamming-ball-cover-states-have-exponential-stabilizer-rank|S42160]] **deprecated** Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298K) (theorem), superseded by [[S42163-hamming-ball-cover-states-have-exponential-stabilizer-rank-corrected|S42163]]
+- [[S42162-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014|S42162]] **deprecated** Ball-cover synthesis below 1.6415 T per qubit would give c_T > 0.014 (theorem), superseded by [[S42164-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014-corrected|S42164]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0300]] spanning number S(U), S(m); exponents c_T, c_sym, c_psi: 50 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2250 cards; by this card's tags: [[object-S0001--t-state|t-state]] (113)
+- [[object-S0300]] spanning number S(U), S(m); exponents c_T, c_sym, c_psi: 51 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2252 cards; by this card's tags: [[object-S0001--t-state|t-state]] (115)
 

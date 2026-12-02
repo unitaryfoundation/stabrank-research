@@ -55,5 +55,13 @@ triorthogonal completion is cheap (small extra columns), beyond RM(2,7).
   fails only because its support is everything: the reduced state of $C_2$ is
   $\mathrm{diag}|\psi(x)|^2$, so support size is what the cap sees (checked: with full support
   the gain $1.97(e_1\cdot A)+e_2\cdot B$ is below the cap $2|A|+|B|$).
-- Next: two fresh referees on S42160/S42162; then attack S42161 (upper bound below 4K, or a
+- Literature (2026-12-02, web): "T-count Dicke state preparation Hamming weight threshold" finds
+  only general T-count state preparation (Gosset-Kothari-Wu 2411.04790, sparse-state 2608.00414);
+  "multiplicative complexity threshold" finds Boyar-Peralta (Hamming weight MC $n-H(n)$, symmetric
+  functions TCS 2008). Nothing on ball-cover states or on S42160's relaxation.
+- On S42161: AND-based comparators cost $4\cdot\mathrm{MC}$, and MC of a threshold function is at
+  least $\deg-1$, so AND circuits stay above about $2K$; beating $1.6415K$ needs non-AND support
+  shaping. Rank cannot close it: closing needs $\chi\ge2^{0.6505K}$ for every ball cover
+  (via $c_T\le0.3963$), far beyond known lower bounds.
+- Next: two fresh referees on S42160/S42162 (running); then attack S42161 (upper bound below 4K, or a
   lower bound on $T$-cost of support shaping that closes the route).

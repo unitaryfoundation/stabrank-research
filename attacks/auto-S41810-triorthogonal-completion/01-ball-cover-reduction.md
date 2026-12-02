@@ -1,6 +1,6 @@
 # 01. The Ramond witness needs only a Hamming-ball cover, not a Dicke state
 
-Agent D, 2026-12-02. Proof of S42160; question S42161.
+Agent D, 2026-12-02. Proof of S42163 and S42164 (repairs of S42160 and S42162); question S42161.
 
 ## Setting (from round 66 line 21, cards S41821, S41822)
 
@@ -21,7 +21,10 @@ Line 21 Thm 2.1 fixes $\theta=42895/10^5$, $\alpha=46010/10^5$, $m=\lfloor\theta
 $t=\lfloor\alpha m\rfloor$ (so $t\le 0.19736K$), and proves (crossing identity of line 15
 Thm 3.1, transport bound, killing of the $T_-$ sum): for some $q^*\in\{0,\dots,t\}$,
 $P_\triangle(U_{m,q^*})\ge[n_X(e_1\cdot A)+n_Y(e_2\cdot B)]N-o(N)$, and with the cap for widths
-$(2N,N,N+\ell)$, $\ell\le Kh_2(t/K)+2$, Suite 3 certifies the gap $\ge0.04596270\,N$ over $W_3$.
+$(2N,N,N+\ell)$, $\ell\le Kh_2(t/K)+2$, Suite 3 certifies the gap $\ge0.045962696\ldots N$ over $W_3$
+(exact value of Cert A computed by round-66 referee 30, Fix 2.1A; line 21 itself prints the
+rounded-up $0.04596270$). We use the truncation $0.04596269\,N$, i.e. $0.02298134\,K$; the
+strict slack absorbs the $o(K)$ transport term.
 
 ## Lemma 1 (diagonal filter on $C_2$)
 
@@ -79,15 +82,20 @@ then $B$ receives $P_I$). Unitary Cliffords and tensoring with stabilizer states
 Put $t_K=\lfloor\alpha\lfloor\theta K\rfloor\rfloor$ and $\beta=h_2(\alpha\theta)$
 ($\alpha\theta=0.1973598\ldots$, $\beta=0.71661\ldots$). Let $K$ be even and large, and let $\psi$
 be a $K$-qubit vector with $\psi(x)\ne0$ whenever $|x|\le t_K$ and $|\mathrm{supp}\,\psi|\le2^{\beta K}$.
-Then $\log_2\chi(\psi)\ge0.02298135\,K-O(\log K)$, with the constant of line 21 Thm 2.1.
+Then $\log_2\chi(\psi)\ge0.02298134\,K-O(\log K)$, with the certified constant of line 21 Thm 2.1.
 
 *Proof.* Take $\ell=\lceil\log_2|\mathrm{supp}\,\psi|\rceil+1\le\beta K+2$, which is the width
 bound used in the Suite 3 certificate. By Lemmas 2 and 3,
 $\log_2F_\triangle(Y_h)\ge\log_2F_\triangle(U_{m,q^*})-\log_2(2K+1)$ for one hash. For widths
 $(2N,N,N+\ell)$ every stabilizer state has price at most the BFG cap used in line 21, and
 subadditivity gives $\log_2\chi(Y_h)\ge(P_\triangle(Y_h)-\mathrm{cap})/W_3$. The certified
-inequality of line 21 Suite 3 bounds this below by $0.04596270N-O(\log N)$. Lemma 4 transfers it
+inequality of line 21 Suite 3 bounds this below by $0.04596269N-O(\log N)$. Lemma 4 transfers it
 to $\chi(\psi)$. $\square$
+
+**Repair (2026-12-02).** The first version of this theorem (card S42160) and of the corollary
+(card S42162) used the rounded-up constant $0.02298135$. Both referees (files 02 and 03) gave
+Gap on that constant only. The constant here and in the corollary is now $0.02298134$, carded
+as S42163 and S42164; S42160 and S42162 are deprecated.
 
 For $\psi=|D^K_d\rangle$ with $d\le t_K$ the theorem fails (no nonzero amplitude below $d$);
 line 21 handles that case through the surviving slice $d^*$. The theorem is the version for a
@@ -97,11 +105,11 @@ single state that covers the whole ball, which removes the unknown $d^*$.
 
 If for all large even $K$ such a $\psi_K$ is the output, up to a nonzero scalar, of a
 postselected stabilizer circuit on $\tau K+o(K)$ copies of $|T\rangle$, or a sum of $2^{o(K)}$
-such outputs, then $c_T\ge0.02298135/\tau$. In particular $\tau<1.6415$ gives $c_T>0.014$.
+such outputs, then $c_T\ge0.02298134/\tau$. In particular $\tau<1.6415$ gives $c_T>0.014$.
 
 *Proof.* Postselected stabilizer circuits map stabilizer states to multiples of stabilizer
 states or zero, so $\chi(\psi_K)\le2^{o(K)}\chi(T^{\otimes n})$ with $n=\tau K+o(K)$. Divide by $n$
-and use that $c_T$ is a limit (S0300). $0.02298135/1.6415=0.0140002\ldots>0.014$. $\square$
+and use that $c_T$ is a limit (S0300). $0.02298134/1.6415=0.0140002\ldots>0.014$. $\square$
 
 ## What the relaxation buys, and what it does not
 

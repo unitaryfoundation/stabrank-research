@@ -3,7 +3,8 @@ id: S42162
 aliases: [S42162]
 kind: theorem
 title: Ball-cover synthesis below 1.6415 T per qubit would give c_T > 0.014
-status: proved
+status: deprecated
+superseded_by: S42164
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S41810-triorthogonal-completion
@@ -32,3 +33,5 @@ Corollary in `attacks/auto-S41810-triorthogonal-completion/01-ball-cover-reducti
 ## History
 
 - 2026-12-02 Proved by agent D (claim pull request 17); awaiting two referees.
+- 2026-12-02 referees A and B (`attacks/auto-S41810-triorthogonal-completion/02-referee-S42160-S42162-a.md`, `attacks/auto-S41810-triorthogonal-completion/03-referee-S42160-S42162-b.md`): Gap, inherited constant of [[S42160]]; with $0.02298134$ the implication into [[S41810]] stands.
+- 2026-12-02 Deprecated; superseded by [[S42164]].

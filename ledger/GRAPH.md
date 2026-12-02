@@ -3124,9 +3124,11 @@ graph LR
   S42005["S42005 Q - is the ratio R_2 / C_2 of a bilinear rank method bounded - largest rank of Phi(psi x psi) against largest rank on products of two stabilizer states"]:::deprecated
   S42006["S42006 barrier for degree-k rank methods - a k-linear map to matrices has rank at least ((N+1)/(2N))^k B_k on some product of k stabilizer states, B_k its largest rank on product vectors; so R_k ‹ 2^k C_k and the count chi^k ≥ R_k / C_k certifies at most rank 2"]:::refereed
   S42007["S42007 Q - can a symmetric degree-k rank method certify stabilizer rank 3 - is R_k / C_k^sym ever above k + 1 for a linear map on Sym^k"]:::open
-  S42160["S42160 Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298K)"]:::proved
+  S42160["S42160 Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298K)"]:::deprecated
   S42161["S42161 Can a Hamming-ball cover state on K qubits be prepared from fewer than 1.6415K T states"]:::open
-  S42162["S42162 Ball-cover synthesis below 1.6415 T per qubit would give c_T › 0.014"]:::proved
+  S42162["S42162 Ball-cover synthesis below 1.6415 T per qubit would give c_T › 0.014"]:::deprecated
+  S42163["S42163 Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298134K)"]:::proved
+  S42164["S42164 Ball-cover synthesis below 1.6415 T per qubit would give c_T › 0.014 (corrected constant)"]:::proved
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -33163,12 +33165,33 @@ graph LR
   S41822 -.-> S42161
   S42160 -.-> S42161
   S42162 -.-> S42161
+  S42163 -.-> S42161
+  S42164 -.-> S42161
   S0001 --> S42162
   S0300 --> S42162
   S42160 --> S42162
   S41822 -.-> S42162
   S42161 ==> S42162
   S42162 ==> S41810
+  S0001 --> S42163
+  S41561 --> S42163
+  S41567 --> S42163
+  S41801 --> S42163
+  S41805 --> S42163
+  S41821 --> S42163
+  S41810 -.-> S42163
+  S41822 -.-> S42163
+  S41823 -.-> S42163
+  S42160 -.-> S42163
+  S42161 -.-> S42163
+  S42164 -.-> S42163
+  S0001 --> S42164
+  S0300 --> S42164
+  S42163 --> S42164
+  S41822 -.-> S42164
+  S42162 -.-> S42164
+  S42161 ==> S42164
+  S42164 ==> S41810
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000
