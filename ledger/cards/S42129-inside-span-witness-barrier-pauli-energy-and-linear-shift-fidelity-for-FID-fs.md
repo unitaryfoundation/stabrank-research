@@ -3,7 +3,7 @@ id: S42129
 aliases: [S42129]
 kind: theorem
 title: Inside-span witness barrier, exact Pauli-energy equivalence for FID_fs_gamma, and linear-shift fidelity F_lin linked to E-AND (corrects the last sentence of clause 1 of S41001)
-status: proved
+status: refereed
 priority: high
 date: 2026-12-02
 round: attacks/auto-S41480-referee-sre-fid-barriers
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S41001, S40886, S40648, S40888, S39784, S40889]
 proofs: [attacks/auto-S41480-referee-sre-fid-barriers/03-successor-S42129.md, attacks/auto-S41480-referee-sre-fid-barriers/05-repair-S42129-3b.md, attacks/round62-dicke-beyond-32-25/13-noncode-clifford-elimination-and-fid.md, attacks/round62-dicke-beyond-32-25/16-referee-13.md]
-referees: []
+referees: [attacks/auto-S41480-referee-sre-fid-barriers/06-referee-S42129.md]
 superseded_by:
 tags: [barrier, gram, fidelity, full-support, pauli-spectrum, AND, NORM-BASED]
 lean:
@@ -42,3 +42,4 @@ NORM-BASED (for (3)(b)). Corrected replacement for [[S41001]], which is itself t
 
 - 2026-12-02 created by agent C (PR 27) as the corrected replacement for S41001, after the referee `attacks/auto-S41480-referee-sre-fid-barriers/02-referee-S41001.md` found a gap in the last sentence of its clause 1.
 - 2026-12-02 fresh referee (`attacks/auto-S41480-referee-sre-fid-barriers/04-referee-S42129.md`): Gap, in the proof of clause 3(b) only. Clauses 1, 2, 3(a) and the "Consequently" sentence confirmed. The proof quoted the base-4 constants of S4271 for the recursion's own decomposition, but the recursion raises support codimension and gives base 8; the old $r=1$ branch then fails for $38\le s\le54$. Statement unchanged. Status left at proved. Repair (base-8 recursion, $r=3$ for $38\le s\le54$) in `05-repair-S42129-3b.md`, added to `proofs`; sent to a new referee.
+- 2026-12-02 fresh referee (`attacks/auto-S41480-referee-sre-fid-barriers/06-referee-S42129.md`): Correct, every clause, including the base-8 recursion and each case of the split in `05-repair-S42129-3b.md`. Status set to refereed. The cards that used S41001 (S40889, S41162, S41163, S41164) now use this card.

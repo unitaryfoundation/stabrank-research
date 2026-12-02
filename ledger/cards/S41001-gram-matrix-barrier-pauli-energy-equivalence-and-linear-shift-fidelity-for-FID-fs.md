@@ -3,7 +3,7 @@ id: S41001
 aliases: [S41001]
 kind: theorem
 title: Gram-matrix barrier, exact Pauli-energy equivalence for FID_fs_gamma, and linear-shift fidelity F_lin linked to E-AND (corrected replacement for S40886)
-status: proved
+status: deprecated
 priority: high
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
@@ -13,7 +13,7 @@ concludes: []
 related: [S39784, S40640, S40648, S40885, S40886, S40888, S40889]
 proofs: [attacks/round62-dicke-beyond-32-25/13-noncode-clifford-elimination-and-fid.md, attacks/round62-dicke-beyond-32-25/16-referee-13.md]
 referees: []
-superseded_by:
+superseded_by: S42129
 tags: [barrier, gram, fidelity, full-support, pauli-spectrum, AND, NORM-BASED, round62]
 lean:
 statement_sha: 9af3871a63c06c67
@@ -48,3 +48,4 @@ Clauses (2) (including all $\mathbb Z_4$-quadratic diagonal $S$-gate terms via $
 - 2026-11-25 created in round 62 by referee 16 as the corrected replacement for S40886.
 - 2026-12-02 fresh referee (agent C, PR 27): Gap, in the last sentence of clause 1 only (`attacks/auto-S41480-referee-sre-fid-barriers/02-referee-S41001.md`). Every formula and inequality of clauses 1-3 was confirmed. "No lower bound using only $G(\Phi)$ ... can prove $F_{\mathrm{fs}}(f)\ge2^{-o(s)}$", read as a bound that is a function of those data, is refuted by clause 3(b) of this card ($2^{-12\sqrt{s\log_2(2s)}}$ depends on $s$ only). What is proved is the witness form, stated in S42129. Also: clause 3(b) uses the internal recursion of S4271's proof, not only its statement. Status left at proved; the corrected statement is S42129.
 - 2026-12-02 the referee of S42129 (`attacks/auto-S41480-referee-sre-fid-barriers/04-referee-S42129.md`, Section 4.2) found that the proof of clause 3(b), identical here, uses base-4 constants that the codimension-raising recursion does not give (it gives base 8), so the cited proof misses $38\le s\le54$. The statement survives with a new case split: `attacks/auto-S41480-referee-sre-fid-barriers/05-repair-S42129-3b.md`. Status left at proved.
+- 2026-12-02 deprecated, superseded_by S42129 (refereed Correct, `attacks/auto-S41480-referee-sre-fid-barriers/06-referee-S42129.md`), which keeps clauses 2-3 word for word and states the witness form of clause 1's last sentence. The four cards that used this one (S40889, S41162, S41163, S41164) now use S42129, so nothing is tainted.

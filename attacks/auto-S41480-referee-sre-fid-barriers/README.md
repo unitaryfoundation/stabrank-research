@@ -37,6 +37,9 @@ in the reserved block and to a new referee.
   for a recursion that gives base 8; the $r=1$ branch fails for $38\le s\le54$). Statement
   unchanged. Repair `05-repair-S42129-3b.md` ($r=3$ there); fresh referee started (file 06).
   Flags recorded in History: S41001 (same 3(b) proof) and S4271 (base-4 constants of clauses 1-2).
-- Plan if S42129 is Correct: repoint the four cards that use S41001 (S40889, S41162, S41163,
+- S42129: referee 06 Correct (every clause, including file 05's base-8 recursion and case
+  split). S42129 set refereed; S40889, S41162, S41163, S41164 repointed to it; S41001
+  deprecated, superseded_by S42129. Nothing tainted.
+- Earlier plan (now done): repoint the four cards that use S41001 (S40889, S41162, S41163,
   S41164; they use only clauses 2-3, which are word for word in S42129) to S42129, then
   deprecate S41001 with superseded_by S42129, so nothing is tainted.
