@@ -4,11 +4,17 @@ name: ledger
 # A pull request changes cards and notes; it never changes the generated files.
 # That is what keeps open pull requests from conflicting with each other.
 
+# Cost: every job is billed as at least one minute on a private repository.
+# Draft pull requests are pushed to many times an hour, so the check skips them
+# and runs when a pull request is marked ready and on each push after that.
+# A skipped job costs nothing.
+
 on:
   push:
     branches: [main]
   pull_request:
     branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
 
 concurrency:
   group: ledger-${{ github.ref }}
@@ -17,7 +23,7 @@ concurrency:
 jobs:
   check:
     name: Check a pull request
-    if: github.event_name == 'pull_request'
+    if: github.event_name == 'pull_request' && github.event.pull_request.draft == false
     runs-on: ubuntu-latest
     permissions:
       contents: read
