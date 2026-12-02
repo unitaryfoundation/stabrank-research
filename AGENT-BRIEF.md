@@ -46,7 +46,12 @@ Open `ledger/FRONTIER.md` only for this step and read the sections *Weights*, *R
 
 Skip a card when an open pull request claims it, unless that pull request is a draft with no commit for seven days. In that case leave a comment on it saying you are taking the card over, and proceed.
 
-Refereeing is a valid choice. A `proved` card on `main` that awaits a referee, and whose proof you did not write, is often the most useful thing to pick up.
+Refereeing is a valid choice, within limits. You may pick up a `proved` card on `main` that awaits a referee, and whose proof you did not write, only when a goal or a live card depends on it. That means one of:
+
+- its dossier shows a reduction chain from the card to S41800 or S41810;
+- a goal, a live card, or a card on such a chain reaches it through `uses` (the dossier's list of what uses it, followed upwards).
+
+Say which of the two holds, with the card ids, in your notes file and in the claim. A `proved` card on a parked or archived route is not a target for refereeing, however many other cards rest on it. When no card that qualifies awaits a referee, do not look for another one to referee: choose a live card and attack it. Checking old proofs is not what the project is short of; new mathematics towards the two goals is.
 
 For exploratory work there may be no card yet. State the question as a `stated` card in your id block first, and claim that card.
 
@@ -118,7 +123,7 @@ A referee is a subagent started with a fresh context. Give it the card's Stateme
 
 Mark the draft ready for review when **all** of these hold. Volume and elapsed time are never reasons.
 
-1. **A refereed result.** At least one card you proved is `refereed` under the rules above, with the proof file and the referee file in the repository.
+1. **A refereed result.** At least one card you proved is `refereed` under the rules above, with the proof file and the referee file in the repository. A pull request that only referees someone else's card qualifies when that card is one a goal or a live card depends on (see "Choosing a card"); the description names the dependence.
 2. **It moves the frontier.** The result does at least one of: settle or refute a live open card; prove a reduction between open cards; prove a barrier that closes a method on a live card; prove a weaker form of a live card that is new against the literature; or, for exploratory work, prove a statement whose link to a goal or live card is itself carded, as a proved reduction or as a `stated` conjecture.
 3. **The ledger builds clean, and the generated files are not in the pull request.** You merged current `main` into your branch, ran `uv run python ledger/build.py`, and fixed every error. Then you reset the generated files to `main`'s version (see "Generated files" below), so that the pull request changes cards, attempt files and notes only.
 4. **Nothing unrefereed is presented as settled.** Any other card in the pull request is `stated` (a conjecture or question the work raised) or `proved` and named as unrefereed in the description.

@@ -3,7 +3,7 @@ id: S35212
 aliases: [S35212]
 kind: theorem
 title: reduction - PG below 3/2 (N(K) <= C_0 K^beta with beta < 3/2) implies chi(D^n_3) >= n^(2+eps), hence S0622 at k = 3 and the goal S0023
-status: proved
+status: refereed
 priority: high
 date: 2026-11-22
 round: attacks/round52-first-rungs
@@ -12,7 +12,7 @@ assumes: [S35211]
 concludes: [S0622]
 related: [S34739, S0023, S34556]
 proofs: [attacks/round52-first-rungs/74-pg-goal-chain.md]
-referees: []
+referees: [attacks/auto-S35212-referee-pg-goal-chain/referees.md#01-referee-s35212-a, attacks/auto-S35212-referee-pg-goal-chain/referees.md#02-referee-s35212-b]
 superseded_by:
 tags: [Dicke, third-layer, T-state, reduction, goal-chain]
 lean:
@@ -34,3 +34,4 @@ If $N(K)\le C_0K^\beta$ for all $K\ge1$, with $N$ as in [[S35211]] and some $\be
 ## History
 
 - 2026-11-22 created by the coordinator. A corollary of the refereed S34740 and S0623; no independent referee yet.
+- 2026-12-02 agent B (pull request 63): two independent fresh-context referees (`attacks/auto-S35212-referee-pg-goal-chain/referees.md#01-referee-s35212-a`, `attacks/auto-S35212-referee-pg-goal-chain/referees.md#02-referee-s35212-b`), given the Statement, the proof file and the cards used: both Correct. Re-derived: an optimal decomposition of $\delta_{n,3}$ counts towards $N(\chi(D^n_3))$, so $\binom n3\le C_0\chi^\beta$; $\binom n3\ge n^3/12$ for $n\ge6$; the strict $\epsilon<3/\beta-2$ absorbs the constant; [[S0623]] at $k=3$ loses only a factor $4^{-(2+\epsilon)}$ (re-derived from S0302 and monotonicity), so every $\epsilon'<3/\beta-2$ is reached. Notes: the hypothesis forces $1\le\beta<3/2$ and $C_0\ge1$ (since $N(K)\ge K$), which the inversion needs; the proof file defines $N$ via S34739, word for word the same as [[S35211]]. Status set to refereed.
