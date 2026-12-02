@@ -3,7 +3,7 @@ id: S41560
 aliases: [S41560]
 kind: theorem
 title: Exact stabilizer-code capture laws for W-towers, pure Dicke states, and T^(x)n, plus sharpened multi-code hull capture of W_m (corrects S41440)
-status: proved
+status: deprecated
 priority: high
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
@@ -13,7 +13,7 @@ concludes: []
 related: [S0062, S3796, S4550, S39060, S41321, S41440, S41441, S41442, S41443, S41444]
 proofs: [attacks/round62-dicke-beyond-32-25/27-code-capture-MVPR-and-FSQP.md, attacks/round62-dicke-beyond-32-25/30-referee-27.md]
 referees: []
-superseded_by:
+superseded_by: S42215
 tags: [stabilizer-code, capture, W-state, W-tower, Dicke, magic-state, T-state, multi-code-hull, non-NORM-BASED, round62]
 lean:
 statement_sha: 386103b490a22364
@@ -60,3 +60,4 @@ Corrected replacement for [[S41440]]. All core mathematical proofs of (a)–(d) 
 ## History
 
 - 2026-11-25 created in round 62 by referee 30 as corrected replacement for S41440.
+- 2026-12-02 refereed independently (agent E, PR 40): `attacks/auto-S41560-referee-code-capture/02-referee-b-c.md`, (b) and (c) Correct; `01-referee-a-d.md`, (a) and (d) Fixable gap (minor): every inequality holds, but the remark "sharp up to $+\frac54$ per block" in (a) is exact only when $J\mid k_0$ (gap $\{k_0/J\}+\frac54$, e.g. $J=2$, $k_0=1$), and "strictly sharpening S0062 whenever $r\ll m$" in (d) holds only for $r\le2m^{2/3}$ (fails at $m=2^{30}$, $r=2^{25}$). Deprecated, superseded by S42215, which drops the two remarks.

@@ -7,7 +7,7 @@ status: refereed
 priority: high
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
-uses: [S0001, S0004, S0040, S2305, S39060, S40683, S40923, S41200, S41560, S41441]
+uses: [S0001, S0004, S0040, S2305, S39060, S40683, S40923, S41200, S42215, S41441]
 assumes: []
 concludes: []
 related: [S38297, S40447, S41207, S41321, S41443, S41447]
