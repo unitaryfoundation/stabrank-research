@@ -15,16 +15,15 @@ The 26 cards of [[object-S0004]] tagged `growth-law` (case ignored), by effectiv
 - [[S34104-Conj-TDstar-strongly-diverse-Pascal-step|S34104]] **open** TD* - if every optimal decomposition of D^(m+1)_3 is strongly eps m-diverse (no Pauli with nonzero X-part stabilizes more than eps m terms), then chi(D^(m+1)_3) >= chi(D^m_3) + eps m (conjecture, priority parked)
 - [[S34220-Conj-window-growth-third-layer|S34220]] **open** W_eps window growth at the third layer - chi(D^n_3) - chi(D^(n-5)_3) >= eps (n-1) for all large n (conjecture, priority parked)
 
-## Proved, not refereed (6)
+## Proved, not refereed (5)
 
 - [[S33422-integrated-increment-law-and-S1125-imply-S0622|S33422]] **proved** IIL3 (S33421) and S1125 together imply S0622 at k = 3 (theorem, priority archived)
 - [[S33423-increment-law-implies-integrated-increment-law|S33423]] **proved** IL3 (S33292) implies IIL3 (S33421) (theorem, priority archived)
 - [[S33424-third-layer-constant-implies-integrated-increment-law|S33424]] **proved** S0351 (c*_3 > 0) implies IIL3 (S33421) with eps = c*_3 and C = 0 (theorem, priority archived)
 - [[S33425-integrated-increment-law-and-c2-positive-imply-c3-positive|S33425]] **proved** IIL3 (S33421) and S0338 (c*_2 > 0) together imply S0351, with c*_3 >= eps c*_2 (theorem, priority archived)
-- [[S34221-window-growth-implies-quadratic-third-layer|S34221]] **proved** W_eps implies the quadratic third layer - chi(D^n_3) >= (eps/10) n^2 - O(n) and chi(T^M) >= (eps/160) M^2 - O(M) (theorem, priority high)
 - [[S34222-TDstar-implies-window-growth|S34222]] **proved** TD* implies W_eps - and TD* at a step with a small five-step window is false, so its diversity hypothesis adds nothing beyond W_eps (theorem, priority archived)
 
-## Refereed (12)
+## Refereed (13)
 
 - [[S33294-increment-law-implies-third-layer-superlinear|S33294]] **refereed** IL3 (S33292) implies chi(D^n_3) >= (eps/2) C(n-1,2) - O(1), hence S33281 (theorem, priority archived)
 - [[S33295-increment-law-and-second-layer-superlinear-imply-S0622|S33295]] **refereed** IL3 (S33292) and S1125 together imply S0622 at k = 3 (theorem, priority archived)
@@ -38,4 +37,5 @@ The 26 cards of [[object-S0004]] tagged `growth-law` (case ignored), by effectiv
 - [[S33804-TD-implies-quadratic-third-layer|S33804]] **refereed** TD implies a quadratic third layer - chi(D^n_3) >= (eps/8) n^2 - O(n), hence chi(T^m) = Omega(m^2) (proposition, priority high)
 - [[S34101-every-nondiagonal-pauli-shared-boundedly|S34101]] **refereed** every non-diagonal Pauli is shared boundedly - at most e + chi(D^n_3) - chi(D^(n-5)_3) terms of a decomposition of D^n_3 with excess e, and few twists of any weight force a large Pascal increment (theorem)
 - [[S34102-TDstar-implies-quadratic-third-layer|S34102]] **refereed** strong dichotomy - TD* (diversity at all non-diagonal Paulis) implies chi(D^n_3) >= (eps/10) n^2 - O(n), hence chi(T^m) = Omega(m^2) (theorem, priority high)
+- [[S34221-window-growth-implies-quadratic-third-layer|S34221]] **refereed** W_eps implies the quadratic third layer - chi(D^n_3) >= (eps/10) n^2 - O(n) and chi(T^M) >= (eps/160) M^2 - O(M) (theorem, priority high)
 

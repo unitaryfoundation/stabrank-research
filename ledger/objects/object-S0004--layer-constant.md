@@ -12,25 +12,24 @@ The 23 cards of [[object-S0004]] tagged `layer-constant` (case ignored), by effe
 
 - [[S35266-support-constant-sigma-k-and-catalogue|S35266]] **stated** support constants sigma_k - S_k(K)/K converges to sigma_k = sup |supp g|/chi(g) over weight-k vectors, sigma is supermultiplicative, sigma_k >= 1/c*_k, sigma_1 = 2, sigma_2 >= 120/19, sigma_3 >= 15; all known constructions are linear (proposition)
 
-## Proved, not refereed (8)
+## Proved, not refereed (4)
 
-- [[S0313-positivity-propagation-and-decay-exponent|S0313]] **proved** c*_k0 = 0 forces c*_k = 0 for all k >= k0; rho = lim (-log2 c*_k)/k exists in [1.6617, infinity] and is the supremum (theorem, priority archived, declared refereed)
-- [[S0334-layer-constant-decay-1-6617|S0334]] **proved** c*_k <= min_s 4 * 3^((s-3)/4) / C(s,k) = 2^(-1.6617 k + O(log k)) (theorem, priority archived, declared refereed)
 - [[S0350-slopes-of-the-W-product|S0350]] **proved** slopes lambda(a) = lim_b gamma(a,b)/b exist; c** = inf lambda(a)/a; 1/2 <= lambda(3) <= 5/6; gamma(3^j, t 3^j) <= ab/4 + 3t/4; gamma >= ab/4 at every cell with ab <= 20 (theorem, priority archived, declared refereed)
-- [[S0353-layer-constant-positivity-propagates-down|S0353]] **proved** c*_k > 0 for some k >= 2 gives c*_j > 0 for all j <= k; c*_3 > 0 implies c*_2 > 0 (theorem, priority archived, declared refereed)
 - [[S33424-third-layer-constant-implies-integrated-increment-law|S33424]] **proved** S0351 (c*_3 > 0) implies IIL3 (S33421) with eps = c*_3 and C = 0 (theorem, priority archived)
 - [[S33425-integrated-increment-law-and-c2-positive-imply-c3-positive|S33425]] **proved** IIL3 (S33421) and S0338 (c*_2 > 0) together imply S0351, with c*_3 >= eps c*_2 (theorem, priority archived)
 - [[S33427-W-D2-multiplicativity-and-c2-positive-imply-c3-positive|S33427]] **proved** MW(1) (S33306) and S0338 (c*_2 > 0) together imply S0351 (c*_3 > 0) (theorem, priority archived)
-- [[S35121-layer-constant-records-k-4-to-10|S35121]] **proved** layer-constant records from products - c*_4 <= (19/120)^2, c*_5 <= 19/1800, c*_6 <= (19/120)^3, and new records for k <= 10 (theorem, priority archived, declared refereed, inherited)
 
-## Refereed (13)
+## Refereed (17)
 
 - [[S0301-layer-constants-and-W-product|S0301]] **refereed** layer constant c*_k, c* at k = 2, W product gamma(a,b), c** (definition)
 - [[S0309-layer-constant-exists|S0309]] **refereed** the layer constant: c*_k = lim chi(D^n_k)/C(n,k) exists and is the k-uniform hypergraph infimum; chi(D^n_k) >= c*_k C(n,k) (theorem)
 - [[S0310-layer-constant-two-sided|S0310]] **refereed** ceil((n-k+1)/2) <= chi(D^n_k) <= (c*_k + o(1)) C(n,k); c*_(k1+k2) <= c*_k1 c*_k2; c*_k <= 2^(-1.2716 k + O(log k)) (theorem, priority archived)
 - [[S0312-layer-constant-records-small-k|S0312]] **refereed** c*_1 = 1/2, c*_2 <= 3/16, c*_3 <= 1/12, c*_4 <= 9/256, c*_5 <= 1/64, c*_6 <= 27/4096 (theorem, priority archived)
+- [[S0313-positivity-propagation-and-decay-exponent|S0313]] **refereed** c*_k0 = 0 forces c*_k = 0 for all k >= k0; rho = lim (-log2 c*_k)/k exists in [1.6617, infinity] and is the supremum (theorem, priority archived)
 - [[S0320-second-layer-sandwich-c-star-c-double-star|S0320]] **refereed** c**/4 <= c* <= c**/2; chi(D^n_2) >= gamma(|A|,|B|) for every bipartition; chi(D^(2m)_2) <= 2 chi(D^m_2) + gamma(m,m) (theorem)
+- [[S0334-layer-constant-decay-1-6617|S0334]] **refereed** c*_k <= min_s 4 * 3^((s-3)/4) / C(s,k) = 2^(-1.6617 k + O(log k)) (theorem, priority archived)
 - [[S0352-layer-constant-positive-k-ge-3-implies-goal|S0352]] **refereed** c*_k > 0 for some fixed k >= 3 gives chi(T^m) = Omega(m^k), hence the goal (theorem)
+- [[S0353-layer-constant-positivity-propagates-down|S0353]] **refereed** c*_k > 0 for some k >= 2 gives c*_j > 0 for all j <= k; c*_3 > 0 implies c*_2 > 0 (theorem, priority archived)
 - [[S0355-c-separability-implies-second-layer-constant-positive|S0355]] **refereed** a positive answer to S0336 (c-separability of optimal decompositions) gives c*_2 > 0 (theorem, priority archived)
 - [[S0356-gamma-ge-ab-over-4-implies-second-layer-constant-positive|S0356]] **refereed** gamma(a,b) >= ab/4 for all a, b gives c** >= 1/4 and c*_2 >= 1/8 > 0 (theorem, priority archived)
 - [[S1143-deep-layer-constant-equals-layer-constant|S1143]] **refereed** the deep layer constant equals the layer constant - lim f_e(n)/C(n,k) = c*_k for every fixed e; a depth-specific lower bound is never easier than c*_k > 0 (theorem, priority archived)
@@ -38,4 +37,5 @@ The 23 cards of [[object-S0004]] tagged `layer-constant` (case ignored), by effe
 - [[S33296-increment-law-and-c2-positive-imply-c3-positive|S33296]] **refereed** IL3 (S33292) and S0338 (c*_2 > 0) together imply S0351 (c*_3 > 0), with c*_3 >= eps c*_2 (theorem, priority archived)
 - [[S34761-hexad-tile-third-layer-constant-at-most-1-15|S34761]] **refereed** hexad tile - a 210-edge 3-graph on 21 vertices has stabilizer rank at most 14, so c*_3 <= 1/15 and chi(D^n_3) <= (1/15 + o(1)) C(n,3) (theorem, priority archived)
 - [[S35120-c2-star-tile-19-over-120|S35120]] **refereed** c*_2 <= 19/120 - stars of K_8 minus a perfect matching, 8 sieve pairs and a chain of three planes, 120 edges with 19 terms (computation, priority archived)
+- [[S35121-layer-constant-records-k-4-to-10|S35121]] **refereed** layer-constant records from products - c*_4 <= (19/120)^2, c*_5 <= 19/1800, c*_6 <= (19/120)^3, and new records for k <= 10 (theorem, priority archived, inherited)
 

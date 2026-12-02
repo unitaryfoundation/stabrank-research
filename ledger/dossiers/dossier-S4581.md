@@ -55,7 +55,7 @@ _no live reduction card names it_
 
 ## Related
 
-- [[S0023-Conj-superquadratic|S0023]] **proved** Superquadratic exact stabilizer rank of T powers (theorem)
+- [[S0023-Conj-superquadratic|S0023]] **refereed** Superquadratic exact stabilizer rank of T powers (theorem)
 - [[S2300-code-merging-and-state-clustering-dichotomy|S2300]] **refereed** stabilizer code merging and the state clustering dichotomy at threshold (2K)^(-1) (lemma, priority high)
 - [[S2301-pauli-block-elimination-and-rank-extent-bound|S2301]] **refereed** Pauli block elimination and the subexponential stabilizer rank-extent bound xi(v) <= 2^(12 sqrt(k log2(2k))) ||v||^2 (theorem, priority high)
 
@@ -69,6 +69,6 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 179 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2274 cards
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 195 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2336 cards
 

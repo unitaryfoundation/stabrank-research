@@ -20,21 +20,18 @@ The 42 cards of [[object-S0001]] tagged `stability` (case ignored), by effective
 - [[S33832-Conj-bounded-W-gadget-energy-and-no-amplifiers|S33832]] **open** Conj bounded W-gadget energy and no amplifiers - every gadget of S33001 has energy at most C(a-b), and no weighted gadget has b rho^2 >= a (conjecture, priority parked)
 - [[S33835-Q-bounded-energy-of-single-terms-in-optimal-W-decompositions|S33835]] **open** Q - is the energy |c_t|^2 |A_t| of each term of an optimal decomposition of W_m bounded by an absolute constant (known supremum at least 4) (question, priority parked)
 
-## Proved, not refereed (11)
+## Proved, not refereed (8)
 
 - [[S33030-W-stability-linear-excess-implies-lambda3|S33030]] **proved** reduction - W-stability at linear excess (S32869) implies lambda(3) >= 1/2 + min(eps, beta / (11.2 + 20 2^w)) (R1, S32804) (theorem, priority archived, declared refereed, inherited)
 - [[S33036-basis-free-W-stability-implies-lambda3|S33036]] **proved** reduction - basis-free W-stability WS (S33037) implies lambda(3) >= 1/2 + min(eps, beta / 31.2) (R1, S32804) (theorem, priority archived, declared refereed, inherited)
 - [[S33210-W-mass-constant-at-most-one-32nd|S33210]] **proved** calibration of W-mass stability - the 5-gadget family has mass (5^H+31)/32, so any eta in WM is at most 1/32 (proposition, priority archived)
 - [[S33402-rigidity-from-lossless-two-and-three-qubit-bras|S33402]] **proved** rigidity from the extra lossless bras - full-support two-qubit bras (any m) and generic three-qubit bras (even m) kill at most e terms; no GHZ factor on three qubits in optimal decompositions at even m (theorem, priority archived)
-- [[S33532-optimal-W-decompositions-have-a-term-below-2log-m|S33532]] **proved** every optimal decomposition of W_m has a term of support dimension below max(7, 2 log2(m-1)); a term below 7 if every term has at most 2^(D/2-1) non-orthogonal partners (theorem, priority archived, declared refereed)
 - [[S33680-l2-coefficient-bound-at-linear-excess-refuted|S33680]] **proved** refutation of S33538 - at linear excess, decompositions of W_m can force unbounded l2 coefficient mass while keeping linearly many dimension-1 terms (theorem, priority archived)
 - [[S33681-l2-at-bounded-excess-implies-weak-W-stability|S33681]] **proved** reduction - the bounded-excess l2 coefficient bound S33537 implies weak W-stability S33230 (part (a) of S33536, split off) (theorem, priority archived)
-- [[S33833-weighted-Schur-test-for-optimal-W-decompositions|S33833]] **proved** weighted Schur test with exact overlaps for optimal W decompositions - one weighted row condition bounds the l2 mass and every single coefficient; all-high optimal decompositions have partners with joint direction space below 2 log2(m-1) (theorem, priority archived, declared refereed)
 - [[S33980-gadget-energy-clause-equals-l2-at-excess-zero-for-even-m|S33980]] **proved** clause (i) of S33832 (bounded W-gadget energy) is equivalent, with the same constant, to the l2 bound for optimal decompositions of W_m at even m; it implies the no-amplifier clause (ii) for even a (theorem, priority archived)
 - [[S34700-bounded-robust-excess-rigid-families-normalized|S34700]] **proved** if D(b) = D(b-2), optimal 2-robust families of W_b are rigid - restatement of S34466 with the unimodular normalization in the overlap clause (proposition, priority archived)
-- [[S35094-no-dimension-5-five-term-gadget-in-the-Young-class|S35094]] **proved** no five-term W-gadget of dimension 5 whose terms are invariant under a Young subgroup with at most three blocks (sizes >= 3, at most one singleton) (computation, priority archived, declared refereed)
 
-## Refereed (15)
+## Refereed (18)
 
 - [[S33000-W-5-power-dimension-4-decompositions|S33000]] **refereed** W_(5^H) has optimal decompositions with all terms but one of support dimension 4, so W-stability needs w >= 4 (theorem, priority archived)
 - [[S33001-gadget-recursion-for-W|S33001]] **refereed** gadget recursion - an (a,b,D)-gadget gives optimal decompositions of W_(a^H) with o(m) terms of dimension below D (theorem, priority archived)
@@ -47,10 +44,13 @@ The 42 cards of [[object-S0001]] tagged `stability` (case ignored), by effective
 - [[S33312-local-counting-for-W-decompositions|S33312]] **refereed** local counting for decompositions of W_m - one-qubit factors, coordinate directions and pair directions are charged O(e) per site (theorem, priority archived)
 - [[S33504-W-gadget-dimension-at-most-F-of-s-minus-1-plus-2|S33504]] **refereed** an s-term W-gadget (s >= 3) has dimension at most F(s-1)+2 <= 2s-4; no gadget of dimension 5 has fewer than five terms (theorem, priority archived)
 - [[S33531-l2-identity-for-W-decompositions|S33531]] **refereed** l2 identity for W decompositions - m <= ||c||^2 sum |A_t cap E_m|^2 2^(-dim), so high-dimensional decompositions need large l2 coefficient mass and an l2 bound gives the mass form WM (proposition, priority archived)
+- [[S33532-optimal-W-decompositions-have-a-term-below-2log-m|S33532]] **refereed** every optimal decomposition of W_m has a term of support dimension below max(7, 2 log2(m-1)); a term below 7 if every term has at most 2^(D/2-1) non-orthogonal partners (theorem, priority archived)
 - [[S33535-light-support-flats-cost-d-plus-one-terms|S33535]] **refereed** light flats - in a minimal decomposition of W_m a support flat of dimension d >= D_theta met by the other supports in at most 2^((1-theta)d) points carries at least d+1 terms; |S| >= m - |E cap U_R| + |R| (theorem, priority archived)
 - [[S33830-energy-of-W-gadget-trees-and-small-gadgets-do-not-amplify|S33830]] **refereed** energy of W-gadget trees - the l2 mass of the S33001 decompositions tends to e_G/(a-b), blows up for weighted gadgets with b rho^2 >= a, and is at least 2^(D+1)/(D+1)^2; gadgets with at most two terms do not amplify (theorem, priority archived)
 - [[S33831-l2-at-excess-zero-implies-bounded-gadget-energy|S33831]] **refereed** reduction - the bounded-coefficient conjecture S33537 (already at excess 0) implies bounded W-gadget energy and no amplifiers (S33832), hence bounded gadget dimension (theorem, priority archived)
+- [[S33833-weighted-Schur-test-for-optimal-W-decompositions|S33833]] **refereed** weighted Schur test with exact overlaps for optimal W decompositions - one weighted row condition bounds the l2 mass and every single coefficient; all-high optimal decompositions have partners with joint direction space below 2 log2(m-1) (theorem, priority archived)
 - [[S35091-three-term-W-gadgets-have-dimension-at-most-2|S35091]] **refereed** three-term W-gadgets have support dimension at most 2; two-term gadgets reach dimension 3 or 4 only as the W_4-block and the 5-gadget family (theorem, priority archived)
+- [[S35094-no-dimension-5-five-term-gadget-in-the-Young-class|S35094]] **refereed** no five-term W-gadget of dimension 5 whose terms are invariant under a Young subgroup with at most three blocks (sizes >= 3, at most one singleton) (computation, priority archived)
 
 ## Refuted: do not state these again (1)
 
