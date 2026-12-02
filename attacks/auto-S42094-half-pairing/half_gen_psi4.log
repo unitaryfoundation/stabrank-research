@@ -1,0 +1,73 @@
+n=(1, 1, 1, 1): max cost 2, floor(m/2)=2, zero-sum packing 2, 55 zero sets, histogram {0: 1, 1: 36, 2: 18}
+n=(1, 1, 1, 2): max cost 1, floor(m/2)=2, zero-sum packing 1, 27 zero sets, histogram {0: 1, 1: 26}
+n=(1, 1, 1, 3): max cost 1, floor(m/2)=2, zero-sum packing 1, 19 zero sets, histogram {0: 1, 1: 18}
+n=(1, 1, 1, 4): max cost 1, floor(m/2)=2, zero-sum packing 1, 11 zero sets, histogram {0: 1, 1: 10}
+n=(1, 1, 1, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 11 zero sets, histogram {0: 1, 1: 10}
+n=(1, 1, 2, 2): max cost 2, floor(m/2)=2, zero-sum packing 2, 39 zero sets, histogram {0: 1, 1: 36, 2: 2}
+n=(1, 1, 2, 3): max cost 1, floor(m/2)=2, zero-sum packing 1, 19 zero sets, histogram {0: 1, 1: 18}
+n=(1, 1, 2, 4): max cost 1, floor(m/2)=2, zero-sum packing 1, 19 zero sets, histogram {0: 1, 1: 18}
+n=(1, 1, 2, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 15 zero sets, histogram {0: 1, 1: 14}
+n=(1, 1, 3, 3): max cost 2, floor(m/2)=2, zero-sum packing 2, 21 zero sets, histogram {0: 1, 1: 18, 2: 2}
+n=(1, 1, 3, 4): max cost 1, floor(m/2)=2, zero-sum packing 1, 13 zero sets, histogram {0: 1, 1: 12}
+n=(1, 1, 3, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 11 zero sets, histogram {0: 1, 1: 10}
+n=(1, 1, 4, 4): max cost 2, floor(m/2)=2, zero-sum packing 2, 21 zero sets, histogram {0: 1, 1: 18, 2: 2}
+n=(1, 1, 4, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 13 zero sets, histogram {0: 1, 1: 12}
+n=(1, 1, 5, 5): max cost 2, floor(m/2)=2, zero-sum packing 2, 21 zero sets, histogram {0: 1, 1: 18, 2: 2}
+n=(1, 2, 2, 2): max cost 1, floor(m/2)=2, zero-sum packing 1, 6 zero sets, histogram {0: 1, 1: 5}
+n=(1, 2, 2, 3): max cost 1, floor(m/2)=2, zero-sum packing 1, 17 zero sets, histogram {0: 1, 1: 16}
+n=(1, 2, 2, 4): max cost 1, floor(m/2)=2, zero-sum packing 1, 7 zero sets, histogram {0: 1, 1: 6}
+n=(1, 2, 2, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 7 zero sets, histogram {0: 1, 1: 6}
+n=(1, 2, 3, 3): max cost 1, floor(m/2)=2, zero-sum packing 1, 10 zero sets, histogram {0: 1, 1: 9}
+n=(1, 2, 3, 4): max cost 1, floor(m/2)=2, zero-sum packing 1, 12 zero sets, histogram {0: 1, 1: 11}
+n=(1, 2, 3, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 6 zero sets, histogram {0: 1, 1: 5}
+n=(1, 2, 4, 4): max cost 1, floor(m/2)=2, zero-sum packing 1, 4 zero sets, histogram {0: 1, 1: 3}
+n=(1, 2, 4, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 8 zero sets, histogram {0: 1, 1: 7}
+n=(1, 2, 5, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 4 zero sets, histogram {0: 1, 1: 3}
+n=(1, 3, 3, 3): max cost 1, floor(m/2)=2, zero-sum packing 1, 6 zero sets, histogram {0: 1, 1: 5}
+n=(1, 3, 3, 4): max cost 1, floor(m/2)=2, zero-sum packing 1, 11 zero sets, histogram {0: 1, 1: 10}
+n=(1, 3, 3, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 7 zero sets, histogram {0: 1, 1: 6}
+n=(1, 3, 4, 4): max cost 1, floor(m/2)=2, zero-sum packing 1, 10 zero sets, histogram {0: 1, 1: 9}
+n=(1, 3, 4, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 9 zero sets, histogram {0: 1, 1: 8}
+n=(1, 3, 5, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 4 zero sets, histogram {0: 1, 1: 3}
+n=(1, 4, 4, 4): max cost 1, floor(m/2)=2, zero-sum packing 1, 6 zero sets, histogram {0: 1, 1: 5}
+n=(1, 4, 4, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 11 zero sets, histogram {0: 1, 1: 10}
+n=(1, 4, 5, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 10 zero sets, histogram {0: 1, 1: 9}
+n=(1, 5, 5, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 6 zero sets, histogram {0: 1, 1: 5}
+n=(2, 2, 2, 2): max cost 2, floor(m/2)=2, zero-sum packing 2, 14 zero sets, histogram {0: 1, 1: 9, 2: 4}
+n=(2, 2, 2, 3): max cost 1, floor(m/2)=2, zero-sum packing 1, 6 zero sets, histogram {0: 1, 1: 5}
+n=(2, 2, 2, 4): max cost 1, floor(m/2)=2, zero-sum packing 1, 10 zero sets, histogram {0: 1, 1: 9}
+n=(2, 2, 2, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 6 zero sets, histogram {0: 1, 1: 5}
+n=(2, 2, 3, 3): max cost 2, floor(m/2)=2, zero-sum packing 2, 10 zero sets, histogram {0: 1, 1: 8, 2: 1}
+n=(2, 2, 3, 4): max cost 1, floor(m/2)=2, zero-sum packing 1, 6 zero sets, histogram {0: 1, 1: 5}
+n=(2, 2, 3, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 7 zero sets, histogram {0: 1, 1: 6}
+n=(2, 2, 4, 4): max cost 2, floor(m/2)=2, zero-sum packing 2, 12 zero sets, histogram {0: 1, 1: 10, 2: 1}
+n=(2, 2, 4, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 6 zero sets, histogram {0: 1, 1: 5}
+n=(2, 2, 5, 5): max cost 2, floor(m/2)=2, zero-sum packing 2, 9 zero sets, histogram {0: 1, 1: 7, 2: 1}
+n=(2, 3, 3, 3): max cost 1, floor(m/2)=2, zero-sum packing 1, 6 zero sets, histogram {0: 1, 1: 5}
+n=(2, 3, 3, 4): max cost 1, floor(m/2)=2, zero-sum packing 1, 10 zero sets, histogram {0: 1, 1: 9}
+n=(2, 3, 3, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 8 zero sets, histogram {0: 1, 1: 7}
+n=(2, 3, 4, 4): max cost 1, floor(m/2)=2, zero-sum packing 1, 4 zero sets, histogram {0: 1, 1: 3}
+n=(2, 3, 4, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 5 zero sets, histogram {0: 1, 1: 4}
+n=(2, 3, 5, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 7 zero sets, histogram {0: 1, 1: 6}
+n=(2, 4, 4, 4): max cost 1, floor(m/2)=2, zero-sum packing 1, 6 zero sets, histogram {0: 1, 1: 5}
+n=(2, 4, 4, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 5 zero sets, histogram {0: 1, 1: 4}
+n=(2, 4, 5, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 4 zero sets, histogram {0: 1, 1: 3}
+n=(2, 5, 5, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 6 zero sets, histogram {0: 1, 1: 5}
+n=(3, 3, 3, 3): max cost 2, floor(m/2)=2, zero-sum packing 2, 14 zero sets, histogram {0: 1, 1: 9, 2: 4}
+n=(3, 3, 3, 4): max cost 1, floor(m/2)=2, zero-sum packing 1, 6 zero sets, histogram {0: 1, 1: 5}
+n=(3, 3, 3, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 6 zero sets, histogram {0: 1, 1: 5}
+n=(3, 3, 4, 4): max cost 2, floor(m/2)=2, zero-sum packing 2, 10 zero sets, histogram {0: 1, 1: 8, 2: 1}
+n=(3, 3, 4, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 4 zero sets, histogram {0: 1, 1: 3}
+n=(3, 3, 5, 5): max cost 2, floor(m/2)=2, zero-sum packing 2, 9 zero sets, histogram {0: 1, 1: 7, 2: 1}
+n=(3, 4, 4, 4): max cost 1, floor(m/2)=2, zero-sum packing 1, 6 zero sets, histogram {0: 1, 1: 5}
+n=(3, 4, 4, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 10 zero sets, histogram {0: 1, 1: 9}
+n=(3, 4, 5, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 4 zero sets, histogram {0: 1, 1: 3}
+n=(3, 5, 5, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 6 zero sets, histogram {0: 1, 1: 5}
+n=(4, 4, 4, 4): max cost 2, floor(m/2)=2, zero-sum packing 2, 14 zero sets, histogram {0: 1, 1: 9, 2: 4}
+n=(4, 4, 4, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 6 zero sets, histogram {0: 1, 1: 5}
+n=(4, 4, 5, 5): max cost 2, floor(m/2)=2, zero-sum packing 2, 10 zero sets, histogram {0: 1, 1: 8, 2: 1}
+n=(4, 5, 5, 5): max cost 1, floor(m/2)=2, zero-sum packing 1, 6 zero sets, histogram {0: 1, 1: 5}
+n=(5, 5, 5, 5): max cost 2, floor(m/2)=2, zero-sum packing 2, 14 zero sets, histogram {0: 1, 1: 9, 2: 4}
+[run_capped] done, peak RSS 0.03 GiB, exit 0
+
+[exited with code 0]
