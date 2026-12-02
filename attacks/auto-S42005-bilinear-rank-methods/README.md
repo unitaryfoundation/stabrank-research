@@ -26,4 +26,7 @@ Block S42000 to S42039 (reserved in pull request 13). S42005 is the question. Ne
 
 ## Log
 
-- 2026-12-02 stated S42005; opened the draft claim; launched the two agents.
+- 2026-12-02 stated S42005; opened the draft claim (pull request 14); launched the two agents.
+- 2026-12-02 both agents finished, independently and in agreement: the question is answered, $R_2<4C_2$, by applying S42002 to one slot at a time; for degree $k$ the ratio is below $2^k$ and the ordered count certifies at most rank $2$. The hypothesis behind this claim, a growing degree-two ratio as a route to S41800, is false.
+- 2026-12-02 carded the theorem as [[S42006]] (`proved`) and the one surviving question, the symmetric count, as [[S42007]] (`stated`). Corrected what the agents found wrong: the Description of S42005, `08-degree-k-note.md`, and the Scope of S42002. Added a `barrier` Attempts line to S41800 and a `partial` one to S42005. Sent S42006 to a fresh-context referee. Next free id: S42008.
+- The coordinator checked the slot-by-slot proof itself (it is five lines, in the Description of S42006) and took the rest of the two notes from the agents' hand-backs.

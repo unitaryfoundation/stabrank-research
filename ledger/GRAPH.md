@@ -3122,6 +3122,8 @@ graph LR
   S42003["S42003 approximate synthesis - every q-qubit state is within eps of a Clifford+T state with at most A_q log^4(1/eps) T gates, up to a global phase (Solovay-Kitaev)"]:::refereed
   S42004["S42004 reduction - RG (S41575) with any witness gives chi_(delta/2)(T^m) ≥ rho^floor(m / (A log^4 m)), hence the fixed-error goal S41800"]:::refereed
   S42005["S42005 Q - is the ratio R_2 / C_2 of a bilinear rank method bounded - largest rank of Phi(psi x psi) against largest rank on products of two stabilizer states"]:::open
+  S42006["S42006 barrier for degree-k rank methods - a k-linear map to matrices has rank at least ((N+1)/(2N))^k B_k on some product of k stabilizer states, B_k its largest rank on product vectors; so R_k ‹ 2^k C_k and the count chi^k ≥ R_k / C_k certifies at most rank 2"]:::proved
+  S42007["S42007 Q - can a symmetric degree-k rank method certify stabilizer rank 3 - is R_k / C_k^sym ever above k + 1 for a linear map on Sym^k"]:::open
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -33131,6 +33133,16 @@ graph LR
   S42002 -.-> S42005
   S42000 -.-> S42005
   S41800 -.-> S42005
+  S0001 --> S42006
+  S42002 --> S42006
+  S42005 -.-> S42006
+  S42007 -.-> S42006
+  S42000 -.-> S42006
+  S41800 -.-> S42006
+  S0001 --> S42007
+  S42006 -.-> S42007
+  S42002 -.-> S42007
+  S42005 -.-> S42007
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000

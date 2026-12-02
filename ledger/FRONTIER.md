@@ -36,6 +36,7 @@ Open non-parked cards with every reduction chain from them to a final `priority:
 - [[S0067-Q-single-flat-point-capture|S0067]] **single-flat point capture, Conj 47.1(eps) for eps < 1/2** (priority normal): no chain to a goal or milestone. Would settle: [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]] [[S38190-Conj-TG-prime-capped-tower-growth|S38190]] [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]] [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]]
 - [[S1703-Q-coefficient-control-polynomial-in-rank|S1703]] **coefficient control - does every 0/1 vector have a decomposition with measure-weighted mass L_mu <= C chi^gamma** (priority normal): no chain to a goal or milestone
 - [[S42005-Q-do-bilinear-rank-methods-certify-unbounded-stabilizer-rank|S42005]] **Q - is the ratio R_2 / C_2 of a bilinear rank method bounded - largest rank of Phi(psi x psi) against largest rank on products of two stabilizer states** (priority normal): no chain to a goal or milestone
+- [[S42007-Q-can-a-symmetric-degree-k-rank-method-certify-rank-three|S42007]] **Q - can a symmetric degree-k rank method certify stabilizer rank 3 - is R_k / C_k^sym ever above k + 1 for a linear map on Sym^k** (priority normal): no chain to a goal or milestone
 
 ## Ready to attack: open conjectures and questions whose dependencies are settled
 
@@ -58,6 +59,7 @@ Sorted by priority (goal, high, normal). Parked cards are listed at the end.
 - [[S41575-Conj-RG-robust-strict-gap-spectral-point-on-a-ball-around-tensor-powers|S41575]] **Conj RG - robust strict gap - a spectral point with EPR values at most 2^(2/3) that stays above (2^j rho)^N on a delta-ball around Psi^N** (conjecture, `attacks/round64-spectral-point`) — priority normal
 - [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] **Question SA_T - is cap_W(T^n) <= F^n dim W for every stabilizer span W (subadditive capture, sparsification optimal)** (question, `attacks/round64-spectral-point`) — priority normal
 - [[S42005-Q-do-bilinear-rank-methods-certify-unbounded-stabilizer-rank|S42005]] **Q - is the ratio R_2 / C_2 of a bilinear rank method bounded - largest rank of Phi(psi x psi) against largest rank on products of two stabilizer states** (question, `attacks/auto-S42005-bilinear-rank-methods`) — priority normal
+- [[S42007-Q-can-a-symmetric-degree-k-rank-method-certify-rank-three|S42007]] **Q - can a symmetric degree-k rank method certify stabilizer rank 3 - is R_k / C_k^sym ever above k + 1 for a linear map on Sym^k** (question, `attacks/auto-S42005-bilinear-rank-methods`) — priority normal
 
 ## Open but blocked: a dependency is itself unsettled
 
@@ -67,8 +69,8 @@ _none_
 
 Most-attempted first, from each card's `## Attempts` section; the lines themselves are in the card's dossier. Attempts are logged from 2026-11-24: an open card missing here has no reported attempt since then, not necessarily none before.
 
+- [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] **Superquadratic stabilizer rank of T powers at fixed error** (conjecture, `attacks/round65-exponent`) — 7 attempts, last 2026-12-02: barrier 3, reduced 3, stalled 1
 - [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] **Conj EXT_gamma - the optimal rank-extent function satisfies log2 S_opt(k) <= C k^gamma for some gamma < 1/2** (conjecture, `attacks/round60-skeleton-uncertainty`) — 6 attempts, last 2026-11-25: barrier 3, partial 3
-- [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] **Superquadratic stabilizer rank of T powers at fixed error** (conjecture, `attacks/round65-exponent`) — 6 attempts, last 2026-12-02: barrier 2, reduced 3, stalled 1
 - [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] **Conj TE - tiny-error exponential bound - chi_(2^(-Bm))(T^m) >= 2^(c' m) for some constants B and c' > 0** (conjecture, `attacks/round64-spectral-point`) — 5 attempts, last 2026-11-26: barrier 2, partial 3
 - [[S4580-Q-tau-subexponential-in-root-s|S4580]] **Q - is the conditioning number tau(V) of a span of s full-support phases at most 2^(s^c) for some c < 1/2** (question, `attacks/round40-conditioning`) — 4 attempts, last 2026-11-25: barrier 1, partial 3
 - [[S41575-Conj-RG-robust-strict-gap-spectral-point-on-a-ball-around-tensor-powers|S41575]] **Conj RG - robust strict gap - a spectral point with EPR values at most 2^(2/3) that stays above (2^j rho)^N on a delta-ball around Psi^N** (conjecture, `attacks/round64-spectral-point`) — 4 attempts, last 2026-11-26: barrier 1, partial 1, stalled 2
@@ -80,6 +82,7 @@ Most-attempted first, from each card's `## Attempts` section; the lines themselv
 - [[S40888-Conj-FID-lin-gamma-linear-shift-fidelity-exponent-below-half|S40888]] **Conj FID_lin_gamma - every unit vector in the span of s full-support phases correlates at level 2^(-C s^gamma) (gamma < 1/2) with some linear shift chi_d phi_j of one of the s generators** (conjecture, `attacks/round62-dicke-beyond-32-25`) — 1 attempts, last 2026-11-25: partial 1
 - [[S41207-Conj-MVPR-delta-approximate-rank-mod-r-point-rank-in-r-gg-d-regime|S41207]] **Conj MVPR_delta(alpha) - approximate-rank mod-r vector-valued point-rank above 4/3 in the r >> d, L_Psi << d regime** (conjecture, `attacks/round62-dicke-beyond-32-25`) — 1 attempts, last 2026-11-25: partial 1
 - [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] **Question SA_T - is cap_W(T^n) <= F^n dim W for every stabilizer span W (subadditive capture, sparsification optimal)** (question, `attacks/round64-spectral-point`) — 1 attempts, last 2026-11-28: partial 1
+- [[S42005-Q-do-bilinear-rank-methods-certify-unbounded-stabilizer-rank|S42005]] **Q - is the ratio R_2 / C_2 of a bilinear rank method bounded - largest rank of Phi(psi x psi) against largest rank on products of two stabilizer states** (question, `attacks/auto-S42005-bilinear-rank-methods`) — 1 attempts, last 2026-12-02: partial 1
 
 ## Statements without a proof (the `sorry` list)
 
@@ -167,6 +170,7 @@ A referee file in `referees:` and status `refereed` close these.
 - [[S41807-rate-from-a-weighted-swap-code|S41807]] **Exact T-rank exponent from the weighted enumerator of a divisible code** (theorem, `attacks/round65-exponent`) — declared proved
 - [[S41808-reed-muller-weighted-moment|S41808]] **A weighted RM(2,7) block on 225 pairs certifies more than 13109/500 bits** (computation, `attacks/round65-exponent`) — declared proved
 - [[S41809-explicit-exponent-from-partial-swaps|S41809]] **Partial swaps give exact T-rank exponent at least 312059745/23309949007** (theorem, `attacks/round65-exponent`) — declared proved
+- [[S42006-multilinear-rank-methods-ratio-below-two-to-the-k|S42006]] **barrier for degree-k rank methods - a k-linear map to matrices has rank at least ((N+1)/(2N))^k B_k on some product of k stabilizer states, B_k its largest rank on product vectors; so R_k < 2^k C_k and the count chi^k >= R_k / C_k certifies at most rank 2** (theorem, `attacks/auto-S42005-bilinear-rank-methods`) — declared proved
 
 ## Refereed cards resting on unrefereed dependencies
 

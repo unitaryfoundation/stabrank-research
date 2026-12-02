@@ -3116,6 +3116,8 @@ digraph ledger {
   S42003 [label="S42003\napproximate synthesis - every q-qubit state is within eps of a Clifford+T state with at most A_q log^4(1/eps) T gates, up to a global phase (Solovay-Kitaev)", fillcolor="#b7e4b7", color="#2e7d32"];
   S42004 [label="S42004\nreduction - RG (S41575) with any witness gives chi_(delta/2)(T^m) >= rho^floor(m / (A log^4 m)), hence the fixed-error goal S41800", fillcolor="#b7e4b7", color="#2e7d32"];
   S42005 [label="S42005\nQ - is the ratio R_2 / C_2 of a bilinear rank method bounded - largest rank of Phi(psi x psi) against largest rank on products of two stabilizer states", fillcolor="#ffffff", color="#616161"];
+  S42006 [label="S42006\nbarrier for degree-k rank methods - a k-linear map to matrices has rank at least ((N+1)/(2N))^k B_k on some product of k stabilizer states, B_k its largest rank on product vectors; so R_k < 2^k C_k and the count chi^k >= R_k / C_k certifies at most rank 2", fillcolor="#bcd8f5", color="#1565c0"];
+  S42007 [label="S42007\nQ - can a symmetric degree-k rank method certify stabilizer rank 3 - is R_k / C_k^sym ever above k + 1 for a linear map on Sym^k", fillcolor="#ffffff", color="#616161"];
   S0001 -> S0002;
   S0001 -> S0003;
   S0001 -> S0004;
@@ -33125,4 +33127,14 @@ digraph ledger {
   S42002 -> S42005 [style=dotted, arrowhead=none];
   S42000 -> S42005 [style=dotted, arrowhead=none];
   S41800 -> S42005 [style=dotted, arrowhead=none];
+  S0001 -> S42006;
+  S42002 -> S42006;
+  S42005 -> S42006 [style=dotted, arrowhead=none];
+  S42007 -> S42006 [style=dotted, arrowhead=none];
+  S42000 -> S42006 [style=dotted, arrowhead=none];
+  S41800 -> S42006 [style=dotted, arrowhead=none];
+  S0001 -> S42007;
+  S42006 -> S42007 [style=dotted, arrowhead=none];
+  S42002 -> S42007 [style=dotted, arrowhead=none];
+  S42005 -> S42007 [style=dotted, arrowhead=none];
 }

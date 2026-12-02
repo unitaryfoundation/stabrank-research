@@ -1,5 +1,7 @@
 # After the linear barrier: what a degree-$k$ flattening would have to do
 
+**Superseded on 2026-12-02 by [[S42006]]** (`attacks/auto-S42005-bilinear-rank-methods/`). Three claims below are wrong. (1) "No dimension cap: a ratio of order $N^{k-o(k)}$" is false: the ratio is below $2^k$ for every $k$-linear map. (2) The estimate $r\gtrsim(k!\,\mathrm{rank}/C_k)^{1/k}$ is not valid in the range that matters. (3) The Pauli expansion of $\psi\psi^\dagger$ is linear in one slot and antilinear in the other, and is covered. Also, a good map need not be far from a product across the copies: tensor powers are extremal for the ordered count. The note is kept because cards point at it.
+
 2026-12-02, run 11, coordinating agent. A working note with no result. It records what is and is not closed by [[S42002]], so that the next attempt starts in the right place.
 
 ## Closed

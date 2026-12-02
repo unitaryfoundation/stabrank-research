@@ -20,7 +20,7 @@ finite?
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/auto-S42005-bilinear-rank-methods`._
+- 2026-12-02 **partial** `attacks/auto-S42005-bilinear-rank-methods/01-barrier.md`: a single second-moment average over pairs of independent stabilizer states, the direct extension of the proof of [[S42002]]; output scaling controls two of the four purities and the mixed ones can be as large as $R^2$, so on an explicit balanced map the method gives only $C_2\gtrsim B_2/(2N)$. The slot-by-slot argument avoids this and settles the question ([[S42006]]).
 
 ## Chains to the goal and to milestones
 
@@ -45,6 +45,8 @@ _no live reduction card names it_
 - [[S42002-linear-rank-methods-certify-at-most-stabilizer-rank-two|S42002]] **refereed** barrier for linear rank methods - every linear map from n-qubit vectors to matrices has rank at least (1 + 1/N) R/2 on some stabilizer state, R its largest rank, so no flattening certifies stabilizer rank 3 (NORM-BASED) (theorem)
 - [[S42000-robust-flattening-bound-for-approximate-stabilizer-rank|S42000]] **refereed** robust flattening bound - operators with orthonormal images of psi and rank at most C on stabilizer states give chi_delta(psi) >= (1 - delta^2) D / C (NORM-BASED) (proposition)
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] **open** Superquadratic stabilizer rank of T powers at fixed error (conjecture, priority goal)
+- [[S42006-multilinear-rank-methods-ratio-below-two-to-the-k|S42006]] **proved** barrier for degree-k rank methods - a k-linear map to matrices has rank at least ((N+1)/(2N))^k B_k on some product of k stabilizer states, B_k its largest rank on product vectors; so R_k < 2^k C_k and the count chi^k >= R_k / C_k certifies at most rank 2 (theorem)
+- [[S42007-Q-can-a-symmetric-degree-k-rank-method-certify-rank-three|S42007]] **open** Q - can a symmetric degree-k rank method certify stabilizer rank 3 - is R_k / C_k^sym ever above k + 1 for a linear map on Sym^k (question)
 
 ## Dead ends nearby
 
@@ -56,5 +58,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2245 cards; by this card's tags: [[object-S0001--barrier|barrier]] (188)
+- [[object-S0001]] stabilizer rank chi and the T state: 2247 cards; by this card's tags: [[object-S0001--barrier|barrier]] (190)
 
