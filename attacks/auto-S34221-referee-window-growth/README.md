@@ -24,3 +24,6 @@ the constants $\epsilon/10$ and $\epsilon/160$.
 ## Log
 
 - 2026-12-02 run 12: claim opened.
+- 2026-12-02 run 12: fresh-context referee (`referees.md#01-referee-s34221`): Correct. Both constants
+  exact ($1/10=1/(2\cdot5)$ from the length-5 windows; $160=10\cdot16$ from $n=\lfloor M/4\rfloor+1$
+  in S0302). Card S34221 set to refereed.
