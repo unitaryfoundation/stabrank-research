@@ -3,7 +3,7 @@ id: S41812
 aliases: [S41812]
 kind: theorem
 title: Sharp span capture would give an exact exponent of at least 0.2284
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-27
 round: attacks/round65-exponent
@@ -12,7 +12,7 @@ assumes: [S41673]
 concludes: [S41810]
 related: [S41670, S41671, S41800, S41809]
 proofs: [attacks/round64-spectral-point/13-adversary.md]
-referees: []
+referees: [attacks/auto-S41812-referee/01-referee-S41812.md]
 tags: [capture, T-state, exponent, reduction]
 statement_sha: 571694a77d0a51bb
 ---
@@ -37,3 +37,4 @@ Round 64, Section 6 of `attacks/round64-spectral-point/13-adversary.md`, states 
 ## History
 
 - 2026-11-27 Linked the conditional exact exponent in round 64 to the quantitative goal.
+- 2026-12-01 referee (`attacks/auto-S41812-referee/01-referee-S41812.md`): Correct. The three-line argument checked against S0001, S0300 and the Statement of S41673; $\log_2(4-2\sqrt2)=0.22845>0.2284$ recomputed; the conclusion matches both forms of S41810; the consequence $\chi(T^{\otimes n})\ge F^{-n}$ contradicts no known rank. Status set to refereed; `ledger/build.py` not yet re-run.

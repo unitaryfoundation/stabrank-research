@@ -3,7 +3,7 @@ id: S41576
 aliases: [S41576]
 kind: theorem
 title: reduction - RG (S41575) implies chi_delta(Psi^N) >= rho^N and chi_(delta/2)(T^m) >= rho^N for m >= tau_(delta/2)(Psi^N), hence both forms of S0023
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-26
 round: attacks/round64-spectral-point
@@ -12,7 +12,7 @@ assumes: [S41575]
 concludes: [S0023, S41800]
 related: [S41569, S4233]
 proofs: [attacks/round64-spectral-point/02-approximate-rank.md]
-referees: []
+referees: [attacks/auto-S41576-referee/03-referee-S41576.md]
 superseded_by:
 tags: [reduction, T-state, lower-bound, approximate-rank, asymptotic-spectrum, transfer, round64]
 lean:
@@ -39,3 +39,4 @@ Contrast with the exact reduction [[S41569]]: there the transfer went through th
 
 - 2026-11-26 created; proof by the carding agent, not refereed.
 - 2026-11-27 Added [[S41800]] as the explicit fixed-error conclusion of this reduction.
+- 2026-12-02 referee (`attacks/auto-S41576-referee/03-referee-S41576.md`, fresh-context subagent): Correct for the three clauses of the Statement, from S41568 and S41577. The referee flags that the Statement alone gives [[S41800]] only for an exact Clifford+$T$ witness (clause 3). For a general witness the conclusion also needs the rate paragraph of the Description: $\tau_\epsilon(\Psi^{\otimes N})\le N\tau_{\epsilon/N}(\Psi)$ (checked) and $\tau_\epsilon(\Psi)=O_j(\log(1/\epsilon))$ (Ross-Selinger synthesis, literature, not carded, not checked). Status set to refereed; the effective status stays at proved until S41567, under S41568, has a referee. `ledger/build.py` not yet re-run.

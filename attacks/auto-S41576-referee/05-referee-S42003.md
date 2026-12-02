@@ -1,0 +1,134 @@
+# Referee report on S42003 (approximate Clifford+$T$ synthesis of a fixed state up to phase)
+
+Referee: independent agent, 2026-12-02. Not the author of the card or of the proof file.
+
+## What I read
+
+- `ledger/README.md`, lines 1–130 (card format, statuses, reductions).
+- `ledger/cards/S42003-...md`: Statement, Description, Evidence, History.
+- `attacks/auto-S41576-referee/04-synthesis-and-rate.md`, Proposition A and its proof.
+- Statements of `S0001`, `S0040`, `S41577` (the definition of $\tau_\epsilon$).
+
+**Verdict: Correct.**
+
+The Statement is true and the proof in the pointer proves it. Two minor points, neither a gap in the Statement: the empty-decomposition case is not mentioned, and a side remark in the Description (that the global phase cannot be matched) is false for state preparation.
+
+## The proof, step by step
+
+### Step 1. Exact decomposition
+
+Claim used: every $U\in U(2^q)$ is exactly a product of at most $G_q$ gates, each a CNOT or a one-qubit unitary acting on $q$ qubits with no ancilla, $G_q$ depending only on $q$.
+
+Check. This is Barenco et al. 1995, Section 8 (their count is polynomial in $q$ times $4^q$; the exact polynomial does not matter here). I am sure of the statement. I also know a proof that does not need the paper open:
+
+1. Givens elimination writes $U$ as a product of at most $2^{q-1}(2^q-1)$ two-level unitaries and one diagonal factor that can be merged into them.
+2. A two-level unitary acting on basis states $x,y$ is conjugated by a Gray-code sequence of at most $q-1$ multiply-controlled $X$ gates to a $(q-1)$-controlled one-qubit unitary.
+3. A $k$-controlled one-qubit unitary $\Lambda_k(W)$ is exactly a product of CNOTs and one-qubit gates on $k+1$ qubits, without ancilla, by the recursion $\Lambda_k(W)=\Lambda_1(V)\,\Lambda_{k-1}(X)\,\Lambda_1(V^\dagger)\,\Lambda_{k-1}(X)\,\Lambda_{k-1}(V)$ with $V^2=W$ (Barenco et al., Lemma 7.5), and $\Lambda_1(V)$ is two CNOTs and four one-qubit gates including a phase gate on the control (their Lemma 5.1 and Corollary 5.3). The recursion depth is $k$, so the count is finite and depends only on $k$.
+
+One-qubit gates are in $U(2)$, not $SU(2)$, so no phase is lost at this step. The step is correct.
+
+Small point. The proof then sets $\eta=\epsilon/G$, which needs $G\ge1$. If the decomposition is empty ($U=\mathbb 1$) take $C$ empty. Step 4 also uses $\log_2G\ge0$. Both are covered by "assume $G\ge1$, else trivial". Not a gap in the Statement.
+
+### Step 2. Solovay–Kitaev
+
+The theorem, as I know it (Dawson and Nielsen, Theorem 1). An instruction set $\mathcal G$ for $SU(d)$ is a finite subset of $SU(d)$ that contains the inverse of each of its elements and generates a dense subgroup of $SU(d)$. Then there is a constant $c$ such that for every $v\in SU(d)$ and every $\eta>0$ there is a word in $\mathcal G$ of length $O(\log^c(1/\eta))$ with $\|v-\text{word}\|<\eta$, in operator norm. Their algorithm gives $c=\ln5/\ln(3/2)\approx3.97$. The implied constant depends on $\mathcal G$ only (through the length of the words in an initial $\epsilon_0$-net), not on $v$.
+
+Checks.
+
+(a) Membership in $SU(2)$. $\det H=-1$, so $\det(iH)=i^2\cdot(-1)=1$. $\tilde T=e^{-i\pi/8}\,\mathrm{diag}(1,e^{i\pi/4})=\mathrm{diag}(e^{-i\pi/8},e^{i\pi/8})$, determinant $1$. Both are unitary. Correct.
+
+(b) Finite order. $(iH)^2=-\mathbb 1$, so $iH$ has order $4$ and $(iH)^{-1}=(iH)^3$. $\tilde T^8=-\mathbb 1$, so $\tilde T$ has order $16$ and $\tilde T^{-1}=\tilde T^{15}$. So the instruction set is $\{\tilde H^{\pm1},\tilde T^{\pm1}\}$ and a word of length $L$ in it is a word of length at most $15L$ in $\tilde H,\tilde T$ alone. The factor $15$ goes into $K$. Correct. (One can do better for the $T$-count, $T^{-1}=S^3T$, but it is not needed.)
+
+(c) Density. The standard reference is Boykin et al. 1999; the same argument is in Nielsen and Chuang, Section 4.5.3. I checked it directly rather than rely on the citation:
+
+- $HTH=e^{i\pi/8}R_x(\pi/4)$ and $T=e^{i\pi/8}R_z(\pi/4)$, so up to a scalar $THTH$ is
+$$R_z(\tfrac\pi4)R_x(\tfrac\pi4)=\cos^2\tfrac\pi8-i\sin\tfrac\pi8\big(\cos\tfrac\pi8\,(X+Z)+\sin\tfrac\pi8\,Y\big),$$
+a rotation about $n\propto(\cos\frac\pi8,\sin\frac\pi8,\cos\frac\pi8)$ by the angle $\vartheta$ with $\cos(\vartheta/2)=\cos^2\frac\pi8=\frac{2+\sqrt2}4$.
+- $2\cos(\vartheta/2)=1+\frac{\sqrt2}2$ has minimal polynomial $2x^2-4x+1$, which is not monic, so it is not an algebraic integer. If $\vartheta/2$ were a rational multiple of $\pi$, $2\cos(\vartheta/2)$ would be a sum of two roots of unity, an algebraic integer. So $\vartheta/\pi$ is irrational and the powers of this element are dense in the circle subgroup $\{\exp(-it\,n\cdot\sigma)\}$ of $SU(2)$.
+- Conjugation by $H$ sends $(X,Y,Z)\mapsto(Z,-Y,X)$, so $H(THTH)H$ is the same rotation about $m\propto(\cos\frac\pi8,-\sin\frac\pi8,\cos\frac\pi8)$, not parallel to $n$.
+- The words $\tilde T\tilde H\tilde T\tilde H$ and $\tilde H\tilde T\tilde H\tilde T$ are in the group generated by $\tilde H,\tilde T$ and equal these rotations up to sign. The closure of the group is a closed subgroup of $SU(2)$ containing two circle subgroups with different axes; its Lie algebra contains two independent vectors and their bracket, so it is $\mathfrak{su}(2)$, and $SU(2)$ is connected. So the group is dense in $SU(2)$ itself, not only modulo $\pm1$. Correct.
+
+(d) Uniform constant. The proof file states the bound as $K\log_2^4(1/\eta)$ for all $0<\eta\le\frac12$ with one $K$. This follows from the $O(\cdot)$ statement: for small $\eta$ it is the theorem (with $\log^{3.97}\le\log^4$ once $\log_2(1/\eta)\ge1$, and the change of base of the logarithm absorbed in $K$); for $\eta$ in a compact range $[\eta_0,\frac12]$ the word for $\eta_0$ serves, and $\log_2(1/\eta)\ge1$ there. Correct. The restriction $\eta\le\frac12$ is what keeps $\log_2(1/\eta)$ away from $0$.
+
+(e) From $\tilde H,\tilde T$ to $H,T$. A word with $a$ letters $\tilde H$ and $b$ letters $\tilde T$ equals $i^{a}e^{-i\pi b/8}$ times the same word in $H,T$, because scalars commute with everything. So $W=e^{i\beta}\tilde W$ with $e^{i\beta}=i^{-a}e^{i\pi b/8}$, a sixteenth root of unity, and $\|W-e^{i\beta}v\|=\|\tilde W-v\|\le\eta$. Correct.
+
+(f) $T$-count. $W$ is a word in $H$ and $T$; each letter is one gate; the number of $T$ letters is at most the length. Correct.
+
+(g) Source check. I opened Dawson–Nielsen (arXiv:quant-ph/0505030v2, pages 1–4). Definition 1: an instruction set is a finite set of gates in $SU(d)$, containing $g^\dagger$ for each $g$, generating a dense subgroup of $SU(d)$. Page 3: approximation is in operator norm, $d(U,S)=\|U-S\|=\sup_{\|\psi\|=1}\|(U-S)\psi\|<\epsilon$. Theorem 1: for an instruction set $\mathcal G$ for $SU(d)$ there is a constant $c$ such that for any $U\in SU(d)$ there is a finite sequence of gates from $\mathcal G$ of length $O(\log^c(1/\epsilon))$ with $d(U,S)<\epsilon$; "the proof we describe gives $c\approx3.97$". This matches the use made of it in the proof file, with $d=2$.
+
+Step 2 is correct.
+
+### Step 3. Error accounting
+
+- Embedding. $\|(X-Y)\otimes\mathbb 1\|=\|X-Y\|$ in operator norm. Correct.
+- Telescoping. For unitaries $X_i,Y_i$: $\prod_iX_i-\prod_iY_i=\sum_k X_1\cdots X_{k-1}(X_k-Y_k)Y_{k+1}\cdots Y_G$, and each summand has norm $\|X_k-Y_k\|$. All factors here are unitary: CNOTs, the original one-qubit gates, and the words $W$ (products of the unitaries $H$ and $T$). Correct.
+- Phase. The original gate is $g_i=e^{i\alpha_i}v_i$ and its replacement satisfies $\|W_i-e^{i\beta_i}v_i\|\le\eta$, that is $\|W_i-e^{i(\beta_i-\alpha_i)}g_i\|\le\eta$. Compare $C=\prod(\text{CNOTs and }W_i)$ with $\prod(\text{CNOTs and }e^{i(\beta_i-\alpha_i)}g_i)=e^{i\theta}U$, $\theta=\sum_i(\beta_i-\alpha_i)$. The proof file says "$\theta$ the sum of the phases"; this is the precise form. Scalars commute, so one global $\theta$ results. Correct.
+- Total. At most $G$ one-qubit gates, each with error $\eta=\epsilon/G$, CNOTs exact: $\|C-e^{i\theta}U\|\le\epsilon$, and applying to the unit vector $|0^q\rangle$ gives $\|C|0^q\rangle-e^{i\theta}\Psi\|\le\epsilon$. Correct.
+- $\eta=\epsilon/G\le\frac12$ because $\epsilon\le\frac12$ and $G\ge1$, so Step 2(d) applies. Correct.
+
+### Step 4. The constant
+
+$\log_2(G/\epsilon)=\log_2G+\log_2(1/\epsilon)\le(\log_2G)\log_2(1/\epsilon)+\log_2(1/\epsilon)$ because $\log_2(1/\epsilon)\ge1$ and $\log_2G\ge0$. So the $T$-count is at most
+$$G\,K\log_2^4(G/\epsilon)\le G\,K(1+\log_2G)^4\log_2^4(1/\epsilon)\le G_qK(1+\log_2G_q)^4\log_2^4(1/\epsilon).$$
+$A_q=G_qK(1+\log_2G_q)^4$ depends on $q$ only ($K$ is absolute). Correct.
+
+The circuit $C$ acts on $q$ qubits, uses $H$, $T$ and CNOT only (no $S$ is needed, and none is forbidden), and no ancilla.
+
+**Proposition A is proved as stated.**
+
+## The last sentence of the Statement and $\tau_\epsilon$
+
+S41577 defines, for a unit vector $\psi$ on $n$ qubits and $\epsilon\ge0$: "$\tau_\epsilon(\psi)$ [is] the least $t$ such that some Clifford circuit $C$ with $t$ $T$ gates on $n+\lambda$ qubits, $\lambda\ge0$ arbitrary, has $\|C|0^{n+\lambda}\rangle-\psi\otimes|0^\lambda\rangle\|\le\epsilon$".
+
+Comparison with what Proposition A produces:
+
+- Gate set. A circuit of $H$, $S$, CNOT and $T$ gates is a Clifford circuit with $T$ gates: $H$, $S$, CNOT are Clifford. (S41577 does not say which Clifford generators are allowed; any reading includes these three.)
+- Ancillas. $\lambda=0$ is allowed.
+- Error. Same norm, same form, with $\psi=e^{i\theta}\Psi$, which is a unit vector on $n=q$ qubits.
+- "Least $t$". The circuit has some number $t'\le A_q\log_2^4(1/\epsilon)$ of $T$ gates, so $\tau_\epsilon(e^{i\theta}\Psi)\le t'$.
+
+So $\tau_\epsilon(e^{i\theta}\Psi)\le A_q\log_2^4(1/\epsilon)$ is an instance of the definition. Correct. Note that $\theta$ depends on $\Psi$ and on $\epsilon$; the Statement's "for some $\theta$" allows this.
+
+## Sanity checks
+
+- $q=1$, $\Psi=|0\rangle$, any $\epsilon$: the empty circuit has $0$ $T$ gates and error $0$. The bound $0\le A_1\log_2^4(1/\epsilon)$ holds for any $A_1\ge0$. No conflict at $\epsilon=\frac12$, where the right side is $A_1$.
+- $\Psi$ a stabilizer state: $0$ $T$ gates suffice, same remark.
+- Why $\epsilon\le\frac12$ is needed in a statement of this shape: as $\epsilon\to1$ the right side $A_q\log_2^4(1/\epsilon)\to0$, while a state at distance more than $\epsilon$ from every stabilizer state (up to phase) needs at least one $T$ gate. The cut at $\frac12$ avoids this, and the proof uses it exactly where $\log_2(1/\epsilon)\ge1$ is needed. Consistent.
+- At $\epsilon=\frac12$ the construction uses at most $G\,K\log_2^4(2G)=G\,K(1+\log_2G)^4\le A_q$ $T$ gates, which is the claimed bound $A_q\cdot1$ with equality in the inequality of Step 4. Consistent.
+
+## The side remark in the Description ("Why the phase")
+
+Two sentences, one right and one wrong.
+
+1. "The group generated by $H$ and $T$ contains only the scalars that are eighth roots of unity." True. Entries of $H$ and $T$ lie in $\mathbb Q(\omega)$, $\omega=e^{i\pi/4}$ (note $\sqrt2=\omega+\omega^{-1}$). If $\lambda\mathbb 1$ is in the group then $\lambda\in\mathbb Q(\omega)$ and $\lambda^2=\det(\lambda\mathbb 1)$ is a product of powers of $\det H=-1$ and $\det T=\omega$, so $\lambda$ is a root of unity in $\mathbb Q(\omega)$, hence an eighth root of unity. All eight occur: $(SH)^3=\omega\mathbb 1$ with $S=T^2$. The same argument works for the group generated by $H$, $S$, CNOT, $T$ on $q$ qubits ($\lambda^{2^q}$ is a product of determinants, all roots of unity).
+
+2. "so a prescribed global phase cannot in general be matched on $q$ qubits" (and in the proof file: "The phase $\theta$ cannot in general be removed with these gates on $q$ qubits"). This is true for approximating a *unitary* (the determinant of $C$ takes finitely many values) but false for preparing a *state*, which is what the card is about. Reason: $\omega^{-1}THTH$ has determinant $\omega^{-2}\cdot\omega^2(-1)^2=1$ and is the irrational rotation of Step 2(c), $iH=\omega^2H$ has determinant $1$, and both lie in the group generated by $H,T$ (which contains $\omega\mathbb 1$). So the determinant-one part $\Gamma_1$ of that group is dense in $SU(2)$ by the argument of Step 2(c). Given $C$ and $\theta$ from Proposition A, let $D=\mathrm{diag}(e^{-i\theta},e^{i\theta})\in SU(2)$ and take $V\in\Gamma_1$ with $\|V-D\|\le\epsilon$ (Solovay–Kitaev for the instruction set $\{\omega^{-1}THTH,\ iH\}$ and inverses gives $O(\log^4(1/\epsilon))$ $T$ gates). Then with $V$ on the first qubit,
+$$\|CV|0^q\rangle-\Psi\|\le\|V-D\|+\|e^{-i\theta}C|0^q\rangle-\Psi\|\le2\epsilon.$$
+So the Statement holds with $\theta=0$ after changing $A_q$. Example: $e^{i\varphi}|0\rangle$ on one qubit is approximated, with its phase, by $V|0\rangle$, $V\in\Gamma_1$ near $\mathrm{diag}(e^{i\varphi},e^{-i\varphi})$.
+
+Consequence. The Statement (with $\theta$) is correct and merely weaker than it could be. The sentence in the Description and the sentence after the proof of Proposition A should be reworded ("this proof does not control the phase", not "the phase cannot be matched"). The Description is not sealed, so this is an edit, not a new card. A phase-free version would be a new card; it is not needed for S42004.
+
+## Frontmatter
+
+- `kind: theorem`, `status: proved`: consistent with the README (a proof pointer is attached; this report is the first referee).
+- `proofs`: the file `attacks/auto-S41576-referee/04-synthesis-and-rate.md` exists and contains Proposition A, whose statement is word for word the card's Statement. The three literature entries are the ones the proof uses.
+- `uses: [S0001, S41577]`. S41577 is used only for the notation $\tau_\epsilon$ in the last sentence of the Statement; the proof does not use its lemma. That is a legitimate statement dependency. S0001 is not used by the Statement or the proof (no stabilizer rank appears); it is a definition, so listing it is harmless, but it could be dropped.
+- `assumes: []`, `concludes: []`: right, this is not a reduction.
+- `related: [S42004, S41576, S4233]`: context only. I did not open S4233.
+- The title says "Clifford+T state with at most A_q log^4(1/eps) T gates, up to a global phase"; it matches the Statement.
+
+## Remarks
+
+1. The exponent $4$ is a safe rounding of Dawson–Nielsen's $3.97$; the rounding is valid only because $\log_2(1/\eta)\ge1$, which the proof arranges.
+2. The constant $K$ absorbs four things, none of which the proof file spells out: the implied constant of the theorem, the change from $\ln$ to $\log_2$, the factor $15$ from writing inverses as positive powers, and the finitely many words needed for $\eta$ not small. All are harmless. A one-line mention in the proof file would help a reader.
+3. The edge case $G=0$ (or no one-qubit gate at all) should be mentioned in Step 3 of the proof file.
+4. The "phase cannot be removed" sentences are wrong for states; see the section above. They are remarks and no step depends on them.
+5. The Evidence line of the card says the literature inputs "were quoted from memory by the author of this card and not opened". After this report: Dawson–Nielsen has been opened and matches; the density of $\langle iH,e^{-i\pi/8}T\rangle$ in $SU(2)$ is proved in this report without the reference; Barenco et al. is still from memory, with a proof sketch above.
+
+## Not done
+
+- Barenco et al. 1995: not opened. Statement and proof outline are from memory. I am confident of the statement (exact universality of CNOT plus one-qubit gates with a gate count depending only on $q$); the lemma numbers I quote (5.1, 5.3, 7.5, Section 8) are from memory and may be off.
+- Dawson–Nielsen: opened (arXiv v2, pages 1–4): Definition 1, the operator-norm convention, Theorem 1 and $c\approx3.97$ verified against the text. I did not re-verify the proof of the theorem.
+- Boykin et al. 1999: only the arXiv abstract was opened (it confirms the basis $H$, $\sigma_z^{1/4}$, CNOT). The density statement itself is verified here by direct computation, not from the paper.
+- I did not open S4233 or any other file in `attacks/auto-S41576-referee/` besides `04-synthesis-and-rate.md`.
+- I did not run `ledger/build.py` and did not edit the ledger.

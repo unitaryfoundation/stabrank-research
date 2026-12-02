@@ -3,7 +3,7 @@ id: S41584
 aliases: [S41584]
 kind: theorem
 title: reduction - TE (S41583) implies chi_delta(T^n) >= n^K for every K at every constant delta <= 1/4, hence the approximate form of S0023
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-26
 round: attacks/round64-spectral-point
@@ -12,7 +12,7 @@ assumes: [S41583]
 concludes: [S0023, S41800]
 related: [S41576]
 proofs: [attacks/round64-spectral-point/03-error-reduction-and-approximate-goal.md]
-referees: []
+referees: [attacks/auto-S41584-referee/02-referee-S41584.md]
 superseded_by:
 tags: [reduction, T-state, lower-bound, approximate-rank, error-reduction, round64]
 lean:
@@ -39,3 +39,4 @@ Together with [[S41576]] this gives two routes from the spectral side: a robust 
 
 - 2026-11-26 created. Not refereed.
 - 2026-11-27 Added [[S41800]] as the explicit fixed-error conclusion of this reduction.
+- 2026-12-01 referee (`attacks/auto-S41584-referee/02-referee-S41584.md`, fresh-context subagent): Correct, given S41581 as sealed (not re-refereed). All seven steps and constants recomputed: S41581 is applied on $n'=15^\ell\lfloor n/15^\ell\rfloor$ qubits, so $\delta_\ell\le A_\ell n^{-\ell}$ with an extra factor $2^\ell$; $\delta_\ell\le2^{-Bm}$ once $n^2\ge A_\ell2^{B(1+1/c')}$; $n_0$ is uniform in $\delta\le\frac14$; $\ell=\lceil BK/c'\rceil+1$ would suffice. S0023 in `concludes` is now a proved theorem, so the live target is S41800. Status set to refereed; `ledger/build.py` not yet re-run.
