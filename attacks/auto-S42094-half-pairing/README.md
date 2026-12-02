@@ -21,3 +21,4 @@ with $s_0=|00\rangle+i|11\rangle$ and $U=X_2S_1^\dagger$ a Clifford with $U^2=Z_
 ## Log
 
 - Claimed. Quick test before the claim (scratch, $k\le4$): the cost $c_g$ is at most $v_\pi(F(g))-d$, where $\pi=1-\omega$, and $v_\pi(F)\ge d$ always. But $v_\pi(F(g))-d$ reaches $7$ at $k=4$ while $c\le2$, so valuations alone do not give HALF. Recorded as a stalled method.
+- `01-pairing.md`: the decomposition $F=F^{(0)}+\omega F^{(1)}$ into two images of $T^{\otimes(k-2)}$. When the pair is not separated by $D$, the support splits into two graphs over a hyperplane, and $c^*(k)\le c^*(k-2)+1$ follows except for a hull subtlety (a cost measured relative to the hull is not monotone under subsets). Next: test the hull condition on the $k\le6$ data, and treat the separated case through a one-step Fourier split.
