@@ -48,3 +48,27 @@ survive in an older checkout with SHA-256 hashes equal to those recorded in
 ## Log
 
 - 2026-12-02 Claim opened. No open pull request names S0332.
+- 2026-12-02 Overlap check after claiming: pull requests 44 to 54 open, none names
+  S0332 besides this one (52).
+- 2026-12-02 Restored the eight files
+  `attacks/dicke-program/proofs/spanning_certificates/certificate_m{7..14}_r{12,15,18,24,36,45,54,81}_real.json`
+  (944 KB) from a checkout predating the prune. Their SHA-256 equal the eight
+  values in `attacks/dicke-program/proofs/spanning_vetting/RESULTS.md`.
+- 2026-12-02 Wrote `verify_spanning_s0332.py` (this directory) without reading
+  `verify_independent.py`. Each file carries two descriptions of every vector:
+  the block parameters (`terms`) and an explicit affine-plus-quadratic
+  descriptor (`canonical_stabilizers`). The script expands both and requires
+  them to agree, then tests each vector and the spanning identities.
+  First draft used the block weight $w_j$ in the phase for tied blocks; the
+  note's family uses $z_j=w_j/b_j$ (the common bit), which differs on tied
+  blocks of even size, and 25 descriptors disagreed. Corrected to the note's
+  definition: every descriptor agrees.
+- 2026-12-02 Run `logs/verify_spanning_s0332.log` (run_capped, 3.7 s, 0.10 GiB):
+  all eight lists pass: stabilizer and real for every vector, rank equal to
+  the list size, all $m+1$ layers spanned with denominators at most 16, exact
+  integer re-check on all $2^m$ coordinates. Nine planted controls behave
+  (cubic phase, non-affine support, odd mixed $\mathbb Z_4$ term, and unequal
+  magnitudes rejected; S-phased graph state and scaled GHZ accepted; dropping,
+  duplicating, or altering one vector of the $m=7$ list breaks the test).
+- 2026-12-02 Referee started (fresh context, given the Statement, S0001, S0300,
+  the certificates, the vetting report, Note 2d, the script, and the log).
