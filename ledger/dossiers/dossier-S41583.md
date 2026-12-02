@@ -63,7 +63,7 @@ _no live card lists it in `uses`_
 
 ## Reductions
 
-- into it: [[S42121-reduction-polynomial-rank-extent-gives-exponential-fixed-error-rank|S42121]] **proved** reduction - polynomial rank-extent (S42120) gives EXT_gamma for every gamma and chi_delta(T^n) >= ((1-delta^2)/A)^(1/C) (4-2 sqrt 2)^(n/C) (theorem); assumes [[S42120-Q-polynomial-rank-extent|S42120]]
+- into it: [[S42121-reduction-polynomial-rank-extent-gives-exponential-fixed-error-rank|S42121]] **refereed** reduction - polynomial rank-extent (S42120) gives EXT_gamma for every gamma and chi_delta(T^n) >= ((1-delta^2)/A)^(1/C) (4-2 sqrt 2)^(n/C) (theorem); assumes [[S42120-Q-polynomial-rank-extent|S42120]]
 - out of it: [[S41584-reduction-TE-implies-superpolynomial-approximate-rank-at-constant-delta|S41584]] **refereed** reduction - TE (S41583) implies chi_delta(T^n) >= n^K for every K at every constant delta <= 1/4, hence the approximate form of S0023 (theorem); assumes [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]]; concludes [[S0023-Conj-superquadratic|S0023]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
 
 ## Related

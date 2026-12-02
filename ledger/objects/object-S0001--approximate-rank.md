@@ -11,7 +11,7 @@ The 43 cards of [[object-S0001]] tagged `approximate-rank` (case ignored), by ef
 - [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] **open** Question SA_T - is cap_W(T^n) <= F^n dim W for every stabilizer span W (subadditive capture, sparsification optimal) (question)
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] **open** Superquadratic stabilizer rank of T powers at fixed error (conjecture, priority goal)
 
-## Proved, not refereed (9)
+## Proved, not refereed (8)
 
 - [[S41081-continuous-norm-and-code-merging-barriers-for-mod-r-point-rank-corrected|S41081]] **proved** continuous-norm barrier, small-dim orthogonality and R^3 code-merging obstruction for mod-r point-rank, and non-implication of S40689 for SC (corrects S40925) (proposition)
 - [[S41321-stabilizer-code-capture-of-W-m-left-move-chi-delta-destruction-and-r-gg-d-barriers-corrected|S41321]] **proved** exact stabilizer-code capture of W_m, left-move chi_delta-destruction barrier, Z-projection wall, and S39060 MVPR_delta calibration (corrects S41204; NORM-BASED in d) (proposition, priority high)
@@ -21,9 +21,8 @@ The 43 cards of [[object-S0001]] tagged `approximate-rank` (case ignored), by ef
 - [[S41447-tensor-monotonicity-of-chi-delta-and-constant-delta-approximate-rank-for-W-tower-tensor-Phi|S41447]] **proved** Tensor monotonicity of chi_delta and constant-delta approximate stabilizer rank upgrade for W_m^(x)J tensor Phi (NORM-BASED in b) (theorem, priority high, declared refereed)
 - [[S41579-liouville-transfer-exact-rank-above-r-gives-approximate-rank-above-r-at-tiny-delta|S41579]] **proved** Liouville transfer - if chi(T^n) > r then every span of r stabilizer states is at distance >= 2^(-n(r+1)) from T^n, so chi_delta(T^n) >= min(chi(T^n), ceil(log2(1/delta)/n) - 1) (proposition)
 - [[S41651-binomial-truncation-around-a-stabilizer-state-bounds-the-tiny-radius-rate|S41651]] **proved** stabilizer truncation near a stabilizer state - chi at error Pr[Bin(N, 1-f) > K]^(1/2) of Psi^N is at most sum_(k<=K) binom(N,k) r_1^k, which bounds the pair (B, rho) of TR_chi for every witness (proposition)
-- [[S42121-reduction-polynomial-rank-extent-gives-exponential-fixed-error-rank|S42121]] **proved** reduction - polynomial rank-extent (S42120) gives EXT_gamma for every gamma and chi_delta(T^n) >= ((1-delta^2)/A)^(1/C) (4-2 sqrt 2)^(n/C) (theorem)
 
-## Refereed (28)
+## Refereed (29)
 
 - [[S2304-unconditional-mod3-and-fourier-mod3-quadratic-lower-bound|S2304]] **refereed** unconditional Omega(n^2 / log n) exact and approximate stabilizer rank lower bounds for MOD_3 and its Fourier transform (theorem, priority high)
 - [[S2305-uniform-span-capture-and-robust-rank-fidelity-bound|S2305]] **refereed** uniform stabilizer-span capture cap_k(phi) <= S(k) F_S(phi), resolution of the MT rank-fidelity conjecture, and Omega(n^2 / log n) approximate rank for magic-state powers (theorem, priority high)
@@ -53,6 +52,7 @@ The 43 cards of [[object-S0001]] tagged `approximate-rank` (case ignored), by ef
 - [[S41819-SA-T-holds-for-all-2D-spans-and-all-n-le-6|S41819]] **refereed** Subadditive capture SA_T holds for all 2-dimensional stabilizer spans (all n) and all spans at n <= 6 (theorem)
 - [[S42000-robust-flattening-bound-for-approximate-stabilizer-rank|S42000]] **refereed** robust flattening bound - operators with orthonormal images of psi and rank at most C on stabilizer states give chi_delta(psi) >= (1 - delta^2) D / C (NORM-BASED) (proposition)
 - [[S42004-reduction-RG-implies-superpolynomial-fixed-error-rank-for-a-general-witness|S42004]] **refereed** reduction - RG (S41575) with any witness gives chi_(delta/2)(T^m) >= rho^floor(m / (A log^4 m)), hence the fixed-error goal S41800 (theorem)
+- [[S42121-reduction-polynomial-rank-extent-gives-exponential-fixed-error-rank|S42121]] **refereed** reduction - polynomial rank-extent (S42120) gives EXT_gamma for every gamma and chi_delta(T^n) >= ((1-delta^2)/A)^(1/C) (4-2 sqrt 2)^(n/C) (theorem)
 
 ## Deprecated: withdrawn statements (2)
 

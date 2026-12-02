@@ -41,7 +41,7 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S42121-reduction-polynomial-rank-extent-gives-exponential-fixed-error-rank|S42121]] (proved) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
+- to the goal, 1 hop: [[S42121-reduction-polynomial-rank-extent-gives-exponential-fixed-error-rank|S42121]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
 
 Proving it would settle: [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] (`*`: only through a reduction that is not proved).
 
@@ -67,14 +67,14 @@ _no live card lists it in `uses`_
 
 ## Reductions
 
-- out of it: [[S42121-reduction-polynomial-rank-extent-gives-exponential-fixed-error-rank|S42121]] **proved** reduction - polynomial rank-extent (S42120) gives EXT_gamma for every gamma and chi_delta(T^n) >= ((1-delta^2)/A)^(1/C) (4-2 sqrt 2)^(n/C) (theorem); assumes [[S42120-Q-polynomial-rank-extent|S42120]]; concludes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]]
+- out of it: [[S42121-reduction-polynomial-rank-extent-gives-exponential-fixed-error-rank|S42121]] **refereed** reduction - polynomial rank-extent (S42120) gives EXT_gamma for every gamma and chi_delta(T^n) >= ((1-delta^2)/A)^(1/C) (4-2 sqrt 2)^(n/C) (theorem); assumes [[S42120-Q-polynomial-rank-extent|S42120]]; concludes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]]
 
 ## Related
 
 - [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] **open** Conj EXT_gamma - the optimal rank-extent function satisfies log2 S_opt(k) <= C k^gamma for some gamma < 1/2 (conjecture, priority high)
 - [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] **refereed** A sub-square-root rank-extent bound implies superquadratic fixed-error T rank (theorem)
 - [[S42122-Conj-rank-extent-degree-16|S42122]] **open** Conj - rank-extent of degree 16, xi(v) <= A k^16 ||v||^2 whenever chi(v) <= k (conjecture)
-- [[S42123-reduction-rank-extent-degree-16-gives-c-T-at-least-0.014|S42123]] **proved** reduction - rank-extent of degree 16 (S42122) gives chi(T^n) >= 2^(7n/500) for every n, the exact goal S41810 (theorem)
+- [[S42123-reduction-rank-extent-degree-16-gives-c-T-at-least-0.014|S42123]] **refereed** reduction - rank-extent of degree 16 (S42122) gives chi(T^n) >= 2^(7n/500) for every n, the exact goal S41810 (theorem)
 
 ## Dead ends nearby
 

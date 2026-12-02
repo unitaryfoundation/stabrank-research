@@ -47,7 +47,7 @@ _no live card lists it in `uses`_
 ## Reductions
 
 - into it: [[S41812-sharp-capture-implies-explicit-exact-exponent|S41812]] **refereed** Sharp span capture would give an exact exponent of at least 0.2284 (theorem); assumes [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]]
-- into it: [[S42123-reduction-rank-extent-degree-16-gives-c-T-at-least-0.014|S42123]] **proved** reduction - rank-extent of degree 16 (S42122) gives chi(T^n) >= 2^(7n/500) for every n, the exact goal S41810 (theorem); assumes [[S42122-Conj-rank-extent-degree-16|S42122]]
+- into it: [[S42123-reduction-rank-extent-degree-16-gives-c-T-at-least-0.014|S42123]] **refereed** reduction - rank-extent of degree 16 (S42122) gives chi(T^n) >= 2^(7n/500) for every n, the exact goal S41810 (theorem); assumes [[S42122-Conj-rank-extent-degree-16|S42122]]
 
 ## Related
 

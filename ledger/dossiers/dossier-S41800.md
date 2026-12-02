@@ -72,7 +72,7 @@ _no live card lists it in `uses`_
 - into it: [[S41671-approximate-rank-of-T-powers-is-the-capture-normalised-rank|S41671]] **refereed** approximate rank of T^m at constant error is the capture-normalised rank - (1 - delta^2) rho_m <= chi_delta(T^m) <= 2 delta^(-2) rho_m with rho_m = min over stabilizer spans of dim W / cap_W, and rho is submultiplicative (theorem); assumes [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]]
 - into it: [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] **refereed** A sub-square-root rank-extent bound implies superquadratic fixed-error T rank (theorem); assumes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]
 - into it: [[S42004-reduction-RG-implies-superpolynomial-fixed-error-rank-for-a-general-witness|S42004]] **refereed** reduction - RG (S41575) with any witness gives chi_(delta/2)(T^m) >= rho^floor(m / (A log^4 m)), hence the fixed-error goal S41800 (theorem); assumes [[S41575-Conj-RG-robust-strict-gap-spectral-point-on-a-ball-around-tensor-powers|S41575]]
-- into it: [[S42121-reduction-polynomial-rank-extent-gives-exponential-fixed-error-rank|S42121]] **proved** reduction - polynomial rank-extent (S42120) gives EXT_gamma for every gamma and chi_delta(T^n) >= ((1-delta^2)/A)^(1/C) (4-2 sqrt 2)^(n/C) (theorem); assumes [[S42120-Q-polynomial-rank-extent|S42120]]
+- into it: [[S42121-reduction-polynomial-rank-extent-gives-exponential-fixed-error-rank|S42121]] **refereed** reduction - polynomial rank-extent (S42120) gives EXT_gamma for every gamma and chi_delta(T^n) >= ((1-delta^2)/A)^(1/C) (4-2 sqrt 2)^(n/C) (theorem); assumes [[S42120-Q-polynomial-rank-extent|S42120]]
 
 ## Related
 

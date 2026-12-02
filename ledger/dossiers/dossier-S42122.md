@@ -26,7 +26,7 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S42123-reduction-rank-extent-degree-16-gives-c-T-at-least-0.014|S42123]] (proved) -> [[S41810-Q-improve-the-exact-T-exponent|S41810]]
+- to the goal, 1 hop: [[S42123-reduction-rank-extent-degree-16-gives-c-T-at-least-0.014|S42123]] (refereed) -> [[S41810-Q-improve-the-exact-T-exponent|S41810]]
 
 Proving it would settle: [[S41810-Q-improve-the-exact-T-exponent|S41810]] (`*`: only through a reduction that is not proved).
 
@@ -52,7 +52,7 @@ _no live card lists it in `uses`_
 
 ## Reductions
 
-- out of it: [[S42123-reduction-rank-extent-degree-16-gives-c-T-at-least-0.014|S42123]] **proved** reduction - rank-extent of degree 16 (S42122) gives chi(T^n) >= 2^(7n/500) for every n, the exact goal S41810 (theorem); assumes [[S42122-Conj-rank-extent-degree-16|S42122]]; concludes [[S41810-Q-improve-the-exact-T-exponent|S41810]]
+- out of it: [[S42123-reduction-rank-extent-degree-16-gives-c-T-at-least-0.014|S42123]] **refereed** reduction - rank-extent of degree 16 (S42122) gives chi(T^n) >= 2^(7n/500) for every n, the exact goal S41810 (theorem); assumes [[S42122-Conj-rank-extent-degree-16|S42122]]; concludes [[S41810-Q-improve-the-exact-T-exponent|S41810]]
 
 ## Related
 

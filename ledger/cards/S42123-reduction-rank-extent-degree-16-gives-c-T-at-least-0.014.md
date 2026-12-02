@@ -3,7 +3,7 @@ id: S42123
 aliases: [S42123]
 kind: theorem
 title: reduction - rank-extent of degree 16 (S42122) gives chi(T^n) >= 2^(7n/500) for every n, the exact goal S41810
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S39565-dual-witness
@@ -12,7 +12,7 @@ assumes: [S42122]
 concludes: [S41810]
 related: [S42120, S41816]
 proofs: [attacks/auto-S39565-dual-witness/01-polynomial-rank-extent.md]
-referees: []
+referees: [attacks/auto-S39565-dual-witness/03-referee-S42121-S42123.md]
 superseded_by:
 tags: [extent, rank-extent, T-state, exponent, reduction]
 lean:
@@ -36,3 +36,4 @@ By [[S42121]](2) at $\delta=0$ with $C=16$, $\chi(T^{\otimes N})\ge A^{-1/16}2^{
 ## History
 
 - 2026-12-02 proved by agent C (claim S39565).
+- 2026-12-02 refereed Correct by a fresh-context referee (`03-referee-S42121-S42123.md`).

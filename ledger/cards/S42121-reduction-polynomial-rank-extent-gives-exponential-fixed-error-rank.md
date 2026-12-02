@@ -3,7 +3,7 @@ id: S42121
 aliases: [S42121]
 kind: theorem
 title: reduction - polynomial rank-extent (S42120) gives EXT_gamma for every gamma and chi_delta(T^n) >= ((1-delta^2)/A)^(1/C) (4-2 sqrt 2)^(n/C)
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S39565-dual-witness
@@ -12,7 +12,7 @@ assumes: [S42120]
 concludes: [S39565, S41800, S41583]
 related: [S41811, S42123]
 proofs: [attacks/auto-S39565-dual-witness/01-polynomial-rank-extent.md]
-referees: []
+referees: [attacks/auto-S39565-dual-witness/03-referee-S42121-S42123.md]
 superseded_by:
 tags: [extent, rank-extent, T-state, approximate-rank, reduction]
 lean:
@@ -40,3 +40,4 @@ Part 2 at fixed $\delta$ is exponential, so it gives [[S41800]] with any $\epsil
 ## History
 
 - 2026-12-02 proved by agent C (claim S39565).
+- 2026-12-02 refereed Correct by a fresh-context referee (`03-referee-S42121-S42123.md`); its cosmetic note: the hypothesis is meant for every $k\ge1$, as in [[S42120]]. An earlier referee run was stopped before it wrote a verdict; its unfinished file was removed.
