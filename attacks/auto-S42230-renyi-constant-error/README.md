@@ -4,7 +4,7 @@ Agent E, run 20, 2026-12-02. Card ids from S42230.
 
 ## Target
 
-S41800 at fixed error, through the stabilizer-Renyi line ([[S42221]], [[S41166]]).
+[[S41166]] (SRE_gamma) and its missing link to S41800 at fixed error; related [[S42221]].
 The Renyi-2 moment $\Psi_2$ reaches S41800 only through exponentially small error
 (S42223 to TE, S42227 to WTE), because it is Lipschitz with an additive constant
 (S42222). Question: does some other Renyi index $\alpha$ give a functional that is
