@@ -41,3 +41,8 @@ Planned steps.
 ## Log
 
 - 2026-12-02 run 27: claimed. Method and sandwich sketch written.
+- 2026-12-02 run 28: `01-split.md`.
+  - The sandwich is S40642(2), so it is not new and will not be carded.
+  - New: the angle lemma $P_{A+B}\preceq(P_A+P_B)/(1-c)$ makes a recursion for $\kappa$ pay only for Friedrichs angles.
+  - Balanced splits with loss $2^{Ck^\gamma}$ (SPLIT$_\gamma$) give $\log\mathcal S_{\rm opt}(k)=O(k^\gamma)$, hence S39565 for $\gamma<\frac12$.
+  - Next: test SPLIT on the known hard spans (S41605 gadget, S40641 chain), then card the question and the reduction.
