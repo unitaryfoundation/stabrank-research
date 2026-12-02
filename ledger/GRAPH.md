@@ -3128,10 +3128,6 @@ graph LR
   S42121["S42121 reduction - polynomial rank-extent (S42120) gives EXT_gamma for every gamma and chi_delta(T^n) ≥ ((1-delta^2)/A)^(1/C) (4-2 sqrt 2)^(n/C)"]:::refereed
   S42122["S42122 Conj - rank-extent of degree 16, xi(v) ≤ A k^16 ||v||^2 whenever chi(v) ≤ k"]:::open
   S42123["S42123 reduction - rank-extent of degree 16 (S42122) gives chi(T^n) ≥ 2^(7n/500) for every n, the exact goal S41810"]:::refereed
-  S42124["S42124 square-rank transfer - S_opt(K) ≤ (2K+1) M(K,d) (2^(floor(K/r)+1) - 1) with d = floor((4r-6) log2(2K)), M(t,d) the worst extent of rank-t vectors on d qubits"]:::refereed
-  S42125["S42125 Conj MESO - n-qubit vectors of stabilizer rank at most n^(2-eps) have extent at most 2^(C n^(1-eps))"]:::open
-  S42126["S42126 reduction - MESO (S42125) with exponent eps implies EXT_gamma (S39565) for every gamma › (1-eps)/(2-eps)"]:::refereed
-  S42127["S42127 reduction - EXT_gamma (S39565) implies MESO (S42125) with eps = (1 - 2 gamma)/(1 - gamma)"]:::refereed
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -33181,32 +33177,6 @@ graph LR
   S41816 -.-> S42123
   S42122 ==> S42123
   S42123 ==> S41810
-  S0001 --> S42124
-  S2300 --> S42124
-  S2301 --> S42124
-  S41160 --> S42124
-  S39565 -.-> S42124
-  S41162 -.-> S42124
-  S42125 -.-> S42124
-  S42126 -.-> S42124
-  S0001 --> S42125
-  S2301 --> S42125
-  S39565 -.-> S42125
-  S42124 -.-> S42125
-  S41162 -.-> S42125
-  S0001 --> S42126
-  S2301 --> S42126
-  S42124 --> S42126
-  S42127 -.-> S42126
-  S41811 -.-> S42126
-  S42125 ==> S42126
-  S42126 ==> S39565
-  S0001 --> S42127
-  S2301 --> S42127
-  S42126 -.-> S42127
-  S42124 -.-> S42127
-  S39565 ==> S42127
-  S42127 ==> S42125
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000
