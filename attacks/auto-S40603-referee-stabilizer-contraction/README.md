@@ -26,3 +26,6 @@ One fresh referee, given the Statement, the proof section, S0001 and S36780, and
 ## Log
 
 - 2026-12-02 run 9: claimed.
+- 2026-12-02 run 9: `referees.md#01-referee-s40603`, verdict Correct, with three wording issues and no gap (an uncited
+  contraction fact, which the report proves in its Step A4; uncited Clifford transitivity; an unchecked
+  "exhaustively verified" clause in the card's Description). S40603 set to `refereed`; priority stays `archived`.
