@@ -84,13 +84,12 @@ _no live card lists it in `uses`_
 
 ## Related
 
-- [[S0023-Conj-superquadratic|S0023]] **proved** Superquadratic exact stabilizer rank of T powers (theorem)
+- [[S0023-Conj-superquadratic|S0023]] **refereed** Superquadratic exact stabilizer rank of T powers (theorem)
 - [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]] **open** Conj QUP_gamma - support uncertainty with exponent gamma < 1/2, def_D(g) <= C ph_D(g)^gamma for every phase sum; equivalently fs(|0^l>) >= (l/C')^(1/gamma) (superquadratic AND) (conjecture, priority high)
 - [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] **open** Conj EXT_gamma - the optimal rank-extent function satisfies log2 S_opt(k) <= C k^gamma for some gamma < 1/2 (conjecture, priority high)
 - [[S40648-Conj-FID-fs-gamma-full-support-stabilizer-fidelity-exponent-below-half|S40648]] **open** Conj FID_fs_gamma - every unit vector in the span of s full-support phases has full-support stabilizer fidelity at least 2^(-C s^gamma) for some gamma < 1/2 (conjecture, priority high)
 - [[S40885-exact-diagonal-3-design-and-constant-moment-fidelity-barrier-for-full-support-phases|S40885]] **refereed** Exact diagonal 3-design and constant-moment fidelity barrier for full-support Z4-quadratic phases P_fs (theorem, priority high)
 - [[S40888-Conj-FID-lin-gamma-linear-shift-fidelity-exponent-below-half|S40888]] **open** Conj FID_lin_gamma - every unit vector in the span of s full-support phases correlates at level 2^(-C s^gamma) (gamma < 1/2) with some linear shift chi_d phi_j of one of the s generators (conjecture, priority high)
-- [[S41001-gram-matrix-barrier-pauli-energy-equivalence-and-linear-shift-fidelity-for-FID-fs|S41001]] **proved** Gram-matrix barrier, exact Pauli-energy equivalence for FID_fs_gamma, and linear-shift fidelity F_lin linked to E-AND (corrected replacement for S40886) (theorem, priority high)
 - [[S41167-reduction-SRE-gamma-implies-exact-S0023|S41167]] **refereed** reduction - SRE_gamma (S41166) implies exact S0023 (chi(T^n) >= (n log2(4/3) / C)^(1/gamma)) (theorem, priority high)
 - [[S41168-reduction-EXT-gamma-implies-SRE-gamma|S41168]] **refereed** reduction - EXT_gamma (S39565) implies SRE_gamma (S41166) with the same exponent gamma (theorem, priority high)
 - [[S41165-stabilizer-renyi-2-gowers-u3-bell-projector-convolution-and-splitting-law|S41165]] **refereed** Stabilizer Renyi-2 / Gowers-U3 functional Psi_2(|f>) - exact 4-copy Bell projector formula, 3-fold self-dual convolution law, single-Pauli splitting monotonicity, and unconditional rank bound (theorem, priority high)
@@ -99,14 +98,18 @@ _no live card lists it in `uses`_
 - [[S41401-direct-Psi-q-holder-dp-halving-S41165-and-beating-S4391-on-T-state|S41401]] **refereed** Direct Psi_q Holder DP - unconditional Sinha-Lovitz-free bounds halving S41165(4) to 4 sqrt(2 s log2(2s)) + 8 and beating S4391 on chi(T^n) by 65 percent via Psi_4 (theorem, priority high)
 - [[S41402-exactness-of-coset-splitting-and-universal-half-multi-coset-recursion-barrier|S41402]] **refereed** Asymptotic exactness of coset-splitting monotonicity (S41280/S41400) and universal gamma = 1/2 multi-coset splitting recursion barrier on the compressed chain at n = ceil(sqrt(s)) (theorem, priority archived)
 - [[S41404-exact-Psi-q-on-W-and-Dicke-states-magic-angle-rate-and-middle-layer|S41404]] **refereed** Exact closed-form Psi_q(W_m) and Psi_q(D^n_k), Bell-basis multinomial formula and exponential rate R(p) of Psi_2(D^n_{pn}), magic-angle identity R(sin^2(pi/8)) = log2(3/4), and middle-layer Theta(m^-2) scaling (theorem, priority archived)
-- [[S41480-Psi2-calibrations-refutation-of-xi-minus-3-and-massive-cancellation-dichotomy-corrected|S41480]] **proved** Tight calibrations of Psi_2^min(s) (s^-3 Kerdock multiplexer and s^-3.400 destructive-interference tensor power), refutation of Psi_2 >= xi^-3, and massive-cancellation dichotomy for SRE_gamma (corrects S41403) (theorem, priority high)
+- [[S41480-Psi2-calibrations-refutation-of-xi-minus-3-and-massive-cancellation-dichotomy-corrected|S41480]] **refereed** Tight calibrations of Psi_2^min(s) (s^-3 Kerdock multiplexer and s^-3.400 destructive-interference tensor power), refutation of Psi_2 >= xi^-3, and massive-cancellation dichotomy for SRE_gamma (corrects S41403) (theorem, priority high)
 - [[S41481-Dicke-and-W-tower-consequences-of-SRE-gamma-and-unconditional-Psi-q-bounds-corrected|S41481]] **proved** Dicke-state and W-tower consequences of SRE_gamma (S41166) - superquadratic chi(D^n_k) = Omega(n^(1/gamma)) across all linear layers including k = floor(n/2), exact (n,k) thresholds, and unconditional Omega(n^2/log n) bounds (corrects S41405) (theorem, priority archived)
+- [[S42219-Conj-SRE-poly-stabilizer-renyi-moment-polynomial-in-rank-degree-29|S42219]] **open** Conj SRE_poly - the stabilizer Renyi moment is polynomial in the rank, Psi_2(f) >= chi(f)^(-29) / A (conjecture)
+- [[S42221-Q-polynomial-stabilizer-renyi-moment-in-rank|S42221]] **open** Q SRE_poly - is the stabilizer Renyi moment polynomial in the rank, Psi_2(f) >= A^(-1) chi(f)^(-C) for some constants A and C (question, priority high)
+- [[S42225-rank-two-stabilizer-renyi-calibration-degree-3.401|S42225]] **refereed** rank-two calibration of the stabilizer Renyi moment - normal form for rank-2 states, closed form for |0^r> + c|+^r>, and a complex phase giving Psi_2 <= chi^(-3.4010) (theorem)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
 - [[S41000-universal-noncode-multi-cluster-elimination-barrier-frobenius-extent-and-sqrt-two-floor|S41000]] **deprecated** Universal non-code multi-cluster elimination barrier - Frobenius-extent law and sqrt(2) per-cluster floor for arbitrary bounded-extent A and stabilizer-preserving or rank-bounded M_alpha (corrected replacement for S40881) (theorem, priority high), superseded by [[S42128-noncode-multi-cluster-elimination-barrier-with-explicit-m4-floors|S42128]]
+- [[S41001-gram-matrix-barrier-pauli-energy-equivalence-and-linear-shift-fidelity-for-FID-fs|S41001]] **deprecated** Gram-matrix barrier, exact Pauli-energy equivalence for FID_fs_gamma, and linear-shift fidelity F_lin linked to E-AND (corrected replacement for S40886) (theorem, priority high), superseded by [[S42129-inside-span-witness-barrier-pauli-energy-and-linear-shift-fidelity-for-FID-fs|S42129]]
 - [[S41403-Psi2-calibrations-refutation-of-xi-minus-3-and-massive-cancellation-dichotomy|S41403]] **deprecated** Tight calibrations of Psi_2^min(s) (s^-3 Kerdock multiplexer and s^-3.400 destructive-interference tensor power), refutation of Psi_2 >= xi^-3, and massive-cancellation dichotomy for SRE_gamma (theorem, priority high), superseded by [[S41480-Psi2-calibrations-refutation-of-xi-minus-3-and-massive-cancellation-dichotomy-corrected|S41480]]
 - [[S41405-Dicke-and-W-tower-consequences-of-SRE-gamma-and-unconditional-Psi-q-bounds|S41405]] **deprecated** Dicke-state and W-tower consequences of SRE_gamma (S41166) - superquadratic chi(D^n_k) = Omega(n^(1/gamma)) across all linear layers including k = floor(n/2), exact (n,k) thresholds beating n^(4/3) and n^2, and unconditional Omega(n^2/log n) bounds (theorem, priority high), superseded by [[S41481-Dicke-and-W-tower-consequences-of-SRE-gamma-and-unconditional-Psi-q-bounds-corrected|S41481]]
 
@@ -114,5 +117,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2274 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2336 cards; by this card's tags: [[object-S0001--exponent|exponent]] (38)
 

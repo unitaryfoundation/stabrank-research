@@ -39,6 +39,7 @@ Methods already tried on this card that did not settle it. Read the notes before
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-12-02 **barrier** `attacks/auto-S42005-bilinear-rank-methods/01-barrier.md`: degree-$k$ rank methods, as a possible route after [[S42002]]; applying [[S42002]] one slot at a time gives $R_k<2^kC_k$ for every $k$-linear map ([[S42006]]), so the count $\chi^k\ge R_k/C_k$ certifies at most rank $2$ for every $k$, and maps linear in $\psi\psi^\dagger$ are covered too. Only the symmetric count is left, and it can certify at most about rank $k+1$ ([[S42007]]).
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-12-02 **reduced** `attacks/auto-S41583-oai26-price-robustness/01-wte-dictionary.md`: sharpened the tiny-error route of [[S41584]]; with [[S41581]] a square-root rate $\chi_{2^{-Ak}}(T^{\otimes k})\ge2^{C\sqrt k}$ with $C>2\sqrt{2A\log_215}$ (WTE, [[S42080]]) already gives the goal ([[S42081]]), and the converse [[S42082]] shows this is the exact counterpart of polynomial rank at constant error, so the threshold cannot be lowered through [[S41581]]. Known bounds give no positive square-root rate.
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-12-02 **reduced** `attacks/auto-S42007-symmetric-rank-methods/03-directional-degree.md`: a pattern-refined certificate outside [[S42002]] and [[S42006]]: forms of degree at most $d$ along every stabilizer direction (fat points of order $k-d$ at the stabilizer points) vanish on all spans of fewer than $k/d$ stabilizer states, robustly at error below $k^{-1/2}$ ([[S42200]]), with no constant ceiling ([[S42204]]); the goal follows from Conjecture DD, a polynomial lower bound on the distance from $(T^{\otimes n})^{\otimes k}$ to the inverse system $J_{k,d}$ at $k=n^C$, $d=k/n^{2+\epsilon}$ ([[S42202]], via [[S42203]]). Broke at lower-bounding that distance; a spectral gap of the Clifford-twirled frame would suffice ([[S42205]], [[S42206]]).
+- [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-12-02 **reduced** `attacks/auto-S42202-dd-witnesses/01-witnesses.md`: weakened the hypothesis of the directional-degree route; running [[S41581]] at depth growing like $\log m$, a distance $e^{-c(\ln m)^2}$ from $J_{k,d}$ at $k/d\ge m^\gamma$, $k\le e^{C'(\ln m)^2}$, $c+C'/2<(\gamma-2)(\gamma+2)/(8\ln15)$, suffices (Conjecture DD-qp [[S42207]], via [[S42208]]). Witness constructions broke: products certify at most 2 ([[S42209]]), forms built from vanishing forms at most $5/4$ ([[S42210]]).
 
 ## Chains to the goal and to milestones
 
@@ -64,10 +65,10 @@ _no live card lists it in `uses`_
 
 ## Related
 
-- [[S41565-Conj-strict-gap-spectral-point-above-the-local-dimension|S41565]] **proved** strict-gap spectral point (Liu-Zhou Claim 1) - EPR pairs cost at most 2^(2/3) and some tensor of format 2^j x 2^j x 2^j has value above 2^j (theorem, declared refereed)
+- [[S41565-Conj-strict-gap-spectral-point-above-the-local-dimension|S41565]] **refereed** strict-gap spectral point (Liu-Zhou Claim 1) - EPR pairs cost at most 2^(2/3) and some tensor of format 2^j x 2^j x 2^j has value above 2^j (theorem)
 - [[S41568-spectral-rank-bound-chi-at-least-2-to-minus-n-over-3-times-phi|S41568]] **refereed** spectral rank bound - if EPR pairs cost at most 2^(2/3) then phi(s) <= 2^(n/3) on stabilizer states and chi(psi) >= 2^(-n/3) phi(psi) (lemma)
 - [[S41578-marginal-entropy-minorants-of-a-spectral-point-are-at-most-n-over-3|S41578]] **refereed** barrier - a minorant of log2 phi linear in the three marginal entropies is at most (H_A + H_B + H_C)/3 <= n/3, the stabilizer cap, so the Fannes route to a robust gap sees nothing (proposition)
-- [[S0023-Conj-superquadratic|S0023]] **proved** Superquadratic exact stabilizer rank of T powers (theorem)
+- [[S0023-Conj-superquadratic|S0023]] **refereed** Superquadratic exact stabilizer rank of T powers (theorem)
 - [[S0040-capture-and-approximate-rank|S0040]] **refereed** capture cap_M, approximate rank chi_delta, fidelity F (definition)
 - [[S41579-liouville-transfer-exact-rank-above-r-gives-approximate-rank-above-r-at-tiny-delta|S41579]] **refereed** Liouville transfer - if chi(T^n) > r then every span of r stabilizer states is at distance >= 2^(-n(r+1)) from T^n, so chi_delta(T^n) >= min(chi(T^n), ceil(log2(1/delta)/n) - 1) (proposition)
 - [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] **open** Conj TE - tiny-error exponential bound - chi_(2^(-Bm))(T^m) >= 2^(c' m) for some constants B and c' > 0 (conjecture, priority high)
@@ -89,5 +90,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S41561]] spectral points on a party set, spectral distance d_phi, the tensors E_ab and G, the spaces V_j, asymptotic rank: 24 cards
+- [[object-S41561]] spectral points on a party set, spectral distance d_phi, the tensors E_ab and G, the spaces V_j, asymptotic rank: 28 cards
 
