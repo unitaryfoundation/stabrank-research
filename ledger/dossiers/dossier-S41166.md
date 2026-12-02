@@ -40,7 +40,7 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 No chain of reduction cards leads from this card to a goal or a milestone.
 
-Open cards that would settle it: [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S4580-Q-tau-subexponential-in-root-s|S4580]].
+Open cards that would settle it: [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S42120-Q-polynomial-rank-extent|S42120]] [[S4580-Q-tau-subexponential-in-root-s|S4580]].
 
 ## What it rests on (9 cards in the `uses` cone)
 
@@ -113,5 +113,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2247 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2251 cards
 

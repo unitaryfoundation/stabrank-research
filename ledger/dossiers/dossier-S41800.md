@@ -48,7 +48,7 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 - this card is a final goal
 
-Open cards that would settle it: [[S0046-Conj-robust-D5-superquadratic|S0046]] [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S41575-Conj-RG-robust-strict-gap-spectral-point-on-a-ball-around-tensor-powers|S41575]] [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] [[S4580-Q-tau-subexponential-in-root-s|S4580]].
+Open cards that would settle it: [[S0046-Conj-robust-D5-superquadratic|S0046]] [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S41575-Conj-RG-robust-strict-gap-spectral-point-on-a-ball-around-tensor-powers|S41575]] [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] [[S42120-Q-polynomial-rank-extent|S42120]] [[S4580-Q-tau-subexponential-in-root-s|S4580]].
 
 ## What it rests on (2 cards in the `uses` cone)
 
@@ -72,6 +72,7 @@ _no live card lists it in `uses`_
 - into it: [[S41671-approximate-rank-of-T-powers-is-the-capture-normalised-rank|S41671]] **refereed** approximate rank of T^m at constant error is the capture-normalised rank - (1 - delta^2) rho_m <= chi_delta(T^m) <= 2 delta^(-2) rho_m with rho_m = min over stabilizer spans of dim W / cap_W, and rho is submultiplicative (theorem); assumes [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]]
 - into it: [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] **refereed** A sub-square-root rank-extent bound implies superquadratic fixed-error T rank (theorem); assumes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]
 - into it: [[S42004-reduction-RG-implies-superpolynomial-fixed-error-rank-for-a-general-witness|S42004]] **refereed** reduction - RG (S41575) with any witness gives chi_(delta/2)(T^m) >= rho^floor(m / (A log^4 m)), hence the fixed-error goal S41800 (theorem); assumes [[S41575-Conj-RG-robust-strict-gap-spectral-point-on-a-ball-around-tensor-powers|S41575]]
+- into it: [[S42121-reduction-polynomial-rank-extent-gives-exponential-fixed-error-rank|S42121]] **proved** reduction - polynomial rank-extent (S42120) gives EXT_gamma for every gamma and chi_delta(T^n) >= ((1-delta^2)/A)^(1/C) (4-2 sqrt 2)^(n/C) (theorem); assumes [[S42120-Q-polynomial-rank-extent|S42120]]
 
 ## Related
 
@@ -99,6 +100,6 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 168 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2247 cards; by this card's tags: [[object-S0001--t-state|t-state]] (110), [[object-S0001--approximate-rank|approximate-rank]] (42)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 170 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2251 cards; by this card's tags: [[object-S0001--t-state|t-state]] (112), [[object-S0001--approximate-rank|approximate-rank]] (43)
 
