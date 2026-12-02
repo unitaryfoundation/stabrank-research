@@ -13,14 +13,13 @@ The 40 cards of [[object-S0004]] tagged `junk` (case ignored), by effective stat
 - [[S38095-Q-cheap-triangles-of-W-m-at-even-m|S38095]] **open** Q - for even m, does every triangle W_m = (U+V)/2 satisfy chi(U)^3 + 3 chi(U) chi(V)^2 + chi((U-V)/2)^3 >= m^3/8 (junk sharing never beats the triple product)? (question, priority parked)
 - [[S38373-Q-sum-free-Zq-gons-of-W-m-with-cheap-junk-cubes|S38373]] **open** Q - sum-free Z_q-gons of W_m - is W_m = (1/q) sum_alpha X^(alpha) with X^(alpha) = 0 off a set A free of solutions to s1+s2+s3 = 0 and sum over nontrivial characters of chi(eta^(chi))^3 <= m^(2+eps), infinitely often for every eps? (question, priority parked)
 
-## Proved, not refereed (4)
+## Proved, not refereed (3)
 
 - [[S34880-block-sieve-sharing-bound-and-one-block-scheme|S34880]] **proved** block-sieve schemes - with every cleaner active on at most K blocks, the cleaners number at least (1/K) sum over B of chi(1_{E_|B|}); the one-block scheme has K = 1 and |T| <= chi(D^n_3) + 4, so sharing says nothing about c*_3 (proposition, priority archived)
-- [[S35262-E-components-must-be-polynomially-large|S35262]] **proved** E-components of polynomial size are forced - a decomposition of D^n_3 whose E-components have at most L terms has at least C(n,3)/(384 L^2) terms; at layer 2, at least C(n,2)/(32 L) (theorem, priority archived, declared refereed)
 - [[S35440-replacement-cost-of-E-components-corrected|S35440]] **proved** replacement cost (corrected S35311) - with nonzero coefficients, trading a union G of E-components for low-junk pieces, rest fixed, costs between 6 N_G/(log2(1+L)+6)^3 and N_G terms; replacing one term alone never removes its junk (theorem, priority archived)
 - [[S36060-layer-one-giant-web-corrected|S36060]] **proved** layer-1 giant webs, corrected - W_m is one full term on the odd vectors minus at most m ceil(log2 m) unit-avoiding flats; the sieve-pair form has exactly two terms on weight 1 only for m >= 3 (proposition, priority archived)
 
-## Refereed (28)
+## Refereed (29)
 
 - [[S33890-unit-terms-junk-parity-and-tight-degree-bound|S33890]] **refereed** junk parity - points covered only by unit terms have multiplicity of the parity of the target, and a tight decomposition of D^n_k has a term of dimension at most 2^b - 1 (lemma, priority archived)
 - [[S34131-essential-junk-above-covered-triples|S34131]] **refereed** essential junk lemma, a covering term of dimension d has at least 2^(d-5) - 1 points of weight 3 mod 4 (>= 7) above each covered triple (lemma, priority archived)
@@ -36,6 +35,7 @@ The 40 cards of [[object-S0004]] tagged `junk` (case ignored), by effective stat
 - [[S34737-LG-implies-bounded-multiplicity-cubic|S34737]] **refereed** reduction - LG(K) implies every decomposition of D^n_3 with E-multiplicity at most K has at least binom(n,3)/C(K) terms (so LG(2) answers S34557 and gives P(n) = Omega(n^3)); LG with C(K) <= C_0 K^alpha gives chi(D^n_3) >= c n^(3/(1+alpha)) (theorem, priority archived)
 - [[S34763-junk-transfer-and-block-restriction-for-sieve-schemes|S34763]] **refereed** cleaning cost - any r-term covering family of D^n_3 has cleaning cost chi(D^n_3) +- r (Hamming large sets cost chi +- (n-2)); in a block-sieve scheme the cleaners active on a block B number >= chi(D^|B|_3) - 2 (proposition, priority archived)
 - [[S35230-layer-2-junk-budget-tradeoff|S35230]] **refereed** layer-2 junk budget - a decomposition of D^n_2 with total junk B on weights 6, 10, ... has binom(n,2) <= (|T|/2)(log2(1 + B/|T|) + 6)^2; junk-free decompositions need binom(n,2)/11 terms (theorem, priority archived)
+- [[S35262-E-components-must-be-polynomially-large|S35262]] **refereed** E-components of polynomial size are forced - a decomposition of D^n_3 whose E-components have at most L terms has at least C(n,3)/(384 L^2) terms; at layer 2, at least C(n,2)/(32 L) (theorem, priority archived)
 - [[S35305-junk-budget-second-layer|S35305]] **refereed** layer-2 junk budget - a covering term with J points of weight 6, 10, ... has even part of dimension <= log2(1+J) + 4; so binom(n,2) <= (|T|/2)(log2(1 + B/|T|) + 6)^2, and E-free terms hold at most 11 pairs (theorem, priority archived)
 - [[S35310-normal-form-collapse|S35310]] **refereed** normal-form collapse - the junk-L rank of a weight-3-supported vector is its support size up to (log2(1+L)+6)^3/6, so a low-junk normal form for D^n_3 or D^n_2 is equivalent to the lower bound it yields (theorem, priority archived)
 - [[S35312-star-ladder|S35312]] **refereed** the star ladder - layer-k star numbers P_k(m) satisfy P_0(m) = m - 3, P_(k-1)(m-1) <= P_k(m) <= sum_p P_(k-1)(m-p) <= binom(m-3,k+1), chi(D^m_k) <= 2 P_k(m) + 2, and P_1(m) = m - 4 for m <= 7 (proposition, priority archived)

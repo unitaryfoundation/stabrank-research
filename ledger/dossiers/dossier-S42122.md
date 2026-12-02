@@ -61,6 +61,9 @@ _no live card lists it in `uses`_
 - [[S42120-Q-polynomial-rank-extent|S42120]] **open** Q - is the optimal rank-extent function polynomial, S_opt(k) <= A k^C (question, priority high)
 - [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] **open** Conj EXT_gamma - the optimal rank-extent function satisfies log2 S_opt(k) <= C k^gamma for some gamma < 1/2 (conjecture, priority high)
 - [[S41810-Q-improve-the-exact-T-exponent|S41810]] **open** Improve the explicit lower bound on the exact T-rank exponent to 0.014 (question, priority goal)
+- [[S42214-rank-two-three-qubit-state-with-extent-12-5-superlinear-rank-extent|S42214]] **refereed** a rank-2 three-qubit state with extent 12/5, so S_opt(k) >= (5/12) k^(log2(12/5)) and the rank-extent function is superlinear (proposition)
+- [[S42219-Conj-SRE-poly-stabilizer-renyi-moment-polynomial-in-rank-degree-29|S42219]] **open** Conj SRE_poly - the stabilizer Renyi moment is polynomial in the rank, Psi_2(f) >= chi(f)^(-29) / A (conjecture)
+- [[S42220-reduction-SRE-poly-gives-c-T-at-least-0.014|S42220]] **refereed** reduction - a polynomial lower bound on the stabilizer Renyi moment Psi_q gives chi(T^n) >= 2^(lambda_q n / C); SRE_poly (S42219) gives the exact goal S41810 (theorem)
 
 ## Dead ends nearby
 
@@ -72,5 +75,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2274 cards; by this card's tags: [[object-S0001--extent|extent]] (60)
+- [[object-S0001]] stabilizer rank chi and the T state: 2336 cards; by this card's tags: [[object-S0001--extent|extent]] (66)
 

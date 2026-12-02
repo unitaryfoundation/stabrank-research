@@ -16,13 +16,23 @@ Let $\theta=\log_2(1/\cos^2\frac\pi8)$. For $k>d\ge1$ let $\Sigma_{k,d}=\sum_{s}
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/auto-S42007-symmetric-rank-methods`._
+- 2026-12-02 **stalled** `attacks/auto-S42205-low-rank-test-vectors/README.md#01-proof`: low-rank test vectors $\phi^{\otimes k}$ in the Rayleigh quotient of the fat-point frame give only an upper bound on the gap ([[S42134]]), so the method can refute DD' but cannot prove it. The bound forces DD' to imply the open fidelity conjecture FLR ([[S42133]], [[S42132]]); no vector of rank $n^{2+\epsilon}$ with fidelity below $2^{-\theta n}$ was found, and the known vectors ($T^{\otimes m}\otimes|0\rangle^{\otimes(n-m)}$) leave the bound above 1.
+
+### On cards one reduction away
+
+- [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]]: 2026-12-02 **partial** `attacks/auto-S42202-dd-witnesses/01-witnesses.md`: error budget of [[S41581]] at depth $\ell\approx b\ln m/\ln15$; DD weakens to quasi-polynomially small distance $e^{-c(\ln m)^2}$ below an explicit threshold (Conjecture DD-qp [[S42207]], reduction [[S42208]]); stops at $e^{-\omega(\log^2m)}$.
+- [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]]: 2026-12-02 **barrier** `attacks/auto-S42202-dd-witnesses/01-witnesses.md`: product witnesses $\prod_i\langle h_i|x\rangle$ and products of bounded-degree forms; Paley-Zygmund on the stabilizer 2-design gives $k/d<2\bar e$, so they certify at most 2 ([[S42209]]).
+- [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]]: 2026-12-02 **barrier** `attacks/auto-S42202-dd-witnesses/01-witnesses.md`: witnesses built from forms vanishing on the stabilizer states (the sextics of [[S42201]], products, contractions); $k/d>5/4$ forces $f\notin I_S^{k-d}$ ([[S42210]]); the sextic alone gives distance $\ge\frac12\sqrt{2-2(5/8)^n}$ at ratio $6/5$ ([[S42211]]).
+- [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]]: 2026-12-02 **stalled** `attacks/auto-S42202-dd-witnesses/01-witnesses.md`: symmetrisation over the Clifford symmetry group of $T^{\otimes n}$ (free, only restricts to equivariant forms), stabilizer-map pullbacks (value costs $c^k$), tensor products across qubit cuts (ratio divided by Schmidt rank); no explicit family with $k/d$ superlinear in $n$.
+- [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]]: 2026-12-02 **stalled** `attacks/auto-S42202-dd-witnesses/01-witnesses.md`: refuting DD by orthogonal stabilizer-span decompositions ([[S42212]]) or border-rank effects; decompositions refute DD only where the rank bound itself fails; the remaining loophole is a fat-point frame gap $\lambda_{k,d}\le2^{-\Omega(nd)}$ ([[S42205]]).
+- [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]]: 2026-12-02 **stalled** `attacks/auto-S42202-dd-witnesses/README.md`: exact spectrum of the fat-point frame at $n\le2$, $k\le22$ (numerical, not carded): $\lambda_{k,d}\in[0.25,0.99]$ on every proper $J$; $T^{\otimes2k}\in J_{k,d}$ already at $k/d\approx1.4$; sizes too small to test DD.
 
 ## Chains to the goal and to milestones
 
 - to the goal, 2 hops: [[S42206-reduction-DD-prime-implies-DD|S42206]] (refereed) -> [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]]; [[S42203-reduction-DD-implies-fixed-error-superquadratic-rank|S42203]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
+- to the goal, 3 hops: [[S42206-reduction-DD-prime-implies-DD|S42206]] (refereed) -> [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]]; [[S42213-reduction-DD-implies-DD-qp|S42213]] (refereed) -> [[S42207-Conj-DD-qp-quasi-polynomially-small-distance-from-J|S42207]]; [[S42208-reduction-DD-qp-implies-fixed-error-superquadratic-rank|S42208]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
 
-Proving it would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S42132-Conj-FLR-low-rank-vectors-keep-fidelity-above-the-T-rate|S42132]] [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]] [[S42207-Conj-DD-qp-quasi-polynomially-small-distance-from-J|S42207]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (3 cards in the `uses` cone)
 
@@ -48,12 +58,16 @@ _no live card lists it in `uses`_
 
 ## Reductions
 
+- out of it: [[S42133-reduction-DD-prime-implies-FLR|S42133]] **refereed** reduction - Conjecture DD' (S42205) implies Conjecture FLR (S42132), so DD' needs vectors of rank n^(2+eps) to keep stabilizer fidelity 2^(-c n) with c < theta (theorem); assumes [[S42205-Conj-DD-prime-spectral-gap-of-the-stabilizer-fat-point-frame|S42205]]; concludes [[S42132-Conj-FLR-low-rank-vectors-keep-fidelity-above-the-T-rate|S42132]]
 - out of it: [[S42206-reduction-DD-prime-implies-DD|S42206]] **refereed** reduction - Conjecture DD' (S42205, spectral gap of the stabilizer fat-point frame) implies Conjecture DD (S42202), by a frame bound with the stabilizer fidelity of T^n (theorem); assumes [[S42205-Conj-DD-prime-spectral-gap-of-the-stabilizer-fat-point-frame|S42205]]; concludes [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]]
 
 ## Related
 
 - [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]] **open** Conj DD - for k = n^C and d = k / n^(2+eps), the k-th power of T^n is at distance at least n^(-l) from J_(k,d) (conjecture)
 - [[S42206-reduction-DD-prime-implies-DD|S42206]] **refereed** reduction - Conjecture DD' (S42205, spectral gap of the stabilizer fat-point frame) implies Conjecture DD (S42202), by a frame bound with the stabilizer fidelity of T^n (theorem)
+- [[S42132-Conj-FLR-low-rank-vectors-keep-fidelity-above-the-T-rate|S42132]] **open** Conj FLR - unit vectors of stabilizer rank at most n^(2+eps) on n qubits have stabilizer fidelity at least 2^(-c n) with c < log2(1/cos^2(pi/8)) (conjecture)
+- [[S42134-fat-point-frame-gap-at-most-the-binomial-tail-of-any-low-rank-vector|S42134]] **refereed** low-rank test vectors bound the fat-point frame gap - lambda_(k,d) <= sum_s Pr[Bin(k, |<s|phi>|^2) >= d+1] <= binom(k,d+1) (|S_n|/2^n) F(phi)^d whenever chi(phi) <= (k-1)/d (proposition)
+- [[S42212-capture-upper-bound-on-the-distance-from-J|S42212]] **refereed** capture upper bound - for an orthogonal splitting of psi into pieces in spans of R_j stabilizer states, dist^2(psi^k, J_(k,d)) <= prod_j Pr[Bin(k, |u_j|^2) <= d R_j] (proposition)
 
 ## Dead ends nearby
 
@@ -65,5 +79,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2274 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2336 cards
 
