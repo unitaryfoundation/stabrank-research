@@ -25,4 +25,9 @@ successor card from the reserved block.
 
 ## Log
 
-- 2026-12-02 run 4: claimed.
+- 2026-12-02 run 4: claimed. Referees: `01-referee-a-d.md` ((a), (d): Fixable gap (minor)),
+  `02-referee-b-c.md` ((b), (c): Correct). Every inequality holds; two remarks in the Statement are false
+  as quantified ("sharp up to $+\frac54$ per block", "strictly sharpening S0062 whenever $r\ll m$").
+  S41560 deprecated, successor S42215 (refereed by the same two reports, which checked each of its
+  clauses); changes and proof locations in `03-successor-S42215.md`. The five cards that used S41560
+  (S41441, S41442, S41443, S41444, S41447) now use S42215; none relies on the removed remarks.
