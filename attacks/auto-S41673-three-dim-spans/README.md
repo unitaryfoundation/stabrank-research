@@ -30,4 +30,22 @@ Hypothesis on the goals: neither step moves S41800 or S41810 unless a counterexa
 
 ## Log
 
-- 2026-12-02 run 1: claim opened.
+- 2026-12-02 run 1: claim opened (PR #16).
+- Frame: the Clifford $S^{\otimes n}H^{\otimes n}$ (up to phase) sends $T^{\otimes n}$ to $F^{n/2}\omega$ with $\omega=(|0\rangle+r|1\rangle)^{\otimes n}=\sum_x r^{|x|}|x\rangle$, $r=\tan(\pi/8)=\sqrt2-1$. So SA_T reads: $\|P_W\omega\|^2\le\dim W$ for every stabilizer span $W$. Top states become $\{|0\rangle,|+\rangle\}^{\otimes n}$, all with overlap exactly $1$; every overlap is real positive for code states $|C\rangle$ ($\langle C|\omega\rangle=|C|^{-1/2}W_C(r)$).
+- Search `sa_search.py` (annealing over triples of stabilizer states, moves = random Clifford gates). Check: $n=5$, $k=2$ gives ratio $0.849779=8/(8+\sqrt2)$, the known maximum of S41819.
+- Search results, ratio $\mathrm{cap}_W/(kF^n)$, 6 restarts x 60000 steps (heuristic, not a proof):
+
+| n, k | best ratio | best span | best with at most 2 / 1 / 0 top states |
+|---|---|---|---|
+| 7, 3 | 0.7138 | three top products | 0.663 / 0.550 / 0.432 |
+| 8, 3 | 0.7586 | three top products | 0.693 / 0.518 / 0.386 |
+| 9, 3 | 0.8000 | three top products | 0.705 / 0.451 / 0.351 |
+| 9, 4 | 0.7273 | four top products | |
+| 10, 4 | 0.7682 | four top products | |
+| 10, 3 | | | 0.730 / 0.487 / 0.265 |
+
+  Spans of top products are covered by S41670 (ratio below 1). Every non-product span found has ratio at most 0.73, so a 3-dimensional proof has room. The annealer may miss nearly dependent triples, which are exactly the dangerous ones; the proof must treat them.
+- Tools for the 3-dimensional proof (to be written in `01-three-dim.md`):
+  - (code bound) if $W\subseteq C$, a stabilizer code of dimension $N$, then $\mathrm{cap}_W\le\mathrm{cap}_C\le\frac{N+1}2F^n$: the stabilizer states of $C$ form a 2-design of $C$, so $\mathbb E f^2/\mathbb E f=2\,\mathrm{cap}_C/(N+1)$, and $f\le F^n$. This settles every 3-dimensional span whose three states share a code of dimension 4 ($\frac52F^n$).
+  - (projection) the projection of a stabilizer state onto a stabilizer code is $\mu$ times a stabilizer state of the code, $\mu^2\in\{0\}\cup\{2^{-j}\}$.
+  - (phase-blind Gram bound) $\mathrm{cap}\le a^T(I-|E|)^{-1}a$, $a_i=\sqrt{f_i}$, when $\|\,|E|\,\|<1$.
