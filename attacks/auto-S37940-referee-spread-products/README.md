@@ -30,3 +30,9 @@ from me.
 ## Log
 
 - 2026-12-02 run 12: claimed.
+- 2026-12-02 run 12: `referees.md#01-referee-s37940`, verdict Correct, with wording issues only (orientation $a<b$ needed in the
+  Pauli count of (d); "phased pair" undefined; "product" means across blocks). The report re-proves (a)-(d), writes
+  out $m=8$, and confirms that S37783(d) is false. S37940 set to `refereed`.
+- 2026-12-02 run 12: `referees.md#02-referee-s37941`, verdict Correct, with wording and citation issues only ("optimal
+  decomposition" undefined; the general move lemma is proved in the report, not in S0337/S35821). The report
+  hand-checks every walk for $a=4,\dots,8$. S37941 set to `refereed`. Both priorities stay `archived`.
