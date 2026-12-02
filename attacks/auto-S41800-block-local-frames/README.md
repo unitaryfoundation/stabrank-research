@@ -31,6 +31,8 @@ $\exp(\Omega(n/(2^b\log n)))$, superpolynomial up to $b\approx\log_2n-3\log_2\lo
 - 2026-12-02 run 27: `#01-frame` (Theorem S43860, orthonormal Pauli-split frames for
   block-product spans) and `#02-block-local-T` (Corollary S43861, block-local capture of
   $T^{\otimes n}$ needs $\exp(\Omega(n/(2^b\log n)))$ terms). Referees requested.
+- 2026-12-02 run 27: S43860 refereed Correct, S43861 Correct with minor fixes (the comparison
+  with S4544 restricted to fixed $b$); fixes and optional remarks applied; round folded.
 
 # 01-frame
 
@@ -59,7 +61,8 @@ Consequently, for every $v\in V=\mathrm{span}\{\phi_i\}$ and every $\psi$:
   $\langle w|P|w\rangle=\langle w|Pg|w\rangle=-\langle w|gP|w\rangle=-\langle w|P|w\rangle=0$, so
   $\Pi_\pm=\frac12(I\pm P)$ give $\|\Pi_\pm w\|^2=\frac12$. The vector $\sqrt2\,\Pi_\pm w$ is fixed by
   $\pm P$ and by the index-2 subgroup $S_0$ of elements of $S(w)$ commuting with $P$; the group
-  $\langle\pm P,S_0\rangle$ has $2^m$ elements, so $\sqrt2\,\Pi_\pm w$ is a stabilizer state.
+  $\langle\pm P,S_0\rangle$ has $2^m$ elements and does not contain $-I$ (else $\mp P\in S_0$), so
+  $\sqrt2\,\Pi_\pm w$ is a stabilizer state.
 - (F2) Every nonidentity Hermitian Pauli $P$ on $m$ qubits is $CZ_1C^\dagger$ for some Clifford $C$.
   A stabilizer state in the range of $C(|x\rangle\langle x|\otimes I)C^\dagger$ is
   $C(|x\rangle\otimes w')$ with $w'$ an $(m-1)$-qubit stabilizer state.
@@ -68,7 +71,7 @@ Consequently, for every $v\in V=\mathrm{span}\{\phi_i\}$ and every $\psi$:
 $4^m-1$ nonidentity Paulis taken up to sign. So for any $k$ states $w_1,\dots,w_k$ on $m\ge1$
 qubits some nonidentity Pauli $P$ fixes at least $k(2^m-1)/(4^m-1)=k/(2^m+1)$ of them up to sign.
 
-**Proof of the Theorem.** We show $N\le\beta_b$ by induction on $n$, where $N$ is the least size
+**Proof of the Theorem.** We show $N\le\beta_b$ by induction on $n$, for all $k$ at once, where $N$ is the least size
 of an orthonormal family as in the Theorem; rays are counted once, so let the $\phi_i$ be pairwise
 non-proportional and nonzero. If $k\le1$, take $U=\{\phi_1/\|\phi_1\|\}$ or $U=\emptyset$. If $n=0$,
 then $k\le1$. Let $n\ge1$, $k\ge2$, and pick any block $B$, $m=|B|\in[1,b]$. By (F3) pick a
@@ -79,8 +82,8 @@ orthogonal, and $\Pi_\pm V=\mathrm{span}\{\Pi_\pm\phi_i\}$. A state with letter 
 has $\Pi_\sigma\phi_i=\phi_i$ and $\Pi_{-\sigma}\phi_i=0$. A state with unfixed letter has, by (F1),
 $\Pi_\pm\phi_i$ equal to $2^{-1/2}$ times a block-product stabilizer state.
 
-Take $C$ on $B$ as in (F2) and let $x_+=0$, $x_-=1$. By (F2) each nonzero $\Pi_\pm\phi_i$ is
-$(C\otimes I)(|x_\pm\rangle\otimes\phi_i^\pm)$ with $\phi_i^\pm$ a block-product stabilizer state on
+Take $C$ on $B$ as in (F2) and let $x_+=0$, $x_-=1$. By (F2) each nonzero $\Pi_\pm\phi_i$ is a nonzero
+multiple of $(C\otimes I)(|x_\pm\rangle\otimes\phi_i^\pm)$ with $\phi_i^\pm$ a block-product stabilizer state on
 $n-1$ qubits for the partition $\mathfrak B'$ in which $B$ loses its first qubit (and is dropped if
 empty). Let $L_\pm$ be the set of rays of the $\phi_i^\pm$, of size $k_\pm\le a_\pm+u$. Then
 $k_++k_-\le2k-f$, so $\min(k_+,k_-)\le k-\frac f2\le\theta_bk$, and $\max(k_+,k_-)\le k$. By induction
@@ -94,7 +97,8 @@ Counting. $\beta_b(\cdot,n-1)$ is nondecreasing in $k$, and for $k\ge2$,
 $d_b(\lfloor\theta_bk\rfloor)\le\lfloor\log_{1/\theta_b}(\theta_bk)\rfloor=d_b(k)-1$ (with $\lfloor\theta_bk\rfloor\ge1$ as
 $\theta_b\ge\frac56$). Write $d=d_b(k)$. Then
 $$|U|\le\beta_b(k,n-1)+\beta_b(\lfloor\theta_bk\rfloor,n-1)\le\sum_{i\le d}\binom{n-1}i+\sum_{i\le d-1}\binom{n-1}i=\sum_{i\le d}\binom ni.$$
-The tail bounds: $\sum_{i\le d}\binom ni\le\sum_{i\le d}\frac{n^i}{i!}\le(n+1)^d$, and $\le2^n$.
+The tail bounds: $\sum_{i\le d}\binom ni\le\sum_{i\le d}\frac{n^i}{i!}\le\sum_{i\le d}\binom din^i=(n+1)^d$ (as
+$1/i!\le\binom di$), and $\le2^n$.
 
 Items 1-3. With $v=\sum_{u\in U}\langle u|v\rangle u$, $\xi(v)\le(\sum_u|\langle u|v\rangle|)^2\le|U|\,\|v\|^2$ by
 Cauchy-Schwarz. Item 2: $P_V\preceq P_{\mathrm{span}U}=\sum_u|u\rangle\langle u|$. Item 3: $U$ is a
@@ -130,7 +134,8 @@ In particular:
 **Proof.** Let $V_0=\mathrm{span}\{\phi_i\}$, so $P_V=CP_{V_0}C^\dagger$. Take $U$ from S43860. Then
 $$1-\delta^2\le\|P_{V_0}C^\dagger T^{\otimes n}\|^2\le\sum_{u\in U}|\langle Cu|T^{\otimes n}\rangle|^2\le|U|\,F^n,$$
 since each $Cu$ is a stabilizer state and $\max_s|\langle s|T^{\otimes n}\rangle|^2=F^n$ with
-$F=\cos^2(\pi/8)=1/(4-2\sqrt2)$ ([[S4550]] at $\ell=n$). With $|U|\le(n+1)^{(2^{b+1}+2)\ln k}$, take
+$F=\cos^2(\pi/8)=1/(4-2\sqrt2)$ ([[S4550]] at $\ell=n$, with $H$ the stabilizer group of $s$, so that
+$P_H=|s\rangle\langle s|$). With $|U|\le(n+1)^{(2^{b+1}+2)\ln k}$, take
 $\log_2$. Item 1 follows. Item 2: $36\log_2\frac1{1-\delta^2}\le n$ makes the right side at least
 $0.2n$ (as $0.2284-\frac1{36}>0.2$); $n/(\log_2n)^3\ge2$ for $n\ge4096$ gives
 $2^{b+1}+2\le3n/(\log_2n)^3$; and $\log_2(n+1)\le1.01\log_2n$. So
@@ -139,10 +144,15 @@ $\ln k\ge0.2n(\log_2n)^3/(3.03\,n\log_2n)\ge(\log_2n)^2/16$. Item 3 is the same 
 **What it says.**
 - The model holds every tensor-power construction $C\bigotimes_j(\sum_ic_i\phi_{i})$ over blocks of
   size $b$, and its global Clifford images. In it, at fixed error, $\log k$ lies between
-  $\Omega(n/\log n)$ (here) and $\frac n6\log_26$ for $b\ge6$ (tensor powers of $\chi(T^{\otimes6})=6$, [[S0011]]).
-- It improves [[S4544]]'s capture bound $s\ge2^{\Omega(\sqrt n)}$ (for $A=O(1)$ letters per block) to
-  $2^{\Omega(n/\log n)}$, and stays superpolynomial up to $b=\log_2n-3\log_2\log_2n$, where a block
-  can carry $n^{\Theta(\log n)}$ letters, beyond the reach of a letter count.
+  $\Omega(n/\log n)$ (here) and $\lceil\frac n6\rceil\log_26$ for $b\ge6$ (tensor powers of $\chi(T^{\otimes6})=6$,
+  [[S0011]]; a leftover block of $r<6$ qubits costs $\chi(T^{\otimes r})\le6$, by projecting extra qubits).
+- For fixed $b$ (where a block carries $O_b(1)$ letters, so [[S4544]] applies with $A=O(1)$) this
+  improves S4544's capture bound $2^{\Omega(\sqrt n)}$ to $2^{\Omega(n/\log n)}$. The two models are
+  otherwise incomparable: S4544 covers large blocks with few letters, this card covers small
+  blocks with many letters, up to $b=\log_2n-3\log_2\log_2n$, where a block can carry
+  $n^{\Theta(\log n)}$ letters.
+- Nothing is specific to $T$ beyond $F_T<1$: by [[S4550]] the same bound holds for $\phi^{\otimes n}$,
+  $\phi$ any non-stabilizer qubit state, with $\log_2(1/F_\phi)$ in place of $\log_2(4-2\sqrt2)$.
 - It does not reach [[S41800]]. The proof needs one partition for all terms. For general
   lists the heavy Pauli fails ([[S4544]], Limit: on a rank-two chain every Pauli fixes about
   $s^{-1/2}$ of the list). A union of two block-local lists with different partitions has no

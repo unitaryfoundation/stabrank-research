@@ -3,7 +3,7 @@ id: S43860
 aliases: [S43860]
 kind: theorem
 title: orthonormal Pauli-split frames for block-product spans - k stabilizer states that are products over a fixed partition into blocks of at most b qubits span a subspace of the span of at most sum_(i <= d) C(n,i) orthonormal block-product stabilizer states, d <= (2^(b+1)+2) ln k
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S41800-block-local-frames
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S4544, S40643, S4545, S42120, S43460, S41800]
 proofs: [attacks/auto-S41800-block-local-frames/README.md#01-frame]
-referees: []
+referees: [attacks/auto-S41800-block-local-frames/referees.md#01-referee-s43860]
 superseded_by:
 tags: [extent, conditioning, superspace, block-product, heavy-pauli, rebasis, NORM-BASED]
 lean:
@@ -40,3 +40,4 @@ Use: [[S43861]] (capture of $T^{\otimes n}$ by block-local lists).
 ## History
 
 - 2026-12-02 created by agent E (claim S41800, pull request 124), status proved.
+- 2026-12-02 refereed Correct by a fresh referee (`01-referee-S43860.md`): (F1)-(F3), the children, orthonormality and block form of $U$, the counting induction and base cases, the tail bounds and the three consequences checked; Statement matches the proof. Optional remarks applied to the proof (multiples of rays, induction for all $k$ at once, $-I\notin\langle\pm P,S_0\rangle$, the reason for $(n+1)^d$). Statement unchanged.
