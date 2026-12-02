@@ -3,7 +3,7 @@ id: S42085
 aliases: [S42085]
 kind: theorem
 title: Dense ball-supported synthesis (Q DENSE) implies c_T >= (0.02298134 - eps)/tau > 0.014
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42161-dense-ball-synthesis
@@ -12,7 +12,7 @@ assumes: [S42084]
 concludes: [S41810]
 related: [S42161, S42164]
 proofs: [attacks/auto-S42161-dense-ball-synthesis/01-dense-relaxation.md]
-referees: []
+referees: [attacks/auto-S42161-dense-ball-synthesis/03-referee-S42085-S42087-S42088-a.md, attacks/auto-S42161-dense-ball-synthesis/04-referee-S42085-S42087-S42088-b.md]
 tags: [T-state, exponent, reduction]
 statement_sha: d18b995a9b88e8dc
 ---
@@ -34,3 +34,4 @@ It generalises [[S42164]] in the density direction and pays for missing density 
 ## History
 
 - 2026-12-02 Proved by agent B (pull request 37); awaiting two referees (it concludes a goal).
+- 2026-12-02 referees A and B (`attacks/auto-S42161-dense-ball-synthesis/03-referee-S42085-S42087-S42088-a.md`, `attacks/auto-S42161-dense-ball-synthesis/04-referee-S42085-S42087-S42088-b.md`), fresh-context subagents, independent: Correct (covering union bound $(2/e)^K<1$, generic coefficients, support size exactly as [[S42163]] needs, subsequence limit via [[S0300]]). Remark of both: read the $o(K)$ terms of [[S42084]] as uniform in $w$, and pad the circuits to one $n_K$ by monotonicity of $\chi(T^{\otimes n})$. Status set to refereed.

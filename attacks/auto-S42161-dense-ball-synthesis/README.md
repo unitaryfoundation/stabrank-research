@@ -41,3 +41,9 @@ shaping by phase interference, and record what each construction costs per qubit
   arXiv:2608.00414), sparse-state $T$-count (2608.00414, 2607.28260), Gosset-Kothari-Wu
   2411.04790.
 - Two fresh referees started on S42085, S42087, S42088 (files 03 and 04).
+- Referees A and B: Correct on all three, independently; S42085, S42087, S42088 set to refereed.
+  Shared remark: the $o(K)$ terms of S42084 are uniform in $w$, and $n_K$ can be taken
+  independent of $w$ by padding (monotonicity of $\chi(T^{\otimes n})$). Not acted on further.
+- Result: the classical question S42086 now reaches the goal S41810 through refereed reductions
+  only (S42087, S42085). Open: the window $0.3276\le a<0.4104$ for AND counts, and S42084 in
+  the full $T$ model (cancellation is not covered by the counting bound).

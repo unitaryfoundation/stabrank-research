@@ -3,7 +3,7 @@ id: S42087
 aliases: [S42087]
 kind: theorem
 title: Q AND implies Q DENSE with tau = 4a - a nondeterministic XOR-AND circuit with m product gates gives its accepted set as a support from 4m T states
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42161-dense-ball-synthesis
@@ -12,7 +12,7 @@ assumes: [S42086]
 concludes: [S42084]
 related: [S0302, S42085, S42088]
 proofs: [attacks/auto-S42161-dense-ball-synthesis/02-positive-model.md]
-referees: []
+referees: [attacks/auto-S42161-dense-ball-synthesis/03-referee-S42085-S42087-S42088-a.md, attacks/auto-S42161-dense-ball-synthesis/04-referee-S42085-S42087-S42088-b.md]
 tags: [T-state, T-count, reduction]
 statement_sha: cb84633887ecfc11
 ---
@@ -34,3 +34,4 @@ The gadget is the 4-$T$ AND of Jones and Gidney (cf. [[S0302]]), re-derived in p
 ## History
 
 - 2026-12-02 Proved by agent B (pull request 37); awaiting referees.
+- 2026-12-02 referees A and B (`attacks/auto-S42161-dense-ball-synthesis/03-referee-S42085-S42087-S42088-a.md`, `attacks/auto-S42161-dense-ball-synthesis/04-referee-S42085-S42087-S42088-b.md`), fresh-context subagents, independent: Correct (phase identity checked on all $(a,b,y)$, $T^\dagger=S^\dagger T$ one copy, correction-free teleportation outcome, nonnegative counts $N(x)$, $\tau=4a$ exact). Status set to refereed.

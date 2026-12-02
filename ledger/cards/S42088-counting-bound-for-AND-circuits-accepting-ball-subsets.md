@@ -3,14 +3,14 @@ id: S42088
 aliases: [S42088]
 kind: proposition
 title: counting bound - a nondeterministic XOR-AND circuit with m product gates accepting a subset of B(K,r) accepts at most 3^m 2^r points, so Q AND needs a >= 0.3276 (window 0.3276 to 0.4104 open)
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42161-dense-ball-synthesis
 uses: []
 related: [S42086, S42087, S42084, S42161]
 proofs: [attacks/auto-S42161-dense-ball-synthesis/02-positive-model.md]
-referees: []
+referees: [attacks/auto-S42161-dense-ball-synthesis/03-referee-S42085-S42087-S42088-a.md, attacks/auto-S42161-dense-ball-synthesis/04-referee-S42085-S42087-S42088-b.md]
 tags: [T-count, barrier, combinatorics]
 statement_sha: fa62634d59af81a9
 ---
@@ -34,3 +34,4 @@ Reading. Counting does not close the AND route of [[S42084]]: a yes to [[S42086]
 ## History
 
 - 2026-12-02 Proved by agent B (pull request 37); awaiting a referee.
+- 2026-12-02 referees A and B (`attacks/auto-S42161-dense-ball-synthesis/03-referee-S42085-S42087-S42088-a.md`, `attacks/auto-S42161-dense-ball-synthesis/04-referee-S42085-S42087-S42088-b.md`), fresh-context subagents, independent: Correct (Lemma C1 sharp, branching survives projection of the existential inputs, constants recomputed by hand and on the safe side). Status set to refereed.
