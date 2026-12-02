@@ -1,60 +1,39 @@
 name: ledger
 
 # The files that ledger/build.py generates are committed by this workflow only.
-# A pull request changes cards and notes; it never changes the generated files.
-# That is what keeps open pull requests from conflicting with each other.
-
-# Cost: every job is billed as at least one minute on a private repository.
-# Draft pull requests are pushed to many times an hour, so the check skips them
-# and runs when a pull request is marked ready and on each push after that.
-# A skipped job costs nothing.
+# A pull request changes cards, attempt files and notes; it never changes the
+# generated files. That is what keeps open pull requests from conflicting with
+# each other.
+#
+# Cost: every job is billed as at least one minute on a private repository, so
+# this runs once a day and not on every merge or pull request. The generated
+# files on main can therefore be up to a day behind the cards; anyone who needs
+# them current runs `python ledger/build.py` locally. To rebuild at once, start
+# the workflow by hand: Actions -> "ledger" -> Run workflow.
+#
+# There is no check on pull requests. Whoever opens one runs the build locally
+# and keeps the generated files out of the commit (AGENT-BRIEF.md, "Generated
+# files").
 
 on:
-  push:
-    branches: [main]
-  pull_request:
-    branches: [main]
-    types: [opened, synchronize, reopened, ready_for_review]
+  schedule:
+    - cron: "7 4 * * *"       # daily, 04:07 UTC
+  workflow_dispatch:
 
 concurrency:
-  group: ledger-${{ github.ref }}
+  group: ledger-rebuild
   cancel-in-progress: true
 
 jobs:
-  check:
-    name: Check a pull request
-    if: github.event_name == 'pull_request' && github.event.pull_request.draft == false
-    runs-on: ubuntu-latest
-    permissions:
-      contents: read
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: Generated files must not be changed by a pull request
-        run: |
-          changed=$(git diff --name-only "origin/${{ github.base_ref }}...HEAD" -- \
-            ledger/INDEX.md ledger/FRONTIER.md ledger/GRAPH.md ledger/graph.dot \
-            ledger/OBJECTS.md ledger/objects ledger/dossiers)
-          if [ -n "$changed" ]; then
-            echo "::error::This pull request changes generated ledger files. Reset them to main's version; the ledger workflow rebuilds them on main after the merge."
-            echo "$changed"
-            exit 1
-          fi
-      - name: The ledger must build without errors
-        run: python ledger/build.py
-
   rebuild:
     name: Rebuild generated files on main
-    if: github.event_name == 'push'
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -70,4 +49,4 @@ jobs:
             exit 0
           fi
           git commit -m "Rebuild generated ledger files [skip ci]"
-          git push || echo "main moved during the build; the run for the newer commit rebuilds."
+          git push || echo "main moved during the build; the next run rebuilds."

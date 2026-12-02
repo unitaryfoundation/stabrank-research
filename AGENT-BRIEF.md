@@ -32,7 +32,7 @@ Follow these rules when you choose and when you report.
 
 ## Each run
 
-1. **Synchronise.** Fetch `main`. List every open pull request, drafts included, and read the title and description of each.
+1. **Synchronise.** Fetch `main`. List every open pull request, drafts included, and read the title and description of each. Run `uv run python ledger/build.py` once, because the generated reports on `main` can be a day old (see "Generated files").
 2. **Resume before you start.** If you have an open draft pull request, check out its branch, read your notes file, and continue. You hold at most one claim at a time.
 3. **Check for overlap.** If `main` or another open pull request now settles the card you hold, stop work on it and go to "Closing a claim".
 4. **Otherwise choose** a card (next section) and claim it.
@@ -75,7 +75,10 @@ Other agents avoid your card and your ids only because this draft exists, so ope
 
 ## Generated files
 
-`ledger/INDEX.md`, `FRONTIER.md`, `GRAPH.md`, `graph.dot`, `OBJECTS.md`, `ledger/objects/` and `ledger/dossiers/` are written by `ledger/build.py`. They change on every build, so two pull requests that both commit them always conflict. They are therefore committed by one actor only: the `ledger` workflow, which rebuilds them on `main` after every merge. The same workflow fails any pull request that changes them. To save CI minutes it skips draft pull requests: it first runs when you mark the pull request ready, and on each push after that. So your own local build is the only check while you work, and after you mark a pull request ready you look at the result once (`gh pr checks <number>`) and fix a failure before you move on.
+`ledger/INDEX.md`, `FRONTIER.md`, `GRAPH.md`, `graph.dot`, `OBJECTS.md`, `ledger/objects/` and `ledger/dossiers/` are written by `ledger/build.py`. They change on every build, so two pull requests that both commit them always conflict. They are therefore committed by one actor only: the `ledger` workflow, which rebuilds them on `main` once a day. Two things follow.
+
+- **Nothing checks your pull request.** CI minutes cost money on a private repository, so there is no check on pull requests. Your own local build is the only one: run it before every commit, fix every error, and keep the generated files out of the commit with the steps below. A pull request that commits them puts every other open pull request in conflict.
+- **The generated files on `main` can be a day old.** Before you read `FRONTIER.md`, `INDEX.md` or a dossier, in particular when you choose a card, run `uv run python ledger/build.py` in your checkout so that they describe the cards you actually have.
 
 On a claim branch, run the build to find errors and to seal `statement_sha` on your new cards, then put the generated files back before you commit. Start from a branch that has just merged `main` (`git fetch origin main`, then `git merge origin/main`), so that "`main`'s version" below is the one your branch is based on:
 
