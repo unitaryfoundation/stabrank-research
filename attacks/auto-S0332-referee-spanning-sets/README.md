@@ -72,3 +72,12 @@ survive in an older checkout with SHA-256 hashes equal to those recorded in
   duplicating, or altering one vector of the $m=7$ list breaks the test).
 - 2026-12-02 Referee started (fresh context, given the Statement, S0001, S0300,
   the certificates, the vetting report, Note 2d, the script, and the log).
+- 2026-12-02 Referee verdict: Correct (`referees.md#01-referee-s0332`, folded into
+  `referees.md`). Beyond rerunning both verifiers it computed the rank modulo a
+  prime, solved for every layer itself, counted the Pauli operators fixing each
+  vector for $m\le10$, expanded two $m=7$ vectors by hand, and checked the
+  submultiplicativity argument behind the $c_{\mathrm{sym}}$ clause. Its
+  remarks (the Description's "no vector is redundant" does not follow from the
+  rank, though it holds; the note pointer resolves only outside the worktree;
+  pruned helper scripts named in RESULTS.md) are recorded in the card's
+  History. Card set to `refereed`.
