@@ -29,4 +29,8 @@ S42820 (the compressed chain has linear span extent) is the test case for 2.
 
 ## Log
 
-- 2026-12-02 run 14: claimed.
+- 2026-12-02 run 14: claimed (draft PR 95). `01-cluster-splitting.md`: the single-Pauli split with S2300
+  cluster codes and a qubit count gives $\log_2S\ge4\sqrt{t\log_2(2t)}$ at best, no gain over S2301. The binomial
+  path count cancels the qubit halving, and the S2300 merging cost $(2t)^2$ per state is tight for chains.
+  Next: a re-basis lemma for path clusters, then the question whether ill-conditioned lists on $n$ qubits have a
+  Pauli fixing $\Omega(n)$ states.
