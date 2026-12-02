@@ -56,3 +56,16 @@ on its maximisers. This claim is structural and works on the card S43460 itself.
   there (Corollary 2).
   - Plan: search small $n$ for closed lists with small $\lambda_{\min}$, and for spans whose best
     in-span basis is badly conditioned.
+- 2026-12-02 run 25:
+  - Note `02-pair-closure.md` gives the normal form of a pair (Lemma 4) and classifies closed pairs
+    (Lemma 5): a pair at overlap $2^{-j/2}$ is closed iff $j\ge3$.
+  - Note `03-closed-search.md` (`closed_search.py`, $n\le4$, $k\le8$): closed lists exist with
+    $1/\lambda_1$ up to 26 at $k=8$, each with a spread near-null vector, and their best partition
+    loss is about half of $1/\lambda_1$.
+  - Closedness alone does not give polynomial conditioning at small $n$. The growth rate is
+    undecided.
+- Next (run 26): a closed family with $\lambda_1\le2^{-\Omega(k)}$. Candidate: blocks of 3 qubits
+  with letters at overlap $2^{-3/2}$ (closed pairs), glued along a chain as in S40641 rather than
+  as a tensor grid (a grid gives only $\lambda_1=(1-2^{-3/2})^{\log_2k}$). If the family is closed
+  and spread, then by Corollary 2 SPLIT on it is case (a) alone; then test (a) through a superspace
+  frame.
