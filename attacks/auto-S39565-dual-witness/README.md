@@ -56,3 +56,20 @@ gives $\xi(v)\le(\sum_\alpha\|P_\alpha v\|_{ST})^2$; with code-level near-orthog
 threshold $\eta$ the block Gershgorin factor is $1/(1-(K-1)\eta)$. At $\eta\le 1/(kK)$ the
 recursion $S(k)\le(1+O(1/k))\sum_c S(m_c)$ is polynomial, so EXT (even polynomial) would follow
 from handling the single connected cluster case. That case is exactly where S2300(3) stops.
+
+By-product carded (run 1): S42120 (polynomial rank-extent, the literature's question), S42121
+(it gives S39565, S41800, S41583), S42122 (degree 16) and S42123 (degree 16 gives S41810).
+Proof: `01-polynomial-rank-extent.md`. Two fresh referees started (files 02, 03).
+
+Capture form used below: $\mathcal S_{\rm opt}(k)=\sup_{w,V}\mathrm{cap}_V(w)/F(w)$ over unit $w$ and
+$k$-dimensional stabilizer spans $V$ (LP duality for the atomic norm $\|\cdot\|_{ST}=\sqrt\xi$).
+
+Method 1 (single-Pauli split with a qubit count). For a Pauli $g$ with $a_\pm$ of the $t$ states
+in $\pm$ its stabilizer, $P_\pm v$ has rank $\le t-a_\mp$ and lives in an $(n-1)$-qubit code, so
+$S(t,n)\le S(t-a_-,n-1)+S(t-a_+,n-1)$ (Cauchy-Schwarz on $\|P_+v\|_{ST}+\|P_-v\|_{ST}$).
+With a heavy Pauli ($a_++a_-\ge r$) at every node the unrolled bound is about $\binom{n}{t/r}$;
+with $n=O(t\log t)$ (S41162(3a)) this is $2^{(t/r)\log t}$, so $r\ge t^{1-\gamma}$ would suffice.
+It fails at the leaves: configurations with no heavy Pauli need their own extent bound, and the
+light configurations include the compressed chain (light, $r=O(\sqrt t)$). Its extent is small
+for a reason (good basis, above) that no Pauli count sees. So Method 1 reduces EXT to a
+"light leaf" statement as hard as S4580. **stalled**.
