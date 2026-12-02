@@ -3145,6 +3145,13 @@ graph LR
   S42162["S42162 Ball-cover synthesis below 1.6415 T per qubit would give c_T › 0.014"]:::deprecated
   S42163["S42163 Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298134K)"]:::proved
   S42164["S42164 Ball-cover synthesis below 1.6415 T per qubit would give c_T › 0.014 (corrected constant)"]:::proved
+  S42200["S42200 directional-degree certificate - if the k-th power of psi is at distance more than sqrt(1-(1-delta^2)^k) from J_(k,d) = span of s^(d+1) y over stabilizer s, then chi_delta(psi) ≥ k/d"]:::refereed
+  S42201["S42201 a nonzero homogeneous sextic vanishes at every n-qubit stabilizer state, for every n (from the 6-copy anti-identity of Gross-Nezami-Walter)"]:::refereed
+  S42202["S42202 Conj DD - for k = n^C and d = k / n^(2+eps), the k-th power of T^n is at distance at least n^(-l) from J_(k,d)"]:::open
+  S42203["S42203 reduction - Conjecture DD (S42202) implies S41800, via the directional-degree certificate and error reduction for T powers"]:::refereed
+  S42204["S42204 the directional-degree certificate has no constant ceiling - J_(k,d) is a proper subspace whenever (d+1) log(1+(N-1)/k) › log |Stab_n|, so nonzero certificates exist with k/d up to (1-o(1)) (N-1)/ln|Stab_n|"]:::refereed
+  S42205["S42205 Conj DD' - the least nonzero eigenvalue of the stabilizer fat-point frame sum_s Pi_(s^(d+1) Sym^(k-d-1)) is at least 2^(-c n (d+1)) with c ‹ log2(1/cos^2(pi/8)), at k = n^C, d = k / n^(2+eps)"]:::open
+  S42206["S42206 reduction - Conjecture DD' (S42205, spectral gap of the stabilizer fat-point frame) implies Conjecture DD (S42202), by a frame bound with the stabilizer fidelity of T^n"]:::refereed
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -33321,6 +33328,44 @@ graph LR
   S42162 -.-> S42164
   S42161 ==> S42164
   S42164 ==> S41810
+  S0001 --> S42200
+  S0040 --> S42200
+  S42006 -.-> S42200
+  S42007 -.-> S42200
+  S42002 -.-> S42200
+  S42201 -.-> S42200
+  S42202 -.-> S42200
+  S41800 -.-> S42200
+  S0001 --> S42201
+  S42200 -.-> S42201
+  S42204 -.-> S42201
+  S0001 --> S42202
+  S42200 --> S42202
+  S41800 -.-> S42202
+  S42204 -.-> S42202
+  S42205 -.-> S42202
+  S0001 --> S42203
+  S0040 --> S42203
+  S42200 --> S42203
+  S41581 --> S42203
+  S41577 --> S42203
+  S42206 -.-> S42203
+  S42202 ==> S42203
+  S42203 ==> S41800
+  S0001 --> S42204
+  S42200 --> S42204
+  S42006 -.-> S42204
+  S42007 -.-> S42204
+  S42002 -.-> S42204
+  S0001 --> S42205
+  S42200 --> S42205
+  S42202 -.-> S42205
+  S42206 -.-> S42205
+  S0001 --> S42206
+  S42200 --> S42206
+  S42203 -.-> S42206
+  S42205 ==> S42206
+  S42206 ==> S42202
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000
