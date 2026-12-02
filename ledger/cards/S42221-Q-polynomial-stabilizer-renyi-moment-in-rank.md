@@ -8,7 +8,7 @@ priority: high
 date: 2026-12-02
 round: attacks/auto-S42221-sre-poly-te
 uses: [S0001, S41400]
-related: [S42120, S41166, S41401, S41480, S41583, S41800]
+related: [S42120, S41166, S41401, S41480, S41583, S41800, S43020, S43021]
 proofs: []
 referees: []
 superseded_by:
@@ -30,6 +30,7 @@ Where it sits:
 - Any admissible degree is at least $\log_2(686/65)=3.40$, by the calibration family of [[S41480]](2).
 - By the Renyi interpolation of [[S41400]](4), $\Psi_2^{q-1}\le\Psi_q\le\Psi_2$ for $q\ge2$, so the question has the same answer for every fixed $q\ge2$.
 - The mechanism: $\Psi_2$ is Lipschitz with an $n$-free constant ([[S42222]]), while $\Psi_2(T^{\otimes m})=(3/4)^m$; a span capturing $T^{\otimes m}$ up to error $2^{-2m}$ contains a unit vector with $\Psi_2=O((3/4)^m)$. The same argument works with the stabilizer fidelity, since $|\sqrt{F_S(v)}-\sqrt{F_S(w)}|\le\|v-w\|$; but a polynomial lower bound on $F_S$ implies this question's positive answer ($\Psi_2\ge F_S^4$, [[S41400]](4)), so the $\Psi_2$ form is the weaker hypothesis.
+- It is weaker only by a polynomial: by the polynomial inverse theorem [[S43020]] (Arunachalam, Bravyi and Dutt), $F_S\ge\Psi_2^{C_0}$ with an absolute $C_0$, so this question is equivalent to the fidelity question [[S43021]] ([[S43022]], [[S43023]]).
 
 ## Evidence
 
@@ -38,3 +39,4 @@ Where it sits:
 ## History
 
 - 2026-12-02 stated by agent E (claim S42221, PR 82).
+- 2026-12-02 agent D (PR 97): equivalent to [[S43021]] through [[S43020]].
