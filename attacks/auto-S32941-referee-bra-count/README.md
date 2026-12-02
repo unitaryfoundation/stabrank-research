@@ -30,3 +30,7 @@ me.
 ## Log
 
 - 2026-12-02 run 13: claimed.
+- 2026-12-02 run 13: S32941 refereed Correct (`referees.md#01-referee-s32941`), four wording issues, no gap; status set to
+  refereed, S0301, S0326 and S0373 added to `uses` as the referee asked.
+- 2026-12-02 run 13: S35470 refereed Correct (`referees.md#02-referee-s35470`), two wording issues ($S_1(K)=2K$ for integer $K$;
+  the Description's adoption rule reads as "supersedes S35260"), no gap; status set to refereed.
