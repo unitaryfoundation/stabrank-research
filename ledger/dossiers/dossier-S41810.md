@@ -53,9 +53,9 @@ _no live card lists it in `uses`_
 
 - [[S0006-QPG-upper-bound|S0006]] **refereed** QPG upper bound chi(T^n) = O(3^(n/4)), alpha <= 0.3963 (theorem)
 - [[S41570-Conj-c-T-positive-exponential-stabilizer-rank-of-T-powers|S41570]] **proved** Exponential exact stabilizer rank of T powers (Liu-Zhou), c_T > 0 (theorem)
-- [[S41807-rate-from-a-weighted-swap-code|S41807]] **proved** Exact T-rank exponent from the weighted enumerator of a divisible code (theorem)
-- [[S41808-reed-muller-weighted-moment|S41808]] **proved** A weighted RM(2,7) block on 225 pairs certifies more than 13109/500 bits (computation)
-- [[S41809-explicit-exponent-from-partial-swaps|S41809]] **proved** Partial swaps give exact T-rank exponent at least 312059745/23309949007 (theorem)
+- [[S41807-rate-from-a-weighted-swap-code|S41807]] **proved** Exact T-rank exponent from the weighted enumerator of a divisible code (theorem, declared refereed)
+- [[S41808-reed-muller-weighted-moment|S41808]] **refereed** A weighted RM(2,7) block on 225 pairs certifies more than 13109/500 bits (computation)
+- [[S41809-explicit-exponent-from-partial-swaps|S41809]] **proved** Partial swaps give exact T-rank exponent at least 312059745/23309949007 (theorem, declared refereed)
 - [[S41813-mod2-self-triorthogonal-rate-formula|S41813]] **proved** Mod-2 self-triorthogonal lift of the partial-swap rate formula (theorem, declared refereed)
 - [[S41814-punctured-glue-codes-and-saddle-point-moment|S41814]] **proved** Joint punctured-glue codes, 1D saddle-point bound, and p=9 single-orbit exclusion (theorem, declared refereed)
 - [[S41815-pure-S41807-triply-even-exponent-record|S41815]] **proved** Pure triply-even punctured-glue gives exact T-rank exponent at least 394969618368/29389606063177 (theorem, declared refereed)
@@ -81,5 +81,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0300]] spanning number S(U), S(m); exponents c_T, c_sym, c_psi: 49 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2251 cards; by this card's tags: [[object-S0001--t-state|t-state]] (112)
+- [[object-S0001]] stabilizer rank chi and the T state: 2252 cards; by this card's tags: [[object-S0001--t-state|t-state]] (112)
 
