@@ -41,3 +41,8 @@ restriction destroys every product superspace) closes the method on S4580.
   gives exponential full-support rank for deltas in that class, so the failure must sit on dependent forms.
   Proposed class: $k$-wise independent lifts. Next (run 18): test on the $2^{\lceil\ell/2\rceil}$ delta construction, the
   compressed chain and S4541, then try to prove the class bound.
+- 2026-12-02 run 18: `03-lift-transfer.md`, card S43300 (proved, referee running). The S4545 superspace transfers
+  through any lift with loss only the lift's norm ratio $\|u\|^2/\|Ru\|^2$, because restricted product phases are
+  stabilizer phases. Lifts that preserve the generators' Gram (pairwise independent difference sets; e.g. $w$-sparse
+  lifts over $2w$-wise independent forms) give extent ratio and peak $2^{O(\log^2s)}$, independent of $n$. Next: the
+  norm-ratio question for general lifts (minimise $\|u\|$ over lifts of $v$), which is where deltas live.
