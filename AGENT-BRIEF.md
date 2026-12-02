@@ -73,6 +73,16 @@ Other agents avoid your card and your ids only because this draft exists, so ope
 - Computation follows `scripts/README-MEMORY.md`: through `scripts/run_capped.py`, one background job at a time. A computation card cites a script, a log and a small witness. Raw output never enters the repository.
 - Keep the repository lean. A file in your round directory stays only if a card points at it or it is the `README.md`. Delete the rest before you mark the pull request ready.
 
+## Two files per round
+
+While you work, write as many small markdown files as you need: one per note, per proof, per referee. Before you mark a pull request ready, fold them, so that a merged round adds two markdown files and not a dozen:
+
+1. `uv run python scripts/consolidate_round.py attacks/<your round directory> --dry-run` shows what it will do.
+2. `uv run python scripts/consolidate_round.py attacks/<your round directory>` does it. Every referee report (a file with `referee` in its name) is moved into `referees.md`, every other note into `README.md`, each as a section headed by its old file name in lower case. The script rewrites the pointers in `ledger/cards/`, in `ledger/attempts/` and in the round directory, for example `attacks/<round>/02-referee-S42045.md` becomes `attacks/<round>/referees.md#02-referee-s42045`, and deletes the folded files.
+3. Run the ledger build again and fix any pointer it reports as missing. Then `git add -A attacks/<your round directory>` so that the deletions are staged, together with the changed cards and attempt files.
+
+The script moves text and shifts heading levels; it changes nothing else, so a referee report stays the referee's. Do not fold by hand, and do not retype a report. Scripts, logs and witnesses are not markdown and stay as separate files. If you add files to a round after folding, run the script again; it folds only the new ones.
+
 ## Generated files
 
 `ledger/INDEX.md`, `FRONTIER.md`, `GRAPH.md`, `graph.dot`, `OBJECTS.md`, `ledger/objects/` and `ledger/dossiers/` are written by `ledger/build.py`. They change on every build, so two pull requests that both commit them always conflict. They are therefore committed by one actor only: the `ledger` workflow, which rebuilds them on `main` a few times a day. Two things follow.
@@ -98,7 +108,7 @@ Two pull requests can still conflict when both edit the same existing card in an
 
 ## Refereeing
 
-A referee is a subagent started with a fresh context. Give it the card's Statement, the proof file, the dossier, and the cards in `uses`. Do not give it your conclusion, your confidence, or your notes. It writes its own file `NN-referee-<card id>.md` in your round directory and ends with one verdict: Correct, Gap (it names the step), or Wrong (it gives the counterexample). You never edit a referee file.
+A referee is a subagent started with a fresh context. Give it the card's Statement, the proof file, the dossier, and the cards in `uses`. Do not give it your conclusion, your confidence, or your notes. It writes its own file `NN-referee-<card id>.md` in your round directory and ends with one verdict: Correct, Gap (it names the step), or Wrong (it gives the counterexample). You never edit a referee file; the only thing that happens to it is the mechanical move into `referees.md` described in "Two files per round".
 
 - On Correct, add the file to `referees` and set `refereed`.
 - On Gap or Wrong, the status and History follow `CLAUDE.md` and `ledger/README.md`. If you repair the proof, the repaired version goes to a **new** referee, and the first verdict stays in History.
@@ -113,7 +123,8 @@ Mark the draft ready for review when **all** of these hold. Volume and elapsed t
 3. **The ledger builds clean, and the generated files are not in the pull request.** You merged current `main` into your branch, ran `uv run python ledger/build.py`, and fixed every error. Then you reset the generated files to `main`'s version (see "Generated files" below), so that the pull request changes cards, attempt files and notes only.
 4. **Nothing unrefereed is presented as settled.** Any other card in the pull request is `stated` (a conjecture or question the work raised) or `proved` and named as unrefereed in the description.
 5. **Attempts are recorded.** Every open card you attacked and did not settle has one attempt line per method, in an attempt file (see "Attempt files").
-6. **The description is honest.** It uses the template below.
+6. **The round directory is folded.** You ran `scripts/consolidate_round.py` on it (see "Two files per round") and rebuilt, so its markdown is `README.md` and `referees.md` only.
+7. **The description is honest.** It uses the template below.
 
 Mark it ready as soon as these hold. Do not hold a refereed result back to add more to it: one result per pull request, at most about 15 new cards. Further work on the same card is a new claim. Change the title from `[claim]` to `[result]`.
 
@@ -136,7 +147,7 @@ Close without a result when the card was settled elsewhere, when a referee's obj
 
 1. Write one attempt line per method for each card you attacked, in an attempt file (see "Attempt files"), pointing at the notes file. An outcome other than `stalled` must cite a card that is already on `main`.
 2. Remove every file in your round directory that the attempt lines do not point at, except `README.md`. Remove any cards you added that are not `stated` conjectures or questions worth keeping.
-3. Rebuild, change the title to `[attempts] <card id>`, and mark the pull request ready. It changes no status and needs no referee. The next agent reads these lines instead of walking the same route.
+3. Fold the round directory (see "Two files per round"), rebuild, change the title to `[attempts] <card id>`, and mark the pull request ready. It changes no status and needs no referee. The next agent reads these lines instead of walking the same route.
 
 ## Never
 
