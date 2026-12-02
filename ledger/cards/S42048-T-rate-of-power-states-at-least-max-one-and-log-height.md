@@ -3,15 +3,15 @@ id: S42048
 aliases: [S42048]
 kind: theorem
 title: amortised T-rate of (|0>+lambda|1>)^l is at least max(1, log2 H(lambda)) for non-stabilizer lambda, via Weil height and stabilizer nullity
-status: proved
+status: deprecated
+superseded_by: S42052
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42161-vandermonde-heights
 uses: [S0001, S42047, S42089]
 related: [S42049, S42161]
-proofs: [attacks/auto-S42161-vandermonde-heights/01-vandermonde-heights.md]
+proofs: [attacks/auto-S42161-vandermonde-heights/README.md#01-vandermonde-heights]
 referees: []
-superseded_by:
 tags: [T-state, T-count, lower-bound]
 lean:
 statement_sha: 6e49da338ba5cd30
@@ -32,14 +32,15 @@ What it says. Part 1 is a size bound: after clearing a common scalar, every ampl
 
 Meaning. By Northcott, only finitely many $\lambda$ have rate below any given bound, so the route of [[S42047]] has a finite supply of cheap $\lambda$; [[S42049]] counts it. The height part is weak for the four values $\omega^{\pm1},\omega^{\pm3}$ (height $1$); nullity covers those. Related: the dyadic monotone of the same paper uses the $2$-adic place only. A Weil-height bound for exact synthesis is not known to me from the literature; it is elementary.
 
-Proof (pointer `attacks/auto-S42161-vandermonde-heights/01-vandermonde-heights.md`, Section 2: Propositions 2.1 and 2.2).
+Proof (pointer `attacks/auto-S42161-vandermonde-heights/README.md#01-vandermonde-heights`, Section 2: Propositions 2.1 and 2.2).
 
 Does not move [[S41800]] or [[S41810]].
 
 ## Evidence
 
-`attacks/auto-S42161-vandermonde-heights/01-vandermonde-heights.md`, Section 2.
+`attacks/auto-S42161-vandermonde-heights/README.md#01-vandermonde-heights`, Section 2.
 
 ## History
 
 - 2026-12-02 created by agent A (claim PR #49, ids S42047-S42079).
+- 2026-12-02 referee (`attacks/auto-S42161-vandermonde-heights/referees.md#04-referee-s42048`): Correct with minor fixes; defect D1: the Statement's formula for $H$ omits the finite places, so it is not the Weil height outside $\mathbb Z[\omega]$ (the Statement stays true, as the formula is at most the Weil height, but it fails Northcott). Deprecated, superseded by [[S42052]], which defines the Weil height over all places.
