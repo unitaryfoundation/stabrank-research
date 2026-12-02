@@ -29,9 +29,17 @@ definition of $c_T$ as a limit equal to an infimum), the proof pointer in the
 repository, and the referee files of S41570 and S41571. It decides what the
 Statement asserts, checks that the first clause follows from S41570 and
 S41571 with the quantifiers in the right order, checks the pointers, and
-writes `01-referee-S0023.md` with a verdict. It does not re-referee S41570
+writes `referees.md#01-referee-s0023` with a verdict. It does not re-referee S41570
 or fetch the external PDF.
 
 ## Log
 
 - 2026-12-02 Claim opened; no open pull request names S0023.
+- 2026-12-02 Overlap check after claiming: pull requests 44 to 62 open, only 62
+  names S0023.
+- 2026-12-02 Referee verdict: Correct (`referees.md#01-referee-s0023`, folded into
+  `referees.md`). It read the second clause as descriptive from its wording
+  ("asks"), re-derived the corollary with the quantifiers, re-derived the
+  Fekete step behind $c_T>0$, checked `uses` and the in-repository pointer, and
+  recorded remarks (the two-clause sealed Statement, the redundant PDF pointer,
+  the "Conj" file name). Card set to `refereed`.
