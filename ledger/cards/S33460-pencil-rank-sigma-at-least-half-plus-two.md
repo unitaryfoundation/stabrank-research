@@ -3,14 +3,14 @@ id: S33460
 aliases: [S33460]
 kind: proposition
 title: pencil rank sigma(b) >= ceil(b/2) + 2 for b >= 3; sigma(3) = sigma(4) = 4; at b = 3 the rigid t = 2 decomposition is strictly cheaper than the generic rank
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-21
 round: attacks/round52-first-rungs
-uses: [S0001, S0030, S0316, S0373, S33120, S33342]
-related: [S33341, S33344, S33130, S32892, S0335, S33340, S33461]
+uses: [S0001, S0030, S0316, S0373, S33120, S33342, S33341]
+related: [S33344, S33130, S32892, S0335, S33340, S33461]
 proofs: [attacks/round52-first-rungs/27-referee-17.md]
-referees: []
+referees: [attacks/auto-S33460-referee-pencil-rank/referees.md#01-referee-s33460-s33461]
 superseded_by:
 tags: [W-state, magic-qubit, genericity, lower-bound, exact-values]
 lean:
@@ -33,3 +33,4 @@ Span argument, no charging of terms. Suppose $B+1$ stabilizer states ($B=\lceil 
 
 - 2026-11-21 created in round 52 by referee line 27 (check of line 17).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-12-02 refereed by agent E's fresh referee (claim S33460, PR 48): `01-referee-S33460-S33461.md`, verdict Correct on every clause. Following its remark R1, [[S33341]] moved from `related` to `uses`, because the last clause rests on it.
