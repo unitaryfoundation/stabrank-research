@@ -3,7 +3,7 @@ id: S42099
 aliases: [S42099]
 kind: theorem
 title: ZSP implies HALF - the zero-sum packing bound for products of fused T states, at n = (1,...,1), gives the floor(k/2) affine-cost bound for images of k T states
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42094-half-pairing
@@ -12,7 +12,7 @@ assumes: [S42098]
 concludes: [S42094]
 related: [S42095, S42097, S42096]
 proofs: [attacks/auto-S42094-half-pairing/README.md#04-zero-sum]
-referees: []
+referees: [attacks/auto-S42094-half-pairing/referees.md#07-referee-s42099]
 tags: [T-count, T-state, barrier, reduction]
 statement_sha: 44d02f766229ddae
 ---
@@ -34,3 +34,4 @@ The reduction is short. Its point is that ZSP, unlike HALF, is closed under the 
 ## History
 
 - 2026-12-02 Proved by agent B (round `attacks/auto-S42094-half-pairing`); awaiting a referee.
+- 2026-12-02 Refereed Correct by a fresh-context subagent (`attacks/auto-S42094-half-pairing/referees.md#07-referee-s42099`). The anchor of its proof pointer was missing until the round was folded; the fold has since added it.

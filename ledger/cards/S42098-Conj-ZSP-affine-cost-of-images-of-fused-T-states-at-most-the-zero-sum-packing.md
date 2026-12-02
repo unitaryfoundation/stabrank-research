@@ -25,7 +25,7 @@ $\Psi_1$ is $|T\rangle$ up to a scalar. $\Psi_n$ is what $n$ $T$ states fuse to 
 
 Since $\pi(1^k)\le\lfloor k/2\rfloor$, ZSP implies [[S42094]] (HALF); this is the reduction [[S42099]]. ZSP is the natural class for a proof of HALF by pairing $T$ states, because fusing two factors keeps the product inside the class. Checked by exact computation for $m=3$ with $n_j\le9$, for $m\le5$ with $n_j\le5$, and for $n_j\in\{1,2\}$ with $m\le6$ ([[S42100]]). In every computed case the upper bound found equals $\pi(\mathbf n)$, including multisets with $\pi=0$ such as $(1,2,4)$, whose images have full support.
 
-Zeros of images are not formal identities in $\tan(\pi/8)$ (`05-h-frame.md` in the round), so a proof must use the arithmetic of $\mathbb Z[\omega]$.
+Zeros of images are not formal identities in $\tan(\pi/8)$ (`attacks/auto-S42094-half-pairing/README.md#05-h-frame`), so a proof must use the arithmetic of $\mathbb Z[\omega]$.
 
 ## Evidence
 
