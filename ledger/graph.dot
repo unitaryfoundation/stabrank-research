@@ -2947,8 +2947,8 @@ digraph ledger {
   S40726 [label="S40726\ngeometric-bucketed thin-frame local closure - upgrades S40600 to m g^(1/4) for every nonzero Phi, raising bounded-junk-excess ceilings to 5/4 (layer 2) and 13/10 or 21/16 (layer 3) and extending unconditional pinning (NORM-BASED)", fillcolor="#bcd8f5", color="#1565c0"];
   S40727 [label="S40727\ndirectional-diversity rigidity and multi-block window shrinking - non-NORM-BASED D_B^avg > ell m / 4300 at all stalls (even above m^(2+eps)) and NORM-BASED D_B^* >= (ell m)^2 K^(-1/2-o(1)) lifting S40523 and S40447 to 4/(3 - 2 alpha) (partly NORM-BASED)", fillcolor="#bcd8f5", color="#1565c0"];
   S40728 [label="S40728\nBJ(delta) implies chi(D^n_2) >= n^(min(5/4, 6/(5 - delta)) - o(1)) and chi(D^n_3) >= n^(2/5 (2 + min(5/4, 6/(5 - delta))) - o(1)), and layerwise bounded junk excess at delta_j >= 3/(4^j - 1) implies chi(D^n_k) >= n^(4/3 - 1/3 4^(-(k-1)) - o(1)) (NORM-BASED)", fillcolor="#bcd8f5", color="#1565c0"];
-  S40760 [label="S40760\nExact 3-cluster symplectic elimination identity breaking the Sinha-Lovitz factor-2 barrier to 4^(1/3) = 2^(2/3) per state (corrected replacement for S40645)", fillcolor="#b7e4b7", color="#2e7d32"];
-  S40761 [label="S40761\nMulti-cluster codimension barrier - symplectic limit m <= 2d on generic phase lists and sharp 2^(ceil(m/2)) >= (sqrt 2)^m elimination floor (corrected replacement for S40646)", fillcolor="#b7e4b7", color="#2e7d32"];
+  S40760 [label="S40760\nExact 3-cluster symplectic elimination identity breaking the Sinha-Lovitz factor-2 barrier to 4^(1/3) = 2^(2/3) per state (corrected replacement for S40645)", fillcolor="#bcd8f5", color="#1565c0"];
+  S40761 [label="S40761\nMulti-cluster codimension barrier - symplectic limit m <= 2d on generic phase lists and sharp 2^(ceil(m/2)) >= (sqrt 2)^m elimination floor (corrected replacement for S40646)", fillcolor="#bcd8f5", color="#1565c0"];
   S40800 [label="S40800\ncoordinate-support and dense-junk local closure (corrects S40685) - sublinear average support beats 6/5 and 32/25 with no 16/13 cap; tight regime pins linear average support m^(1-5eps-o(1)) (NORM-BASED)", fillcolor="#bcd8f5", color="#1565c0"];
   S40801 [label="S40801\nunconditional single-halving drop m^(4/15-o(1)) via support collapse, plus multi-move epoch ceiling and Z_S primal-dual barrier (corrects S40687) (NORM-BASED)", fillcolor="#bcd8f5", color="#1565c0"];
   S40802 [label="S40802\ncalibration of BJ (corrects S40688) - optimal W_m terms have dim <= m^(1/2+o(1)), O(m log m) W_m has 4/5 high-junk terms, and S0319 has 1/9 terms with Delta=2 > 0 (violating S40410 for large j) but avg support < 4 (NORM-BASED in (a))", fillcolor="#bcd8f5", color="#1565c0"];
@@ -2960,7 +2960,7 @@ digraph ledger {
   S40881 [label="S40881\nUniversal non-code multi-cluster elimination barrier - Frobenius-extent law and sqrt(2) per-cluster floor for arbitrary bounded-extent A and stabilizer-preserving or rank-bounded M_alpha", fillcolor="#f5b7b1", color="#b71c1c"];
   S40882 [label="S40882\nMultilinear non-abelian quadratic-phase Pauli average lemma - E_{x in V}[(-1)^Q(x) pi_1(x)...pi_t(x)] = 2^(-s/2) W Pi_M with s >= (1/2) rank(B_{R_P}) independent of Q", fillcolor="#b7e4b7", color="#2e7d32"];
   S40883 [label="S40883\nExact (2d - 1)-cluster symplectic-Choi elimination hierarchy reaching branching factor 2^(d/(2d - 1)) -> sqrt(2) per state", fillcolor="#b7e4b7", color="#2e7d32"];
-  S40884 [label="S40884\nCode-dimension amplification D^(2d - 1) blocks constant improvements in S4391 and S4552 from multi-cluster elimination", fillcolor="#b7e4b7", color="#2e7d32"];
+  S40884 [label="S40884\nCode-dimension amplification D^(2d - 1) blocks constant improvements in S4391 and S4552 from multi-cluster elimination", fillcolor="#bcd8f5", color="#1565c0"];
   S40885 [label="S40885\nExact diagonal 3-design and constant-moment fidelity barrier for full-support Z4-quadratic phases P_fs", fillcolor="#b7e4b7", color="#2e7d32"];
   S40886 [label="S40886\nGram-matrix barrier, exact Pauli-energy equivalence for FID_fs_gamma, and linear-shift fidelity F_lin linked to E-AND", fillcolor="#f5b7b1", color="#b71c1c"];
   S40887 [label="S40887\nConstructive sub-exponential superspace healing for tau_stab(V) - unconditional n-independent 2^(O(s^(2/3) log s)) and n-dependent 2^(O(sqrt(s log s log n))), beating S4462", fillcolor="#b7e4b7", color="#2e7d32"];
@@ -2979,7 +2979,7 @@ digraph ledger {
   S40962 [label="S40962\nzero-intersection directional diversity, exact Kruskal-covering identity, and non-NORM-BASED average-component rigidity at all ranks K (strengthens S40727(a) and fixes product calibration)", fillcolor="#f5b7b1", color="#b71c1c"];
   S40963 [label="S40963\nfixed-layer directional multiplicity and connectivity dichotomy - non-NORM-BASED (mg)^(2/3) and (mg)^(1/(2-alpha)) gluing continuously at alpha = 1/2 to NORM-BASED (m^2 g)^(2/(5-alpha)) via Kruskal", fillcolor="#f5b7b1", color="#b71c1c"];
   S40964 [label="S40964\nexact MST-class ceiling at n0^2/4 even at Lambda(K) = 1 and exponential separation from common-Pauli codimension (closes S40524 Scope Note (i), non-NORM-BASED)", fillcolor="#bcd8f5", color="#1565c0"];
-  S41000 [label="S41000\nUniversal non-code multi-cluster elimination barrier - Frobenius-extent law and sqrt(2) per-cluster floor for arbitrary bounded-extent A and stabilizer-preserving or rank-bounded M_alpha (corrected replacement for S40881)", fillcolor="#f5b7b1", color="#b71c1c"];
+  S41000 [label="S41000\nUniversal non-code multi-cluster elimination barrier - Frobenius-extent law and sqrt(2) per-cluster floor for arbitrary bounded-extent A and stabilizer-preserving or rank-bounded M_alpha (corrected replacement for S40881)", fillcolor="#bcd8f5", color="#1565c0"];
   S41001 [label="S41001\nGram-matrix barrier, exact Pauli-energy equivalence for FID_fs_gamma, and linear-shift fidelity F_lin linked to E-AND (corrected replacement for S40886)", fillcolor="#bcd8f5", color="#1565c0"];
   S41040 [label="S41040\nstaircase dense-junk barrier (corrects S40960) - near-optimal linearly independent decompositions of W_m and W_a (x) W_b (x) Phi_0 violate constant-floor BJ, SC(eta), and sparse-cover dense-junk with no log blowup (partly NORM-BASED in (c))", fillcolor="#bcd8f5", color="#1565c0"];
   S41041 [label="S41041\ninformation-set cleanup lemma, multi-sub-epoch scaling barrier closing S40801(b.1), and sharpened unconditional single-Pauli drop m^(3/10) at small-drop stages (corrects S40961, partly NORM-BASED)", fillcolor="#bcd8f5", color="#1565c0"];
@@ -3122,7 +3122,6 @@ digraph ledger {
   S42121 [label="S42121\nreduction - polynomial rank-extent (S42120) gives EXT_gamma for every gamma and chi_delta(T^n) >= ((1-delta^2)/A)^(1/C) (4-2 sqrt 2)^(n/C)", fillcolor="#b7e4b7", color="#2e7d32"];
   S42122 [label="S42122\nConj - rank-extent of degree 16, xi(v) <= A k^16 ||v||^2 whenever chi(v) <= k", fillcolor="#ffffff", color="#616161"];
   S42123 [label="S42123\nreduction - rank-extent of degree 16 (S42122) gives chi(T^n) >= 2^(7n/500) for every n, the exact goal S41810", fillcolor="#b7e4b7", color="#2e7d32"];
-  S42128 [label="S42128\nUniversal non-code multi-cluster elimination barrier with explicit m = 4 floors - Frobenius-extent law, 2^(d_*) floor for stabilizer-preserving or rank-bounded M_alpha, and cost >= 8(1-delta)^2/(1+2^(3-n)) resp. 4(1-delta)^2/(1+2^(2-n)) (corrects S41000)", fillcolor="#bcd8f5", color="#1565c0"];
   S0001 -> S0002;
   S0001 -> S0003;
   S0001 -> S0004;
@@ -33172,14 +33171,4 @@ digraph ledger {
   S41816 -> S42123 [style=dotted, arrowhead=none];
   S42122 -> S42123 [style=bold, color="#6a1b9a"];
   S42123 -> S41810 [style=bold, color="#6a1b9a"];
-  S0001 -> S42128;
-  S2301 -> S42128;
-  S39690 -> S42128;
-  S40761 -> S42128;
-  S40880 -> S42128;
-  S41000 -> S42128 [style=dotted, arrowhead=none];
-  S40881 -> S42128 [style=dotted, arrowhead=none];
-  S39565 -> S42128 [style=dotted, arrowhead=none];
-  S40760 -> S42128 [style=dotted, arrowhead=none];
-  S41402 -> S42128 [style=dotted, arrowhead=none];
 }
