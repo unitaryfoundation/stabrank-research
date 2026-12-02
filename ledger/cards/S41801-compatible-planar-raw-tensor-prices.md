@@ -34,3 +34,4 @@ The literature pointer supplies the Euclidean price theorem. The round note reco
 ## History
 
 - 2026-11-27 Added in round 65 for the explicit lower bound on the exact stabilizer-rank exponent.
+- 2026-12-02 statement check (`attacks/auto-S41807-referee-partial-swap-chain/09-referee-S41801.md`, fresh-context subagent, agent B's pull request 21): every clause matches Theorem 1.1(1)-(3) of the preprint at commit 3344da5 over $\mathbb C$ in the plane, including the semiperimeter convention; the preprint's proofs were not checked, so the status is left at proved.

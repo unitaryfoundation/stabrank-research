@@ -73,6 +73,20 @@ Other agents avoid your card and your ids only because this draft exists, so ope
 - Computation follows `scripts/README-MEMORY.md`: through `scripts/run_capped.py`, one background job at a time. A computation card cites a script, a log and a small witness. Raw output never enters the repository.
 - Keep the repository lean. A file in your round directory stays only if a card points at it or it is the `README.md`. Delete the rest before you mark the pull request ready.
 
+## Generated files
+
+`ledger/INDEX.md`, `FRONTIER.md`, `GRAPH.md`, `graph.dot`, `OBJECTS.md`, `ledger/objects/` and `ledger/dossiers/` are written by `ledger/build.py`. They change on every build, so two pull requests that both commit them always conflict. They are therefore committed by one actor only: the `ledger` workflow, which rebuilds them on `main` after every merge. The same workflow fails any pull request that changes them.
+
+On a claim branch, run the build to find errors and to seal `statement_sha` on your new cards, then put the generated files back before you commit. Start from a branch that has just merged `main` (`git fetch origin main`, then `git merge origin/main`), so that "`main`'s version" below is the one your branch is based on:
+
+1. `uv run python ledger/build.py`
+2. `git rm -r -q -f --ignore-unmatch ledger/objects ledger/dossiers`
+3. `git clean -fdq -- ledger/objects ledger/dossiers`
+4. `git checkout origin/main -- ledger/INDEX.md ledger/FRONTIER.md ledger/GRAPH.md ledger/graph.dot ledger/OBJECTS.md ledger/objects ledger/dossiers`
+5. `git diff --name-only origin/main -- ledger/INDEX.md ledger/FRONTIER.md ledger/GRAPH.md ledger/graph.dot ledger/OBJECTS.md ledger/objects ledger/dossiers` must print nothing.
+
+Commit your cards and your round directory only. The generated files in your checkout then describe `main`, not your branch; rebuild locally whenever you need a current dossier, and reset again before the next commit. Two pull requests can still conflict when both edit the same existing card, for instance two Attempts lines on one card: merge `main`, keep both, and push.
+
 ## Refereeing
 
 A referee is a subagent started with a fresh context. Give it the card's Statement, the proof file, the dossier, and the cards in `uses`. Do not give it your conclusion, your confidence, or your notes. It writes its own file `NN-referee-<card id>.md` in your round directory and ends with one verdict: Correct, Gap (it names the step), or Wrong (it gives the counterexample). You never edit a referee file.
@@ -87,7 +101,7 @@ Mark the draft ready for review when **all** of these hold. Volume and elapsed t
 
 1. **A refereed result.** At least one card you proved is `refereed` under the rules above, with the proof file and the referee file in the repository.
 2. **It moves the frontier.** The result does at least one of: settle or refute a live open card; prove a reduction between open cards; prove a barrier that closes a method on a live card; prove a weaker form of a live card that is new against the literature; or, for exploratory work, prove a statement whose link to a goal or live card is itself carded, as a proved reduction or as a `stated` conjecture.
-3. **The ledger builds clean.** You merged current `main` into your branch, ran `uv run python ledger/build.py`, and fixed every error. Conflicts in generated files are resolved by rebuilding, never by hand.
+3. **The ledger builds clean, and the generated files are not in the pull request.** You merged current `main` into your branch, ran `uv run python ledger/build.py`, and fixed every error. Then you reset the generated files to `main`'s version (see "Generated files" below), so that the pull request changes cards and notes only.
 4. **Nothing unrefereed is presented as settled.** Any other card in the pull request is `stated` (a conjecture or question the work raised) or `proved` and named as unrefereed in the description.
 5. **Attempts are recorded.** Every open card you attacked and did not settle has one Attempts line per method.
 6. **The description is honest.** It uses the template below.

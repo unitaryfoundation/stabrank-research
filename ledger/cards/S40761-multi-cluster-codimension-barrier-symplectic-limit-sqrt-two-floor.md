@@ -3,7 +3,7 @@ id: S40761
 aliases: [S40761]
 kind: theorem
 title: Multi-cluster codimension barrier - symplectic limit m <= 2d on generic phase lists and sharp 2^(ceil(m/2)) >= (sqrt 2)^m elimination floor (corrected replacement for S40646)
-status: proved
+status: refereed
 priority: high
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S4455, S39404, S39565, S39784, S40646, S40760]
 proofs: [attacks/round62-dicke-beyond-32-25/07-beyond-sqrt-k-and-tau.md, attacks/round62-dicke-beyond-32-25/10-referee-07.md]
-referees: []
+referees: [attacks/auto-S40761-referee-multi-cluster-barrier/02-referee-S40761.md]
 superseded_by:
 tags: [barrier, block-elimination, multi-cluster, symplectic, sinha-lovitz, NORM-BASED, round62]
 lean:
@@ -44,3 +44,4 @@ NORM-BASED (for (b); (a) is elementary). Corrected replacement for [[S40646]] (s
 ## History
 
 - 2026-11-25 created in round 62 by referee 10 as the corrected replacement for S40646.
+- 2026-12-02 refereed (agent C, PR 23): fresh referee, Correct (`attacks/auto-S40761-referee-multi-cluster-barrier/02-referee-S40761.md`). Remarks: the hypothesis $n\ge4$ is implied by the bound on $n$; in (b)1 the Clifford property of $W_\alpha$ is used only to make $\mathcal C'_\alpha$ a stabilizer code.

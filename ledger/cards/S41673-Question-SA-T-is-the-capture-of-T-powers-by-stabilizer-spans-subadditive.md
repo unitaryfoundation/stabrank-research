@@ -52,6 +52,7 @@ Round 66 (`attacks/round66-exponent-push/19-exact-capture-S41812-and-seed-compre
 ## Attempts
 
 - 2026-11-28 `attacks/round66-exponent-push/19-exact-capture-S41812-and-seed-compression-routes.md` **partial**: exact top-2 stabilizer fidelities of $|T\rangle^{\otimes n}$ settle all 2-dimensional stabilizer spans for every $n\ge 1$ and all stabilizer spans at $n\le 6$ ([[S41819]]); first remaining open case is $(n, \dim W) = (7, 3)$.
+- 2026-12-02 `attacks/auto-S41673-three-dim-spans/01-three-dim.md` **partial**: code capture $\|P_CT^{\otimes n}\|^2\le F^{n-D}$ ([[S42040]]) settles every span with $\dim W\ge\xi^{D(W)}$ ([[S42041]]), and orthogonal splitting settles 3-dimensional spans with a distance-1 pair ([[S42042]]); open 3-dimensional case: no common stabilizer beyond rank $n-7$ and no distance-1 pair. The perturbative bound around the closest pair fails because the 2-dimensional bounds of [[S41819]] without top states are not sharp; Gram conditioning alone fails (smallest Gram eigenvalue 0.124 for 3-qubit triples).
 
 ## History
 
