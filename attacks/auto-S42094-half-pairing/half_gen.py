@@ -138,14 +138,29 @@ def run_factors(ns, cmax=4):
     return max(hist), dict(sorted(hist.items())), len(sets)
 
 
+def zero_sum_packing(ns):
+    """Max number of disjoint sub-multisets of ns, each with a signed sum 0."""
+    ns = tuple(sorted(ns))
+    m = len(ns)
+    zs = [S for S in range(1, 1 << m)
+          if any(sum(ns[j] * (1 - 2 * (e >> j & 1)) for j in range(m) if S >> j & 1) == 0
+                 for e in range(1 << m))]
+
+    def best(avail):
+        return max([1 + best(avail & ~S) for S in zs if S & avail == S] + [0])
+    return best((1 << m) - 1)
+
+
 if __name__ == "__main__" and sys.argv[1] == "--psi":
     # half_gen.py --psi m nmax: every multiset of m indices n_j in 1..nmax
     m, nmax = int(sys.argv[2]), int(sys.argv[3])
     for ns in itertools.combinations_with_replacement(range(1, nmax + 1), m):
         c, hist, n = run_factors(list(ns))
+        p = zero_sum_packing(ns)
         flag = "" if c <= m // 2 else "  <-- exceeds floor(m/2)"
-        print(f"n={ns}: max cost {c}, floor(m/2)={m // 2}, {n} zero sets, "
-              f"histogram {hist}{flag}", flush=True)
+        flag += "" if c == p else "  <-- differs from zero-sum packing"
+        print(f"n={ns}: max cost {c}, floor(m/2)={m // 2}, zero-sum packing {p}, "
+              f"{n} zero sets, histogram {hist}{flag}", flush=True)
 elif __name__ == "__main__":
     mmax = int(sys.argv[1])
     for m in range(1, mmax + 1):

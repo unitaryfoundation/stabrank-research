@@ -29,3 +29,4 @@ with $s_0=|00\rangle+i|11\rangle$ and $U=X_2S_1^\dagger$ a Clifford with $U^2=Z_
   - $\tau=\pm i$ is circular (a Clifford unitary, not a fusion).
 
   $L\not\equiv0$ is the same obstacle as case 4. New script `half_gen.py` reproduces $c^*(k)$ for $k\le4$. HALF_gen holds for factors $T,R$ with $m\le4$ and for all $\Psi_n$, $n\le4$, with $m=3$. The run for $m\le6$ with factors $T,R$ is in progress.
+- Run 21. The $T,R$ run for $m\le6$ finished (`half_gen_TR6.log`): HALF_gen holds, with $c=\lfloor m/2\rfloor$ only when the factors pair up. `04-zero-sum.md` states the sharper conjecture ZSP: the maximal cost equals the zero-sum packing $\pi(\mathbf n)$, the largest number of disjoint subsets with a vanishing signed sum of fusion indices. This matches all 165 multisets with $m=3$, $n_j\le9$ and all 70 with $m=4$, $n_j\le5$. It also matches all 126 with $m=5$, $n_j\le5$ (`half_gen_psi5.log`).
