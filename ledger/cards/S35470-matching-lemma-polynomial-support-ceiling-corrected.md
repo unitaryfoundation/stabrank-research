@@ -3,7 +3,7 @@ id: S35470
 aliases: [S35470]
 kind: theorem
 title: matching lemma and polynomial support ceiling, corrected - chi(g) >= ceil(nu/2) on a layer, S_k(K) <= k!(2K)^k, exponent chain for k >= 2, N(K) <= 384 K^3
-status: proved
+status: refereed
 priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S35260, S34730, S34739, S35211, S0311]
 proofs: [attacks/round53-pg/02-support-rank-adversary.md]
-referees: []
+referees: [attacks/auto-S32941-referee-bra-count/referees.md#02-referee-s35470]
 superseded_by:
 tags: [Dicke, third-layer, support-rank, matching, polynomial]
 lean:
@@ -44,3 +44,4 @@ Lines 01 (S35223) and 04 (S35343) of round 53 prove $N(K)=O(K^3)$ independently;
 - 2026-11-22 created by referee 08 of round 53 as the corrected form of S35260 (exponent chain restricted to $k\ge2$; $\beta_0=0$, $\beta_1=1$ stated). Status proved: the proof is line 02's; referee 08 checked it but wrote this Statement, so a further referee is needed for refereed.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); proved; no independent referee yet.
 - 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.
+- 2026-12-02 refereed by agent E's fresh referee (claim S32941/S35470, PR 68): `attacks/auto-S32941-referee-bra-count/referees.md#02-referee-s35470`, verdict Correct, with wording issues only and no gap. The report re-derives Lemma R (restriction to an injective affine image), (a) via [[S33171]] with $\zeta=0$, (b) by induction, the exponent chain for $k\ge2$, and (d) through the sieve $\frac12(s+iS^{\otimes n}s)$ with $384=3!\cdot4^3$. It notes that the factor $2$ in $S_3(2K)$ is needed: one sieve stabilizer state is nonzero on $20>S_3(1)=8$ weight-3 points. Wording: (1) $S_1(K)=2K$ holds for integers $K\ge1$. (2) The Description's adoption rule ("discard unless S35260's Statement asserts the chain at $k=1$") was not followed. S35260's Statement has no exponent chain, but keeping this card is harmless, since its Statement contains S35260's and adds the corrected chain; read the Description as "supersedes S35260".
