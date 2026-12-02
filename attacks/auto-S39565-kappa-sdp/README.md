@@ -28,3 +28,7 @@ Computation through `scripts/run_capped.py`, one background job at a time.
 ## Log
 
 - 2026-12-02 run 32: claimed.
+- 2026-12-02 run 33: `kappa_sdp.py` written; it solves the SDP with Clarabel through a real embedding.
+  - Validation: 60 stabilizer states at $n=2$ and 1080 at $n=3$.
+  - At $n=3$, $k=2$, local search finds $\kappa=2.4=\frac{12}5$, the S42214 seed span $\{|000\rangle,|{+}{+}{+}\rangle\}$. So $\kappa=\xi_V$ there.
+  - Background job: $n=3$, $k=3..6$, 600 proposals each.
