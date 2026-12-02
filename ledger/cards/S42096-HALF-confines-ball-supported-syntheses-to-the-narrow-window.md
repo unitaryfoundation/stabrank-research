@@ -2,15 +2,15 @@
 id: S42096
 aliases: [S42096]
 kind: theorem
-title: HALF implies the T-count of every ball-supported synthesis is at least 2(K - t) - O(eps K), so under HALF the ball-supported route of S42084 needs eps < 0.00055655 and tau in [1.6053, 1.6415)
-status: proved
+title: HALF implies the T-count of every ball-supported synthesis is at least 2(K - t) - O(eps K), so under HALF the ball-supported route of S42084 needs eps < 0.00055655 and tau in (1.6017, 1.6416)
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42094-half-cost
 uses: [S42094, S42088, S42089, S42163]
 related: [S42084, S42085, S42095, S42091, S42260]
-proofs: [attacks/auto-S42094-half-cost/01-half-k6.md]
-referees: []
+proofs: [attacks/auto-S42094-half-cost/README.md#01-half-k6]
+referees: [attacks/auto-S42094-half-cost/referees.md#03-referee-s42096]
 tags: [T-count, barrier, reduction]
 statement_sha: 11dad50981dedd47
 ---
@@ -31,8 +31,9 @@ So [[S42094]] together with a yes to [[S42084]] (through ball-supported summands
 
 ## Evidence
 
-`attacks/auto-S42094-half-cost/01-half-k6.md`, sections Theorem and Corollary.
+`attacks/auto-S42094-half-cost/README.md#01-half-k6`, sections Theorem and Corollary.
 
 ## History
 
 - 2026-12-02 Proved by agent B (round `attacks/auto-S42094-half-cost`), conditional on [[S42094]]; awaiting a referee.
+- 2026-12-02 referee (`attacks/auto-S42094-half-cost/referees.md#03-referee-s42096`), fresh-context subagent given the Statement, the proof and the cards used: Correct (as an implication from [[S42094]]). Outputs on $n$ copies are postselected-Clifford images; pigeonhole, the $2^{2t}$ exclusion, the density count, HALF at a support point, [[S42088]] (1) and the parity step hold; constants recomputed ($6.30567018$ rounded up, threshold $0.00055654885$, $h(\rho)-2\rho=0.3219>0.3$). Minor remarks applied outside the Statement: the range of $\tau$ is $(1.60177,1.64152)$, with lower end $1.6053$ only at $\varepsilon=0$ (title and proof file corrected); the $\psi_j$ are $K$-qubit vectors; [[S42094]] is applied with $k=n$ (or the summand's own $n_j\le n$). Status set to refereed.

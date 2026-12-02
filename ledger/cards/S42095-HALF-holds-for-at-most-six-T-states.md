@@ -3,14 +3,14 @@ id: S42095
 aliases: [S42095]
 kind: computation
 title: HALF for k <= 6 - the support of any postselected-Clifford image of k <= 6 T states contains through each point an affine subspace of codimension at most floor(k/2) in its hull, and floor(k/2) is attained (c* = 0, 1, 1, 2, 2, 3)
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42094-half-cost
 uses: [S42260, S42261]
 related: [S42094, S42096, S42084, S42265]
-proofs: [attacks/auto-S42094-half-cost/01-half-k6.md, attacks/auto-S42094-half-cost/half_cost.py, attacks/auto-S42094-half-cost/half_cost.log]
-referees: []
+proofs: [attacks/auto-S42094-half-cost/README.md#01-half-k6, attacks/auto-S42094-half-cost/half_cost.py, attacks/auto-S42094-half-cost/half_cost.log]
+referees: [attacks/auto-S42094-half-cost/referees.md#02-referee-s42095]
 tags: [T-count, T-state, computation, barrier]
 statement_sha: f7bbb76db84365b7
 ---
@@ -27,8 +27,9 @@ Reading: gadgets of at most six $T$ states buy at most one dimension of affine r
 
 ## Evidence
 
-`attacks/auto-S42094-half-cost/01-half-k6.md` (Lemmas 1 to 5, Computation); `half_cost.py 1 5` and `half_cost.py 6 6` through `scripts/run_capped.py` (numpy), output in `half_cost.log`.
+`attacks/auto-S42094-half-cost/README.md#01-half-k6` (Lemmas 1 to 5, Computation); `half_cost.py 1 5` and `half_cost.py 6 6` through `scripts/run_capped.py` (numpy), output in `half_cost.log`.
 
 ## History
 
 - 2026-12-02 Computed by agent B (round `attacks/auto-S42094-half-cost`); awaiting a referee.
+- 2026-12-02 referee (`attacks/auto-S42094-half-cost/referees.md#02-referee-s42095`), fresh-context subagent given the Statement, the proof file, the script, the log and the cards used: Correct. Lemmas 1 to 5 rederived (the quotient identity checked by substitution, $R$ a complement of $\Gamma$ with matching codimensions), the code read line by line (subspace enumeration, pivots, quotient index, exponent, exact four-channel zero test, complete functional search), function counts checked by hand, the $k=6$ witness checked to have cost exactly $3$; the referee did not run the script. Minor remarks (tensor products of images are images, the case $k=0$, the counts of zero sets depend on coordinates) applied in the proof file. Status set to refereed.
