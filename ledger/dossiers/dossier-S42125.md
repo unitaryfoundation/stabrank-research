@@ -26,6 +26,7 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 - [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]: 2026-11-25 **barrier** `attacks/round62-dicke-beyond-32-25/13-noncode-clifford-elimination-and-fid.md`: classified all rank-$\ge 2$ stabilizer-preserving linear maps as $c W \Pi_{\mathcal{K}}$ (`S40880`) and proved that every identity $I - A = \sum \lambda_\alpha M_\alpha$ with arbitrary bounded-extent $A$ (including non-code Clifford operators $2^{-r}U\Pi_{\mathcal{M}}$) and stabilizer-preserving (or rank-$\le 2^{n-d_*}$) $M_\alpha$ still pays at least $(1 - o(1)) 2^{\lceil m/2 \rceil} \ge (1 - o(1))(\sqrt{2})^m$ (`S41000`).
 - [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/20-pauli-energy-and-elementary-tau-sharpening.md`: proved exact qubit reduction $\mathcal S_{\mathrm{opt}}(s) \le 2s \cdot \mathcal S_{\mathrm{opt}}(s, \lfloor 2(s-1)\log_2(2s)\rfloor)$ and exponential separation between projected SDP (`FID`) and full SDP (`EXT`) at $\dim V = 1$ ([[S41162]]), and showed [[S39565]] implies the strictly weaker degree-4 Bell-projector target [[S41166]] ([[S41168]]); code-merging + branching superspace healing stops at $\gamma = 1/2$ ([[S41160]], [[S41161]]).
 - [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]: 2026-11-25 **barrier** `attacks/round62-dicke-beyond-32-25/26-attacking-SRE-bell-projector.md`: tested sharpening `S41168` from $\Psi_2\ge\xi^{-4}$ to $\Psi_2\ge\xi^{-3}$ and multi-coset splitting via `S41280(1)`; $|f_8^-\rangle^{\otimes k}$ refutes $\Psi_2\ge\xi^{-3}$ ([[S41480]](2b)), and vector-blind coset-splitting recursions stall at $\gamma=\frac12$ ([[S41402]]).
+- [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]: 2026-12-02 **stalled** `attacks/auto-S39565-dual-witness/README.md`: single-Pauli split with a qubit count, $S(t,n)\le S(t-a_-,n-1)+S(t-a_+,n-1)$, which gives $\gamma<\frac12$ if every node has a Pauli fixing $t^{1-\gamma}$ of the states; the leaves without a heavy Pauli (such as the compressed chain [[S40641]]) need their own extent bound, a statement as hard as [[S4580]]. Side finding: the compressed chain's span has the stabilizer basis $\psi_k=\prod_{j\le k}i^{\ell_j}$ with a Toeplitz Gram bounded below, so its extent is $O(s)$ and its small $\lambda_{\min}$ is a basis artefact.
 
 ## Chains to the goal and to milestones
 
@@ -33,7 +34,7 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 Proving it would settle: [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] (`*`: only through a reduction that is not proved).
 
-Open cards that would settle it: [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S4580-Q-tau-subexponential-in-root-s|S4580]].
+Open cards that would settle it: [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S42120-Q-polynomial-rank-extent|S42120]] [[S4580-Q-tau-subexponential-in-root-s|S4580]].
 
 ## What it rests on (3 cards in the `uses` cone)
 
@@ -76,5 +77,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2251 cards; by this card's tags: [[object-S0001--extent|extent]] (55), [[object-S0001--sinha-lovitz|sinha-lovitz]] (49)
+- [[object-S0001]] stabilizer rank chi and the T state: 2255 cards; by this card's tags: [[object-S0001--extent|extent]] (59), [[object-S0001--sinha-lovitz|sinha-lovitz]] (50)
 

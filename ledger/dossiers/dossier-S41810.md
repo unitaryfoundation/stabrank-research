@@ -28,7 +28,7 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 - this card is a final goal
 
-Open cards that would settle it: [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]].
+Open cards that would settle it: [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] [[S42122-Conj-rank-extent-degree-16|S42122]].
 
 ## What it rests on (2 cards in the `uses` cone)
 
@@ -47,6 +47,7 @@ _no live card lists it in `uses`_
 ## Reductions
 
 - into it: [[S41812-sharp-capture-implies-explicit-exact-exponent|S41812]] **refereed** Sharp span capture would give an exact exponent of at least 0.2284 (theorem); assumes [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]]
+- into it: [[S42123-reduction-rank-extent-degree-16-gives-c-T-at-least-0.014|S42123]] **refereed** reduction - rank-extent of degree 16 (S42122) gives chi(T^n) >= 2^(7n/500) for every n, the exact goal S41810 (theorem); assumes [[S42122-Conj-rank-extent-degree-16|S42122]]
 
 ## Related
 
@@ -67,6 +68,7 @@ _no live card lists it in `uses`_
 - [[S0023-Conj-superquadratic|S0023]] **proved** Superquadratic exact stabilizer rank of T powers (theorem)
 - [[S0300-spanning-number-and-exponents|S0300]] **refereed** spanning number S(U), S(m); exponents c_T, c_sym, c_psi (definition)
 - [[S41821-ramond-collapsed-crossing-and-clifford-decoupling-to-dicke|S41821]] **proved** Ramond zero-mode collapsed crossing and pure-unitary Clifford reduction to a single binary Dicke state (theorem, declared refereed)
+- [[S42122-Conj-rank-extent-degree-16|S42122]] **open** Conj - rank-extent of degree 16, xi(v) <= A k^16 ||v||^2 whenever chi(v) <= k (conjecture)
 
 ## Dead ends nearby
 
@@ -79,5 +81,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0300]] spanning number S(U), S(m); exponents c_T, c_sym, c_psi: 49 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2251 cards; by this card's tags: [[object-S0001--t-state|t-state]] (110)
+- [[object-S0001]] stabilizer rank chi and the T state: 2255 cards; by this card's tags: [[object-S0001--t-state|t-state]] (112)
 

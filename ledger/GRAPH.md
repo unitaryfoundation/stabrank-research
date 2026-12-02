@@ -3124,6 +3124,10 @@ graph LR
   S42005["S42005 Q - is the ratio R_2 / C_2 of a bilinear rank method bounded - largest rank of Phi(psi x psi) against largest rank on products of two stabilizer states"]:::deprecated
   S42006["S42006 barrier for degree-k rank methods - a k-linear map to matrices has rank at least ((N+1)/(2N))^k B_k on some product of k stabilizer states, B_k its largest rank on product vectors; so R_k ‹ 2^k C_k and the count chi^k ≥ R_k / C_k certifies at most rank 2"]:::refereed
   S42007["S42007 Q - can a symmetric degree-k rank method certify stabilizer rank 3 - is R_k / C_k^sym ever above k + 1 for a linear map on Sym^k"]:::open
+  S42120["S42120 Q - is the optimal rank-extent function polynomial, S_opt(k) ≤ A k^C"]:::open
+  S42121["S42121 reduction - polynomial rank-extent (S42120) gives EXT_gamma for every gamma and chi_delta(T^n) ≥ ((1-delta^2)/A)^(1/C) (4-2 sqrt 2)^(n/C)"]:::refereed
+  S42122["S42122 Conj - rank-extent of degree 16, xi(v) ≤ A k^16 ||v||^2 whenever chi(v) ≤ k"]:::open
+  S42123["S42123 reduction - rank-extent of degree 16 (S42122) gives chi(T^n) ≥ 2^(7n/500) for every n, the exact goal S41810"]:::refereed
   S42124["S42124 square-rank transfer - S_opt(K) ≤ (2K+1) M(K,d) (2^(floor(K/r)+1) - 1) with d = floor((4r-6) log2(2K)), M(t,d) the worst extent of rank-t vectors on d qubits"]:::refereed
   S42125["S42125 Conj MESO - n-qubit vectors of stabilizer rank at most n^(2-eps) have extent at most 2^(C n^(1-eps))"]:::open
   S42126["S42126 reduction - MESO (S42125) with exponent eps implies EXT_gamma (S39565) for every gamma › (1-eps)/(2-eps)"]:::refereed
@@ -33148,6 +33152,35 @@ graph LR
   S42006 -.-> S42007
   S42002 -.-> S42007
   S42005 -.-> S42007
+  S0001 --> S42120
+  S2301 --> S42120
+  S39565 -.-> S42120
+  S41811 -.-> S42120
+  S42122 -.-> S42120
+  S0001 --> S42121
+  S0040 --> S42121
+  S2301 --> S42121
+  S4550 --> S42121
+  S41811 -.-> S42121
+  S42123 -.-> S42121
+  S42120 ==> S42121
+  S42121 ==> S39565
+  S42121 ==> S41800
+  S42121 ==> S41583
+  S0001 --> S42122
+  S2301 --> S42122
+  S42120 -.-> S42122
+  S39565 -.-> S42122
+  S41810 -.-> S42122
+  S0001 --> S42123
+  S0040 --> S42123
+  S2301 --> S42123
+  S4550 --> S42123
+  S42121 --> S42123
+  S42120 -.-> S42123
+  S41816 -.-> S42123
+  S42122 ==> S42123
+  S42123 ==> S41810
   S0001 --> S42124
   S2300 --> S42124
   S2301 --> S42124
