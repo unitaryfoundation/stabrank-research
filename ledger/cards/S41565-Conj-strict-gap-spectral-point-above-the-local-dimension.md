@@ -3,14 +3,14 @@ id: S41565
 aliases: [S41565]
 kind: theorem
 title: strict-gap spectral point (Liu-Zhou Claim 1) - EPR pairs cost at most 2^(2/3) and some tensor of format 2^j x 2^j x 2^j has value above 2^j
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-26
 round: attacks/round64-spectral-point
 uses: [S41561, S41562, S41563, S41564, S41566]
 related: [S41562, S41563, S41564, S41570, S0023]
-proofs: [attacks/round65-exponent/liu-zhou-source-check.md, "https://hexagonmath.org/pdf/2611.01073v1"]
-referees: []
+proofs: [attacks/round65-exponent/liu-zhou-source-check.md, attacks/round64-spectral-point/01-liu-zhou-analysis.md, "https://hexagonmath.org/pdf/2611.01073v1"]
+referees: [attacks/auto-S41569-referee-liu-zhou-chain/02-referee-S41565.md]
 superseded_by:
 tags: [asymptotic-spectrum, tensor, T-state, lower-bound, round64]
 lean:
@@ -37,3 +37,4 @@ Liu and Zhou, Section 2 ("A spectral point with a strict gap"). Analysis: `attac
 
 - 2026-11-26 created while carding Liu–Zhou.
 - 2026-11-27 Settled by Liu–Zhou, Claim 1, using [[S41562]], [[S41563]], [[S41564]], and [[S41566]].
+- 2026-12-02 referee (`attacks/auto-S41569-referee-liu-zhou-chain/02-referee-S41565.md`, fresh-context subagent, agent B's pull request 28): Correct conditional on [[S41562]], [[S41563]], [[S41564]] as stated; the witness lies in $V_j$ for the point on $\{A,B,C,M\}$ and the EPR bound holds with equality. Minor: the first proof pointer is only a summary, so the round-64 analysis (Section 4) was added to `proofs`. The OAI26 inputs are checked separately (pull request 26). Status set to refereed.

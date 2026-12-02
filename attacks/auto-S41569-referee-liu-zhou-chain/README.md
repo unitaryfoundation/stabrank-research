@@ -35,4 +35,17 @@ Liu-Zhou source check and, where it is reachable, the preprint. `refereed` only 
 
 ## Log
 
-- 2026-12-02 run 4: claim opened.
+- 2026-12-02 run 4: claim opened (pull request 28); overlap check after opening: none.
+- Four fresh-context referees started: 01/02 (S41566, S41565), 03/04/05 (S41569, S41570,
+  S41571), 06/07 (S41574, S41578), 08/09 (S41579, S41651). The Liu-Zhou PDF is not in the
+  repository (the note cites `2611.01073v1.pdf` at the root); referee 01/02 may fetch it.
+- All nine verdicts Correct (files 01 to 09); all nine cards set to refereed with History lines.
+  Referee 01/02 fetched the preprint and matched S41566 to Liu-Zhou's proof of Claim 1 (p. 4).
+  S41565 gained `01-liu-zhou-analysis.md` as a proof pointer (the source check is a summary).
+- Local build after merging main: clean. S41569, S41571, S41574, S41578, S41579, S41651 are
+  effectively refereed; S41565 and S41570 are effectively `proved` via S41562 (the OAI26 inputs,
+  claimed by pull request 26). So $c_T>0$ now rests only on the OAI26 preprint.
+- Minor points not acted on (Statements immutable): S41566 is a reduction with empty
+  `assumes`/`concludes`; S41579 leaves two one-line steps implicit; S41651's Chernoff step uses
+  $\Pr[\mathrm{Bin}>\lfloor\kappa N\rfloor]\le\Pr[\mathrm{Bin}\ge\kappa N]$ silently; S0023's
+  sealed Statement also names the $\chi_\delta$ version, which S41571 does not cover (that is S41800).
