@@ -6,7 +6,7 @@ Why this card (owner rule): a live card from the Weights section with refereed c
 [[S43023]] -> [[S42221]]; [[S42223]] -> [[S41583]]; [[S41584]] -> [[S41800]] (all refereed).
 It is also tied to the goal [[S43105]]: a fidelity bound of degree $D$ gives $c_T\ge\theta/D$ with $\theta=\log_2(4-2\sqrt2)$, and $0.07$ needs $D\le3.26$ (FID_3, card S43106 in PR 104, unmerged, named here only).
 
-Ids reserved: S43150-S43189 (main ends at S43105; PR 104 holds S43106-S43145).
+Ids reserved: S43190-S43229 (main ends at S43105; PR 104 holds S43106-S43145, PR 106 holds S43146-S43185).
 
 ## Plan
 
