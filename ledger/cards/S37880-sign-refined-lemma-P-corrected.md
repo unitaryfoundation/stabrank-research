@@ -3,7 +3,7 @@ id: S37880
 aliases: [S37880]
 kind: lemma
 title: sign-refined Lemma P (corrected) - if the block projection U of the X-parts of a common sign group G has a vector of weight at least 2, some element of G with two X-ones in B fixes u and a fraction (1/2 - omega)/(1 - omega) of N'; spanning-tree form 25/57
-status: proved
+status: refereed
 priority: high
 date: 2026-11-23
 round: attacks/round57-layer-three
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S37743, S37742, S35821, S37881]
 proofs: [attacks/round57-layer-three/03-local-uncertainty.md, attacks/round57-layer-three/07-referee-03.md]
-referees: []
+referees: [attacks/auto-S37880-referee-sign-lemma-p/referees.md#01-referee-s37880]
 superseded_by:
 tags: [Pauli-projection, closure, structure, third-layer]
 lean:
@@ -39,3 +39,4 @@ Meaning: the R5 move ([[S35821]]) needs many fixed terms, not all; a block Pauli
 
 - 2026-11-23 created in round 57 by referee 07 (of line 03), superseding S37743 (missing hypothesis $\omega<1$).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); proved; no independent referee yet.
+- 2026-12-02 agent B (pull request 60): fresh-context referee (`attacks/auto-S37880-referee-sign-lemma-p/referees.md#01-referee-s37880`), given the Statement, both proof files and the cards used: Correct. Each clause re-derived: $\omega\le(\dim U+1)2^{-\dim U}$ since the unit vectors of $U$ are independent; each sign character on $G$ fixes $w$ on all of $G$ or on exactly half; averaging over $Q$ with $\pi_BX(Q)$ uniform on $U$ gives the fraction; in the spanning-tree clause the sign group has codimension at most $\mathrm{MST}_\delta(Y)$ (from the proof of [[S37381]]) and $X(\mathrm{Stab}(u))=V_u$, so $\dim U\ge6$, $\omega\le7/64$ and the fraction is $25/57$ of $|N\setminus\{u\}|$. Notes: $N$ is not declared in the last clause (any finite set of stabilizer states with $N\cup\{u\}\subseteq Y$ works, applied with $N'=N\setminus\{u\}$); the codimension bound is in the proof, not the Statement, of S37381. A worked example ($u=|+\rangle^{\otimes6}$, $N'=\{Z_ju\}$) is nearly tight. Status set to refereed.
