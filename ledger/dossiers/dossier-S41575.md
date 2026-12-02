@@ -64,12 +64,12 @@ _no live card lists it in `uses`_
 
 ## Related
 
-- [[S41565-Conj-strict-gap-spectral-point-above-the-local-dimension|S41565]] **proved** strict-gap spectral point (Liu-Zhou Claim 1) - EPR pairs cost at most 2^(2/3) and some tensor of format 2^j x 2^j x 2^j has value above 2^j (theorem)
+- [[S41565-Conj-strict-gap-spectral-point-above-the-local-dimension|S41565]] **proved** strict-gap spectral point (Liu-Zhou Claim 1) - EPR pairs cost at most 2^(2/3) and some tensor of format 2^j x 2^j x 2^j has value above 2^j (theorem, declared refereed)
 - [[S41568-spectral-rank-bound-chi-at-least-2-to-minus-n-over-3-times-phi|S41568]] **refereed** spectral rank bound - if EPR pairs cost at most 2^(2/3) then phi(s) <= 2^(n/3) on stabilizer states and chi(psi) >= 2^(-n/3) phi(psi) (lemma)
-- [[S41578-marginal-entropy-minorants-of-a-spectral-point-are-at-most-n-over-3|S41578]] **proved** barrier - a minorant of log2 phi linear in the three marginal entropies is at most (H_A + H_B + H_C)/3 <= n/3, the stabilizer cap, so the Fannes route to a robust gap sees nothing (proposition)
+- [[S41578-marginal-entropy-minorants-of-a-spectral-point-are-at-most-n-over-3|S41578]] **refereed** barrier - a minorant of log2 phi linear in the three marginal entropies is at most (H_A + H_B + H_C)/3 <= n/3, the stabilizer cap, so the Fannes route to a robust gap sees nothing (proposition)
 - [[S0023-Conj-superquadratic|S0023]] **proved** Superquadratic exact stabilizer rank of T powers (theorem)
 - [[S0040-capture-and-approximate-rank|S0040]] **refereed** capture cap_M, approximate rank chi_delta, fidelity F (definition)
-- [[S41579-liouville-transfer-exact-rank-above-r-gives-approximate-rank-above-r-at-tiny-delta|S41579]] **proved** Liouville transfer - if chi(T^n) > r then every span of r stabilizer states is at distance >= 2^(-n(r+1)) from T^n, so chi_delta(T^n) >= min(chi(T^n), ceil(log2(1/delta)/n) - 1) (proposition)
+- [[S41579-liouville-transfer-exact-rank-above-r-gives-approximate-rank-above-r-at-tiny-delta|S41579]] **refereed** Liouville transfer - if chi(T^n) > r then every span of r stabilizer states is at distance >= 2^(-n(r+1)) from T^n, so chi_delta(T^n) >= min(chi(T^n), ceil(log2(1/delta)/n) - 1) (proposition)
 - [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] **open** Conj TE - tiny-error exponential bound - chi_(2^(-Bm))(T^m) >= 2^(c' m) for some constants B and c' > 0 (conjecture, priority high)
 - [[S41640-robust-regularisations-phi-flat-and-chi-flat-and-the-tiny-radius-targets|S41640]] **refereed** robust regularisations phi^flat and chi~^flat (largest level that stays excluded on balls of radius 2^(-BN) around tensor powers) and the tiny-radius targets TR_phi, TR_chi (definition)
 - [[S41643-phi-flat-is-monotone-normalised-submultiplicative-power-multiplicative-and-subadditive|S41643]] **refereed** the robust regularisation phi^flat of a spectral point is monotone under local maps, normalised, submultiplicative, power-multiplicative and subadditive, with 1 <= phi^flat <= phi (proposition)
@@ -89,5 +89,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S41561]] spectral points on a party set, spectral distance d_phi, the tensors E_ab and G, the spaces V_j, asymptotic rank: 23 cards
+- [[object-S41561]] spectral points on a party set, spectral distance d_phi, the tensors E_ab and G, the spaces V_j, asymptotic rank: 24 cards
 

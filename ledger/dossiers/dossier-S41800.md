@@ -87,7 +87,7 @@ _no live card lists it in `uses`_
 
 - [[S0023-Conj-superquadratic|S0023]] **proved** Superquadratic exact stabilizer rank of T powers (theorem)
 - [[S4552-chain-theorem-for-T|S4552]] **refereed** Chain theorem for T - t log2(2t) >= (beta/8 - o(1)) n^2, exact and robust, a factor 1/beta = 4.38 above the universal rank-extent bound (theorem, priority high)
-- [[S41570-Conj-c-T-positive-exponential-stabilizer-rank-of-T-powers|S41570]] **proved** Exponential exact stabilizer rank of T powers (Liu-Zhou), c_T > 0 (theorem)
+- [[S41570-Conj-c-T-positive-exponential-stabilizer-rank-of-T-powers|S41570]] **proved** Exponential exact stabilizer rank of T powers (Liu-Zhou), c_T > 0 (theorem, declared refereed)
 - [[S41575-Conj-RG-robust-strict-gap-spectral-point-on-a-ball-around-tensor-powers|S41575]] **open** Conj RG - robust strict gap - a spectral point with EPR values at most 2^(2/3) that stays above (2^j rho)^N on a delta-ball around Psi^N (conjecture)
 - [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] **open** Conj TE - tiny-error exponential bound - chi_(2^(-Bm))(T^m) >= 2^(c' m) for some constants B and c' > 0 (conjecture, priority high)
 - [[S41671-approximate-rank-of-T-powers-is-the-capture-normalised-rank|S41671]] **refereed** approximate rank of T^m at constant error is the capture-normalised rank - (1 - delta^2) rho_m <= chi_delta(T^m) <= 2 delta^(-2) rho_m with rho_m = min over stabilizer spans of dim W / cap_W, and rho is submultiplicative (theorem)

@@ -57,7 +57,7 @@ _no live card lists it in `uses`_
 ## Related
 
 - [[S0006-QPG-upper-bound|S0006]] **refereed** QPG upper bound chi(T^n) = O(3^(n/4)), alpha <= 0.3963 (theorem)
-- [[S41570-Conj-c-T-positive-exponential-stabilizer-rank-of-T-powers|S41570]] **proved** Exponential exact stabilizer rank of T powers (Liu-Zhou), c_T > 0 (theorem)
+- [[S41570-Conj-c-T-positive-exponential-stabilizer-rank-of-T-powers|S41570]] **proved** Exponential exact stabilizer rank of T powers (Liu-Zhou), c_T > 0 (theorem, declared refereed)
 - [[S41807-rate-from-a-weighted-swap-code|S41807]] **proved** Exact T-rank exponent from the weighted enumerator of a divisible code (theorem, declared refereed)
 - [[S41808-reed-muller-weighted-moment|S41808]] **refereed** A weighted RM(2,7) block on 225 pairs certifies more than 13109/500 bits (computation)
 - [[S41809-explicit-exponent-from-partial-swaps|S41809]] **proved** Partial swaps give exact T-rank exponent at least 312059745/23309949007 (theorem, declared refereed)
