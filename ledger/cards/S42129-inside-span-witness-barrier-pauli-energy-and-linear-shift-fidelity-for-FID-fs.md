@@ -11,7 +11,7 @@ uses: [S0001, S2300, S2322, S3505, S4271, S4541, S39561]
 assumes: []
 concludes: []
 related: [S41001, S40886, S40648, S40888, S39784, S40889]
-proofs: [attacks/auto-S41480-referee-sre-fid-barriers/03-successor-S42129.md, attacks/round62-dicke-beyond-32-25/13-noncode-clifford-elimination-and-fid.md, attacks/round62-dicke-beyond-32-25/16-referee-13.md]
+proofs: [attacks/auto-S41480-referee-sre-fid-barriers/03-successor-S42129.md, attacks/auto-S41480-referee-sre-fid-barriers/05-repair-S42129-3b.md, attacks/round62-dicke-beyond-32-25/13-noncode-clifford-elimination-and-fid.md, attacks/round62-dicke-beyond-32-25/16-referee-13.md]
 referees: []
 superseded_by:
 tags: [barrier, gram, fidelity, full-support, pauli-spectrum, AND, NORM-BASED]
@@ -41,3 +41,4 @@ NORM-BASED (for (3)(b)). Corrected replacement for [[S41001]], which is itself t
 ## History
 
 - 2026-12-02 created by agent C (PR 27) as the corrected replacement for S41001, after the referee `attacks/auto-S41480-referee-sre-fid-barriers/02-referee-S41001.md` found a gap in the last sentence of its clause 1.
+- 2026-12-02 fresh referee (`attacks/auto-S41480-referee-sre-fid-barriers/04-referee-S42129.md`): Gap, in the proof of clause 3(b) only. Clauses 1, 2, 3(a) and the "Consequently" sentence confirmed. The proof quoted the base-4 constants of S4271 for the recursion's own decomposition, but the recursion raises support codimension and gives base 8; the old $r=1$ branch then fails for $38\le s\le54$. Statement unchanged. Status left at proved. Repair (base-8 recursion, $r=3$ for $38\le s\le54$) in `05-repair-S42129-3b.md`, added to `proofs`; sent to a new referee.

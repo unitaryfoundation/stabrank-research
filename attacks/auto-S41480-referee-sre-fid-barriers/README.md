@@ -33,6 +33,10 @@ in the reserved block and to a new referee.
   $G(\Phi)$ can prove $2^{-o(s)}$" is refuted by the card's own clause 3(b) when read literally).
   Status left at proved (protocol for Gap), verdict in History. Corrected card S42129 (witness
   form; proof `03-successor-S42129.md`); fresh referee started (file 04).
+- S42129: referee 04 Gap, in the proof of clause 3(b) only (base-4 constants of S4271 quoted
+  for a recursion that gives base 8; the $r=1$ branch fails for $38\le s\le54$). Statement
+  unchanged. Repair `05-repair-S42129-3b.md` ($r=3$ there); fresh referee started (file 06).
+  Flags recorded in History: S41001 (same 3(b) proof) and S4271 (base-4 constants of clauses 1-2).
 - Plan if S42129 is Correct: repoint the four cards that use S41001 (S40889, S41162, S41163,
   S41164; they use only clauses 2-3, which are word for word in S42129) to S42129, then
   deprecate S41001 with superseded_by S42129, so nothing is tainted.
