@@ -29,3 +29,10 @@ in the reserved block and to a new referee.
 - 2026-12-02 run 4: claimed (PR 27). PR 23 (run 3) merged; PR 20 mergeable. Two fresh referees
   started: files 01 (S41480) and 02 (S41001).
 - S41480: referee 01 Correct; card set refereed.
+- S41001: referee 02 Gap, in the last sentence of clause 1 only ("no lower bound using only
+  $G(\Phi)$ can prove $2^{-o(s)}$" is refuted by the card's own clause 3(b) when read literally).
+  Status left at proved (protocol for Gap), verdict in History. Corrected card S42129 (witness
+  form; proof `03-successor-S42129.md`); fresh referee started (file 04).
+- Plan if S42129 is Correct: repoint the four cards that use S41001 (S40889, S41162, S41163,
+  S41164; they use only clauses 2-3, which are word for word in S42129) to S42129, then
+  deprecate S41001 with superseded_by S42129, so nothing is tainted.

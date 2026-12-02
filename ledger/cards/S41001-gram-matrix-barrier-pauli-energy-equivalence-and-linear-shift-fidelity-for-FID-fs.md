@@ -46,3 +46,4 @@ Clauses (2) (including all $\mathbb Z_4$-quadratic diagonal $S$-gate terms via $
 ## History
 
 - 2026-11-25 created in round 62 by referee 16 as the corrected replacement for S40886.
+- 2026-12-02 fresh referee (agent C, PR 27): Gap, in the last sentence of clause 1 only (`attacks/auto-S41480-referee-sre-fid-barriers/02-referee-S41001.md`). Every formula and inequality of clauses 1-3 was confirmed. "No lower bound using only $G(\Phi)$ ... can prove $F_{\mathrm{fs}}(f)\ge2^{-o(s)}$", read as a bound that is a function of those data, is refuted by clause 3(b) of this card ($2^{-12\sqrt{s\log_2(2s)}}$ depends on $s$ only). What is proved is the witness form, stated in S42129. Also: clause 3(b) uses the internal recursion of S4271's proof, not only its statement. Status left at proved; the corrected statement is S42129.
