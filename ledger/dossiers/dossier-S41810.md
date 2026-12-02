@@ -79,5 +79,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0300]] spanning number S(U), S(m); exponents c_T, c_sym, c_psi: 49 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2247 cards; by this card's tags: [[object-S0001--t-state|t-state]] (110)
+- [[object-S0001]] stabilizer rank chi and the T state: 2249 cards; by this card's tags: [[object-S0001--t-state|t-state]] (112)
 

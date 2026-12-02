@@ -76,6 +76,9 @@ _no live card lists it in `uses`_
 - [[S2305-uniform-span-capture-and-robust-rank-fidelity-bound|S2305]] **refereed** uniform stabilizer-span capture cap_k(phi) <= S(k) F_S(phi), resolution of the MT rank-fidelity conjecture, and Omega(n^2 / log n) approximate rank for magic-state powers (theorem, priority high)
 - [[S41819-SA-T-holds-for-all-2D-spans-and-all-n-le-6|S41819]] **refereed** Subadditive capture SA_T holds for all 2-dimensional stabilizer spans (all n) and all spans at n <= 6 (theorem)
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] **open** Superquadratic stabilizer rank of T powers at fixed error (conjecture, priority goal)
+- [[S42040-code-capture-of-T-powers-is-at-most-F-to-the-codimension|S42040]] **proved** code capture - a stabilizer code of dimension 2^D captures at most F^(n-D) of T^n (sharp) (theorem)
+- [[S42041-SA-T-holds-for-spans-that-fill-xi-to-the-D-of-their-code|S42041]] **proved** SA_T holds for every stabilizer span of dimension at least xi^D, 2^D the dimension of its smallest stabilizer code (theorem)
+- [[S42042-SA-T-for-3-dimensional-spans-except-spread-triples|S42042]] **proved** SA_T for 3-dimensional stabilizer spans with a distance-1 pair or a common code of dimension at most 64 (theorem)
 
 ## Dead ends nearby
 
@@ -87,6 +90,6 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 168 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2247 cards; by this card's tags: [[object-S0001--t-state|t-state]] (110), [[object-S0001--approximate-rank|approximate-rank]] (42)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 171 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2249 cards; by this card's tags: [[object-S0001--t-state|t-state]] (112), [[object-S0001--approximate-rank|approximate-rank]] (44)
 

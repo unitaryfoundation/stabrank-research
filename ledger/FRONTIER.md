@@ -284,6 +284,9 @@ A referee file in `referees:` and status `refereed` close these.
 - [[S41807-rate-from-a-weighted-swap-code|S41807]] **Exact T-rank exponent from the weighted enumerator of a divisible code** (theorem, `attacks/round65-exponent`) — declared proved
 - [[S41808-reed-muller-weighted-moment|S41808]] **A weighted RM(2,7) block on 225 pairs certifies more than 13109/500 bits** (computation, `attacks/round65-exponent`) — declared proved
 - [[S41809-explicit-exponent-from-partial-swaps|S41809]] **Partial swaps give exact T-rank exponent at least 312059745/23309949007** (theorem, `attacks/round65-exponent`) — declared proved
+- [[S42040-code-capture-of-T-powers-is-at-most-F-to-the-codimension|S42040]] **code capture - a stabilizer code of dimension 2^D captures at most F^(n-D) of T^n (sharp)** (theorem, `attacks/auto-S41673-three-dim-spans`) — declared proved
+- [[S42041-SA-T-holds-for-spans-that-fill-xi-to-the-D-of-their-code|S42041]] **SA_T holds for every stabilizer span of dimension at least xi^D, 2^D the dimension of its smallest stabilizer code** (theorem, `attacks/auto-S41673-three-dim-spans`) — declared proved
+- [[S42042-SA-T-for-3-dimensional-spans-except-spread-triples|S42042]] **SA_T for 3-dimensional stabilizer spans with a distance-1 pair or a common code of dimension at most 64** (theorem, `attacks/auto-S41673-three-dim-spans`) — declared proved
 
 ## Refereed cards resting on unrefereed dependencies
 
