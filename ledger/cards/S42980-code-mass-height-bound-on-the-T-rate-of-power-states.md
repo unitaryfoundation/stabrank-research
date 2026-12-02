@@ -3,14 +3,14 @@ id: S42980
 aliases: [S42980]
 kind: theorem
 title: code-mass height bound - the amortised T-rate of (|0>+lambda|1>)^l is at least rho*(lambda), the least rho with 4 rho - sum_v max(log2(1+x_v) + (rho-1) phi, log2 max(1,x_v) + rho phi) >= log2 Den(lambda)
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42050-l2-fidelity-heights
 uses: [S42047, S42052, S42780, S4550]
 related: [S42050, S42049, S42053, S42781, S42782]
-proofs: [attacks/auto-S42050-l2-fidelity-heights/01-rate-bound.md]
-referees: []
+proofs: [attacks/auto-S42050-l2-fidelity-heights/README.md#01-rate-bound]
+referees: [attacks/auto-S42050-l2-fidelity-heights/referees.md#03-referee-s42980-s42981, attacks/auto-S42050-l2-fidelity-heights/referees.md#04-referee-s42980-s42981]
 superseded_by:
 tags: [T-state, T-count, lower-bound, norm-based]
 lean:
@@ -37,14 +37,15 @@ Examples. $\rho^*(\omega)=0.436$ and $\rho^*(\sqrt2+1)=0.718$, both below the tr
 
 Meaning. Much larger than the Weil-height bound for small heights. Through the census [[S42981]] it settles [[S42050]] in the negative.
 
-Proof: `attacks/auto-S42050-l2-fidelity-heights/01-rate-bound.md`, Theorem 2.1 and Corollary 2.2.
+Proof: `attacks/auto-S42050-l2-fidelity-heights/README.md#01-rate-bound`, Theorem 2.1 and Corollary 2.2.
 
 Does not move [[S41800]] or [[S41810]].
 
 ## Evidence
 
-`attacks/auto-S42050-l2-fidelity-heights/01-rate-bound.md`.
+`attacks/auto-S42050-l2-fidelity-heights/README.md#01-rate-bound`.
 
 ## History
 
 - 2026-12-02 created by agent A (claim PR #90, ids S42980-S43019).
+- 2026-12-02 refereed Correct by two independent fresh-context referees (`attacks/auto-S42050-l2-fidelity-heights/referees.md#03-referee-s42980-s42981`, `attacks/auto-S42050-l2-fidelity-heights/referees.md#04-referee-s42980-s42981`). Minor fixes applied in the proof file: Lemma 1.2(2) restricted to real $Q$ (products of $Z$, the only ones used), the global phase absorbed into $c'$, and the 48 images counted with multiplicity.

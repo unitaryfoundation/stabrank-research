@@ -4,7 +4,7 @@ usage: l2_census.py tau_max      (tau_max >= A/0.014 = 1.64152; every lambda wit
 
 For lambda = alpha/beta (alpha, beta in Z[zeta_8] coprime), the two complex places v = sigma_1, sigma_3,
 x_v = |sigma_v lambda|^2, Den = N(beta) = |sigma_1 beta|^2 |sigma_3 beta|^2, phi = log2(1/cos^2(pi/8)):
-    rho*(lambda) = least rho with 4 rho - sum_v max(log2(1+x_v), log2 max(1,x_v) + rho phi) >= log2 Den.
+    rho*(lambda) = least rho with 4 rho - sum_v max(log2(1+x_v) + (rho-1) phi, log2 max(1,x_v) + rho phi) >= log2 Den.
 The rate bound is r(lambda) >= LB(lambda) = max(1, max over the 48-element Clifford orbit of rho*), for
 non-stabilizer lambda. rho* >= log2 H, so an orbit point missing from the list has rho* > tau_max.
 Enumeration of pairs as in attacks/auto-S42161-vandermonde-heights/height_count.py (refereed complete).
@@ -51,7 +51,7 @@ def rho_star(den, x1, x2):
     for _ in range(100):
         mid = (lo + hi) / 2
         lo, hi = (lo, mid) if f(mid) >= 0 else (mid, hi)
-    return hi
+    return lo                               # rounded down: the conservative direction for a lower bound
 
 
 STAB = {(1.0, 0.0), (-1.0, 0.0), (0.0, 1.0), (0.0, -1.0)}
