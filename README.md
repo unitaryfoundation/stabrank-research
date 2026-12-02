@@ -1,6 +1,6 @@
 # Stabilizer rank of magic states and Dicke states
 
-Liu and Zhou proved that the exact stabilizer rank of $T^{\otimes n}$ grows exponentially, settling the original superquadratic goal. The partial-swap construction gives the explicit lower bound $c_T\ge 0.013387405734\ldots$. The two open goals are to raise this exponent to $0.014$ and to establish superquadratic rank at fixed approximation error. The fifth Dicke layer remains an independent milestone.
+Liu and Zhou proved that the exact stabilizer rank of $T^{\otimes n}$ grows exponentially, settling the original superquadratic goal. Their Proposition A.1 gives the explicit lower bound $c_T\ge 0.065626\ldots$ (card S43103), which rests on a lower bound on rectangular matrix multiplication that this project has not checked (S43101); the best bound free of that import is the ledger's own $c_T>0.0134620017$ (S41816). The two open goals are to raise the exponent to $0.07$ (S43105) and to establish superquadratic rank at fixed approximation error (S41800). The fifth Dicke layer remains an independent milestone.
 
 The [Round 65 guide](attacks/round65-exponent/README.md) links the settled goal, the two open questions, and the nine cards of the explicit lower bound. The [frontier](ledger/FRONTIER.md) lists the full set of reductions.
 
