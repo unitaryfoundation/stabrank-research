@@ -68,9 +68,6 @@ lean: proved: Dicke.W.Pairing.w_theorem   # optional: Lean declarations discharg
 ## Evidence
 (pointers to proofs, logs, scripts, paper sections; appendable)
 
-## Attempts
-(optional: methods tried that did not settle the card, one line each; see "Attempts")
-
 ## History
 - YYYY-MM-DD what changed
 ```
@@ -140,13 +137,24 @@ purple.
 
 ### Attempts
 
-The other sections of a card record what is known. `## Attempts` records what
-was tried and did not settle the card, so that the next agent does not walk the
-same route. One line per method:
+A card records what is known. An attempt records what was tried and did not
+settle the card, so that the next agent does not walk the same route. One line
+per method:
 
 ```
 - YYYY-MM-DD `attacks/roundNN/03-route.md` **stalled**: the method in a phrase; where it broke.
 ```
+
+**Where the line goes.** In a new file
+`ledger/attempts/<card id>-<date>-<slug>.md`, never in the card. The slug is
+the name of your round directory in lower case (letters, digits, hyphens), so
+that two pull requests cannot pick the same file name. The file holds the
+attempt lines of one pull request on one card and nothing else, and it is not
+edited after it is merged. The reason is mechanical: two pull requests that
+each append a line to the same card conflict with each other, and a pull
+request that adds a new file conflicts with nothing. Lines written into a
+card's `## Attempts` section before this rule (2026-12-02) stay where they are
+and the builder reads them too; do not add to those sections.
 
 - The pointer is the file holding the notes of the attempt (a file, as for
   `proofs`).
@@ -159,13 +167,14 @@ same route. One line per method:
 - The text names the method and says where it broke, in a sentence or two.
   Indented lines continue an entry.
 - Success is not an attempt: it changes the status and goes in History.
-- The section is append-only and stays on the card after it is settled.
+- Attempts are append-only and stay after the card is settled.
 
-The builder warns on a malformed line, shows a card's attempts at the top of
+The builder fails on an attempt file with a bad name or an unknown card id,
+warns on a malformed line, shows a card's attempts at the top of
 its dossier together with those recorded on cards one reduction away, and lists
 the attempted open cards in `FRONTIER.md`. Attempts are logged from 2026-11-24;
-earlier rounds are not backfilled wholesale (see Backfill policy), so an empty
-section on an old card does not mean nothing was tried.
+earlier rounds are not backfilled wholesale (see Backfill policy), so an old
+card with no recorded attempt does not mean nothing was tried.
 
 ### Dossiers and object indexes
 
@@ -271,8 +280,8 @@ agent's deliverable is:
   `status: proved`, add the pointer. Never touch `## Statement`;
 - for open cards it attacked and did not settle: one attempt line per method
   it tried (see Attempts), in its report when it cannot edit the ledger. The
-  coordinator appends them at merge, and a round is not closed while a card it
-  attacked has no line from it.
+  coordinator adds them as attempt files at merge, and a round is not closed
+  while a card it attacked has no line from it.
 
 Referees read a card's Statement + proof pointer and write
 `attacks/roundNN/NN-referee-MM.md`; on Correct they add it to `referees:` and set
