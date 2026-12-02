@@ -46,3 +46,7 @@ Planned steps.
   - New: the angle lemma $P_{A+B}\preceq(P_A+P_B)/(1-c)$ makes a recursion for $\kappa$ pay only for Friedrichs angles.
   - Balanced splits with loss $2^{Ck^\gamma}$ (SPLIT$_\gamma$) give $\log\mathcal S_{\rm opt}(k)=O(k^\gamma)$, hence S39565 for $\gamma<\frac12$.
   - Next: test SPLIT on the known hard spans (S41605 gadget, S40641 chain), then card the question and the reduction.
+- 2026-12-02 run 29:
+  - Added a leaf case ($\tau_{\rm stab}\le2^{Ck^\gamma}$) to SPLIT.
+  - Checked that the known hard spans satisfy SPLIT with polynomial loss (01, Section 3).
+  - Carded the question S43460 (SPLIT) and the reduction S43461 (SPLIT $\Rightarrow$ S39565). One referee is running.

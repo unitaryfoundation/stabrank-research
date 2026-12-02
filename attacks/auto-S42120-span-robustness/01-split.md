@@ -35,20 +35,29 @@ the first three summands and has norm $\cos\theta_j$ on $E_j$. So $P_A+P_B\succe
 
 ## 2. Balanced splits give rank-extent
 
-**Hypothesis SPLIT$_\gamma$ (constant $C$).** Let $V$ be spanned by $k\ge2$ stabilizer states.
-Then $V\subseteq A+B$, where $A$ and $B$ are each spanned by at most $\lceil k/2\rceil$ stabilizer
-states (any states, on the same $n$ qubits, not necessarily in $V$) and $\frac1{1-c(A,B)}\le2^{Ck^\gamma}$.
+**Hypothesis SPLIT$_\gamma$ (constant $C$).** Let $V$ be spanned by $k\ge2$ stabilizer states
+on $n$ qubits. Then (a) or (b) holds:
+- (a) (leaf) $\tau_{\rm stab}(V)\le2^{Ck^\gamma}$, with $\tau_{\rm stab}$ as in [[S40887]];
+- (b) (split) $V\subseteq A+B$, where $A$ and $B$ are each spanned by at most $\lceil k/2\rceil$
+  $n$-qubit stabilizer states (not necessarily in $V$) and $\frac1{1-c(A,B)}\le2^{Ck^\gamma}$.
 
 **Proposition.** SPLIT$_\gamma$ with $0<\gamma<1$ gives
-$\log_2\mathcal K(k)\le(1+C)\lceil\log_2k\rceil+\frac{C}{1-2^{-\gamma}}k^\gamma$. Hence
+$\log_2\mathcal K(k)\le(1+C)\lceil\log_2k\rceil+\frac{C}{1-2^{-\gamma}}k^\gamma$ for all $k\ge1$. Hence
 $\log_2\mathcal S_{\rm opt}(k)=O(k^\gamma)$. For $\gamma<\frac12$ this is [[S39565]], which gives the goal
 [[S41800]] through [[S41811]].
 
-Proof. Set $k_0=k$ and $k_{j+1}=\lceil k_j/2\rceil$. Then $k_j\le k/2^j+1$, and $k_L=1$ for
-$L=\lceil\log_2k\rceil$. A span of one stabilizer state has $\kappa=1$. The Corollary with the
-hypothesis gives $\mathcal K(k_j)\le2\cdot2^{Ck_j^\gamma}\mathcal K(k_{j+1})$. Multiply over $j<L$ and use
-$(x+1)^\gamma\le x^\gamma+1$ for $\gamma\le1$:
-$$\log_2\mathcal K(k)\le\sum_{j<L}\big(1+C(k/2^j)^\gamma+C\big)\le(1+C)L+\frac{Ck^\gamma}{1-2^{-\gamma}}.\qquad\square$$
+Proof.
+- **Leaf.** For a superspace $W\supseteq V$ with a normalized stabilizer basis $P$ and Gram
+  matrix $G$, $P_V\preceq P_W\preceq\lambda_{\min}(G)^{-1}\sum_{\psi\in P}|\psi\rangle\langle\psi|$. So
+  $\kappa(V)\le\tau_{\rm stab}(V)$, and in case (a) $\kappa(V)\le2^{Ck^\gamma}$.
+- **One step.** $\mathcal K$ is nondecreasing, and a span of $j\le k$ states obeys the hypothesis
+  with $j$, whose bounds are at most those for $k$. In case (b), the Corollary gives
+  $\kappa(V)\le2\cdot2^{Ck^\gamma}\mathcal K(\lceil k/2\rceil)$. Since $\mathcal K\ge1$, both cases give
+  $\mathcal K(k)\le2^{1+Ck^\gamma}\mathcal K(\lceil k/2\rceil)$. Also $\mathcal K(1)=1$ by (K1).
+- **Unrolling.** Set $k_0=k$ and $k_{j+1}=\lceil k_j/2\rceil$. Then $k_j\le k/2^j+1$, and $k_L=1$ for
+  $L=\lceil\log_2k\rceil$. Use $(x+1)^\gamma\le x^\gamma+1$:
+$$\log_2\mathcal K(k)\le\sum_{j<L}\big(1+C(k/2^j)^\gamma+C\big)\le(1+C)L+\frac{Ck^\gamma}{1-2^{-\gamma}}.$$
+- **Extent.** Finally $\mathcal S_{\rm opt}(k)\le\mathcal K(k)$ by S40642(2), and $\lceil\log_2k\rceil\le C''k^\gamma$. $\square$
 
 **Remarks.**
 - A polynomial $p(k)$ in place of $2^{Ck^\gamma}$ gives $\mathcal K(k)\le(2p(k))^{\lceil\log_2k\rceil}$, which is quasi-polynomial.
@@ -60,3 +69,27 @@ $$\log_2\mathcal K(k)\le\sum_{j<L}\big(1+C(k/2^j)^\gamma+C\big)\le(1+C)L+\frac{C
 - Without superspaces, partition splits fail on ill-conditioned lists. A near-dependency
   $\sum_ic_is_i=r$ with $\|c\|\gg\|r\|$ that crosses the partition gives $c(A,B)$ close to $1$.
   The freedom to choose $A$ and $B$ is the whole content.
+
+## 3. The known hard spans satisfy SPLIT with polynomial loss
+
+- **Growth gadget** (S41605, S41606). Its spans lie in one orthonormal stabilizer basis on at
+  most $2k+2$ points (`attacks/auto-S42120-rank-extent-adversary/01-constructions.md`), so
+  $\tau_{\rm stab}\le2k+2$: case (a).
+- **Compressed chain** (S40641, S42820). Its span has a stabilizer basis whose Toeplitz Gram
+  matrix is bounded below by a constant (`attacks/auto-S39565-dual-witness/README.md`), so
+  $\tau_{\rm stab}=O(k)$: case (a).
+- **Tensor powers of the S42214 seed.** $V_1={\rm span}(|000\rangle,|{+}{+}{+}\rangle)$ has Gram eigenvalues $1\pm2^{-3/2}$.
+  - Case (a): $V_1^{\otimes j}$ has the product basis with $\lambda_{\min}=(1-2^{-3/2})^j$, so for $k=2^j$
+    we get $\tau_{\rm stab}\le k^{1+\log_2(1/(1-2^{-3/2}))}=k^{1.630}$.
+  - Case (b): the split $A=|000\rangle\otimes V_1^{\otimes(j-1)}$, $B=|{+}{+}{+}\rangle\otimes V_1^{\otimes(j-1)}$ has $c(A,B)=2^{-3/2}$
+    and gives the same exponent through the recursion.
+- **General position.** If the Gram matrix of the spanning list has $\lambda_{\min}\ge\mu$, then
+  $\tau_{\rm stab}\le k/\mu$. A balanced partition of the list also gives $1-c\ge\mu/\lambda_{\max}\ge\mu/k$.
+  Proof: for unit $x=\sum_Aa_is_i$ and $y=\sum_Bb_is_i$, $\|x-y\|^2\ge\mu(\|a\|^2+\|b\|^2)\ge2\mu/\lambda_{\max}$.
+  (Here $c$ is the largest cosine over $x$ and $y$ orthogonal to $A\cap B$. A partition of a
+  linearly independent list has $A\cap B=0$.)
+
+So no known span needs more than polynomial loss in SPLIT. The open cases are spans with no
+well-conditioned superspace basis of dimension $2^{o(\sqrt k)}$ (S40887 gives $2^{O(k^{2/3}\log k)}$
+in general and $2^{O(\sqrt{k\log k\log n})}$ with $n$). For these one needs a balanced split
+whose two halves meet at a non-tiny Friedrichs angle.
