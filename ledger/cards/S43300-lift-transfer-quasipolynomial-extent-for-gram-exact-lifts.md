@@ -3,7 +3,7 @@ id: S43300
 aliases: [S43300]
 kind: theorem
 title: lift transfer - a span of s full-support phases that lifts to product phases over linear forms with the Gram matrix preserved has extent ratio 2^(O(log^2 s)), in particular for w-sparse lifts over 2w-wise independent forms
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S4580-lift-restrict
@@ -11,8 +11,8 @@ uses: [S0001, S2301, S4545]
 assumes: []
 concludes: []
 related: [S4580, S39565, S4547, S3505, S4541, S40641, S42820, S39404]
-proofs: [attacks/auto-S4580-lift-restrict/03-lift-transfer.md]
-referees: []
+proofs: [attacks/auto-S4580-lift-restrict/README.md#03-lift-transfer]
+referees: [attacks/auto-S4580-lift-restrict/referees.md#04-referee-s43300]
 superseded_by:
 tags: [extent, conditioning, full-support, product-states, superspace, NORM-BASED]
 lean:
@@ -29,14 +29,15 @@ Let $\ell_1,\dots,\ell_L$ be linear forms on $\mathbb F_2^n$, $M x=(\ell_j(x))_{
 
 ## Description
 
-Proof (`03-lift-transfer.md`, with Lemma 1 of `01-restriction-formula.md`). Restricting a product phase gives $i^{\sum_jc_j\ell_j(x)}$, and the lift $\ell(x)\equiv\sum_{i\in A}x_i-2e_2(x_A)\pmod4$ makes it $\mathbb Z_4$-quadratic. For (1), expand $u$ in the product-phase basis of the superspace of [[S4545]] (dimension at most $D(s)$, Gram at least $\frac12$), restrict term by term, and apply Cauchy-Schwarz. For (2), the preserved Gram gives $\|Ru\|=\|u\|$. For (3), $\mathbb E_x\prod_jf_j(\ell_j(x))=\sum_{T\in\mathcal C^\perp}\prod_{j\in T}\beta_j\prod_{j\notin T}\alpha_j$ with $f_j=\alpha_j+\beta_j(-1)^y$: only relations $T$ among the forms indexed by $D(p_a,p_b)$ contribute beyond $T=\emptyset$. NORM-BASED.
+Proof (`README.md#03-lift-transfer`, with Lemma 1 of `README.md#01-restriction-formula`). Restricting a product phase gives $i^{\sum_jc_j\ell_j(x)}$, and the lift $\ell(x)\equiv\sum_{i\in A}x_i-2e_2(x_A)\pmod4$ makes it $\mathbb Z_4$-quadratic. For (1), expand $u$ in the product-phase basis of the superspace of [[S4545]] (dimension at most $D(s)$, Gram at least $\frac12$), restrict term by term, and apply Cauchy-Schwarz. For (2), the preserved Gram gives $\|Ru\|=\|u\|$. For (3), $\mathbb E_x\prod_jf_j(\ell_j(x))=\sum_{T\in\mathcal C^\perp}\prod_{j\in T}\beta_j\prod_{j\notin T}\alpha_j$ with $f_j=\alpha_j+\beta_j(-1)^y$: only relations $T$ among the forms indexed by $D(p_a,p_b)$ contribute beyond $T=\emptyset$. NORM-BASED.
 
-What it says. Every span of full-support phases is the restriction of a product-phase span (the forms $x_i$ and $x_i\oplus x_{i'}$ suffice), and [[S4545]] conditions product-phase spans quasi-polynomially. The only loss in transferring that bound is the norm ratio $\|u\|^2/\|Ru\|^2$ of the lift (part 1), which vanishes when the lift preserves the Gram matrix of the generators. The class in (3) is independent of $n$ and contains spans that are product in no single linear frame. Inside it, a point function of $\mathbb F_2^\ell$ needs $2^{\Omega(\sqrt\ell)}$ phases by the peak bound, so the quadratic full-support constructions of the delta (which use the weight-3 relations $x_1,x_2,x_1\oplus x_2$) must leave the class; this is where [[S4580]] and [[S39404]] are hard. A weaker form of [[S4580]] (extent and peak rather than $\tau$, on a class of spans); it does not move [[S41800]] or [[S41810]].
+What it says. Every span of full-support phases is the restriction of a product-phase span (the forms $x_i$ and $x_i\oplus x_{i'}$ suffice), and [[S4545]] conditions product-phase spans quasi-polynomially. The only loss in transferring that bound is the norm ratio $\|u\|^2/\|Ru\|^2$ of the lift (part 1), which vanishes when the lift preserves the Gram matrix of the generators. The class in (3) does not depend on $n$, and its forms need not be the coordinates of any single linear frame (there can be more of them than $n$). Inside it, a point function of $\mathbb F_2^\ell$ needs $2D(s)\ge2^\ell$, that is $2^{\Omega(\sqrt\ell)}$ phases, by the peak bound. This does not exclude the known delta constructions with $2^{\lceil\ell/2\rceil}$ phases, so the class says nothing yet about [[S39404]]. The hard part of [[S4580]] is the norm ratio of part (1) for lifts that do not preserve the Gram matrix. A weaker form of [[S4580]] (extent and peak rather than $\tau$, on a class of spans); it does not move [[S41800]] or [[S41810]].
 
 ## Evidence
 
-`attacks/auto-S4580-lift-restrict/03-lift-transfer.md` (Lemma 3, Theorem 4, Corollary 5) and `attacks/auto-S4580-lift-restrict/01-restriction-formula.md` (Lemma 1).
+`attacks/auto-S4580-lift-restrict/README.md#03-lift-transfer` (Lemma 3, Theorem 4, Corollary 5) and `attacks/auto-S4580-lift-restrict/README.md#01-restriction-formula` (Lemma 1).
 
 ## History
 
 - 2026-12-02 created by agent C (PR 108), status proved.
+- 2026-12-02 refereed Correct by a fresh referee (`04-referee-S43300`). Reading of item 3: "every $2w$ of the forms are linearly independent" means every set of at most $2w$ of them (dual distance of $M\mathbb F_2^n$ above $2w$). Read literally it is vacuous when $L<2w$, and item 3 then fails ($n=L=1$, $\ell_1=0$, $w=1$, $p_1=(-1)^y$, $p_2=1$). Required fixes applied to the Description: the "no single linear frame" claim softened, and the claim that the known delta constructions leave the class removed (they use $2^{\lceil\ell/2\rceil}$ phases, for which $2D(s)\gg2^\ell$).
