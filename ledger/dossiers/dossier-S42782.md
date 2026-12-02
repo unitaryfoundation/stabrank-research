@@ -58,22 +58,23 @@ _no live reduction card names it_
 
 ## Related
 
-- [[S42050-Q-enough-lambda-with-cheap-amortised-power-states|S42050]] **open** Q RATES - are there enough lambda in Q(zeta_8) whose power states (|0>+lambda|1>)^l have amortised exact T-rate below 1.6415 (question)
 - [[S42049-symmetric-vandermonde-route-ceiling-0-01736-and-457-cheap-lambdas|S42049]] **refereed** barrier - the symmetric Vandermonde route cannot prove c_T >= 0.01736, and at 0.014 it needs at least 457 values lambda in Q(zeta_8) of T-rate strictly between 1 and 1.6415 (theorem)
 - [[S42781-no-amortised-power-states-at-block-lengths-three-to-seven|S42781]] **refereed** power states at block length 3 to 7 - m_3 >= 6, m_4 >= 7, m_5 >= 8, m_6 >= 9, m_7 >= 9 for every lambda outside the 5 stabilizer and 12 T-type values; no rate below 1.6415 at block length at most 4 (computation)
 - [[S42053-two-copies-of-a-power-state-need-four-T-states-outside-the-T-type-values|S42053]] **refereed** two copies of (|0>+lambda|1>) need at least four T states for every lambda outside the 5 stabilizer and 12 T-type values; single-copy census for up to three T states (computation)
 - [[S42052-T-rate-of-power-states-at-least-max-one-and-log-weil-height-corrected|S42052]] **refereed** amortised T-rate of (|0>+lambda|1>)^l is at least max(1, log2 H(lambda)) for non-stabilizer lambda, H the Weil height over all places (corrected) (theorem)
+- [[S42980-code-mass-height-bound-on-the-T-rate-of-power-states|S42980]] **refereed** code-mass height bound - the amortised T-rate of (|0>+lambda|1>)^l is at least rho*(lambda), the least rho with 4 rho - sum_v max(log2(1+x_v) + (rho-1) phi, log2 max(1,x_v) + rho phi) >= log2 Den(lambda) (theorem)
+- [[S42981-Q-RATES-answered-no-budget-at-most-0.56-by-the-code-mass-height-census|S42981]] **refereed** Q RATES answered no - under the code-mass height bound the S42050 budget is at most 0.5587 (0.1314 with Clifford orbits) < 0.80264; at most 780 non-stabilizer lambda can have rate below 1.6415; no symmetric Vandermonde certificate for c >= 0.014 (computation)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S42050-Q-enough-lambda-with-cheap-amortised-power-states|S42050]] **refuted** Q RATES - are there enough lambda in Q(zeta_8) whose power states (|0>+lambda|1>)^l have amortised exact T-rate below 1.6415 (question)
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0300]] spanning number S(U), S(m); exponents c_T, c_sym, c_psi: 56 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2336 cards; by this card's tags: [[object-S0001--t-state|t-state]] (165)
+- [[object-S0300]] spanning number S(U), S(m); exponents c_T, c_sym, c_psi: 62 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2403 cards
 
