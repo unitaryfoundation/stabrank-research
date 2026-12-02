@@ -19,6 +19,10 @@ stabilizer basis $|{+}\rangle^{\otimes i}|1\rangle|0\rangle^{\otimes(n-i-1)}$ (a
 
 ## Test family B: AND pairs (a benign family that splitting with Gershgorin leaves misses)
 
+(Run 12 correction: the support bound in the X basis gives $\xi\le3^rt\|v\|^2$, so family B has
+polynomial cost. The $2^{n/2}$ below is the cost of the trees tried, not of the method. See
+`04-rebasis.md` section 1.)
+
 $n=2q$ qubits in pairs, $\phi_0=|{+}{+}\rangle$, $\phi_1=\mathrm{CZ}|{+}{+}\rangle$, $\phi_x=\bigotimes_k\phi_{x_k}$ for $|x|\le r$,
 $t=\sum_{j\le r}\binom qj$. Here $\langle\phi_x|\phi_y\rangle=2^{-|x\oplus y|}$ and $\log_2(2t)>2r$ for $q\ge5$, so all pairs are
 close and the root is not Gershgorin. Per pair, splitting by $X_a$ then $Z_b$ leaves three

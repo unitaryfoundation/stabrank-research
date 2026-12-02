@@ -42,3 +42,9 @@ barrier for this family of methods.
   fraction of the list, any signs. It fails on large ill-conditioned close-graph components with
   only polynomially heavy Paulis. Next: build such a list (transversal family-B blocks) and
   decide its extent.
+- 2026-12-02 run 12: `04-rebasis.md`. (1) Correction: family B costs at most $3^rt$ (X-basis support
+  bound), so it is not an obstruction. (2) S40641 (compressed chain) is a carded instance of the
+  open case. Its span re-bases to $u_k=\psi_{k-1}(-1)^{\ell_k}$, with overlaps zero until a linear
+  dependence among the $\ell$'s, so $S\le2(L+1)$ on S40641's event (claim, not refereed). (3) Block
+  elimination (S2301) with a qubit count gains nothing: the Jensen factor 2 cancels the halving.
+  Next: a re-basis lemma along spanning trees of the close graph. Run 3 of 6 with no card.

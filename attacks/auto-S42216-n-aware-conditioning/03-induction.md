@@ -42,6 +42,9 @@ not constant, and a leaf test must allow $\lambda_0=t^{-O(1)}$.
 
 ## Next
 
+(Run 12: family B is cheap through the X-basis support bound. The open case has a carded
+instance, S40641, and its span re-bases to a near-orthonormal basis. See `04-rebasis.md`.)
+
 Look for a list in the open case. Candidates: unions of many family-B blocks placed in
 transversal positions, so that no Pauli is heavy across blocks while every block is internally
 ill conditioned. If such a list has extent $2^{\Omega(n)}$ at polynomial rank, that is a
