@@ -32,4 +32,36 @@ reduction from it to the goal refereed, a narrow window, and both outcomes are r
 
 ## Log
 
-- 2026-12-02: claim opened. Next: S42163 and S42088 statements, then the tree construction.
+- 2026-12-02: claim opened (draft pull request 44; no competing claim). Next: S42163 and
+  S42088 statements, then the tree construction.
+- Exchange rate first, because it sets the window. A gadget cheaper than 4 $T$ per product
+  would widen it: with 3 $T$ per product the goal needs only $a<0.547$. Model: every
+  postselected-Clifford image of $|T\rangle^{\otimes k}$ is $\psi(z)=\sum_x\omega^{|x|}S(x,z)$
+  with $S$ a stabilizer state on $k+n$ qubits. Script `stab_contract.py` enumerates all $S$
+  (36720 at 4 qubits and 2423520 at 5, both the known counts; positive control $T\otimes T$ from
+  $k=2$ found).
+  - Two-way check gadget $|00\rangle+|01\rangle+|10\rangle$ (a projector onto $ab=0$, which
+    would allow checks without new wires): not an image of $T^{\otimes2}$ (best overlap 0.9856)
+    or of $T^{\otimes3}$ (best 0.9951). It is the AND state with its output postselected to 0,
+    so it costs exactly 4 like a product gate but branches only 2 ways. Check gates buy nothing.
+  - CCZ from $T^{\otimes3}$: all 315057600 stabilizer states on 6 qubits (the known count): no
+    hit, best overlap $0.92388=\cos(\pi/8)$. The AND gadget costs exactly 4 $T$ as a single
+    term (4 suffice by S42087). This matches the literature lower bound for CCZ (Beverland,
+    Campbell, Howard, Kliuchnikov 2020, stabilizer operations with postselection; to confirm).
+  - Running: $B(3,1)$ state $|000\rangle+|001\rangle+|010\rangle+|100\rangle$ from
+    $T^{\otimes3}$ (the smallest ball gadget; 1 product = 4 $T$ in the AND model).
+- Constructions considered (no success, recorded for the Attempts file):
+  - Guessed-split weight trees: node cost $\approx\log_2s$ products, total overhead
+    $\approx c(\log_2b_0+2)/b_0$ per qubit over leaves of size $b_0$; leaves must decode exact
+    layers uniformly in $w$, whose own counting bound is $0.369$ per qubit (at $w=b/3$). The
+    leaves are the original problem again, so the recursion gains nothing.
+  - Any construction needs the global cap $|x|\le t_K$ either by counting (binary arithmetic
+    costs about one product per summand bit) or by local caps (density loss
+    $\approx\log_2(2\pi b\rho(1-\rho))/(2b)$ per qubit for blocks of size $b$, needs
+    $b\gtrsim3000$). At the exchange rate (one product $=0.056$, one density bit $=1$) both
+    are far too dear; the counting bound is met only by transversal pieces of flexible pairings.
+  - Interference (full $T$ model, sums of $2^{o(K)}$ terms): product-form terms
+    $\prod_i(1+\mu_{ij}z_i)$ with $\mu\in\mu_8\cup\{0\}$. Symmetric Waring (Ben-Or) needs
+    $K-t_K+1$ distinct $\mu$, but only 8 are cheap. Block-constant frequencies see block
+    weights mod 8 only, and by uncertainty on $\mathbb Z_8^B$ need $N\ge2^{0.1K}$ terms. Generic
+    $\mu$ cost up to $4$ $T$ per qubit (S0306), which gives only $c_T\ge0.0057$.
