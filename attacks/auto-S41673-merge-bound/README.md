@@ -29,4 +29,14 @@ superquadratic. Before this run the ledger had no finite $f(d)$ for any $d\ge3$:
 
 ## Log
 
-- 2026-12-02: claim opened.
+- 2026-12-02: claim opened (PR 87).
+- 2026-12-02: `01-merge-bound.md` proves the merge bound,
+  $f^*(d)\le2((2d-2)^{0.4569(d-1)}+d-1)$. Then I found S2305(1) (Sinha and Lovitz):
+  $\mathrm{cap}_k(\phi)\le2^{12\sqrt{k\log_2(2k)}}F_S(\phi)$, which is far better. So the
+  merge bound is superseded and not carded (attempt line, stalled). I should have read S2305
+  before starting: the right search was "capture" together with "extent", not only cards
+  citing S41673.
+- What survives is the conjecture CAP_gamma (S42900, stated), the reduction CAP_gamma to S41800
+  (S42901) and EXT_gamma to CAP_gamma (S42902). CAP_gamma is the weakest of the
+  capture/extent conjectures that still reaches the goal, and it concerns only $T^{\otimes n}$.
+  Fresh referee started on S42901 and S42902 (`02-referee-S42901-S42902.md`).
