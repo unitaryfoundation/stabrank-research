@@ -2953,8 +2953,8 @@ graph LR
   S40726["S40726 geometric-bucketed thin-frame local closure - upgrades S40600 to m g^(1/4) for every nonzero Phi, raising bounded-junk-excess ceilings to 5/4 (layer 2) and 13/10 or 21/16 (layer 3) and extending unconditional pinning (NORM-BASED)"]:::proved
   S40727["S40727 directional-diversity rigidity and multi-block window shrinking - non-NORM-BASED D_B^avg › ell m / 4300 at all stalls (even above m^(2+eps)) and NORM-BASED D_B^* ≥ (ell m)^2 K^(-1/2-o(1)) lifting S40523 and S40447 to 4/(3 - 2 alpha) (partly NORM-BASED)"]:::proved
   S40728["S40728 BJ(delta) implies chi(D^n_2) ≥ n^(min(5/4, 6/(5 - delta)) - o(1)) and chi(D^n_3) ≥ n^(2/5 (2 + min(5/4, 6/(5 - delta))) - o(1)), and layerwise bounded junk excess at delta_j ≥ 3/(4^j - 1) implies chi(D^n_k) ≥ n^(4/3 - 1/3 4^(-(k-1)) - o(1)) (NORM-BASED)"]:::proved
-  S40760["S40760 Exact 3-cluster symplectic elimination identity breaking the Sinha-Lovitz factor-2 barrier to 4^(1/3) = 2^(2/3) per state (corrected replacement for S40645)"]:::proved
-  S40761["S40761 Multi-cluster codimension barrier - symplectic limit m ≤ 2d on generic phase lists and sharp 2^(ceil(m/2)) ≥ (sqrt 2)^m elimination floor (corrected replacement for S40646)"]:::proved
+  S40760["S40760 Exact 3-cluster symplectic elimination identity breaking the Sinha-Lovitz factor-2 barrier to 4^(1/3) = 2^(2/3) per state (corrected replacement for S40645)"]:::refereed
+  S40761["S40761 Multi-cluster codimension barrier - symplectic limit m ≤ 2d on generic phase lists and sharp 2^(ceil(m/2)) ≥ (sqrt 2)^m elimination floor (corrected replacement for S40646)"]:::refereed
   S40800["S40800 coordinate-support and dense-junk local closure (corrects S40685) - sublinear average support beats 6/5 and 32/25 with no 16/13 cap; tight regime pins linear average support m^(1-5eps-o(1)) (NORM-BASED)"]:::proved
   S40801["S40801 unconditional single-halving drop m^(4/15-o(1)) via support collapse, plus multi-move epoch ceiling and Z_S primal-dual barrier (corrects S40687) (NORM-BASED)"]:::proved
   S40802["S40802 calibration of BJ (corrects S40688) - optimal W_m terms have dim ≤ m^(1/2+o(1)), O(m log m) W_m has 4/5 high-junk terms, and S0319 has 1/9 terms with Delta=2 › 0 (violating S40410 for large j) but avg support ‹ 4 (NORM-BASED in (a))"]:::proved
@@ -2966,7 +2966,7 @@ graph LR
   S40881["S40881 Universal non-code multi-cluster elimination barrier - Frobenius-extent law and sqrt(2) per-cluster floor for arbitrary bounded-extent A and stabilizer-preserving or rank-bounded M_alpha"]:::deprecated
   S40882["S40882 Multilinear non-abelian quadratic-phase Pauli average lemma - E_{x in V}[(-1)^Q(x) pi_1(x)...pi_t(x)] = 2^(-s/2) W Pi_M with s ≥ (1/2) rank(B_{R_P}) independent of Q"]:::refereed
   S40883["S40883 Exact (2d - 1)-cluster symplectic-Choi elimination hierarchy reaching branching factor 2^(d/(2d - 1)) -› sqrt(2) per state"]:::refereed
-  S40884["S40884 Code-dimension amplification D^(2d - 1) blocks constant improvements in S4391 and S4552 from multi-cluster elimination"]:::proved
+  S40884["S40884 Code-dimension amplification D^(2d - 1) blocks constant improvements in S4391 and S4552 from multi-cluster elimination"]:::refereed
   S40885["S40885 Exact diagonal 3-design and constant-moment fidelity barrier for full-support Z4-quadratic phases P_fs"]:::refereed
   S40886["S40886 Gram-matrix barrier, exact Pauli-energy equivalence for FID_fs_gamma, and linear-shift fidelity F_lin linked to E-AND"]:::deprecated
   S40887["S40887 Constructive sub-exponential superspace healing for tau_stab(V) - unconditional n-independent 2^(O(s^(2/3) log s)) and n-dependent 2^(O(sqrt(s log s log n))), beating S4462"]:::refereed
@@ -2985,7 +2985,7 @@ graph LR
   S40962["S40962 zero-intersection directional diversity, exact Kruskal-covering identity, and non-NORM-BASED average-component rigidity at all ranks K (strengthens S40727(a) and fixes product calibration)"]:::deprecated
   S40963["S40963 fixed-layer directional multiplicity and connectivity dichotomy - non-NORM-BASED (mg)^(2/3) and (mg)^(1/(2-alpha)) gluing continuously at alpha = 1/2 to NORM-BASED (m^2 g)^(2/(5-alpha)) via Kruskal"]:::deprecated
   S40964["S40964 exact MST-class ceiling at n0^2/4 even at Lambda(K) = 1 and exponential separation from common-Pauli codimension (closes S40524 Scope Note (i), non-NORM-BASED)"]:::proved
-  S41000["S41000 Universal non-code multi-cluster elimination barrier - Frobenius-extent law and sqrt(2) per-cluster floor for arbitrary bounded-extent A and stabilizer-preserving or rank-bounded M_alpha (corrected replacement for S40881)"]:::proved
+  S41000["S41000 Universal non-code multi-cluster elimination barrier - Frobenius-extent law and sqrt(2) per-cluster floor for arbitrary bounded-extent A and stabilizer-preserving or rank-bounded M_alpha (corrected replacement for S40881)"]:::deprecated
   S41001["S41001 Gram-matrix barrier, exact Pauli-energy equivalence for FID_fs_gamma, and linear-shift fidelity F_lin linked to E-AND (corrected replacement for S40886)"]:::proved
   S41040["S41040 staircase dense-junk barrier (corrects S40960) - near-optimal linearly independent decompositions of W_m and W_a (x) W_b (x) Phi_0 violate constant-floor BJ, SC(eta), and sparse-cover dense-junk with no log blowup (partly NORM-BASED in (c))"]:::proved
   S41041["S41041 information-set cleanup lemma, multi-sub-epoch scaling barrier closing S40801(b.1), and sharpened unconditional single-Pauli drop m^(3/10) at small-drop stages (corrects S40961, partly NORM-BASED)"]:::proved
@@ -3095,12 +3095,12 @@ graph LR
   S41800["S41800 Superquadratic stabilizer rank of T powers at fixed error"]:::open
   S41801["S41801 Compatible Euclidean tensor prices in the plane, with wire costs and scaling"]:::proved
   S41802["S41802 A sparse price sum for partial swaps lower-bounds every character projector"]:::proved
-  S41803["S41803 Random outer linear codes suppress the total weight of competing partial swaps"]:::proved
-  S41804["S41804 Preparing a partial-swap character sector from m(2K+L) T states"]:::proved
-  S41805["S41805 Compressing Bell labels with at most 2k+1 linear hashes"]:::proved
+  S41803["S41803 Random outer linear codes suppress the total weight of competing partial swaps"]:::refereed
+  S41804["S41804 Preparing a partial-swap character sector from m(2K+L) T states"]:::refereed
+  S41805["S41805 Compressing Bell labels with at most 2k+1 linear hashes"]:::refereed
   S41806["S41806 Tripartite stabilizer cap and transport to the partial-swap rectangle"]:::proved
   S41807["S41807 Exact T-rank exponent from the weighted enumerator of a divisible code"]:::proved
-  S41808["S41808 A weighted RM(2,7) block on 225 pairs certifies more than 13109/500 bits"]:::proved
+  S41808["S41808 A weighted RM(2,7) block on 225 pairs certifies more than 13109/500 bits"]:::refereed
   S41809["S41809 Partial swaps give exact T-rank exponent at least 312059745/23309949007"]:::proved
   S41810["S41810 Improve the explicit lower bound on the exact T-rank exponent to 0.014"]:::open
   S41811["S41811 A sub-square-root rank-extent bound implies superquadratic fixed-error T rank"]:::refereed
@@ -3124,10 +3124,18 @@ graph LR
   S42005["S42005 Q - is the ratio R_2 / C_2 of a bilinear rank method bounded - largest rank of Phi(psi x psi) against largest rank on products of two stabilizer states"]:::deprecated
   S42006["S42006 barrier for degree-k rank methods - a k-linear map to matrices has rank at least ((N+1)/(2N))^k B_k on some product of k stabilizer states, B_k its largest rank on product vectors; so R_k ‹ 2^k C_k and the count chi^k ≥ R_k / C_k certifies at most rank 2"]:::refereed
   S42007["S42007 Q - can a symmetric degree-k rank method certify stabilizer rank 3 - is R_k / C_k^sym ever above k + 1 for a linear map on Sym^k"]:::open
+  S42040["S42040 code capture - a stabilizer code of dimension 2^D captures at most F^(n-D) of T^n (sharp)"]:::refereed
+  S42041["S42041 SA_T holds for every stabilizer span of dimension at least xi^D, 2^D the dimension of its smallest stabilizer code"]:::refereed
+  S42042["S42042 SA_T for 3-dimensional stabilizer spans with a distance-1 pair or a common code of dimension at most 64"]:::refereed
+  S42080["S42080 Conj WTE - square-root rate at exponentially small error - chi_(2^(-Ak))(T^k) ≥ 2^(C sqrt k) with C › 2 sqrt(2 A log2 15)"]:::open
+  S42081["S42081 reduction - a square-root rate kappa at error 2^(-Ak) gives chi_delta(T^n) ≥ n^gamma for every gamma ‹ kappa / sqrt(2 A log2 15), so WTE (S42080) implies S41800"]:::refereed
+  S42082["S42082 converse dictionary - chi_delta(T^n) ≤ n^beta for large n gives chi_(2^(-Ak))(T^k) ≤ 2^(kappa sqrt k) for every kappa › beta sqrt(2 A log2 15)"]:::refereed
+  S42083["S42083 reduction - TE (S41583) implies WTE (S42080) with A = B"]:::refereed
   S42120["S42120 Q - is the optimal rank-extent function polynomial, S_opt(k) ≤ A k^C"]:::open
   S42121["S42121 reduction - polynomial rank-extent (S42120) gives EXT_gamma for every gamma and chi_delta(T^n) ≥ ((1-delta^2)/A)^(1/C) (4-2 sqrt 2)^(n/C)"]:::refereed
   S42122["S42122 Conj - rank-extent of degree 16, xi(v) ≤ A k^16 ||v||^2 whenever chi(v) ≤ k"]:::open
   S42123["S42123 reduction - rank-extent of degree 16 (S42122) gives chi(T^n) ≥ 2^(7n/500) for every n, the exact goal S41810"]:::refereed
+  S42128["S42128 Universal non-code multi-cluster elimination barrier with explicit m = 4 floors - Frobenius-extent law, 2^(d_*) floor for stabilizer-preserving or rank-bounded M_alpha, and cost ≥ 8(1-delta)^2/(1+2^(3-n)) resp. 4(1-delta)^2/(1+2^(2-n)) (corrects S41000)"]:::refereed
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -33148,6 +33156,53 @@ graph LR
   S42006 -.-> S42007
   S42002 -.-> S42007
   S42005 -.-> S42007
+  S0001 --> S42040
+  S0040 --> S42040
+  S41673 -.-> S42040
+  S41819 -.-> S42040
+  S41670 -.-> S42040
+  S0040 --> S42041
+  S42040 --> S42041
+  S41673 -.-> S42041
+  S41819 -.-> S42041
+  S41671 -.-> S42041
+  S0001 --> S42042
+  S0040 --> S42042
+  S41819 --> S42042
+  S42041 --> S42042
+  S41673 -.-> S42042
+  S42040 -.-> S42042
+  S0001 --> S42080
+  S0040 --> S42080
+  S41583 -.-> S42080
+  S41581 -.-> S42080
+  S41584 -.-> S42080
+  S41800 -.-> S42080
+  S42081 -.-> S42080
+  S42082 -.-> S42080
+  S42083 -.-> S42080
+  S0001 --> S42081
+  S0040 --> S42081
+  S41577 --> S42081
+  S41581 --> S42081
+  S41583 -.-> S42081
+  S41584 -.-> S42081
+  S42082 -.-> S42081
+  S42083 -.-> S42081
+  S42080 ==> S42081
+  S42081 ==> S41800
+  S0001 --> S42082
+  S0040 --> S42082
+  S41581 --> S42082
+  S42080 -.-> S42082
+  S42081 -.-> S42082
+  S41583 -.-> S42082
+  S0001 --> S42083
+  S0040 --> S42083
+  S42081 -.-> S42083
+  S41584 -.-> S42083
+  S41583 ==> S42083
+  S42083 ==> S42080
   S0001 --> S42120
   S2301 --> S42120
   S39565 -.-> S42120
@@ -33177,6 +33232,16 @@ graph LR
   S41816 -.-> S42123
   S42122 ==> S42123
   S42123 ==> S41810
+  S0001 --> S42128
+  S2301 --> S42128
+  S39690 --> S42128
+  S40761 --> S42128
+  S40880 --> S42128
+  S41000 -.-> S42128
+  S40881 -.-> S42128
+  S39565 -.-> S42128
+  S40760 -.-> S42128
+  S41402 -.-> S42128
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000

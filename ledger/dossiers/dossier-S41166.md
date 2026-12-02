@@ -90,7 +90,6 @@ _no live card lists it in `uses`_
 - [[S40648-Conj-FID-fs-gamma-full-support-stabilizer-fidelity-exponent-below-half|S40648]] **open** Conj FID_fs_gamma - every unit vector in the span of s full-support phases has full-support stabilizer fidelity at least 2^(-C s^gamma) for some gamma < 1/2 (conjecture, priority high)
 - [[S40885-exact-diagonal-3-design-and-constant-moment-fidelity-barrier-for-full-support-phases|S40885]] **refereed** Exact diagonal 3-design and constant-moment fidelity barrier for full-support Z4-quadratic phases P_fs (theorem, priority high)
 - [[S40888-Conj-FID-lin-gamma-linear-shift-fidelity-exponent-below-half|S40888]] **open** Conj FID_lin_gamma - every unit vector in the span of s full-support phases correlates at level 2^(-C s^gamma) (gamma < 1/2) with some linear shift chi_d phi_j of one of the s generators (conjecture, priority high)
-- [[S41000-universal-noncode-multi-cluster-elimination-barrier-frobenius-extent-and-sqrt-two-floor|S41000]] **proved** Universal non-code multi-cluster elimination barrier - Frobenius-extent law and sqrt(2) per-cluster floor for arbitrary bounded-extent A and stabilizer-preserving or rank-bounded M_alpha (corrected replacement for S40881) (theorem, priority high)
 - [[S41001-gram-matrix-barrier-pauli-energy-equivalence-and-linear-shift-fidelity-for-FID-fs|S41001]] **proved** Gram-matrix barrier, exact Pauli-energy equivalence for FID_fs_gamma, and linear-shift fidelity F_lin linked to E-AND (corrected replacement for S40886) (theorem, priority high)
 - [[S41167-reduction-SRE-gamma-implies-exact-S0023|S41167]] **refereed** reduction - SRE_gamma (S41166) implies exact S0023 (chi(T^n) >= (n log2(4/3) / C)^(1/gamma)) (theorem, priority high)
 - [[S41168-reduction-EXT-gamma-implies-SRE-gamma|S41168]] **refereed** reduction - EXT_gamma (S39565) implies SRE_gamma (S41166) with the same exponent gamma (theorem, priority high)
@@ -107,6 +106,7 @@ _no live card lists it in `uses`_
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
+- [[S41000-universal-noncode-multi-cluster-elimination-barrier-frobenius-extent-and-sqrt-two-floor|S41000]] **deprecated** Universal non-code multi-cluster elimination barrier - Frobenius-extent law and sqrt(2) per-cluster floor for arbitrary bounded-extent A and stabilizer-preserving or rank-bounded M_alpha (corrected replacement for S40881) (theorem, priority high), superseded by [[S42128-noncode-multi-cluster-elimination-barrier-with-explicit-m4-floors|S42128]]
 - [[S41403-Psi2-calibrations-refutation-of-xi-minus-3-and-massive-cancellation-dichotomy|S41403]] **deprecated** Tight calibrations of Psi_2^min(s) (s^-3 Kerdock multiplexer and s^-3.400 destructive-interference tensor power), refutation of Psi_2 >= xi^-3, and massive-cancellation dichotomy for SRE_gamma (theorem, priority high), superseded by [[S41480-Psi2-calibrations-refutation-of-xi-minus-3-and-massive-cancellation-dichotomy-corrected|S41480]]
 - [[S41405-Dicke-and-W-tower-consequences-of-SRE-gamma-and-unconditional-Psi-q-bounds|S41405]] **deprecated** Dicke-state and W-tower consequences of SRE_gamma (S41166) - superquadratic chi(D^n_k) = Omega(n^(1/gamma)) across all linear layers including k = floor(n/2), exact (n,k) thresholds beating n^(4/3) and n^2, and unconditional Omega(n^2/log n) bounds (theorem, priority high), superseded by [[S41481-Dicke-and-W-tower-consequences-of-SRE-gamma-and-unconditional-Psi-q-bounds-corrected|S41481]]
 
@@ -114,5 +114,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2251 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2258 cards
 

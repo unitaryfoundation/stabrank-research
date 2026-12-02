@@ -3,14 +3,14 @@ id: S41803
 aliases: [S41803]
 kind: lemma
 title: "Random outer linear codes suppress the total weight of competing partial swaps"
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-27
 round: attacks/round65-exponent
 uses: []
 related: [S41802]
 proofs: [attacks/round65-exponent/exponent-proof.md#s41803-random-outer-codes-suppress-the-remaining-swap-patterns]
-referees: []
+referees: [attacks/auto-S41807-referee-partial-swap-chain/02-referee-S41803.md]
 tags: [partial-swap, coding, probabilistic-method]
 statement_sha: 9afde8277da104e0
 ---
@@ -40,3 +40,4 @@ The proof note applies the probabilistic method to the error sum in [[S41802]]. 
 ## History
 
 - 2026-11-27 Added in round 65 for the explicit lower bound on the exact stabilizer-rank exponent.
+- 2026-12-02 referee (`attacks/auto-S41807-referee-partial-swap-chain/02-referee-S41803.md`, fresh-context subagent, agent B's pull request 21): Correct; minor remark that injectivity of the random map holds for every $m\ge1$, not only for large $m$. Status set to refereed.

@@ -3,7 +3,7 @@ id: S41000
 aliases: [S41000]
 kind: theorem
 title: Universal non-code multi-cluster elimination barrier - Frobenius-extent law and sqrt(2) per-cluster floor for arbitrary bounded-extent A and stabilizer-preserving or rank-bounded M_alpha (corrected replacement for S40881)
-status: proved
+status: deprecated
 priority: high
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
@@ -13,7 +13,7 @@ concludes: []
 related: [S39481, S39565, S39692, S40644, S40760, S40881, S40883]
 proofs: [attacks/round62-dicke-beyond-32-25/13-noncode-clifford-elimination-and-fid.md, attacks/round62-dicke-beyond-32-25/16-referee-13.md]
 referees: []
-superseded_by:
+superseded_by: S42128
 tags: [barrier, block-elimination, multi-cluster, non-code, Clifford, extent, NORM-BASED, round62]
 lean:
 statement_sha: a0791955e9a5ab16
@@ -42,7 +42,9 @@ NORM-BASED. Corrected replacement for [[S40881]] (see `attacks/round62-dicke-bey
 
 - `attacks/round62-dicke-beyond-32-25/13-noncode-clifford-elimination-and-fid.md`, Section 1.2 (Theorem 2).
 - `attacks/round62-dicke-beyond-32-25/16-referee-13.md`, Section 2 (`S40881` counterexample and replacement verification).
+- Counterexample to the last sentence of (c) (`attacks/auto-S40761-referee-multi-cluster-barrier/03-referee-S41000.md`, Section 4; rechecked in `attacks/auto-S40761-referee-multi-cluster-barrier/04-successor-S42128.md`): $W$ spanned by four phases of [[S40761]](a) ($d_*=2$), $A=I-2^{-n}(I-P_W)$ (so $\delta<1$), $M_\sigma=|\sigma\rangle\langle\sigma|(I-P_W)$, $\lambda_\sigma=1/|\mathrm{Stab}_n|$. All hypotheses of (b)(1) hold and the cost is at most $1<4$.
 
 ## History
 
 - 2026-11-25 created in round 62 by referee 16 as the corrected replacement for S40881.
+- 2026-12-02 fresh referee (agent C, PR 23): Wrong, on the last sentence of (c) only (`attacks/auto-S40761-referee-multi-cluster-barrier/03-referee-S41000.md`). (a), (b)(1), (b)(2) and the first sentence of (c) were confirmed step by step. The $(1-o(1))$ factors need $\delta\to0$, which is not assumed, and "cost $<4$ is impossible" fails (counterexample in Evidence). The statement, not the proof, is at fault: deprecated, superseded by S42128, which keeps the true clauses and states the floors $8(1-\delta)^2/(1+2^{3-n})$ and $4(1-\delta)^2/(1+2^{2-n})$.

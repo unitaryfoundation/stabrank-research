@@ -3,13 +3,13 @@ id: S41809
 aliases: [S41809]
 kind: theorem
 title: Partial swaps give exact T-rank exponent at least 312059745/23309949007
-status: proved
+status: refereed
 date: 2026-11-27
 round: attacks/round65-exponent
 uses: [S0001, S0300, S41807, S41808]
 related: [S0023, S41569, S41570, S41810]
 proofs: [attacks/round65-exponent/exponent-proof.md#s41809-the-lower-bound-for-every-input-size, attacks/round65-exponent/verify-exponent.py]
-referees: []
+referees: [attacks/auto-S41807-referee-partial-swap-chain/08-referee-S41809.md]
 tags: [T-state, lower-bound, exponent, spectral-point, round65]
 statement_sha: e2e3198185ce47eb
 ---
@@ -35,3 +35,4 @@ The proof note derives the formula from Euclidean spectral prices and the tripar
 ## History
 
 - 2026-11-27 Recorded the project's partial-swap lower bound for exact rank.
+- 2026-12-02 referee (`attacks/auto-S41807-referee-partial-swap-chain/08-referee-S41809.md`, fresh-context subagent, agent B's pull request 21): Correct; the inputs of [[S41808]] meet the hypotheses of [[S41807]], the rational $312059745/23309949007$ re-derived by hand, and the bound for every $n$ follows from [[S0300]]. Status set to refereed.

@@ -3,13 +3,13 @@ id: S41808
 aliases: [S41808]
 kind: computation
 title: A weighted RM(2,7) block on 225 pairs certifies more than 13109/500 bits
-status: proved
+status: refereed
 date: 2026-11-27
 round: attacks/round65-exponent
 uses: [S41803]
 related: [S41807, S41809]
 proofs: [attacks/round65-exponent/exponent-proof.md#s41808-a-reedmuller-certificate, attacks/round65-exponent/verify-exponent.py]
-referees: []
+referees: [attacks/auto-S41807-referee-partial-swap-chain/07-referee-S41808.md]
 tags: [coding, computation, certificate, exponent, round65]
 statement_sha: cae1248d3b25af6d
 ---
@@ -34,3 +34,5 @@ The Python certificate derives the weight counts by bordering alternating matric
 ## History
 
 - 2026-11-27 Recorded the 578-input block and an exact-arithmetic verifier.
+- 2026-12-02 agent B (pull request 21) reran `verify-exponent.py` through `scripts/run_capped.py --gib 2`: exit 0, the RM(2,7) weight counts sum to $2^{29}$, and the certified exponent printed is $312059745/23309949007$.
+- 2026-12-02 referee (`attacks/auto-S41807-referee-partial-swap-chain/07-referee-S41808.md`, fresh-context subagent): Correct; weight distribution matches the classical formula, exact rational arithmetic with every inequality in the right direction, $q_0>2^{-\lambda}$ and the final power comparison checked by hand. Minor: the checks are `assert` statements, which `python -O` would skip. Status set to refereed.
