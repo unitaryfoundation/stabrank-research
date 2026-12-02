@@ -16,7 +16,7 @@ With $\theta=42895/10^5$, $\alpha=46010/10^5$, $t_K=\lfloor\alpha\lfloor\theta K
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-- 2026-12-02 **barrier** `attacks/auto-S41810-triorthogonal-completion/README.md`: Hamming-weight comparators built from AND gadgets cost 4 $T$ states per AND and need multiplicative complexity at least the degree minus one, so they stay near $4K$ (Boyar–Peralta give $K-H(K)$ ANDs for the Hamming weight itself); a rank lower bound cannot close the route, since that would need $\chi\ge2^{0.6505K}$ against $c_T\le0.3963$.
+- 2026-12-02 **stalled** `attacks/auto-S41810-triorthogonal-completion/README.md`: Hamming-weight comparators built from AND gadgets cost 4 $T$ states per AND and need multiplicative complexity at least the degree minus one, so they stay near $4K$ (Boyar–Peralta give $K-H(K)$ ANDs for the Hamming weight itself); a rank lower bound cannot close the route, since that would need $\chi\ge2^{0.6505K}$ against $c_T\le0.3963$.
 
 ### On cards one reduction away
 
@@ -64,5 +64,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2252 cards; by this card's tags: [[object-S0001--t-state|t-state]] (115)
+- [[object-S0001]] stabilizer rank chi and the T state: 2256 cards; by this card's tags: [[object-S0001--t-state|t-state]] (117)
 

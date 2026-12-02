@@ -45,6 +45,8 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 Proving it would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] (`*`: only through a reduction that is not proved).
 
+Open cards that would settle it: [[S42120-Q-polynomial-rank-extent|S42120]].
+
 ## What it rests on (2 cards in the `uses` cone)
 
 ### [[S0001-stabilizer-rank|S0001]] **refereed** stabilizer rank chi and the T state (definition)
@@ -61,6 +63,7 @@ _no live card lists it in `uses`_
 
 ## Reductions
 
+- into it: [[S42121-reduction-polynomial-rank-extent-gives-exponential-fixed-error-rank|S42121]] **refereed** reduction - polynomial rank-extent (S42120) gives EXT_gamma for every gamma and chi_delta(T^n) >= ((1-delta^2)/A)^(1/C) (4-2 sqrt 2)^(n/C) (theorem); assumes [[S42120-Q-polynomial-rank-extent|S42120]]
 - out of it: [[S41584-reduction-TE-implies-superpolynomial-approximate-rank-at-constant-delta|S41584]] **refereed** reduction - TE (S41583) implies chi_delta(T^n) >= n^K for every K at every constant delta <= 1/4, hence the approximate form of S0023 (theorem); assumes [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]]; concludes [[S0023-Conj-superquadratic|S0023]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
 
 ## Related
@@ -99,6 +102,6 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 168 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2252 cards; by this card's tags: [[object-S0001--t-state|t-state]] (115), [[object-S0001--approximate-rank|approximate-rank]] (42)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 170 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2256 cards; by this card's tags: [[object-S0001--t-state|t-state]] (117), [[object-S0001--approximate-rank|approximate-rank]] (43)
 
