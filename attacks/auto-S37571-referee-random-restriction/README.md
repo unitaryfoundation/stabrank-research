@@ -28,4 +28,10 @@ successor card in the reserved block and a new referee.
 
 ## Log
 
-- 2026-12-02 run 7: claimed. PR 47 (S41321, S41081) merged.
+- 2026-12-02 run 7: claimed (PR 56). PR 47 (S41321, S41081) merged.
+- Referee 01: Correct on (i), (ii), (iii). S37571 set to refereed.
+
+## Result
+
+S37571 refereed. No open card was attacked, so there are no attempt files. Does not move
+S41800 or S41810.
