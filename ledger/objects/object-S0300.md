@@ -37,7 +37,7 @@ For a subspace $U\subseteq\mathbb C^{\mathbb F_2^m}$ the spanning number $S(U)$ 
 - [[S41818-direct-CCZ-CS-and-universal-state-exponent-records|S41818]] **proved** Direct CCZ partial-swap gives c_CCZ >= 720/19121, c_CS >= 360/19121, and universal c_psi >= 120/19121 (theorem, declared refereed)
 - [[S41820-catalysis-immunity-and-seed-conversion-barriers|S41820]] **proved** Catalysis-immunity of the binary partial-swap wall and magic-seed conversion barriers for c_T (theorem, declared refereed)
 - [[S41822-exponential-exact-stabilizer-rank-of-binary-dicke-states|S41822]] **proved** Exponential exact stabilizer rank of explicit binary Dicke states and non-partial-swap c_T >= 0.00574596 (theorem, declared refereed)
-- [[S42164-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014-corrected|S42164]] **proved** Ball-cover synthesis below 1.6415 T per qubit would give c_T > 0.014 (corrected constant) (theorem)
+- [[S42164-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014-corrected|S42164]] **proved** Ball-cover synthesis below 1.6415 T per qubit would give c_T > 0.014 (corrected constant) (theorem, declared refereed)
 
 ## Refereed (22)
 

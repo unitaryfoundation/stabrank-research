@@ -645,8 +645,8 @@ For $\psi\in(\mathbb C^2)^{\otimes n}$, the stabilizer rank $\chi(\psi)$ is the 
 - [[S41821-ramond-collapsed-crossing-and-clifford-decoupling-to-dicke|S41821]] **proved** Ramond zero-mode collapsed crossing and pure-unitary Clifford reduction to a single binary Dicke state (theorem, declared refereed)
 - [[S41822-exponential-exact-stabilizer-rank-of-binary-dicke-states|S41822]] **proved** Exponential exact stabilizer rank of explicit binary Dicke states and non-partial-swap c_T >= 0.00574596 (theorem, declared refereed)
 - [[S41823-general-R-ramond-hankel-cholesky-tower-and-C-splitting-collapse|S41823]] **proved** General-R logarithmic Ramond Hankel-Cholesky tower to 1/4 and universal multi-way C-splitting collapse (theorem, declared refereed, inherited)
-- [[S42163-hamming-ball-cover-states-have-exponential-stabilizer-rank-corrected|S42163]] **proved** Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298134K) (theorem)
-- [[S42164-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014-corrected|S42164]] **proved** Ball-cover synthesis below 1.6415 T per qubit would give c_T > 0.014 (corrected constant) (theorem)
+- [[S42163-hamming-ball-cover-states-have-exponential-stabilizer-rank-corrected|S42163]] **proved** Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298134K) (theorem, declared refereed)
+- [[S42164-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014-corrected|S42164]] **proved** Ball-cover synthesis below 1.6415 T per qubit would give c_T > 0.014 (corrected constant) (theorem, declared refereed)
 
 ## Refereed (1127)
 

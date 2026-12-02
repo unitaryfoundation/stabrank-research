@@ -27,7 +27,7 @@ Let $S$ be a finite set of parties, $|S|\ge2$. A tensor on $S$ is a vector in $\
 - [[S41802-partial-swap-character-projector-price|S41802]] **proved** A sparse price sum for partial swaps lower-bounds every character projector (lemma, inherited)
 - [[S41805-compressing-Bell-labels-with-linear-hashes|S41805]] **proved** Compressing Bell labels with at most 2k+1 linear hashes (lemma)
 - [[S41823-general-R-ramond-hankel-cholesky-tower-and-C-splitting-collapse|S41823]] **proved** General-R logarithmic Ramond Hankel-Cholesky tower to 1/4 and universal multi-way C-splitting collapse (theorem, declared refereed, inherited)
-- [[S42163-hamming-ball-cover-states-have-exponential-stabilizer-rank-corrected|S42163]] **proved** Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298134K) (theorem)
+- [[S42163-hamming-ball-cover-states-have-exponential-stabilizer-rank-corrected|S42163]] **proved** Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298134K) (theorem, declared refereed)
 
 ## Refereed (7)
 

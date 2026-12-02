@@ -123,6 +123,7 @@ Working on one card: read its dossier `ledger/dossiers/dossier-<id>.md` instead 
 - ledger/cards/S4316-sfc-delta-n-k-and-arbitrary-Phi-arguments.md: pointer not found on disk: writeup/series/08_obstructions.tex
 - ledger/cards/S4584-chi-cat8.md: pointer not found on disk: writeup/tclass/note.tex
 - ledger/cards/S35346-weight-one-layer-exact.md: pointer not found on disk: writeup/wstate/main.tex
+- ledger/cards/S42161-Q-cheap-T-synthesis-of-a-hamming-ball-cover-state.md: attempt of 2026-12-02 is marked barrier but cites no card
 - ledger/cards/S0001-stabilizer-rank.md: lean module of 'LeanProofs.Stabilizer.IsStabP.stabRankP' not found under the public library
 - ledger/cards/S0001-stabilizer-rank.md: lean module of 'LeanProofs.Stabilizer.IsStabP.IsStabP' not found under the public library
 
@@ -189,16 +190,17 @@ Most-attempted first, from each card's `## Attempts` section; the lines themselv
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] **Superquadratic stabilizer rank of T powers at fixed error** (conjecture, `attacks/round65-exponent`) — 7 attempts, last 2026-12-02: barrier 3, reduced 3, stalled 1
 - [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] **Conj EXT_gamma - the optimal rank-extent function satisfies log2 S_opt(k) <= C k^gamma for some gamma < 1/2** (conjecture, `attacks/round60-skeleton-uncertainty`) — 6 attempts, last 2026-11-25: barrier 3, partial 3
 - [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] **Conj TE - tiny-error exponential bound - chi_(2^(-Bm))(T^m) >= 2^(c' m) for some constants B and c' > 0** (conjecture, `attacks/round64-spectral-point`) — 5 attempts, last 2026-11-26: barrier 2, partial 3
+- [[S41810-Q-improve-the-exact-T-exponent|S41810]] **Improve the explicit lower bound on the exact T-rank exponent to 0.014** (question, `attacks/round65-exponent`) — 5 attempts, last 2026-12-02: barrier 1, partial 2, reduced 1, stalled 1
 - [[S4580-Q-tau-subexponential-in-root-s|S4580]] **Q - is the conditioning number tau(V) of a span of s full-support phases at most 2^(s^c) for some c < 1/2** (question, `attacks/round40-conditioning`) — 4 attempts, last 2026-11-25: barrier 1, partial 3
 - [[S41575-Conj-RG-robust-strict-gap-spectral-point-on-a-ball-around-tensor-powers|S41575]] **Conj RG - robust strict gap - a spectral point with EPR values at most 2^(2/3) that stays above (2^j rho)^N on a delta-ball around Psi^N** (conjecture, `attacks/round64-spectral-point`) — 4 attempts, last 2026-11-26: barrier 1, partial 1, stalled 2
 - [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]] **Conj QUP_gamma - support uncertainty with exponent gamma < 1/2, def_D(g) <= C ph_D(g)^gamma for every phase sum; equivalently fs(|0^l>) >= (l/C')^(1/gamma) (superquadratic AND)** (conjecture, `attacks/round60-skeleton-uncertainty`) — 3 attempts, last 2026-11-25: barrier 2, reduced 1
 - [[S40648-Conj-FID-fs-gamma-full-support-stabilizer-fidelity-exponent-below-half|S40648]] **Conj FID_fs_gamma - every unit vector in the span of s full-support phases has full-support stabilizer fidelity at least 2^(-C s^gamma) for some gamma < 1/2** (conjecture, `attacks/round62-dicke-beyond-32-25`) — 3 attempts, last 2026-11-25: barrier 2, reduced 1
-- [[S41810-Q-improve-the-exact-T-exponent|S41810]] **Improve the explicit lower bound on the exact T-rank exponent to 0.014** (question, `attacks/round65-exponent`) — 3 attempts, last 2026-11-28: barrier 1, partial 2
 - [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] **Conj SRE_gamma - every unit vector of stabilizer rank at most s obeys the degree-4 Bell-projector / Gowers-U3 bound Psi_2(|f>) >= 2^(-C s^gamma) for some gamma < 1/2** (conjecture, `attacks/round62-dicke-beyond-32-25`) — 2 attempts, last 2026-11-25: barrier 1, partial 1
 - [[S0046-Conj-robust-D5-superquadratic|S0046]] **robust chi_delta(D^n_5) >= n^(2+eps), i.e. capture exponent a < 5/2** (conjecture, `attacks/round23-capture`) — 1 attempts, last 2026-11-25: partial 1
 - [[S40888-Conj-FID-lin-gamma-linear-shift-fidelity-exponent-below-half|S40888]] **Conj FID_lin_gamma - every unit vector in the span of s full-support phases correlates at level 2^(-C s^gamma) (gamma < 1/2) with some linear shift chi_d phi_j of one of the s generators** (conjecture, `attacks/round62-dicke-beyond-32-25`) — 1 attempts, last 2026-11-25: partial 1
 - [[S41207-Conj-MVPR-delta-approximate-rank-mod-r-point-rank-in-r-gg-d-regime|S41207]] **Conj MVPR_delta(alpha) - approximate-rank mod-r vector-valued point-rank above 4/3 in the r >> d, L_Psi << d regime** (conjecture, `attacks/round62-dicke-beyond-32-25`) — 1 attempts, last 2026-11-25: partial 1
 - [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] **Question SA_T - is cap_W(T^n) <= F^n dim W for every stabilizer span W (subadditive capture, sparsification optimal)** (question, `attacks/round64-spectral-point`) — 1 attempts, last 2026-11-28: partial 1
+- [[S42161-Q-cheap-T-synthesis-of-a-hamming-ball-cover-state|S42161]] **Can a Hamming-ball cover state on K qubits be prepared from fewer than 1.6415K T states** (question, `attacks/auto-S41810-triorthogonal-completion`) — 1 attempts, last 2026-12-02: barrier 1
 
 ## Statements without a proof (the `sorry` list)
 
@@ -286,8 +288,6 @@ A referee file in `referees:` and status `refereed` close these.
 - [[S41807-rate-from-a-weighted-swap-code|S41807]] **Exact T-rank exponent from the weighted enumerator of a divisible code** (theorem, `attacks/round65-exponent`) — declared proved
 - [[S41808-reed-muller-weighted-moment|S41808]] **A weighted RM(2,7) block on 225 pairs certifies more than 13109/500 bits** (computation, `attacks/round65-exponent`) — declared proved
 - [[S41809-explicit-exponent-from-partial-swaps|S41809]] **Partial swaps give exact T-rank exponent at least 312059745/23309949007** (theorem, `attacks/round65-exponent`) — declared proved
-- [[S42163-hamming-ball-cover-states-have-exponential-stabilizer-rank-corrected|S42163]] **Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298134K)** (theorem, `attacks/auto-S41810-triorthogonal-completion`) — declared proved
-- [[S42164-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014-corrected|S42164]] **Ball-cover synthesis below 1.6415 T per qubit would give c_T > 0.014 (corrected constant)** (theorem, `attacks/auto-S41810-triorthogonal-completion`) — declared proved
 
 ## Refereed cards resting on unrefereed dependencies
 
@@ -556,6 +556,8 @@ A referee file in `referees:` and status `refereed` close these.
 - [[S41821-ramond-collapsed-crossing-and-clifford-decoupling-to-dicke|S41821]] **Ramond zero-mode collapsed crossing and pure-unitary Clifford reduction to a single binary Dicke state** (theorem, `attacks/round66-exponent-push`) — declared refereed, effective proved via [[S41801-compatible-planar-raw-tensor-prices|S41801]]
 - [[S41822-exponential-exact-stabilizer-rank-of-binary-dicke-states|S41822]] **Exponential exact stabilizer rank of explicit binary Dicke states and non-partial-swap c_T >= 0.00574596** (theorem, `attacks/round66-exponent-push`) — declared refereed, effective proved via [[S41801-compatible-planar-raw-tensor-prices|S41801]]
 - [[S41823-general-R-ramond-hankel-cholesky-tower-and-C-splitting-collapse|S41823]] **General-R logarithmic Ramond Hankel-Cholesky tower to 1/4 and universal multi-way C-splitting collapse** (theorem, `attacks/round66-exponent-push`) — declared refereed, effective proved via [[S41801-compatible-planar-raw-tensor-prices|S41801]]
+- [[S42163-hamming-ball-cover-states-have-exponential-stabilizer-rank-corrected|S42163]] **Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298134K)** (theorem, `attacks/auto-S41810-triorthogonal-completion`) — declared refereed, effective proved via [[S41801-compatible-planar-raw-tensor-prices|S41801]]
+- [[S42164-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014-corrected|S42164]] **Ball-cover synthesis below 1.6415 T per qubit would give c_T > 0.014 (corrected constant)** (theorem, `attacks/auto-S41810-triorthogonal-completion`) — declared refereed, effective proved via [[S41801-compatible-planar-raw-tensor-prices|S41801]]
 
 ## Parked: open, but deliberately not on the frontier
 

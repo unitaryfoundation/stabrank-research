@@ -23,8 +23,10 @@ Thm 3.1, transport bound, killing of the $T_-$ sum): for some $q^*\in\{0,\dots,t
 $P_\triangle(U_{m,q^*})\ge[n_X(e_1\cdot A)+n_Y(e_2\cdot B)]N-o(N)$, and with the cap for widths
 $(2N,N,N+\ell)$, $\ell\le Kh_2(t/K)+2$, Suite 3 certifies the gap $\ge0.045962696\ldots N$ over $W_3$
 (exact value of Cert A computed by round-66 referee 30, Fix 2.1A; line 21 itself prints the
-rounded-up $0.04596270$). We use the truncation $0.04596269\,N$, i.e. $0.02298134\,K$; the
-strict slack absorbs the $o(K)$ transport term.
+rounded-up $0.04596270$). We use the truncation $0.02298134\,K$ (below $0.0229813481\ldots K$).
+The line 21 error term is $O(\eta)K+O(\log K)$ at a fixed transport scale $\eta$ (the
+transport deficit plus binomial, floor and hashing losses); fixing $\eta$ so that $O(\eta)$ is
+below the strict slack $8.2\times10^{-9}$ leaves $O(\log K)$, uniform in $\psi$.
 
 ## Lemma 1 (diagonal filter on $C_2$)
 
@@ -77,7 +79,7 @@ $|x\rangle|0\rangle\mapsto|x\rangle|h(x)\rangle\mapsto2^{-N}\sum_I(-1)^{I\cdot x
 then $B$ receives $P_I$). Unitary Cliffords and tensoring with stabilizer states preserve $\chi$
 (S0001). $\square$
 
-## Theorem (S42160)
+## Theorem (S42163)
 
 Put $t_K=\lfloor\alpha\lfloor\theta K\rfloor\rfloor$ and $\beta=h_2(\alpha\theta)$
 ($\alpha\theta=0.1973598\ldots$, $\beta=0.71661\ldots$). Let $K$ be even and large, and let $\psi$
@@ -87,7 +89,8 @@ Then $\log_2\chi(\psi)\ge0.02298134\,K-O(\log K)$, with the certified constant o
 *Proof.* Take $\ell=\lceil\log_2|\mathrm{supp}\,\psi|\rceil+1\le\beta K+2$, which is the width
 bound used in the Suite 3 certificate. By Lemmas 2 and 3,
 $\log_2F_\triangle(Y_h)\ge\log_2F_\triangle(U_{m,q^*})-\log_2(2K+1)$ for one hash. For widths
-$(2N,N,N+\ell)$ every stabilizer state has price at most the BFG cap used in line 21, and
+$(2N,N,N+\ell)$ every stabilizer state has price at most the BFG cap used in line 21 (S41806:
+$P(s)\le r_An_A+r_Bn_B+r_Cn_C$ from S41567 and S41801), and
 subadditivity gives $\log_2\chi(Y_h)\ge(P_\triangle(Y_h)-\mathrm{cap})/W_3$. The certified
 inequality of line 21 Suite 3 bounds this below by $0.04596269N-O(\log N)$. Lemma 4 transfers it
 to $\chi(\psi)$. $\square$
@@ -95,7 +98,8 @@ to $\chi(\psi)$. $\square$
 **Repair (2026-12-02).** The first version of this theorem (card S42160) and of the corollary
 (card S42162) used the rounded-up constant $0.02298135$. Both referees (files 02 and 03) gave
 Gap on that constant only. The constant here and in the corollary is now $0.02298134$, carded
-as S42163 and S42164; S42160 and S42162 are deprecated.
+as S42163 and S42164; S42160 and S42162 are deprecated. Referees C and D (files 04 and 05)
+confirmed S42163 and S42164 Correct.
 
 For $\psi=|D^K_d\rangle$ with $d\le t_K$ the theorem fails (no nonzero amplitude below $d$);
 line 21 handles that case through the surviving slice $d^*$. The theorem is the version for a

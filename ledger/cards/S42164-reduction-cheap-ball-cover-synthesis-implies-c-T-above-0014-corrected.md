@@ -3,7 +3,7 @@ id: S42164
 aliases: [S42164]
 kind: theorem
 title: Ball-cover synthesis below 1.6415 T per qubit would give c_T > 0.014 (corrected constant)
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S41810-triorthogonal-completion
@@ -12,7 +12,7 @@ assumes: [S42161]
 concludes: [S41810]
 related: [S41822, S42162]
 proofs: [attacks/auto-S41810-triorthogonal-completion/01-ball-cover-reduction.md]
-referees: []
+referees: [attacks/auto-S41810-triorthogonal-completion/04-referee-S42163-S42164-c.md, attacks/auto-S41810-triorthogonal-completion/05-referee-S42163-S42164-d.md]
 tags: [T-state, exponent, reduction]
 statement_sha: b110c48b906f91bf
 ---
@@ -34,3 +34,4 @@ Corollary in `attacks/auto-S41810-triorthogonal-completion/01-ball-cover-reducti
 ## History
 
 - 2026-12-02 Restated by agent D after the Gap verdicts on [[S42162]]; awaiting two new referees.
+- 2026-12-02 referees C and D (`attacks/auto-S41810-triorthogonal-completion/04-referee-S42163-S42164-c.md`, `attacks/auto-S41810-triorthogonal-completion/05-referee-S42163-S42164-d.md`), independent: Correct (subsequence argument via [[S0300]], monotonicity of $\chi(T^{\otimes n})$ for unequal $n_{K,j}$, arithmetic $0.02298134/1.6415=0.01400020\ldots$). Refereed.

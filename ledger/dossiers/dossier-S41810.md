@@ -16,6 +16,8 @@ Can one prove $c_T\ge 7/500=0.014$ for the exact complex stabilizer rank of tens
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
+- 2026-12-02 **stalled** `attacks/auto-S41810-triorthogonal-completion/README.md`: completing good triorthogonal-type codes inside the partial-swap formula [[S41807]]; pre-empted by round 66, whose universal ceilings (disjoint odd groups, all Z-checked codes, $\tau=2$) stay below $0.019$ and whose $\mathrm{RM}(2,7)$ caps are [[S41817]].
+- 2026-12-02 **reduced** `attacks/auto-S41810-triorthogonal-completion/01-ball-cover-reduction.md`: the Ramond route needs only a state nonzero on the Hamming ball of radius $0.197K$ with support at most $2^{0.7166K}$ ([[S42163]], refereed), so synthesis of such a state from fewer than $1.6415K$ $T$ states gives $c_T>0.014$ ([[S42164]], refereed; open question [[S42161]]); AND-based comparators cost about $4K$.
 - 2026-11-28 **partial** `attacks/round66-exponent-push/31-pushing-punctured-glue-and-noncyclic-triorthogonal-past-014.md`: joint punctured-glue on $\mathrm{RM}(2,7)$ with exact 1D saddle-point and $p=9$ single-orbit exclusion lifted $c_T$ to $>0.0134390919$ (pure 8-divisible, [[S41815]]) and $>0.0134620017$ (mod-2 self-triorthogonal, [[S41816]]), while [[S41817]] caps all $\mathrm{RM}(2,7)$ punctured-glue codes below $0.0135$ (oracle) and all compressed $\mathrm{RM}(2,8)$ below $0.013446$.
 - 2026-11-28 **barrier** `attacks/round66-exponent-push/19-exact-capture-S41812-and-seed-compression-routes.md`: direct $|\mathrm{CCZ}\rangle$ partial swaps raise $c_{\mathrm{CCZ}}\ge 720/19121$ and $c_{\mathrm{CS}}\ge 360/19121$ ([[S41818]]), but catalysis-immunity and Plotkin/seed conversion barriers ([[S41820]]) block converting them into $c_T > 0.014$.
 - 2026-11-28 **partial** `attacks/round66-exponent-push/23-boosting-ramond-crossing-numerator-and-tetrahedral-T4.md`: Ramond zero-mode collapsed free-fermion crossings decouple pure-unitarily to a single binary Dicke state ([[S41821]]) and prove $c_T \ge 0.00574596$ plus $\chi(|D^{2K}_K\rangle)\ge 2^{0.02298384 K - O(\log K)}$ ([[S41822]]), with general-$R$ tower reaching $0.25 N$ and multi-way $C$-splitting collapsed ([[S41823]]); reaching $0.014$ via this route requires binary-Dicke synthesis $\tau_{\mathrm{Dicke}_2} < 1.6417$.
@@ -23,6 +25,7 @@ Methods already tried on this card that did not settle it. Read the notes before
 ### On cards one reduction away
 
 - [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]]: 2026-11-28 **partial** `attacks/round66-exponent-push/19-exact-capture-S41812-and-seed-compression-routes.md`: exact top-2 stabilizer fidelities of $|T\rangle^{\otimes n}$ settle all 2-dimensional stabilizer spans for every $n\ge 1$ and all stabilizer spans at $n\le 6$ ([[S41819]]); first remaining open case is $(n, \dim W) = (7, 3)$.
+- [[S42161-Q-cheap-T-synthesis-of-a-hamming-ball-cover-state|S42161]]: 2026-12-02 **barrier** `attacks/auto-S41810-triorthogonal-completion/README.md`: Hamming-weight comparators built from AND gadgets cost 4 $T$ states per AND and need multiplicative complexity at least the degree minus one, so they stay near $4K$ (Boyar–Peralta give $K-H(K)$ ANDs for the Hamming weight itself); a rank lower bound cannot close the route, since that would need $\chi\ge2^{0.6505K}$ against $c_T\le0.3963$.
 
 ## Chains to the goal and to milestones
 
@@ -47,7 +50,7 @@ _no live card lists it in `uses`_
 ## Reductions
 
 - into it: [[S41812-sharp-capture-implies-explicit-exact-exponent|S41812]] **refereed** Sharp span capture would give an exact exponent of at least 0.2284 (theorem); assumes [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]]
-- into it: [[S42164-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014-corrected|S42164]] **proved** Ball-cover synthesis below 1.6415 T per qubit would give c_T > 0.014 (corrected constant) (theorem); assumes [[S42161-Q-cheap-T-synthesis-of-a-hamming-ball-cover-state|S42161]]
+- into it: [[S42164-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014-corrected|S42164]] **proved** Ball-cover synthesis below 1.6415 T per qubit would give c_T > 0.014 (corrected constant) (theorem, declared refereed); assumes [[S42161-Q-cheap-T-synthesis-of-a-hamming-ball-cover-state|S42161]]
 
 ## Related
 
@@ -69,7 +72,7 @@ _no live card lists it in `uses`_
 - [[S0300-spanning-number-and-exponents|S0300]] **refereed** spanning number S(U), S(m); exponents c_T, c_sym, c_psi (definition)
 - [[S41821-ramond-collapsed-crossing-and-clifford-decoupling-to-dicke|S41821]] **proved** Ramond zero-mode collapsed crossing and pure-unitary Clifford reduction to a single binary Dicke state (theorem, declared refereed)
 - [[S42161-Q-cheap-T-synthesis-of-a-hamming-ball-cover-state|S42161]] **open** Can a Hamming-ball cover state on K qubits be prepared from fewer than 1.6415K T states (question)
-- [[S42163-hamming-ball-cover-states-have-exponential-stabilizer-rank-corrected|S42163]] **proved** Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298134K) (theorem)
+- [[S42163-hamming-ball-cover-states-have-exponential-stabilizer-rank-corrected|S42163]] **proved** Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298134K) (theorem, declared refereed)
 
 ## Dead ends nearby
 

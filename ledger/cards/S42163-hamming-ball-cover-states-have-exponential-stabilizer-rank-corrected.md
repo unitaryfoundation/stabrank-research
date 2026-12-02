@@ -3,14 +3,14 @@ id: S42163
 aliases: [S42163]
 kind: theorem
 title: Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298134K)
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S41810-triorthogonal-completion
-uses: [S0001, S41561, S41567, S41801, S41805, S41821]
+uses: [S0001, S41561, S41567, S41801, S41805, S41806, S41821]
 related: [S41810, S41822, S41823, S42160, S42161, S42164]
 proofs: [attacks/auto-S41810-triorthogonal-completion/01-ball-cover-reduction.md]
-referees: []
+referees: [attacks/auto-S41810-triorthogonal-completion/04-referee-S42163-S42164-c.md, attacks/auto-S41810-triorthogonal-completion/05-referee-S42163-S42164-d.md]
 tags: [Dicke, T-state, lower-bound, exponent, spectral-point]
 statement_sha: 9b0847108276ccd2
 ---
@@ -37,3 +37,4 @@ Proof in `attacks/auto-S41810-triorthogonal-completion/01-ball-cover-reduction.m
 ## History
 
 - 2026-12-02 Restated by agent D after the two Gap verdicts on [[S42160]] (constant only); awaiting two new referees.
+- 2026-12-02 referees C and D (`attacks/auto-S41810-triorthogonal-completion/04-referee-S42163-S42164-c.md`, `attacks/auto-S41810-triorthogonal-completion/05-referee-S42163-S42164-d.md`), independent: Correct. Both checked the filter, the four local maps, hashing for arbitrary support, the Cert A width and cap term by term, and the slack $8.2\times10^{-9}$ below the certified $0.0229813481\ldots$. Minor remarks (proof heading, the cap card [[S41806]] in `uses`, the $o(K)$ wording) applied. Inputs taken as given: the prices of [[S41801]] and line 21's transport bound. Refereed.
