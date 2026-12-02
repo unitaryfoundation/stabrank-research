@@ -30,12 +30,12 @@ For $b\ge1$, a set $G$ of pairwise non-proportional $b$-qubit Pauli operators $P
 
 **What the sizes allow.**
 - The $B$ flattening of $M_{P,Q}$ forces $|G|\ge2^{P+Q}$.
-- Under the claimed exact exponent $\omega(1,k,1)=1+k+\frac1{4k}$ (VW26 with its matching upper bound, not imported here), $|G|\ge2^{P+Q+P^2/(4Q)}$. So a positive answer needs $Q\ge\frac85P$, and at least about $2^{P/(4k)}$ times more Paulis than the flattening.
-- Asymptotically in $P$, border rank permits the condition from $Q/P\ge1.6$ on (`attacks/auto-S43146-configuration-tensors/03-matmul-targets.md`).
+- If the claimed lower bound $\omega(1,k,1)\ge1+k+\frac1{4k}$ also holds at $k=Q/P>1$ (outside the range of [[S43101]], not imported here), then $|G|\ge2^{P+Q+P^2/(4Q)}$. A positive answer would then need $Q\ge\frac85P$.
+- The claimed matching upper bound says only that border rank alone does not forbid the condition asymptotically, from $Q/P\ge1.6$ on (`attacks/auto-S43146-configuration-tensors/README.md#03-matmul-targets`).
 
 **What is not known.** Whether the fixed configuration of the points $P_g|T\rangle^{\otimes2P}$ allows these degenerations. $\Lambda_G\psi$ is the unit tensor $\langle|G|\rangle$ projected at $A$ by that configuration. Its orbit closure is smaller than the set of tensors of border rank $\le|G|$ once the configuration has moduli ($|G|>2^{2P}+1$).
 
-**Small cases.** Koszul flattenings close the small targets tried: two-qubit $\langle2,2,R\rangle$ mixtures and middle layers (`attacks/auto-S43146-configuration-tensors/02-thresholds-and-koszul.md`). At $P=1$, $\underline R\langle2,2,2^Q\rangle\ge3\cdot2^Q$ by Strassen's equations, so $32\log_2|G|\ge32Q+50.7>32Q+37$. The answer is no at $P=1$.
+**Small cases.** Koszul flattenings close the small targets tried: two-qubit $\langle2,2,R\rangle$ mixtures and middle layers (`attacks/auto-S43146-configuration-tensors/README.md#02-thresholds-and-koszul`; script `attacks/auto-S43146-configuration-tensors/koszul.py`). At $P=1$, $\underline R\langle2,2,2^Q\rangle\ge3\cdot2^Q$ by Strassen's equations, so $32\log_2|G|\ge32Q+50.7>32Q+37$. The answer is no at $P=1$.
 
 ## Evidence
 

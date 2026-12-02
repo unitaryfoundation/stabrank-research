@@ -3,14 +3,14 @@ id: S43147
 aliases: [S43147]
 kind: theorem
 title: Configuration bound - log chi(psi^m) >= m (log phi(W) - b(1 - d(B,C)) - d(B,C) log|G|) for any degeneration W of the Pauli-configuration tensor Lambda_G psi and any spectral point
-status: proved
+status: refereed
 priority: high
 date: 2026-12-02
 round: attacks/auto-S43146-configuration-tensors
 uses: [S0001, S41561]
 related: [S43102, S43146, S43148, S43104]
-proofs: [attacks/auto-S43146-configuration-tensors/04-reduction.md]
-referees: []
+proofs: [attacks/auto-S43146-configuration-tensors/README.md#04-reduction]
+referees: [attacks/auto-S43146-configuration-tensors/referees.md#05-referee-s43147-s43148, attacks/auto-S43146-configuration-tensors/referees.md#06-referee-s43147-s43148-second]
 superseded_by:
 tags: [T-state, lower-bound, exponent, asymptotic-spectrum, tensor]
 lean:
@@ -24,9 +24,9 @@ $$\log_2\chi(\psi^{\otimes m})\ \ge\ m\Big(\log_2\phi(W)-b\big(1-d_\phi(B,C)\big
 
 ## Description
 
-**What it generalises.** [[S43102]] is the case $b=1$, $G=\{I,X,Z\}$, with $W$ the semidirect sum of its Lemma 2. Here the Pauli set, the block size and the degeneration target are free; [[S43146]] and [[S43148]] use it with a matrix multiplication target.
+**What it generalises.** For equal factors, [[S43102]] is the case $b=1$, $G=\{I,X,Z\}$, with $W$ the semidirect sum of its Lemma 2. The value of that $W$ needs Li's inequality [[S43100]]. Here the Pauli set, the block size and the degeneration target are free; [[S43146]] and [[S43148]] use it with a matrix multiplication target.
 
-**Proof** (`attacks/auto-S43146-configuration-tensors/04-reduction.md`, Section 1).
+**Proof** (`attacks/auto-S43146-configuration-tensors/README.md#04-reduction`, Section 1).
 - **Stabilizer side.** For an $n$-qubit stabilizer state $s$, the vectors $P_gs$, $g\in G^m$, are pairwise parallel or orthogonal. So $\Lambda_{G^m}s$ is a direct sum of at most $2^n$ tensors $e_x\otimes E^{(m_x)}_{BC}$, with $\sum m_x=|G|^m$, and $\phi(\Lambda_{G^m}s)\le2^{n(1-t_A)}|G|^{mt_A}$ by concavity.
 - **Power side.** By multiplicativity and monotonicity under degeneration (a Vandermonde argument), $\phi(\Lambda_{G^m}\psi^{\otimes m})=\phi(\Lambda_G\psi)^m\ge\phi(W)^m$.
 - **Combining.** Linearity and subadditivity over a stabilizer decomposition give the bound.
@@ -35,8 +35,15 @@ $$\log_2\chi(\psi^{\otimes m})\ \ge\ m\Big(\log_2\phi(W)-b\big(1-d_\phi(B,C)\big
 
 ## Evidence
 
-`attacks/auto-S43146-configuration-tensors/04-reduction.md`, Sections 0 and 1. Facts F1 to F4 are those of `attacks/auto-S41810-rectangular-exponent/README.md#01-proof`, Section 0; F4' extends F4 to degenerations of any degree.
+`attacks/auto-S43146-configuration-tensors/README.md#04-reduction`, Sections 0 and 1. Facts F1 to F4 are those of `attacks/auto-S41810-rectangular-exponent/README.md#01-proof`, Section 0; F4' extends F4 to degenerations of any degree.
 
 ## History
 
 - 2026-12-02 proved by agent B (round `attacks/auto-S43146-configuration-tensors`); awaiting a referee.
+- 2026-12-02 two fresh-context referees, working independently:
+  - `05-referee-s43147-s43148.md`: Correct with minor fixes;
+  - `06-referee-s43147-s43148-second.md`: Correct.
+  Checks:
+  - the second redid the stabilizer bound by hand for $n=1$ with all four Paulis (equality) and for a Bell pair with $G=\{I,X,Z\}^2$;
+  - both checked the degeneration argument at any degree.
+  Minor fixes applied in the proof: the convention $\log_20=-\infty$ for $W=0$, the intermediate Jensen bound $N^{1-t_A}|G|^{mt_A}$, $\langle s|M=\langle s|$, and the restriction step in F4'. The Description now says that recovering S43102 needs equal factors and [[S43100]]. Status set to refereed.
