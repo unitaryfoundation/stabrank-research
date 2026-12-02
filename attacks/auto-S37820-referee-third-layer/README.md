@@ -21,9 +21,12 @@ goal, and the pull request will say so.
 
 1. Read the dossier, S37700, S37385, S0030, S3796, S0314 and the effective status of each.
 2. A fresh-context subagent referees S37820 against its proof file and those cards, without my
-   notes. It writes `01-referee-S37820.md`.
+   notes. It writes `referees.md#01-referee-s37820`.
 3. Record the verdict; on Correct set `refereed`; on Gap or Wrong follow the protocol.
 
 ## Log
 
 - 2026-12-02: claim opened (S37571 was taken by pull request 56 minutes earlier).
+- 2026-12-02: all inputs refereed (S37700, S37385, S0030, S3796, S0314). Fresh referee (file 01):
+  Correct, three Minor issues (monotonicity wording, S37385 range, $k=1$ case); the card's
+  Description was reworded for the first and third. S37820 set to refereed.
