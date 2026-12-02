@@ -33,3 +33,17 @@ verdict is recorded in History; a repair, if any, goes to a new card in the rese
 
 - 2026-12-02: claim opened. Next: map the preprint's structure (sections, dependencies of
   Theorem 1.1, Theorem 3.1, Corollary 3.4) before launching referees.
+- 2026-12-02: map in `00-preprint-map.md`. Findings:
+  - Thm 3.1(2) (S41563) and Cor 3.4 (S41564) need only Secs 2-3 (prices.tex, 608 lines) and
+    Strassen's Positivstellensatz (re-proved inline). They can be refereed outright: units U1, U2.
+  - Thm 1.1 (S41801, S41562) = Thm 6.1 + Thm 5.3 + Lemma 5.1 + **Thm 1.2** (spectral flats of
+    every finite dimension exist). Even the plane case of part (3) uses flats $\mathbb R^N$,
+    $N\to\infty$. Thm 1.2 is about 3,700 lines (Parts II-III plus Sec 4), a contradiction argument
+    over finite fields, and cites recent unrefereed work: \cite{Anthropic} (Hexagon 2610.00577,
+    a claimed $2^{o(n)}$ algorithm for 3-SAT) and \cite{Khoruzhii} (Nov 2026) in the proof of the
+    crossing theorem 4.1. Without Thm 1.2 the paper gives only a spectral line (collinear sites).
+  - Plan: referees U1 (Sec 2 + Thm 3.1), U2 (Sec 3 rest, Cor 3.4), U3 (Sec 5, mean-width law),
+    U4 (Sec 6 + assembly of Thm 1.1, Thm 1.2 as hypothesis), in parallel. Thm 1.2 (U5) is out
+    of scope for this claim. If U1-U4 confirm, card "Thm 1.2 over C" separately (proved,
+    literature, unrefereed) and a refereed conditional "spectral flats => planar prices", so
+    the chain's single unchecked input is named exactly.
