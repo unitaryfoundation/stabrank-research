@@ -31,3 +31,7 @@ It is in "Proved, awaiting a referee", and the refereed cards S0013 ($\chi(T^7)\
   rank-2 decomposition, $\{\ket{01}+\ket{10},\ \ket{00}+i\ket{11}\}$; for $n=3$ no rank $\le2$ and
   exactly 16 rank-3 decompositions, orbits $8+8$ under both the unitary group and with $X^{\otimes n}K$.
   Fresh referee started on the card, the round 10 tables, the script and the log.
+- 2026-12-02 run 5: `01-referee-S0005.md`, verdict Correct. Hand proofs of everything except the
+  upper count 16, which rests on the script, checked line by line. $K$ in the Statement read as
+  $S^{\otimes n}\circ\mathrm{conj}$ (equivalently $X^{\otimes n}\circ\mathrm{conj}$), noted in the
+  Description. S0005 set to `refereed`; S0013 and S0014 are now effectively refereed.
