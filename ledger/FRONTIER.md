@@ -188,8 +188,8 @@ _none_
 
 Most-attempted first, from each card's `## Attempts` section; the lines themselves are in the card's dossier. Attempts are logged from 2026-11-24: an open card missing here has no reported attempt since then, not necessarily none before.
 
+- [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] **Conj EXT_gamma - the optimal rank-extent function satisfies log2 S_opt(k) <= C k^gamma for some gamma < 1/2** (conjecture, `attacks/round60-skeleton-uncertainty`) — 7 attempts, last 2026-12-02: barrier 3, partial 3, stalled 1
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] **Superquadratic stabilizer rank of T powers at fixed error** (conjecture, `attacks/round65-exponent`) — 7 attempts, last 2026-12-02: barrier 3, reduced 3, stalled 1
-- [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] **Conj EXT_gamma - the optimal rank-extent function satisfies log2 S_opt(k) <= C k^gamma for some gamma < 1/2** (conjecture, `attacks/round60-skeleton-uncertainty`) — 6 attempts, last 2026-11-25: barrier 3, partial 3
 - [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] **Conj TE - tiny-error exponential bound - chi_(2^(-Bm))(T^m) >= 2^(c' m) for some constants B and c' > 0** (conjecture, `attacks/round64-spectral-point`) — 5 attempts, last 2026-11-26: barrier 2, partial 3
 - [[S4580-Q-tau-subexponential-in-root-s|S4580]] **Q - is the conditioning number tau(V) of a span of s full-support phases at most 2^(s^c) for some c < 1/2** (question, `attacks/round40-conditioning`) — 4 attempts, last 2026-11-25: barrier 1, partial 3
 - [[S41575-Conj-RG-robust-strict-gap-spectral-point-on-a-ball-around-tensor-powers|S41575]] **Conj RG - robust strict gap - a spectral point with EPR values at most 2^(2/3) that stays above (2^j rho)^N on a delta-ball around Psi^N** (conjecture, `attacks/round64-spectral-point`) — 4 attempts, last 2026-11-26: barrier 1, partial 1, stalled 2
