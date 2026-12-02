@@ -39,3 +39,7 @@ S42820 (the compressed chain has linear span extent) is the test case for 2.
   $m_*\approx\sqrt{8t\log t}$ qubits. So the exponent stays $\Theta(\sqrt{t\log t}\log n)$. Splitting reaches MESO only if
   ill-conditioned lists on $m$ qubits have Paulis fixing $m^{1+\delta}$ states (S4581-type), which clusters do not supply.
   Run 2 of 6 with no card.
+- 2026-12-02 run 16: `03-connected-chain-barrier.md`, card S42821 (proved, referee pending). The psi-chain
+  $\Psi=(\psi_0,\dots,\psi_L)$ of S40641 spans the same space as $\Phi$, is a single close-graph cluster (consecutive
+  overlaps $2^{-1/2}$), has no Pauli fixing more than $4n+1$ states, and has span extent $\le\frac43(L+1)$. So the
+  heavy-Pauli step of note 02 is false for clusters, on a benign list: a barrier for heavy-Pauli splitting.
