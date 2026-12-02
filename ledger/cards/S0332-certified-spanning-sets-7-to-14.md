@@ -3,13 +3,13 @@ id: S0332
 aliases: [S0332]
 kind: computation
 title: S(7..14) <= 12, 15, 18, 24, 36, 45, 54, 81 by verified real stabilizer spanning sets
-status: proved
+status: refereed
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0300]
 related: [S0331]
 proofs: [writeup/series/02d_spanning_verified.tex, attacks/dicke-program/proofs/spanning_vetting/RESULTS.md, attacks/dicke-program/proofs/spanning_vetting/verify_independent.py]
-referees: []
+referees: [attacks/auto-S0332-referee-spanning-sets/referees.md#01-referee-s0332]
 superseded_by:
 tags: [spanning, computation, upper-bound]
 statement_sha: 2d2d11d0d25cbc3e
@@ -28,6 +28,9 @@ Note 2d, Theorem 1 and Corollary 2. The lists were found by a block-structured s
 
 `writeup/series/02d_spanning_verified.tex`; certificates `attacks/dicke-program/proofs/spanning_certificates/certificate_m{m}_r{r}_real.json`; verifier results and SHA-256 hashes in `attacks/dicke-program/proofs/spanning_vetting/RESULTS.md`; vector lists in Notes 2b and 2c (`writeup/series/02b_spanning_certificates.tex`, `writeup/series/02c_spanning_extension.tex`, unvetted exports of the same JSON).
 
+2026-12-02: the eight certificate files were absent from the repository after the prune of 2026-10-27 (the pointer above names them by a template) and were restored from an older checkout, with SHA-256 equal to the values recorded in `RESULTS.md`: `attacks/dicke-program/proofs/spanning_certificates/certificate_m7_r12_real.json`, `attacks/dicke-program/proofs/spanning_certificates/certificate_m8_r15_real.json`, `attacks/dicke-program/proofs/spanning_certificates/certificate_m9_r18_real.json`, `attacks/dicke-program/proofs/spanning_certificates/certificate_m10_r24_real.json`, `attacks/dicke-program/proofs/spanning_certificates/certificate_m11_r36_real.json`, `attacks/dicke-program/proofs/spanning_certificates/certificate_m12_r45_real.json`, `attacks/dicke-program/proofs/spanning_certificates/certificate_m13_r54_real.json`, `attacks/dicke-program/proofs/spanning_certificates/certificate_m14_r81_real.json`. Second independent exact verifier, written from the definitions without reading the first: `attacks/auto-S0332-referee-spanning-sets/verify_spanning_s0332.py`, log `attacks/auto-S0332-referee-spanning-sets/logs/verify_spanning_s0332.log` (3.7 s, 0.10 GiB): every vector is a real stabilizer state by the affine-support and degree-two phase test, each list has rank equal to its size, every layer indicator $\delta_{m,k}$ lies in the rational span with denominators at most 16, and each identity is re-checked in integer arithmetic on all $2^m$ coordinates; the block parameters and the explicit descriptors stored in each file expand to the same vectors.
+
 ## History
 
 - 2026-10-02 card created from Note 2d of the Dicke series.
+- 2026-12-02 referee (`attacks/auto-S0332-referee-spanning-sets/referees.md#01-referee-s0332`, fresh-context subagent): Correct. Every clause checked against the restored certificates (hashes equal to the 2026-10-01 record): both verifiers rerun, plus the referee's own modular rank, exact rational solve, Pauli-count stabilizer test for $m\le10$, and hand expansion of two $m=7$ vectors; the consequence on $c_{\mathrm{sym}}$ checked against the submultiplicativity argument behind S0300. Remarks: the Description's "no vector is redundant" does not follow from the rank alone, although the referee found no vector whose removal keeps $\mathrm{Sym}_m$ spanned; the pointer `writeup/series/02d_spanning_verified.tex` resolves only in a checkout that has `writeup/`. Status set to refereed (pull request 52).
