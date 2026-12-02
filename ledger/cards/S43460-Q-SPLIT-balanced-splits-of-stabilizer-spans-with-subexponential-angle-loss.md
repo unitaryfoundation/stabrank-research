@@ -30,7 +30,7 @@ For subspaces $A,B$ of $(\mathbb C^2)^{\otimes n}$ let $c(A,B)=\|P_AP_B-P_{A\cap
 - The best general bounds on $\tau_{\rm stab}$ are $2^{O(k^{2/3}\log k)}$, and $2^{O(\sqrt{k\log k\log n})}$ with $n$ ([[S40887]]).
 - Case (b) asks only for one balanced split of $V$ at a non-tiny angle. The halves need not be well conditioned: the recursion of [[S43461]] treats them in turn. Coefficients, residual norms and Gram eigenvalues of the spanning lists never enter.
 
-**What is known.** The known hard spans all satisfy the hypothesis with polynomial loss: the growth gadget of [[S41605]], the compressed chain of [[S40641]] and [[S42820]], and tensor powers of the seed of [[S42214]] (notes `attacks/auto-S42120-span-robustness/01-split.md#3-the-known-hard-spans-satisfy-split-with-polynomial-loss`). A partition of a list whose Gram matrix has least eigenvalue $\mu$ gives $1-c\ge\mu/k$. Partition splits fail on lists with a near-dependency that crosses the partition, so $A$ and $B$ must be chosen freely.
+**What is known.** The known hard spans all satisfy the hypothesis with polynomial loss: the growth gadget of [[S41605]], the compressed chain of [[S40641]] and [[S42820]], and tensor powers of the seed of [[S42214]] (notes `attacks/auto-S42120-span-robustness/README.md#3-the-known-hard-spans-satisfy-split-with-polynomial-loss`). A partition of a list whose Gram matrix has least eigenvalue $\mu$ gives $1-c\ge\mu/k$. Partition splits fail on lists with a near-dependency that crosses the partition, so $A$ and $B$ must be chosen freely.
 
 ## Evidence
 
