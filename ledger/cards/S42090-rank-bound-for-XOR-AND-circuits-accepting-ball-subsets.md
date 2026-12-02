@@ -8,8 +8,8 @@ superseded_by: S42091
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42262-rank-bound
-uses: [S42086, S42262, S42088, S42163]
-related: [S42264, S42084, S42087, S42263]
+uses: [S42088, S42163]
+related: [S42086, S42262, S42264, S42084, S42087, S42263]
 proofs: [attacks/auto-S42262-rank-bound/README.md#01-rank-bound]
 referees: []
 tags: [T-count, barrier, combinatorics]
