@@ -22,4 +22,6 @@ referee then checks it against S0002, S0007 and S0012.
 
 ## Log
 
-- 2026-12-02 run 6: claimed.
+- 2026-12-02 run 6: claimed. Proof written out in `01-proof-S4584.md`. It includes an explicit
+  decomposition $c_4=(|00\rangle+i|11\rangle)^{\otimes2}+i(|01\rangle+|10\rangle)^{\otimes2}$, so $\chi(\mathrm{cat}_4)\le2$ needs
+  no CCZ equivalence. A fresh referee has started.
