@@ -37,4 +37,22 @@ on its maximisers. This claim is structural and works on the card S43460 itself.
 
 ## Log
 
-- 2026-12-02 run 24: claimed. Next: note 01, the closure lemma.
+- 2026-12-02 run 24: claimed (PR 123). Note `01-closure-and-partitions.md` proves:
+  - Lemma 1, dimension slack;
+  - Corollary 1, which reduces (b) to balanced partitions for independent closed lists of even
+    length;
+  - Lemma 2, the angle of a split as a minimum ratio;
+  - Lemma 3 and Corollary 2: a spread near-null Gram vector forces loss
+    $\ge2\mu\theta(1-\theta)/\lambda_1$ on every partition.
+- Observations for the next run:
+  - The known ill-conditioned lists are not closed. The compressed chain (S40641) and $\Phi^+$
+    (PR 121) contain a well-conditioned stabilizer basis inside their spans.
+  - Product lists with letters $|0\rangle,|+\rangle$ along a chain stay well conditioned: the
+    ratio is at least about $(1-\rho^2)/(1+\rho)^2$ with $\rho=2^{-t/2}$.
+- Question for run 25 (IN-SPAN): does every span of $k$ stabilizer states have a stabilizer basis
+  **inside** $V$ with $\lambda_{\min}\ge k^{-O(1)}$? Equivalently for closed lists: is
+  $\lambda_{\min}(G)\ge k^{-O(1)}$? A yes gives (a) with polynomial loss, so SPLIT and S42120. A
+  closed list with $\lambda_{\min}\le2^{-k^{1/2}}$ and a spread null vector would make (b) useless
+  there (Corollary 2).
+  - Plan: search small $n$ for closed lists with small $\lambda_{\min}$, and for spans whose best
+    in-span basis is badly conditioned.
