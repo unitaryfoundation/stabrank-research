@@ -32,4 +32,22 @@ is also a result: it names exactly what the $c_T$ chain rests on.
 
 ## Log
 
-- 2026-12-02: claim opened. Next: the map (step 1).
+- 2026-12-02: claim opened (draft pull request 31). Map agent started, writing `00-map-flats.md`.
+  Next: read the map, decide the units, launch referees.
+- 2026-12-02: map done (`00-map-flats.md`; line numbers approximate, labels reliable). Findings:
+  - Route: if Thm 1.2 fails, Lemma 7.1 gives a finite prime field $F$ with a largest flat
+    dimension $k\ge1$ and a uniformly excluded $(k+1)$-cube. Compressor branch (port graphs,
+    motifs, compressor, exact descent) and routing branch (protocol, cheap tags) meet in
+    `thm:collapse`; `lem:lens` + `lem:trace` give $H(Z-\widehat Z)<H(I)$ and the controller
+    forces $Z-\widehat Z=I$: contradiction. Char 0 (so $\mathbb C$) via a mod-$p$ limit over
+    $\mathbb Q$ and Lemma 2.3. Secs 5-6 are not used for Thm 1.2.
+  - \cite{Anthropic}, \cite{Khoruzhii}, \cite{falseeth}, \cite{nine}: credit or related work
+    only; Thm 4.1 is proved in full in the crossing appendix. Thm 4.1 is load-bearing only
+    through Lemma 4.2 -> Thm 4.3 (CAT(0)), used in both branches. Referees must confirm.
+  - Steps the map flags as asserted: signs and unimodularity in the crossing appendix; the
+    25/27 step of `lem:motif` (31/16); the pin/star bound of Sec 8; existence of samplers.
+  - No shorter route for $\mathbb C$ or for dimension 2.
+- 2026-12-02: wave 1 of referees launched (fresh context, LaTeX read verbatim in the browser
+  pane): U1 crossing, U2 curvature + filling, U3 Secs 7-8, U4 port graphs, U5a motifs +
+  shrink/refresh, U5b compressor iteration + descriptors (files 01-06). Wave 2 still to do:
+  U6 exact descent, U7a/U7b protocol, U8 width, U9 amortized simulation, U10 diagonal + trace.
