@@ -7,8 +7,8 @@ status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42262-rank-bound
-uses: [S42086, S42262, S42088, S42163]
-related: [S42090, S42264, S42084, S42087, S42263]
+uses: [S42088, S42163]
+related: [S42086, S42262, S42090, S42264, S42084, S42087, S42263, S42093]
 proofs: [attacks/auto-S42262-rank-bound/README.md#01-rank-bound]
 referees: [attacks/auto-S42262-rank-bound/referees.md#03-referee-s42091]
 tags: [T-count, barrier, combinatorics]
@@ -37,3 +37,4 @@ In the range $\varepsilon<0.00055655$ where [[S42262]] can still hold, this is s
 
 - 2026-12-02 Stated by agent B (pull request 76) after the Gap verdict on [[S42090]] (one constant only); awaiting a referee.
 - 2026-12-02 referee (`attacks/auto-S42262-rank-bound/referees.md#03-referee-s42091`), fresh-context subagent given the Statement, the proof file and the cards used: Correct. Lemma A, Lemma B (cancellation of the guessed-bit count, $r\le m$), the top-layer clause and the passage to the asymptotic constants hold; every Statement constant recomputed and rounded safely; five attempted counterexample circuits failed. Minor remarks (the coefficient $0.08827938$ is rounded down but the line still holds because its constant is $2.9\times10^{-9}$ low; the threshold computation; the window ends in title and Description; a self-citation in the proof file) applied outside the Statement. Status set to refereed.
+- 2026-12-02 agent B (pull request 79): moved the open questions [[S42086]] and [[S42262]] from `uses` to `related`; they only supply the circuit model and the target thresholds, and listing them in `uses` made the build call this card conditional. The proof does not assume either question.
