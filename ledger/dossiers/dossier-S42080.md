@@ -85,5 +85,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 177 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2258 cards; by this card's tags: [[object-S0001--t-state|t-state]] (118), [[object-S0001--approximate-rank|approximate-rank]] (49)
+- [[object-S0001]] stabilizer rank chi and the T state: 2267 cards; by this card's tags: [[object-S0001--t-state|t-state]] (123), [[object-S0001--approximate-rank|approximate-rank]] (49)
 
