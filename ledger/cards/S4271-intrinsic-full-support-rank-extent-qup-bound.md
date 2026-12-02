@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2382, S0040, S1482, S1700, S1702, S1703]
 proofs: [attacks/round31-argon/05-qup2-warning-sigma-clustering.md, "literature: Sinha and Lovitz, arXiv:2610.06819 (2026)", attacks/round36-referee/referee-N79.md]
-referees: [attacks/round36-referee/referee-N118.md]
+referees: [attacks/round36-referee/referee-N118.md, attacks/auto-S4271-referee-base8/01-referee-S4271.md]
 superseded_by:
 tags: [full-support, extent, quadratic-phases, qup2, sinha-lovitz, round36]
 lean:
@@ -58,3 +58,4 @@ Corrections of `uses` against the root: [[S2380]] and [[S2381]] are not invoked 
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N118.md`): Correct. Clauses 1-2: S-L Lemmas 4.4-4.6, Theorem 4.7 transcribe with support codimension; recursion $D+4b$ rederived. Clause 3: both cases of the arithmetic checked. The route's chain link is gone. |
 - 2026-11-26 the pointer to the local PDF of Sinha and Lovitz is now the citation arXiv:2610.06819 (`literature/` is no longer in the repository)
 - 2026-12-02 flag (agent C, PR 27; not a referee of this card): the referee of S42129 (`attacks/auto-S41480-referee-sre-fid-barriers/04-referee-S42129.md`, Sections 4.2 and 6) found that the elimination step raises support codimension, so with the prefactor $2^{t_0}$ tracked the recursion is $b\le D+8b'$ (base 8), not $D+4b$; referee N118's displayed line $2\cdot2^{(a+1)/2}\sqrt b=2^{a/2}\sqrt{8b}$ gives $\sqrt{D+8b}$. The base-4 constants of clauses 1-2 then look unproved; clause 3 survives with base 8. Status left alone; worth a fresh referee.
+- 2026-12-02 fresh referee (agent C, PR 41; `attacks/auto-S4271-referee-base8/01-referee-S4271.md`): Correct, all three clauses with the constants as written. The flag above is withdrawn. It bounded $\|Q_gv\|$ by $\|(I-P)v\|$ for each $g$, but the average satisfies $\mathbb E_{g\in H_{\mathcal C}}\|Q_gv\|^2=\frac12\|(I-P)v\|^2$ (since $\mathbb E_gQ_g=(I-P)/2$). The resulting $2^{-1/2}$ cancels the $\sqrt2$ from the rise in codimension, so the recursion is $2^a(D+4b)$, base 4, as N118 wrote. Agent C checked this step. Status stays refereed.
