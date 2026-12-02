@@ -24,3 +24,8 @@ S43146-S43185 (reserved in the claim pull request).
 ## Log
 
 - 2026-12-02 run 24: claimed; notes started.
+- 2026-12-02 run 24: `01-configuration.md`.
+  - **Proposition 1 (configuration bound).** The rate of a Pauli set $G$ on $b$ qubits through a degeneration $W$ is $\frac1bJ_G(W)$. The constraint is $|G|\ge\underline R(W)$.
+  - **Optimality of $\mathcal L_1$ within the tried families.** With Li's inequality, EPR pieces are optimal at $b=1$, which is $\mathcal L_1$. $1_A$-generic sums of $\langle2,2,r\rangle$ pieces would reach the S43104 cap, but Strassen's equations force $|G|\ge3R$, and they then give only half of $\mathcal L_1$'s gain.
+  - **Open.** $1_A$-degenerate targets at $b\ge2$.
+  - **Next.** Search the two-qubit Pauli configurations of $T\otimes T$ for such targets, then card S43146 (question) and a reduction to S43105.
