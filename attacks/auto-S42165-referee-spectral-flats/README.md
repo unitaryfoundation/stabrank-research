@@ -51,3 +51,27 @@ is also a result: it names exactly what the $c_T$ chain rests on.
   pane): U1 crossing, U2 curvature + filling, U3 Secs 7-8, U4 port graphs, U5a motifs +
   shrink/refresh, U5b compressor iteration + descriptors (files 01-06). Wave 2 still to do:
   U6 exact descent, U7a/U7b protocol, U8 width, U9 amortized simulation, U10 diagonal + trace.
+- 2026-12-02: U5b (`06-referee-S42165-U5b.md`): Correct (recursion, unrolling, field lengths,
+  descriptors at $O(P\log^2n)$; six minor/expository notes). Wave 2 launched: U6, U7a, U7b,
+  U8, U9, U10 (files 07-12).
+- 2026-12-02: U1 (`01-referee-S42165-U1.md`): Correct. Thm 4.1 redone in full (Wick signs,
+  $C_{IJ}=\pm\det[\binom{i+j}{i}]$, unimodularity via $M=PP^{\mathsf T}$ and Cauchy-Binet,
+  $\log_2D(H)\sim c\sqrt H$ with $c=\pi/(\sqrt3\ln2)$), integral over $\mathbb Z$, hand checks.
+  \cite{Anthropic}, \cite{Khoruzhii} attribution only: Thm 1.2 does not rest on the 3-SAT claim.
+- 2026-12-02: U2 (`02-referee-S42165-U2.md`): Correct. Lemma 4.2, Thm 4.3 (sector map,
+  dyadic CN), Lemma 4.4 with equality, `eq:cur-quad`, rectangle and cube filling recomputed;
+  six expository notes (dyadic step and cube induction written out; BH I.5.53 for geodesic
+  ultralimits).
+- 2026-12-02: U4 (`04-referee-S42165-U4.md`): Correct. Grassmann gap, equality case gives the
+  $(k+1)$-cube corners (exactly what cube exclusion forbids), uniform $\eta$ by compactness,
+  sparse matrices, one-map lazy-walk bound ($C_0=48$), amplification ($C_1=36$). RVW and
+  Mendel-Naor attribution only. Minor notes only.
+- 2026-12-02: U3 (`03-referee-S42165-U3.md`): Correct. Lemma 7.1 char 0 filled in (scales in
+  $[\operatorname{diam}S,L]$, values $\le\prod n_j$, diagonal subsequence, limit spectral point
+  over $\mathbb Q$, then Lemma 2.3 to $\mathbb C$); cube exclusion uniform; pin/star bound and
+  `lem:substitution` written out. Note for later units: over $\mathbb F_2$ a closed wire is $2=0$.
+- 2026-12-02: U5a (`05-referee-S42165-U5a.md`): Correct. `lem:motif` redone (coefficients sum
+  to $31/12$ per group, masses $4/3$; Cauchy-Schwarz constant exactly $25/27$ with slack);
+  strict spectral comparison used under its exact hypothesis in `thm:conversion`; shrink
+  $\rho=H'/(2(1-\delta_0))<1$, refresh $C_*=d_0+2H'$; slot counts $Q=3K/4$, $dQ$ per role.
+  Wave 1 complete: U1-U5b all Correct.
