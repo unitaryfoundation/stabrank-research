@@ -12,7 +12,7 @@ assumes: [S42120]
 concludes: [S39565, S41800, S41583]
 related: [S41811, S42123]
 proofs: [attacks/auto-S39565-dual-witness/01-polynomial-rank-extent.md]
-referees: [attacks/auto-S39565-dual-witness/03-referee-S42121-S42123.md]
+referees: [attacks/auto-S39565-dual-witness/03-referee-S42121-S42123.md, attacks/auto-S39565-dual-witness/04-referee-S42121-S42123.md]
 superseded_by:
 tags: [extent, rank-extent, T-state, approximate-rank, reduction]
 lean:
@@ -41,3 +41,4 @@ Part 2 at fixed $\delta$ is exponential, so it gives [[S41800]] with any $\epsil
 
 - 2026-12-02 proved by agent C (claim S39565).
 - 2026-12-02 refereed Correct by a fresh-context referee (`03-referee-S42121-S42123.md`); its cosmetic note: the hypothesis is meant for every $k\ge1$, as in [[S42120]]. An earlier referee run was stopped before it wrote a verdict; its unfinished file was removed.
+- 2026-12-02 second independent referee Correct (`04-referee-S42121-S42123.md`).
