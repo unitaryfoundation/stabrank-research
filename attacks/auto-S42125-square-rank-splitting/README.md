@@ -34,3 +34,8 @@ S42820 (the compressed chain has linear span extent) is the test case for 2.
   path count cancels the qubit halving, and the S2300 merging cost $(2t)^2$ per state is tight for chains.
   Next: a re-basis lemma for path clusters, then the question whether ill-conditioned lists on $n$ qubits have a
   Pauli fixing $\Omega(n)$ states.
+- 2026-12-02 run 15: `02-bootstrapped-leaves.md`. Leaves bounded by $\mathcal S_{\rm opt}$ of the cluster rank cost only
+  $2^{O(\sqrt n)}$, but the $+$ branches keep every state, and staged halving reaches the square-rank regime at
+  $m_*\approx\sqrt{8t\log t}$ qubits. So the exponent stays $\Theta(\sqrt{t\log t}\log n)$. Splitting reaches MESO only if
+  ill-conditioned lists on $m$ qubits have Paulis fixing $m^{1+\delta}$ states (S4581-type), which clusters do not supply.
+  Run 2 of 6 with no card.
