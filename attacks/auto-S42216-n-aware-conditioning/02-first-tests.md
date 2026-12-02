@@ -21,8 +21,12 @@ stabilizer basis $|{+}\rangle^{\otimes i}|1\rangle|0\rangle^{\otimes(n-i-1)}$ (a
 
 $n=2q$ qubits in pairs, $\phi_0=|{+}{+}\rangle$, $\phi_1=\mathrm{CZ}|{+}{+}\rangle$, $\phi_x=\bigotimes_k\phi_{x_k}$ for $|x|\le r$,
 $t=\sum_{j\le r}\binom qj$. Here $\langle\phi_x|\phi_y\rangle=2^{-|x\oplus y|}$ and $\log_2(2t)>2r$ for $q\ge5$, so all pairs are
-close and no leaf is ever Gershgorin. Per pair, splitting by $X_a$ then $Z_b$ leaves three
+close and the root is not Gershgorin. Per pair, splitting by $X_a$ then $Z_b$ leaves three
 branches: $x_k$ merged, $x_k=0$, $x_k=1$. That gives $C(q,r)\le2C(q-1,r)+C(q-1,r-1)$, which is about $2^q=2^{n/2}$.
+(Run 11: splitting by $Z_{a_k}$ instead merges $x_k$ in the $+$ branch and makes it orthogonal in the
+$-$ branch, so every leaf is orthonormal. But each $\phi_x$ then occupies all $2^q$ syndromes, and
+Lemma 1 pays at least the number of syndromes a single state occupies, so the cost is still
+about $2^q$. See `03-induction.md`.)
 The span is $\{g(w(z)):\deg g\le r\}$ with $w_k=z_{a_k}z_{b_k}$, and its natural vectors (centred
 elementary symmetric functions of the $w_k$) have fidelity $\Omega(1/q)$ for $r=1$.
 So the leaf criterion, not the splitting, is the weak point.

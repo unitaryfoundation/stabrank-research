@@ -36,3 +36,9 @@ barrier for this family of methods.
   `02-first-tests.md`: chains cost quasi-polynomially; the AND-pair family costs about $2^{n/2}$
   with Gershgorin leaves although it looks benign, so the leaf (conditioning) is the obstruction.
   Next: heavy-Pauli dichotomy aimed at the weaker bound $\xi\le\mathrm{poly}(t)2^{n/2}$.
+- 2026-12-02 run 11: corrected note 01 (splitting can orthogonalise a close pair in one branch,
+  example $|00\rangle,|{+}{+}\rangle$ split by $YY$) and note 02 accordingly.
+  `03-induction.md`: induction on $n$ for $S\le At^B2^{(1-\delta)n}$ closes whenever a Pauli fixes a constant
+  fraction of the list, any signs. It fails on large ill-conditioned close-graph components with
+  only polynomially heavy Paulis. Next: build such a list (transversal family-B blocks) and
+  decide its extent.

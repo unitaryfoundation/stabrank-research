@@ -28,9 +28,14 @@ If $|\langle s_i|s_j\rangle|\le1/(2t)$ for all $i\ne j$ in a list of $t$ states,
 
 $|\langle s_i|s_j\rangle|=2^{-d_{ij}/2}$ with $d_{ij}=n-\dim(L_i\cap L_j)$ when the signs agree on $L_i\cap L_j$, else $0$.
 In a branch where both survive and the splitting Pauli fixes only one of them, the overlap grows by
-$\sqrt2$; after $d_{ij}$ such steps the two rays coincide and merge. A pair is never separated into
-different branches unless it was orthogonal. So the close pairs (overlap above $1/(2t)$, i.e.
-$d_{ij}<2\log_2(2t)$) can only be removed by merging, which costs splittings.
+$\sqrt2$; after $d_{ij}$ such steps the two rays coincide and merge. A pair is never sent to
+different branches unless it was orthogonal.
+
+Correction (run 11). Within one branch a close pair can become orthogonal, so overlaps are not
+monotone under splitting: for $a=|00\rangle$, $b=|{+}{+}\rangle$ (overlap $\frac12$) and $P=Y\otimes Y$, which lies in
+neither Lagrangian, $\Pi_-a\propto\Pi_-b\propto|00\rangle+|11\rangle$ (merged) while $\Pi_+a\propto|00\rangle-|11\rangle\perp\Pi_+b\propto|01\rangle+|10\rangle$.
+The total $\langle a|b\rangle=\sum_\sigma\langle a|\Pi_\sigma|b\rangle$ is conserved and can be moved into one branch. So close pairs
+can be removed by merging in one branch and orthogonalising in the other, at one split each.
 
 ## Question
 
