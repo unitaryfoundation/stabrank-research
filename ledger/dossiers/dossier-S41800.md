@@ -43,12 +43,13 @@ Methods already tried on this card that did not settle it. Read the notes before
 - [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]: 2026-11-25 **barrier** `attacks/round62-dicke-beyond-32-25/13-noncode-clifford-elimination-and-fid.md`: classified all rank-$\ge 2$ stabilizer-preserving linear maps as $c W \Pi_{\mathcal{K}}$ (`S40880`) and proved that every identity $I - A = \sum \lambda_\alpha M_\alpha$ with arbitrary bounded-extent $A$ (including non-code Clifford operators $2^{-r}U\Pi_{\mathcal{M}}$) and stabilizer-preserving (or rank-$\le 2^{n-d_*}$) $M_\alpha$ still pays at least $(1 - o(1)) 2^{\lceil m/2 \rceil} \ge (1 - o(1))(\sqrt{2})^m$ (`S41000`).
 - [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/20-pauli-energy-and-elementary-tau-sharpening.md`: proved exact qubit reduction $\mathcal S_{\mathrm{opt}}(s) \le 2s \cdot \mathcal S_{\mathrm{opt}}(s, \lfloor 2(s-1)\log_2(2s)\rfloor)$ and exponential separation between projected SDP (`FID`) and full SDP (`EXT`) at $\dim V = 1$ ([[S41162]]), and showed [[S39565]] implies the strictly weaker degree-4 Bell-projector target [[S41166]] ([[S41168]]); code-merging + branching superspace healing stops at $\gamma = 1/2$ ([[S41160]], [[S41161]]).
 - [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]: 2026-11-25 **barrier** `attacks/round62-dicke-beyond-32-25/26-attacking-SRE-bell-projector.md`: tested sharpening `S41168` from $\Psi_2\ge\xi^{-4}$ to $\Psi_2\ge\xi^{-3}$ and multi-coset splitting via `S41280(1)`; $|f_8^-\rangle^{\otimes k}$ refutes $\Psi_2\ge\xi^{-3}$ ([[S41480]](2b)), and vector-blind coset-splitting recursions stall at $\gamma=\frac12$ ([[S41402]]).
+- [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]: 2026-12-02 **stalled** `attacks/auto-S39565-dual-witness/README.md`: single-Pauli split with a qubit count, $S(t,n)\le S(t-a_-,n-1)+S(t-a_+,n-1)$, which gives $\gamma<\frac12$ if every node has a Pauli fixing $t^{1-\gamma}$ of the states; the leaves without a heavy Pauli (such as the compressed chain [[S40641]]) need their own extent bound, a statement as hard as [[S4580]]. Side finding: the compressed chain's span has the stabilizer basis $\psi_k=\prod_{j\le k}i^{\ell_j}$ with a Toeplitz Gram bounded below, so its extent is $O(s)$ and its small $\lambda_{\min}$ is a basis artefact.
 
 ## Chains to the goal and to milestones
 
 - this card is a final goal
 
-Open cards that would settle it: [[S0046-Conj-robust-D5-superquadratic|S0046]] [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S41575-Conj-RG-robust-strict-gap-spectral-point-on-a-ball-around-tensor-powers|S41575]] [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] [[S4580-Q-tau-subexponential-in-root-s|S4580]].
+Open cards that would settle it: [[S0046-Conj-robust-D5-superquadratic|S0046]] [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S41575-Conj-RG-robust-strict-gap-spectral-point-on-a-ball-around-tensor-powers|S41575]] [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] [[S42120-Q-polynomial-rank-extent|S42120]] [[S4580-Q-tau-subexponential-in-root-s|S4580]].
 
 ## What it rests on (2 cards in the `uses` cone)
 
@@ -72,6 +73,7 @@ _no live card lists it in `uses`_
 - into it: [[S41671-approximate-rank-of-T-powers-is-the-capture-normalised-rank|S41671]] **refereed** approximate rank of T^m at constant error is the capture-normalised rank - (1 - delta^2) rho_m <= chi_delta(T^m) <= 2 delta^(-2) rho_m with rho_m = min over stabilizer spans of dim W / cap_W, and rho is submultiplicative (theorem); assumes [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]]
 - into it: [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] **refereed** A sub-square-root rank-extent bound implies superquadratic fixed-error T rank (theorem); assumes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]
 - into it: [[S42004-reduction-RG-implies-superpolynomial-fixed-error-rank-for-a-general-witness|S42004]] **refereed** reduction - RG (S41575) with any witness gives chi_(delta/2)(T^m) >= rho^floor(m / (A log^4 m)), hence the fixed-error goal S41800 (theorem); assumes [[S41575-Conj-RG-robust-strict-gap-spectral-point-on-a-ball-around-tensor-powers|S41575]]
+- into it: [[S42121-reduction-polynomial-rank-extent-gives-exponential-fixed-error-rank|S42121]] **refereed** reduction - polynomial rank-extent (S42120) gives EXT_gamma for every gamma and chi_delta(T^n) >= ((1-delta^2)/A)^(1/C) (4-2 sqrt 2)^(n/C) (theorem); assumes [[S42120-Q-polynomial-rank-extent|S42120]]
 
 ## Related
 
@@ -99,6 +101,6 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 168 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2247 cards; by this card's tags: [[object-S0001--t-state|t-state]] (110), [[object-S0001--approximate-rank|approximate-rank]] (42)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 170 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2251 cards; by this card's tags: [[object-S0001--t-state|t-state]] (112), [[object-S0001--approximate-rank|approximate-rank]] (43)
 
