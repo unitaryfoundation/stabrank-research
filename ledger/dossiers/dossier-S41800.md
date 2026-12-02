@@ -86,6 +86,7 @@ _no live card lists it in `uses`_
 - [[S42000-robust-flattening-bound-for-approximate-stabilizer-rank|S42000]] **refereed** robust flattening bound - operators with orthonormal images of psi and rank at most C on stabilizer states give chi_delta(psi) >= (1 - delta^2) D / C (NORM-BASED) (proposition)
 - [[S42001-orthogonal-unitary-flattenings-certify-at-most-rank-two|S42001]] **refereed** barrier - a flattening by Hilbert-Schmidt orthogonal unitaries (Paulis included) has rank at least D(N+1)/(N+D) on some stabilizer state, so it certifies at most stabilizer rank 2 (NORM-BASED) (proposition)
 - [[S42002-linear-rank-methods-certify-at-most-stabilizer-rank-two|S42002]] **refereed** barrier for linear rank methods - every linear map from n-qubit vectors to matrices has rank at least (1 + 1/N) R/2 on some stabilizer state, R its largest rank, so no flattening certifies stabilizer rank 3 (NORM-BASED) (theorem)
+- [[S42005-Q-do-bilinear-rank-methods-certify-unbounded-stabilizer-rank|S42005]] **open** Q - is the ratio R_2 / C_2 of a bilinear rank method bounded - largest rank of Phi(psi x psi) against largest rank on products of two stabilizer states (question)
 
 ## Dead ends nearby
 
@@ -98,5 +99,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 168 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2244 cards; by this card's tags: [[object-S0001--t-state|t-state]] (110), [[object-S0001--approximate-rank|approximate-rank]] (42)
+- [[object-S0001]] stabilizer rank chi and the T state: 2245 cards; by this card's tags: [[object-S0001--t-state|t-state]] (110), [[object-S0001--approximate-rank|approximate-rank]] (42)
 

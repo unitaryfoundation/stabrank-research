@@ -3121,6 +3121,7 @@ graph LR
   S42002["S42002 barrier for linear rank methods - every linear map from n-qubit vectors to matrices has rank at least (1 + 1/N) R/2 on some stabilizer state, R its largest rank, so no flattening certifies stabilizer rank 3 (NORM-BASED)"]:::refereed
   S42003["S42003 approximate synthesis - every q-qubit state is within eps of a Clifford+T state with at most A_q log^4(1/eps) T gates, up to a global phase (Solovay-Kitaev)"]:::refereed
   S42004["S42004 reduction - RG (S41575) with any witness gives chi_(delta/2)(T^m) ≥ rho^floor(m / (A log^4 m)), hence the fixed-error goal S41800"]:::refereed
+  S42005["S42005 Q - is the ratio R_2 / C_2 of a bilinear rank method bounded - largest rank of Phi(psi x psi) against largest rank on products of two stabilizer states"]:::open
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -33126,6 +33127,10 @@ graph LR
   S41582 -.-> S42004
   S41575 ==> S42004
   S42004 ==> S41800
+  S0001 --> S42005
+  S42002 -.-> S42005
+  S42000 -.-> S42005
+  S41800 -.-> S42005
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000
