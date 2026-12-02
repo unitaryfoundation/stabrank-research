@@ -33,4 +33,12 @@ $\xi^DF^n$, with $\xi=1/F\approx1.17<2$. Far-apart pieces should therefore add u
 
 ## Log
 
-- 2026-12-02: claim opened.
+- 2026-12-02: claim opened (PR 85).
+- 2026-12-02: proofs written in `01-far-clusters.md`: Theorem A (cluster bound), Lemma B
+  (overlap of two stabilizer codes), Theorem C (SA_T survives far sums with slack),
+  Corollary D (pairwise far stabilizer states, any $d$), Corollary E (far stabilizer codes).
+  Carded as S42860 (A), S42861 (B), S42862 (C and E) and S42863 (D). Fresh referee
+  started: `02-referee-S42860-S42863.md`.
+- Next: what this does not reach is dense spans whose pairs sit at distance about
+  $2\log_2d$ or less. A sharper Gram bound would be needed there, using that stabilizer
+  overlaps come with phases in $\{\pm1,\pm i\}$ and support structure. Not started.
