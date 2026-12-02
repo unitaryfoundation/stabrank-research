@@ -2,7 +2,7 @@
 
 usage: code_spectra.py m k        (k = m - l generators)
 
-By the normal form of 01-normal-form.md, m_l(lambda) <= m iff for some stabilizer group S with k = m - l independent
+By the normal form of README.md#01-normal-form, m_l(lambda) <= m iff for some stabilizer group S with k = m - l independent
 signed generators, the decoded state of psi = Pi_S T^{(x) m} is Clifford-equivalent to P_lambda^{(x) l}. The squared
 Pauli spectrum is a Clifford invariant; the squared Pauli expectations of psi over all 4^m Paulis are 2^k copies of the
 logical spectrum plus zeros. We test whether the logical spectrum equals that of a product {1,a,b,c}^{(x) l}
@@ -67,25 +67,59 @@ def nonzero_spectrum(psi):
     return v
 
 
+def product_spectrum(r):
+    prod = np.array([1.0])
+    for _ in range(l):
+        prod = np.outer(prod, np.concatenate([[1.0], r])).ravel()
+    return np.sort(prod)
+
+
+KNOWN = {"stab": np.array([0.0, 0.0, 1.0]), "T-type": np.array([0.0, 0.5, 0.5])}
+KNOWN_SPEC = {name: product_spectrum(r) for name, r in KNOWN.items()}
+min_rejected = [np.inf]                          # smallest residual among rejected codes (the gap)
+
+
 def product_match(logical):
-    """logical: sorted nonzero logical spectrum. Return sorted (a,b,c) if it is the spectrum of a product, else None."""
+    """logical: sorted nonzero logical spectrum (length <= 4^l).
+
+    Returns None (not a product) or (class name, (a,b,c)). Residuals compare the FULL sorted spectra of length 4^l,
+    zeros included; sorting is 1-Lipschitz in the sup norm and a product spectrum is l-Lipschitz in (a,b,c), so a true
+    product whose (a,b,c) is recovered to within 1e-4 has residual below l*1e-4 < 1e-2 (the candidate threshold).
+    Candidates are then confirmed exactly against the known classes (residual < 1e-9) or reported as NEW."""
     s1, s2, s3 = logical.sum(), (logical ** 2).sum(), (logical ** 3).sum()
-    if abs(s1 - 2 ** l) > 1e-6:
-        raise ValueError(f"logical spectrum sums to {s1}, expected {2 ** l}")
+    if abs(s1 - 2 ** l) > 1e-6 or len(logical) > 4 ** l:
+        raise ValueError(f"logical spectrum sums to {s1} with {len(logical)} entries, expected {2 ** l}")
+    full = np.sort(np.concatenate([np.zeros(4 ** l - len(logical)), logical]))
+    for name, spec in KNOWN_SPEC.items():        # exact confirmation of the known classes
+        if np.max(np.abs(spec - full)) < 1e-9:
+            return name, tuple(float(x) for x in KNOWN[name])
+    if l == 1:                                   # the spectrum is {1,a,b,c} itself
+        return "NEW", tuple(float(x) for x in np.round(full[:3], 6))
     p2, p3 = s2 ** (1 / l) - 1, s3 ** (1 / l) - 1
     e2 = (1 - p2) / 2
     e3 = (p3 - p2 + e2) / 3
     r = np.roots([1, -1, e2, -e3])
-    if np.max(np.abs(r.imag)) > 1e-6:
+    if np.max(np.abs(r.imag)) > 1e-3:
+        min_rejected[0] = min(min_rejected[0], 1.0)   # far from any real (a,b,c)
         return None
     r = np.clip(np.sort(r.real), 0, 1)
-    prod = np.array([1.0])
-    for _ in range(l):
-        prod = np.outer(prod, np.concatenate([[1.0], r])).ravel()
-    prod = np.sort(prod[prod > 1e-9])
-    if len(prod) != len(logical) or np.max(np.abs(prod - logical)) > 1e-7:
+    res = np.max(np.abs(product_spectrum(r) - full))
+    if res >= 1e-2:
+        min_rejected[0] = min(min_rejected[0], res)
         return None
-    return tuple(float(x) for x in np.round(r, 6))
+    # candidate: a true product contains a, b, c themselves in its spectrum (one factor a, the others 1) and
+    # a + b + c = 1, so search all such triples of spectrum values exactly (no root finding)
+    vals = np.unique(np.round(full, 12))
+    for i, x in enumerate(vals):
+        for j in range(i, len(vals)):
+            z = 1 - x - vals[j]
+            if z < vals[j] - 1e-12:
+                break
+            if np.min(np.abs(vals - z)) < 1e-9:
+                trip = np.array([x, vals[j], z])
+                if np.max(np.abs(product_spectrum(trip) - full)) < 1e-9:
+                    return "NEW", tuple(float(t) for t in np.round(trip, 6))
+    return f"NEAR(res={res:.1e}, no exact triple)", tuple(float(x) for x in np.round(r, 6))
 
 
 def commute(c1, c2):
@@ -119,13 +153,14 @@ for multiset in itertools.combinations_with_replacement(cols, m):
             nzero += 1
             continue
         logical = nonzero_spectrum(psi)[:: 2 ** k]
-        abc = product_match(logical)
-        if abc is not None:
-            found.setdefault(abc, []).append((gens, signs))
-print(f"m={m} k={k} l={l}: {ncodes} signed codes (up to symmetry), {nzero} annihilate T^m")
-for abc in sorted(found):
+        match = product_match(logical)
+        if match is not None:
+            found.setdefault(match, []).append((gens, signs))
+print(f"m={m} k={k} l={l}: {ncodes} signed generator arrays (up to symmetry), {nzero} annihilate T^m")
+if l >= 2:
+    print(f"  smallest full-spectrum residual among rejected arrays: {min_rejected[0]:.3e} (candidate threshold 1e-2)")
+for cls, abc in sorted(found, key=lambda t: t[1]):
     a, b, c = abc
-    cls = {(0.0, 0.0, 1.0): "stab", (0.0, 0.5, 0.5): "T-type"}.get(abc, "NEW")
     lam = (np.sqrt(a) + 1j * np.sqrt(b)) / (1 + np.sqrt(c))
-    gens, signs = found[abc][0]
-    print(f"  {cls:6s} (a,b,c)={abc}  e.g. lambda={lam:.6f}  codes={len(found[abc])}  witness {gens} {signs}")
+    gens, signs = found[(cls, abc)][0]
+    print(f"  {cls:6s} (a,b,c)={abc}  e.g. lambda={lam:.6f}  arrays={len(found[(cls, abc)])}  witness {gens} {signs}")
