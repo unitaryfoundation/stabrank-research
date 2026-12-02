@@ -62,7 +62,7 @@ both nonnegative since $u+v+w\le1$. The $X$ and $Y$ terms add up to at least $\f
 $(1-u-v)+|u-v|\le4t_j$. The four Pauli images $T,XT,YT,ZT$ have Bloch vectors $(\pm1,\pm1,0)/\sqrt2$, all four
 sign choices, so the best one $b_j$ has $\langle b_j|\rho_j|b_j\rangle=\frac12(1+(|r_x|+|r_y|)/\sqrt2)$. Now
 $\frac12(|r_x|+|r_y|)^2=\frac{u+v}2+\sqrt{uv}\ge\frac{u+v}2+\min(u,v)=u+v-\frac{|u-v|}2\ge1-\big((1-u-v)+|u-v|\big)\ge1-4t_j$,
-so $(|r_x|+|r_y|)/\sqrt2\ge1-4t_j$ (trivially if $t_j>\frac14$). Thus $1-\langle b_j|\rho_j|b_j\rangle\le2t_j$.
+so $(|r_x|+|r_y|)/\sqrt2\ge\sqrt{1-4t_j}\ge1-4t_j$ for $t_j\le\frac14$ (and trivially $\ge0>1-4t_j$ if $t_j>\frac14$). Thus $1-\langle b_j|\rho_j|b_j\rangle\le2t_j$.
 
 **Union bound.** The projectors $\Pi_j=|b_j\rangle\langle b_j|\otimes I$ commute. In their joint eigenbasis
 $1-\prod_je_j\le\sum_j(1-e_j)$ for $e_j\in\{0,1\}$, so $I-\prod_j\Pi_j\le\sum_j(I-\Pi_j)$. With $b=\bigotimes_jb_j=QT^{\otimes n}$
@@ -96,7 +96,7 @@ Let $f$ be a unit vector, $b_P=\langle P\rangle_f\in\mathbb R$ and $t=\mathrm{TV
 2. *Signed operator.* Let $s_P=\mathrm{sign}\,b_P$ on $D$ (with $+1$ when $b_P=0$) and $O_s=2^{-n}\sum_{P\in D}s_Pa_PP$. Then
    $\langle f|O_s|f\rangle=\mathrm{BC}\ge1-t$ and $\mathrm{tr}\,O_s^2=2^{-n}\sum a_P^2=1$. Let $\lambda_1\ge\lambda_2\ge\cdots$ be its eigenvalues. Then
    $1\ge\lambda_1\ge1-t$ and $\sum_{i\ge2}\lambda_i^2=1-\lambda_1^2\le2t$, so
-   $\mathrm{tr}\,O_s^3\ge\lambda_1^3-\max_{i\ge2}|\lambda_i|\sum_{i\ge2}\lambda_i^2\ge(1-t)^3-(2t)^{3/2}\ge1-3t-2\sqrt2\,t^{3/2}$.
+   $\mathrm{tr}\,O_s^3\ge\lambda_1^3-\max_{i\ge2}|\lambda_i|\sum_{i\ge2}\lambda_i^2\ge(1-t)^3-(2t)^{3/2}\ge1-3t-2\sqrt2\,t^{3/2}$ (as $t\le1$).
 3. *Trace identity.* $\mathrm{tr}(PQR)=0$ unless $PQR\propto I$. On one qubit, letters in $\{I,X,Y\}$ have a product
    $\propto I$ exactly for the seven triples of $\mu$ (for example $XY\propto Z$), and then the product is exactly $I$.
    So $\mathrm{tr}(PQR)=2^n$ on the support of $\mu$, and
@@ -110,7 +110,8 @@ Let $f$ be a unit vector, $b_P=\langle P\rangle_f\in\mathbb R$ and $t=\mathrm{TV
    Therefore
 $$F_Q\ \ge\ 1-2t-2K\epsilon(s)\ \ge\ 1-(2+3K)\,t-2\sqrt2K\,t^{3/2}.$$
 
-So LIN$_D(K)$ gives STAB: $1-\max_QF(f,QT^{\otimes n})\le(2+6K)\,t$ for every $n$ and $f$, using $t\le1$, $t^{3/2}\le t$ and $3+2\sqrt2<6$. $\square$
+So LIN$_D(K)$ gives STAB: $1-\max_QF(f,QT^{\otimes n})\le(2+6K)\,t$ for every $n$ and $f$, using $t\le1$, $t^{3/2}\le t$, $3+2\sqrt2<6$ and $K\ge0$, which LIN$_D(K)$ forces. $\square$
 
-Exact case. $\epsilon(s)=0$ forces $s$ to be a character: $s_P=\prod_js_{P_j}$, since $P$ is the product of its
-single-qubit factors, which are pairwise compatible. With step 3 this re-proves exact rigidity at $t=0$.
+Exact case. $\epsilon(s)=0$ forces $s$ to be a character: $s(I^n)=1$ from the triple $(I^n,I^n,I^n)$, and
+$s_P=\prod_js_{P_j}$, where $s_{P_j}$ is $s$ of the string with $P_j$ at position $j$ and $I$ elsewhere. This holds because $P$ is the
+product of these single-qubit factors, and any two of them are compatible. With step 3 this re-proves exact rigidity at $t=0$.

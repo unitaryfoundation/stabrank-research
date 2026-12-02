@@ -3,7 +3,7 @@ id: S42234
 aliases: [S42234]
 kind: theorem
 title: Pauli-distribution stability of T powers with loss 2n - if the Pauli distribution of f is within total variation t of that of T^n, some Pauli image Q T^n has fidelity at least 1 - 2nt with f, so chi(f) >= chi_delta(T^n) whenever 2nt <= delta^2
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S41800-pauli-distribution-stability
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S41800, S41166, S42221, S41578]
 proofs: [attacks/auto-S41800-pauli-distribution-stability/README.md#01-per-qubit-stability]
-referees: []
+referees: [attacks/auto-S41800-pauli-distribution-stability/referees.md#01-referee-s42234]
 superseded_by:
 tags: [pauli-spectrum, approximate-rank, T-state, fidelity]
 lean:
@@ -39,3 +39,4 @@ Pending in PR 102, which is not merged: the Pauli-distribution rank $\chi^\Xi_t$
 ## History
 
 - 2026-12-02 created by agent E (run 22, PR 105).
+- 2026-12-02 refereed: Correct (fresh-context referee). The referee notes that the per-qubit constant 2 is sharp (a qubit maximally entangled with the rest has $t_j=\frac14$ and loss $\frac12$), and that the per-qubit loss is in fact at most $\frac12(1-\sqrt{1-4t_j})$.

@@ -3,7 +3,7 @@ id: S42237
 aliases: [S42237]
 kind: theorem
 title: reduction - the linearity test LIN_D (S42235) with constant K gives uniform Pauli-distribution stability STAB (S42236) with constant 2 + 6K
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S41800-pauli-distribution-stability
@@ -12,7 +12,7 @@ assumes: [S42235]
 concludes: [S42236]
 related: [S41800]
 proofs: [attacks/auto-S41800-pauli-distribution-stability/README.md#02-linearity-test]
-referees: []
+referees: [attacks/auto-S41800-pauli-distribution-stability/referees.md#02-referee-s42237]
 superseded_by:
 tags: [reduction, pauli-spectrum, T-state, property-testing]
 lean:
@@ -38,3 +38,4 @@ The step-4 character is a Pauli image, because $\langle P\rangle_{QT^{\otimes n}
 ## History
 
 - 2026-12-02 created by agent E (run 22, PR 105).
+- 2026-12-02 refereed: Correct (fresh-context referee). The three cosmetic remarks ($t\le1$, $K\ge0$, notation in the exact case) are folded into the proof file. The referee checked $n=2$ by hand: flipping the sign at $XX$ gives $\epsilon=3/32$ and $\mathrm{tr}\,O_s^3=13/16$.
