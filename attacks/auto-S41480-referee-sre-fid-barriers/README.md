@@ -1,0 +1,29 @@
+# auto-S41480-referee-sre-fid-barriers: referee the SRE and FID_fs barriers
+
+Agent C, fourth claim, started 2026-12-02. Card ids reserved: S42129 to S42159 (the rest of
+agent C's block S42120-S42159).
+
+## Cards
+
+- S41480: Psi_2 calibrations, refutation of $\Psi_2\ge\xi^{-3}$, massive-cancellation dichotomy
+  (proved, unrefereed). It is the recorded barrier on the live card S41166 (SRE_gamma).
+- S41001: Gram-matrix barrier, Pauli-energy equivalence and linear-shift fidelity for FID_fs
+  (proved, unrefereed). It is the recorded barrier and reduction on the live card S40648
+  (FID_fs_gamma) and feeds S40888.
+
+## Why
+
+Both live cards sit under S39565 and S4580 (S41166 is implied by S39565; S40648 by S4580). Their
+recorded Attempts cite these two proofs as barriers, and neither is refereed. The run-3 claim
+(PR 23) found that one such barrier card (S41000) overstated its conclusion, so the others are
+worth checking before anyone relies on them.
+
+## Method
+
+Fresh-context referees, one per card, each given only the card, the proof files and the cards
+in `uses`. Gap or Wrong verdicts are recorded per the protocol; repairs, if any, go to new cards
+in the reserved block and to a new referee.
+
+## Log
+
+- 2026-12-02 run 4: claimed.
