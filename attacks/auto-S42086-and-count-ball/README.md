@@ -48,8 +48,10 @@ reduction from it to the goal refereed, a narrow window, and both outcomes are r
     hit, best overlap $0.92388=\cos(\pi/8)$. The AND gadget costs exactly 4 $T$ as a single
     term (4 suffice by S42087). This matches the literature lower bound for CCZ (Beverland,
     Campbell, Howard, Kliuchnikov 2020, stabilizer operations with postselection; to confirm).
-  - Running: $B(3,1)$ state $|000\rangle+|001\rangle+|010\rangle+|100\rangle$ from
-    $T^{\otimes3}$ (the smallest ball gadget; 1 product = 4 $T$ in the AND model).
+  - $B(3,1)$ state $|000\rangle+|001\rangle+|010\rangle+|100\rangle$ from $T^{\otimes3}$: all
+    6-qubit stabilizer states, no hit, best overlap $\cos(\pi/8)$.
+  - Carded as S42260 (barrier, proof `01-gadget-cost.md`); fresh referee started (file 02).
+    Attempt lines in `ledger/attempts/S42086-2026-12-02-auto-s42086-and-count-ball.md`.
 - Constructions considered (no success, recorded for the Attempts file):
   - Guessed-split weight trees: node cost $\approx\log_2s$ products, total overhead
     $\approx c(\log_2b_0+2)/b_0$ per qubit over leaves of size $b_0$; leaves must decode exact
