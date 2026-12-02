@@ -31,8 +31,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 ## Chains to the goal and to milestones
 
 - to the goal, 2 hops: [[S42126-reduction-MESO-implies-EXT-gamma|S42126]] (refereed) -> [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
+- to the goal, 3 hops: [[S42126-reduction-MESO-implies-EXT-gamma|S42126]] (refereed) -> [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; [[S42218-reduction-EXT-gamma-implies-EXT-lin|S42218]] (refereed) -> [[S42216-Conj-EXT-lin-linear-exponent-extent-at-superquadratic-rank|S42216]]; [[S42217-reduction-EXT-lin-implies-fixed-error-superquadratic-rank|S42217]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
 
-Proving it would settle: [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S42132-Conj-FLR-low-rank-vectors-keep-fidelity-above-the-T-rate|S42132]] [[S42216-Conj-EXT-lin-linear-exponent-extent-at-superquadratic-rank|S42216]] (`*`: only through a reduction that is not proved).
 
 Open cards that would settle it: [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S42120-Q-polynomial-rank-extent|S42120]] [[S4580-Q-tau-subexponential-in-root-s|S4580]].
 
@@ -65,7 +66,10 @@ _no live card lists it in `uses`_
 
 - [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] **open** Conj EXT_gamma - the optimal rank-extent function satisfies log2 S_opt(k) <= C k^gamma for some gamma < 1/2 (conjecture, priority high)
 - [[S42124-square-rank-transfer-for-the-rank-extent-function|S42124]] **refereed** square-rank transfer - S_opt(K) <= (2K+1) M(K,d) (2^(floor(K/r)+1) - 1) with d = floor((4r-6) log2(2K)), M(t,d) the worst extent of rank-t vectors on d qubits (theorem, priority high)
-- [[S41162-projected-fidelity-extent-sdp-duality-fid-ext-separation-and-qubit-reduction|S41162]] **proved** Projected Fidelity-Extent-SDP duality, exponential separation between projected SDP (FID) and full SDP (EXT) at dim V = 1, and qubit reduction for EXT, FID_fs, and FID_lin (theorem, priority high, declared refereed)
+- [[S41162-projected-fidelity-extent-sdp-duality-fid-ext-separation-and-qubit-reduction|S41162]] **refereed** Projected Fidelity-Extent-SDP duality, exponential separation between projected SDP (FID) and full SDP (EXT) at dim V = 1, and qubit reduction for EXT, FID_fs, and FID_lin (theorem, priority high)
+- [[S42132-Conj-FLR-low-rank-vectors-keep-fidelity-above-the-T-rate|S42132]] **open** Conj FLR - unit vectors of stabilizer rank at most n^(2+eps) on n qubits have stabilizer fidelity at least 2^(-c n) with c < log2(1/cos^2(pi/8)) (conjecture)
+- [[S42135-reduction-EXT-gamma-implies-FLR|S42135]] **refereed** reduction - Conjecture EXT_gamma (S39565) implies Conjecture FLR (S42132), via F(phi) >= 1/xi(phi) (theorem)
+- [[S42216-Conj-EXT-lin-linear-exponent-extent-at-superquadratic-rank|S42216]] **open** Conj EXT_lin - n-qubit vectors of stabilizer rank at most n^(2+eps) have extent at most 2^(theta' n) with theta' < log2(1/cos^2(pi/8)) (conjecture)
 
 ## Dead ends nearby
 
@@ -77,5 +81,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2274 cards; by this card's tags: [[object-S0001--extent|extent]] (60), [[object-S0001--sinha-lovitz|sinha-lovitz]] (50)
+- [[object-S0001]] stabilizer rank chi and the T state: 2336 cards; by this card's tags: [[object-S0001--extent|extent]] (66), [[object-S0001--sinha-lovitz|sinha-lovitz]] (51)
 

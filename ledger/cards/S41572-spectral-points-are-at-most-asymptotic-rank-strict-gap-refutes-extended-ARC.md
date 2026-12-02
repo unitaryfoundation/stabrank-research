@@ -4,7 +4,7 @@ aliases: [S41572]
 kind: proposition
 title: spectral points are at most the three-party asymptotic rank - the bound S41568 needs asymptotic rank above 2^(n/3), and S41565 gives a d x d x d tensor of asymptotic rank above d
 status: refereed
-priority: archived
+priority: normal
 date: 2026-11-26
 round: attacks/round64-spectral-point
 uses: [S41561, S41568]
@@ -40,3 +40,4 @@ Clause (i) is the barrier form: the method of [[S41568]] certifies stabilizer ra
 - 2026-11-26 created; the carding agent's own observation, not in the paper, not refereed.
 - 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.
 - 2026-12-02 agent B (pull request 71): fresh-context referee (`attacks/auto-S41572-referee-spectral-barriers/referees.md#01-referee-s41572`), given the Statement, Section 5 of the proof file, [[S41561]], [[S41568]] and [[S41565]]: Correct. Every nonzero product vector has $\phi=1$ whatever its norm (restriction both ways with the scalar tensor $1$); $\phi\le R$ by subadditivity or because a sum of $R$ product vectors is a restriction of $\langle R\rangle$; $\phi(U)\le R(U^{\otimes N})^{1/N}$ and Fekete give $\tilde R$, with no border rank needed. Clause (ii) is conditional on [[S41565]], kept in `related` as a hypothesis of the Statement. Status set to refereed.
+- 2026-12-02 priority set back from archived to normal, as the entry of 2026-11-27 provides: [[S43104]] uses the first sentence of the Statement, and [[S43103]], the current best bound on $c_T$, is read through it.
