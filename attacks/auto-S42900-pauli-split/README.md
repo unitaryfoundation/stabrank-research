@@ -44,6 +44,12 @@ against $\frac12F^{n-1}=\frac\xi2F^n$, a gain of $\xi/2<1$.
   Stalled. `#02-sector-lemma` instead extends the sector proof of S41670 from the
   $\{|+\rangle,|{+i}\rangle\}$ dictionary to every subspace: capture is controlled by a
   Euclidean capture $g_U$ in dictionary coordinates, averaged over a random qubit set $U$.
+- 2026-12-02 (run 21): `#03-sector-numerics`: exact comparison of the sector bound with the
+  true capture at $n=3,4$ (`sector_test.py`). At the spans of largest capture the bound is
+  within a factor $1.3$; it is loose (factor up to $14$) only on spans that capture almost
+  nothing. Coordinates of the six one-qubit states and one entangled example computed: $g_U(s)$
+  can exceed $1$ for entangled $s$, so no termwise bound $g_U(W)\le\sum_ig_U(s_i)$ with
+  $g_U(s_i)\le1$ is available.
 
 # 01-split-lemma
 
@@ -135,3 +141,42 @@ coordinates the top dictionary is orthonormal although its Gram matrix is ill-co
 compute the coordinates of stabilizer states (product states:
 $\mu_s=\bigotimes_j\mu_{s_j}$; the six one-qubit states), and test whether stabilizer spans are
 well-conditioned in coordinates, which with $g_U(s)$ would bound $g_U$ by the sum over the terms.
+
+# 03-sector-numerics
+
+**One-qubit coordinates** ($u'_0=|+\rangle$, $u'_1=e^{-i\pi/4}|{+i}\rangle$, Gram
+$\begin{pmatrix}1&\rho\\\rho&1\end{pmatrix}$, so $\mu=2\begin{pmatrix}1&-\rho\\-\rho&1\end{pmatrix}
+(\langle u'_a,x\rangle)_a$):
+
+| state | $\mu$ | $\|\mu\|_2^2$ | $\lvert\sum\mu\rvert^2=\lvert\langle T,x\rangle\rvert^2/F$ | $r=\lvert\sum\mu\rvert^2/\|\mu\|_2^2$ |
+|---|---|---|---|---|
+| $\lvert+\rangle$ | $(1,0)$ | $1$ | $1$ | $1$ |
+| $\lvert{+i}\rangle$ | $(0,e^{i\pi/4})$ | $1$ | $1$ | $1$ |
+| $\lvert0\rangle$ | $(\frac{1-i}{\sqrt2},i)$ | $2$ | $\xi/2$ | $\xi/4=0.293$ |
+| $\lvert1\rangle$ | $(\frac{1+i}{\sqrt2},-i)$ | $2$ | $\xi/2$ | $0.293$ |
+| $\lvert-\rangle$ | $(-i,\sqrt2i)$ | $3$ | $\xi-1$ | $(\xi-1)/3=0.057$ |
+| $\lvert{-i}\rangle$ | $(\sqrt2e^{-i\pi/4},-e^{-i\pi/4})$ | $3$ | $\xi-1$ | $0.057$ |
+
+For a product state $s=\bigotimes_js_j$, $\pi_U\mu_s=\prod_{j\notin U}\sum\mu_{s_j}\cdot
+\bigotimes_{j\in U}\mu_{s_j}$, so $g_U(s)=\prod_{j\in U}r_j\le1$ and Lemma 4 gives back
+$\prod_j|\langle s_j,T\rangle|^2/F$. For the entangled state $(|00\rangle+i|11\rangle)/\sqrt2$
+(fidelity $\frac12=\frac{\xi^2}2F^2$, the second level of S41819) the coordinates are, up to a
+phase, $(-\rho,1,1,-\rho)$, and $g_{\{1\}}=2$, $g_{\{1,2\}}=0.114$: an entangled term can have
+$g_U>1$, so the sum over $U$ must be kept whole.
+
+**Exact comparison** (`sector_test.py n d_max starts steps seed`, local search over spans of
+$d$ distinct stabilizer states; true $=\mathrm{cap}_W/F^n$, bound $=1/\mathbb E_U[g_U^{-1}]$):
+
+| $n$ | $d$ | largest true found (its bound) | largest bound found (its true) | largest bound/true |
+|---|---|---|---|---|
+| 3 | 2 | 1.478 (1.478) | 1.577 (1.432) | 4.1 at true 0.059 |
+| 3 | 3 | 1.549 (1.604) | 1.602 (1.537) | 6.8 at true 0.060 |
+| 3 | 5 | 1.596 (1.607) | 1.608 (1.608) | 9.4 at true 0.097 |
+| 4 | 2 | 1.195 (1.531) | 1.500 (1.188) | 3.3 at true 0.091 |
+| 4 | 3 | 1.266 (1.622) | 1.733 (1.463) | 5.7 at true 0.014 |
+| 4 | 4 | 1.486 (1.791) | 1.829 (1.417) | 7.3 at true 0.088 |
+
+The search is heuristic: it missed the top states at $n=4$, $d=1$ in one target. At these
+sizes $F^{-n}\le1.88$, so every $d\ge2$ is near the trivial ceiling, and the table only says
+that Lemma 4 loses a constant factor where the capture is large. Small $n$ cannot test the
+exponent in $d$.
