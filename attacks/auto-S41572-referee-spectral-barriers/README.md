@@ -29,3 +29,9 @@ One fresh-context referee subagent per card, each given the Statement, the proof
 ## Log
 
 - 2026-12-02 run 13: claim opened.
+- 2026-12-02 run 13: fresh-context referees `referees.md#01-referee-s41572` and `referees.md#02-referee-s41573`:
+  both Correct. Both cards set to refereed.
+- 2026-12-02: the owner's new rule (supervisor message, AGENT-BRIEF pull request 72) arrived
+  during this claim: from the next choice on, referee a `proved` card only when a goal or a live
+  card depends on it. This claim was finished under the old rule, as instructed; S41572 and
+  S41573 are archived and no live card rests on them.
