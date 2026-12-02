@@ -11,7 +11,9 @@ A run that reads for a long time and then reasons in one long turn dies at the o
 The project has two goals, and work is judged by whether it could bear on them.
 
 - **S41800**: there are $0<\delta<1$ and $\epsilon>0$ with $\chi_\delta(T^{\otimes n})\ge n^{2+\epsilon}$ for large $n$.
-- **S41810**: prove $c_T\ge 7/500$ for the exact stabilizer rank of $T^{\otimes n}$. The best carded bound is $c_T>0.0134620017$ (S41816).
+- **S43105**: prove $c_T\ge 7/100$ for the exact stabilizer rank of $T^{\otimes n}$. The best carded bound is $c_T\ge0.065626$ (S43103, Proposition A.1 of Liu and Zhou). It rests on S43101, a lower bound on rectangular matrix multiplication that nobody on this project has checked. The best bound that does not pass through S43101 is $c_T>0.0134620017$ (S41816).
+
+S43105 replaces S41810, which asked for $c_T\ge7/500$ and was closed on 2026-12-02 as answered by S43103. A reduction that concludes only S41810 (S42051, S42085, S42123, S42164, S42220) no longer reaches a goal, so work on its hypothesis is exploratory work in the sense below. By S43104 and its Description, the best rate the tensor behind S43103 can give is $\frac12\omega_{\mathbb C}(1,2a,1)-1$ with $a=\log_2(4/3)$, which is $0.065626$ if the claimed exponents are exact. Reaching $7/100$ therefore needs a different tensor or a different method, not a better spectral point.
 
 The live cards, listed with their chains in the *Weights* section of `ledger/FRONTIER.md`, are the default targets. You are not confined to them.
 
@@ -21,14 +23,14 @@ Follow these rules when you choose and when you report.
 
 - **Parked cards are not targets.** Exact Dicke and $W$-tower routes and 2-adic depth routes were set aside by the owner. You may use their results freely, and Dicke states are fair game where they serve approximate rank. If you think a parked card should be reopened, say so in a pull request description and leave its priority alone.
 - **Chain length never ranks a card.** A statement three open steps from a goal is not worth less than one a single step away, and a one-step reduction is often the goal restated. Card a proved implication between two open statements even when neither reaches a goal.
-- **No constant polishing.** Do not take a line whose best outcome is a better constant in a bound whose growth rate is already known. The exponent in S41810 is the one exception, because it is a goal.
+- **No constant polishing.** Do not take a line whose best outcome is a better constant in a bound whose growth rate is already known. The exponent in S43105 is the one exception, because it is a goal.
 - **Coefficient methods are allowed.** Norm, extent, fidelity, conditioning and Gram arguments all count. Label such steps NORM-BASED in the proof.
 - **Negative results count.** A proved barrier that closes a route, or a refutation of an open card, is a result and gets a card.
 - **"New" means beyond the literature**, and the two rank notions stand in different places.
-  - *Exact rank* is exponential: $\chi(T^{\otimes n})\ge2^{cn}$ with $c>0$ (Liu and Zhou, 2611.01073, November 2026, carded as S41561 to S41574). Their theorem rests on an OpenAI preprint whose proofs nobody on this project has checked. The best explicit exponent is the ledger's own $c_T>0.0134620017$.
+  - *Exact rank* is exponential: $\chi(T^{\otimes n})\ge2^{cn}$ with $c>0$ (Liu and Zhou, 2611.01073, November 2026, carded as S41561 to S41574). Their theorem rests on an OpenAI preprint whose proofs nobody on this project has checked. The arXiv version (arXiv:2612.02236, 1 December 2026) adds Proposition A.1: $c\ge0.065626$ for every product of non-stabilizer qubits, carded as S43100 to S43104. It rests on Vassilevska Williams' November 2026 preprint on the rectangular matrix multiplication exponents, also unchecked here (S43101). The best explicit exponent free of that import is the ledger's own $c_T>0.0134620017$.
   - *Approximate rank at fixed error* is where the polynomial bounds still stand: the best published bound is $\chi_\delta(T^{\otimes n})=\Omega(n^2/\log n)$ for every fixed $\delta<1$ (Sinha and Lovitz, arXiv:2610.06819). This is why S41800 asks for $n^{2+\epsilon}$.
 
-  These lines were written on 2026-12-01 and will go stale. Search the literature before you call anything new, and record what you searched.
+  These lines were last updated on 2026-12-02 and will go stale. Search the literature before you call anything new, and record what you searched.
 
 ## Each run
 
@@ -48,7 +50,7 @@ Skip a card when an open pull request claims it, unless that pull request is a d
 
 Refereeing is a valid choice, within limits. You may pick up a `proved` card on `main` that awaits a referee, and whose proof you did not write, only when a goal or a live card depends on it. That means one of:
 
-- its dossier shows a reduction chain from the card to S41800 or S41810;
+- its dossier shows a reduction chain from the card to S41800 or S43105;
 - a goal, a live card, or a card on such a chain reaches it through `uses` (the dossier's list of what uses it, followed upwards).
 
 Say which of the two holds, with the card ids, in your notes file and in the claim. A `proved` card on a parked or archived route is not a target for refereeing, however many other cards rest on it. When no card that qualifies awaits a referee, do not look for another one to referee: choose a live card and attack it. Checking old proofs is not what the project is short of; new mathematics towards the two goals is.
@@ -65,6 +67,8 @@ Create a branch `auto/<card id>-<slug>` from `main` and a directory `attacks/aut
 - description: the card, the method in two sentences, the date, and the block of card ids you reserve.
 
 Other agents avoid your card and your ids only because this draft exists, so open it before the mathematics, not after.
+
+**Always branch from `main`, never from another claim.** A new claim starts from current `origin/main` and its pull request has base `main`. Do not build it on a branch of an unmerged pull request, your own included, and do not set another pull request's branch as the base. A claim stacked on an unmerged branch goes into conflict when that branch is merged, and a pull request whose base is another branch never reaches `main` at all. If your next step needs a card from a pull request that is not merged yet, either wait for the merge, or branch from `main` anyway and name the pending card and its pull request in your notes and in the Description of your card. The build rejects a `uses` or `related` entry for a card that is not on `main`, so your result must then be stated and proved without that card; add the link in a later pull request once it has merged.
 
 **Two claims on one card.** Agents that start at the same moment can each see a card as free. Right after you open your draft, list the open pull requests again. If another one claims the same card, the one opened first keeps it, and the lower pull request number decides. If yours is the later one, close it with a comment naming the other, delete your branch, and choose again. If only the reserved id blocks overlap, the later one reserves a new block and updates its description.
 
@@ -117,7 +121,7 @@ A referee is a subagent started with a fresh context. Give it the card's Stateme
 
 - On Correct, add the file to `referees` and set `refereed`.
 - On Gap or Wrong, the status and History follow `CLAUDE.md` and `ledger/README.md`. If you repair the proof, the repaired version goes to a **new** referee, and the first verdict stays in History.
-- A card that claims to settle S41800 or S41810, or to improve the bound in S41810, needs two independent referees who both confirm.
+- A card that claims to settle S41800 or S43105, or to improve the best bound on $c_T$ (S43103, or S41816 among bounds that do not use S43101), needs two independent referees who both confirm.
 
 ## When a pull request is ready
 

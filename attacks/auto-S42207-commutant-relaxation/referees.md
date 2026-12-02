@@ -1,0 +1,30 @@
+## 01-referee-s43340
+
+Verdict: Correct with minor remarks
+
+Referee of [[S43340]], proof in `README.md`, section "01-sign-witnesses". Independent fresh-context check; [[S42200]] and [[S42201]] taken as given (Statements only).
+
+### Checks
+
+1. Homomorphism. $R(M)R(M')|X\rangle=R(M)|XM'^{\mathsf T}\rangle=|XM'^{\mathsf T}M^{\mathsf T}\rangle=|X(MM')^{\mathsf T}\rangle=R(MM')|X\rangle$. Each $R(M)$ permutes the basis $\{|X\rangle\}$, so it is unitary. Correct.
+2. Orthogonal involution. With $\beta_x=\langle b,x\rangle$: $\langle T_bx,T_by\rangle=\langle x,y\rangle+2\beta_x\beta_y+\beta_x\beta_y|b|\equiv\langle x,y\rangle$ for $|b|$ even. Involution: $\langle b,T_bx\rangle=\beta_x(1+|b|)\equiv\beta_x$, so $T_b^2x=x+\beta_xb+\beta_xb=x$. Correct. Hence $R(T_b)$ is a real symmetric unitary involution and $\tfrac12(I+R(T_b))$ is an orthogonal projector.
+3. Conjugation and braid. $T_a=I+aa^{\mathsf T}$ is a symmetric matrix, so $\langle b,T_ax\rangle=\langle T_ab,x\rangle$, and with $T_a^2=I$ one gets $T_aT_bT_a=T_{T_ab}$; $T_ab$ has even weight because $T_a$ is orthogonal. For $i\in\mathrm{supp}\,b$, $j\notin\mathrm{supp}\,b$, $a=e_i+e_j$: $\langle a,b\rangle=b_i+b_j=1$, so $T_ab=a+b=T_ba$ and $T_aT_bT_a=T_{a+b}=T_bT_aT_b$; $|a+b|=|b|$ is even. Correct.
+4. Swap. $(T_ax)_i=x_i+(x_i+x_j)=x_j$, $(T_ax)_j=x_i$, other coordinates fixed. $T_a$ is the transposition matrix, $T_a^{\mathsf T}=T_a$, and $X\mapsto XT_a$ exchanges columns $i,j$, i.e. slots $i,j$. Correct.
+5. Proposition 2 (part (1)). Apply $R(T_a)R(T_b)R(T_a)=R(T_b)R(T_a)R(T_b)$ to $F$: left side $R(T_a)R(T_b)F=R(T_a)(-F)=-F$; right side $R(T_b)R(T_a)(-F)=R(T_b)(-F)=F$. So $F=0$. The hypotheses $0<|b|$ and $|b|<k$ are exactly what is needed to pick $i$ and $j$. Only symmetry under the one transposition $(i\,j)$ is used. Correct.
+6. $T_b=O\oplus I_{k-6}$ for $b=\mathbf 1_{[6]}$, $k\ge7$. $T_bx=x+(x_1+\dots+x_6)\mathbf 1_{[6]}$ fixes coordinates $7,\dots,k$ and acts on $(x_1,\dots,x_6)$ as $x\mapsto x+|x|\mathbf 1=Ox$ of [[S42201]]. For block-diagonal $M$, $X M^{\mathsf T}=[X_1O^{\mathsf T}\mid X_2]$, so $R(T_b)=R(O)\otimes I$. Correct.
+7. Projector $P_W$. A slot permutation $\sigma$ is $R(P_\sigma)$, and $OP_\sigma=P_\sigma O$ since $J$ commutes with permutation matrices; by check 1, $R(O)$ commutes with every $R(P_\sigma)$, hence with $P^{(6)}_{\rm sym}$. Both are orthogonal projectors (check 2), so their product is the orthogonal projector onto the intersection $\mathrm{Sym}^6\cap\ker(R(O)-I)=W$. Correct.
+8. Orthogonality reduction. With $v\cdot y=P^{(k)}_{\rm sym}(v\otimes y)$ (normalisation irrelevant for spans) and $F\in\mathrm{Sym}^k$, $\langle F,v\cdot y\rangle=\langle F,v\otimes y\rangle$. The step "$F\perp W\cdot\mathrm{Sym}^{k-6}$ iff $(P_W\otimes I)F=0$" also needs that $y$ may range over all of $(\mathbb C^{2^n})^{\otimes(k-6)}$: this holds because $F$ is fixed by $I\otimes P^{(k-6)}_{\rm sym}$, so $\langle F,v\otimes y\rangle=\langle F,v\otimes P_{\rm sym}y\rangle$. Then $(P_W\otimes I)F=\tfrac12(I+R(T_b))(P^{(6)}_{\rm sym}\otimes I)F=\tfrac12(I+R(T_b))F$. So $F\perp W\cdot\mathrm{Sym}^{k-6}$ iff $R(T_b)F=-F$, and Proposition 2 ($0<6<k$) gives $F=0$. Since $W\cdot\mathrm{Sym}^{k-6}\subseteq\mathrm{Sym}^k$ and dimensions are finite, the span is $\mathrm{Sym}^k$. Correct.
+9. Containment of $J_{k,5}$. $s^6=s^{\otimes6}\in\mathrm{Sym}^6$ and $R(O)s^{\otimes6}=s^{\otimes6}$ ([[S42201]]), so $s^{\otimes6}\in W$ and each generator $s^6\cdot y$ of $J_{k,5}$ ([[S42200]], $d=5$) lies in $W\cdot\mathrm{Sym}^{k-6}$. Correct (and automatic once the span is $\mathrm{Sym}^k$).
+10. Hand examples. (a) $n=1$, $k=6$, $b=\mathbf 1$: symmetric $F=\sum_wf_w|D_w\rangle$; for $|x|$ even $T_b$ fixes $x$, forcing $f_0=f_2=f_4=f_6=0$; odd weights map $w\mapsto6-w$, giving $f_3=0$, $f_1=-f_5$. The anti-fixed space is one-dimensional, matching the card's evidence and the nonzero sextic of [[S42201]]; the braid argument correctly does not apply (no $j$). (b) $n=1$, $k=7$, $b=\mathbf 1_{[6]}$: write $p=|x_{[6]}|$; every weight $w\in\{0,\dots,7\}$ is realised with $p$ even ($x_7\in\{0,1\}$), and such $x$ are fixed by $T_b$, so $f_w=-f_w=0$ for all $w$: $F=0$, as claimed. (c) $n=1$, $k=5$, $|b|=4$: same argument, $F=0$. No counterexample found.
+11. Statement versus proof. Part (1) is exactly Proposition 2. Part (2) is Corollary 3 plus check 9. The clause "gives no lower bound on any distance to $J_{k,5}$" is justified in the sense that the relaxed space contains every $\psi^{\otimes k}$, so the relaxed distance is $0$. The Statement does not exceed the proof.
+
+### Remarks
+
+All minor; none affects correctness.
+
+- README, Lemma 1, bullet "Orthogonality": "The involution property is the case $y\mapsto T_by$ of the same computation" is terse to the point of being unclear. The direct line is $\langle b,T_bx\rangle=\beta_x(1+|b|)\equiv\beta_x$, hence $T_b^2=I$.
+- README, Lemma 1, bullet "Conjugation": the step $\langle b,T_ax\rangle=\langle T_ab,x\rangle$ (symmetry of $T_a=I+aa^{\mathsf T}$) and $T_a^2=I$ are used silently. It should also say that $T_ab$ has even weight, so that $T_{T_ab}$ is defined.
+- README, Corollary 3, third bullet: "$F\perp W\cdot\mathrm{Sym}^{k-6}$ iff $(P_W\otimes I)F=0$" skips the point that $y$ may be taken arbitrary in $(\mathbb C^{2^n})^{\otimes(k-6)}$ because $F$ is symmetric in the last $k-6$ slots (check 8).
+- Card, Statement (2): "In particular this space contains $J_{k,5}$" is not a consequence of the spanning claim in any interesting sense; the containment is direct from [[S42201]] (check 9). Harmless wording.
+- README, Corollary 3, last sentence: "no lower bound ... can come from the symmetry $R(O)$ alone" is informal. What is proved is that the specific relaxation $W\cdot\mathrm{Sym}^{k-6}$ is all of $\mathrm{Sym}^k$. The card's Statement uses the precise form, so this concerns only the README prose.
+- The card's description says the relaxation certifies "nothing for $k\ge7$". This is for $d=5$ only; the Statement is correctly restricted to $J_{k,5}$.
