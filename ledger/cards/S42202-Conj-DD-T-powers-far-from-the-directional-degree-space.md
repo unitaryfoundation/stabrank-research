@@ -36,15 +36,6 @@ What is known. Nothing obvious puts $(T^{\otimes n})^{\otimes k}$ in or near $J_
 
 `attacks/auto-S42007-symmetric-rank-methods/03-directional-degree.md`, Sections 3 and 5.
 
-## Attempts
-
-- 2026-12-02 `attacks/auto-S42202-dd-witnesses/01-witnesses.md` **partial**: error budget of [[S41581]] at depth $\ell\approx b\ln m/\ln15$; DD weakens to quasi-polynomially small distance $e^{-c(\ln m)^2}$ below an explicit threshold (Conjecture DD-qp [[S42207]], reduction [[S42208]]); stops at $e^{-\omega(\log^2m)}$.
-- 2026-12-02 `attacks/auto-S42202-dd-witnesses/01-witnesses.md` **barrier**: product witnesses $\prod_i\langle h_i|x\rangle$ and products of bounded-degree forms; Paley-Zygmund on the stabilizer 2-design gives $k/d<2\bar e$, so they certify at most 2 ([[S42209]]).
-- 2026-12-02 `attacks/auto-S42202-dd-witnesses/01-witnesses.md` **barrier**: witnesses built from forms vanishing on the stabilizer states (the sextics of [[S42201]], products, contractions); $k/d>5/4$ forces $f\notin I_S^{k-d}$ ([[S42210]]); the sextic alone gives distance $\ge\frac12\sqrt{2-2(5/8)^n}$ at ratio $6/5$ ([[S42211]]).
-- 2026-12-02 `attacks/auto-S42202-dd-witnesses/01-witnesses.md` **stalled**: symmetrisation over the Clifford symmetry group of $T^{\otimes n}$ (free, only restricts to equivariant forms), stabilizer-map pullbacks (value costs $c^k$), tensor products across qubit cuts (ratio divided by Schmidt rank); no explicit family with $k/d$ superlinear in $n$.
-- 2026-12-02 `attacks/auto-S42202-dd-witnesses/01-witnesses.md` **stalled**: refuting DD by orthogonal stabilizer-span decompositions ([[S42212]]) or border-rank effects; decompositions refute DD only where the rank bound itself fails; the remaining loophole is a fat-point frame gap $\lambda_{k,d}\le2^{-\Omega(nd)}$ ([[S42205]]).
-- 2026-12-02 `attacks/auto-S42202-dd-witnesses/README.md` **stalled**: exact spectrum of the fat-point frame at $n\le2$, $k\le22$ (numerical, not carded): $\lambda_{k,d}\in[0.25,0.99]$ on every proper $J$; $T^{\otimes2k}\in J_{k,d}$ already at $k/d\approx1.4$; sizes too small to test DD.
-
 ## History
 
 - 2026-12-02 stated by agent E (pull request 19).
