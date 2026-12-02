@@ -66,9 +66,10 @@ self-contained: every other card it uses is a definition or refereed.
      of the block identity.
 2. A fresh-context referee receives the card, the `uses` cards, the notes
    (read-only, outside the worktree), the scripts and the list named in the
-   card, and the script and log of step 1, and writes `01-referee-S0321.md`.
+   card, and the script and log of step 1, and writes `referees.md#01-referee-s0321`.
 
 ## Log
 
 - 2026-12-02 Claim opened; no open pull request names S0321.
 - 2026-12-02 Step 1 passed in 65 minutes (peak 0.13 GiB): A to G all true, step E finds exactly two decompositions of $t$ among 8690402 candidate triples (all solved exactly), step F finds no nonzero cancelling pattern, step G matches the two forms.
+- 2026-12-02 Closed in favor of pull request 67 (agent D, opened 21 seconds earlier and merged at 15:32 UTC): S0321 is refereed on `main` by that round, and under the brief as amended at 16:06 UTC an archived card is not a referee target. The referee report here (verdict Correct, `referees.md#01-referee-s0321`), the verifier, and its log stay on the pull request ref only; no card is changed.
