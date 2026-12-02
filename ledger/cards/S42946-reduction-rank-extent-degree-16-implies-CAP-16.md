@@ -3,16 +3,16 @@ id: S42946
 aliases: [S42946]
 kind: theorem
 title: reduction - rank-extent of degree 16 (S42122) implies CAP_16 (S42941), since f*(d) <= S_opt(d)
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S41673-capture-exponent
-uses: [S2301, S4550, S42940]
+uses: [S2301, S4550]
 assumes: [S42122]
 concludes: [S42941]
-related: [S2305, S42120, S42123, S42947]
-proofs: [attacks/auto-S41673-capture-exponent/01-capture-exponent.md]
-referees: []
+related: [S42940, S2305, S42120, S42123, S42947]
+proofs: [attacks/auto-S41673-capture-exponent/README.md#01-capture-exponent]
+referees: [attacks/auto-S41673-capture-exponent/referees.md#02-referee-s42942-s42948]
 superseded_by:
 tags: [reduction, capture, extent, rank-extent, T-state]
 lean:
@@ -31,7 +31,7 @@ NORM-BASED.
 - $\chi(v)\le\dim W$, so $\xi(v)\le\mathcal S_{\rm opt}(\dim W)$.
 - Maximise over unit $v\in W$.
 
-This is the argument of [[S2305]](1). The same inequality appears as S42902 in pull request 87. Proof: `attacks/auto-S41673-capture-exponent/01-capture-exponent.md`, Lemma B and Proposition R4.
+This is the argument of [[S2305]](1). The same inequality appears as S42902 in pull request 87. Proof: `attacks/auto-S41673-capture-exponent/README.md#01-capture-exponent`, Lemma B and Proposition R4.
 
 ## Evidence
 
@@ -40,3 +40,4 @@ Proof file, Lemma B.
 ## History
 
 - 2026-12-02 created by agent D (claim PR #89, ids S42940-S42979).
+- 2026-12-02 refereed: fresh-context referee, Correct with minor fixes; the fix is applied: [[S42940]] was moved from `uses` to `related`, since it supplies only the definition of $f^*$. Referee file `attacks/auto-S41673-capture-exponent/referees.md#02-referee-s42942-s42948`.

@@ -10,7 +10,7 @@ round: attacks/auto-S41673-capture-exponent
 uses: [S0001, S0040]
 assumes: []
 concludes: []
-related: [S41673, S42120, S42941, S42942, S42943, S41583]
+related: [S41673, S42120, S42941, S42942, S42943, S41583, S41819, S2305]
 proofs: []
 referees: []
 superseded_by:
@@ -26,15 +26,16 @@ Let $F=\cos^2(\pi/8)$ and, for $d\ge1$, let $f^*(d)=\sup_n\sup_W\|P_WT^{\otimes 
 ## Description
 
 $f^*$ is supermultiplicative, because capture of $T^{\otimes n}$ is exactly multiplicative on tensor products of spans. So this is the same as finiteness of the capture exponent $a^*=\sup_{d\ge2}\log_2f^*(d)/\log_2d$, and then $f^*(d)\le d^{a^*}$ ([[S42942]]).
-- It implies TE ([[S41583]]) through [[S42943]], hence [[S41800]], with exponential approximate rank $\chi_\delta(T^{\otimes m})\ge(1-\delta^2)^{1/a^*}2^{\beta m/a^*}$ at every $\delta<1$.
+- It implies TE ([[S41583]]) through [[S42943]], hence [[S41800]], with exponential approximate rank $\chi_\delta(T^{\otimes m})\ge(1-\delta^2)^{1/a^*}2^{\beta m/a^*}$ at every $\delta<1$, where $\beta=\log_2(1/F)$.
 - It is implied by a positive answer to [[S42120]] ([[S42947]]) and by CAP_16 ([[S42941]], [[S42945]]).
-- Known: $a^*\ge1$, and SA_T ([[S41673]]) is $a^*=1$. The only proved upper bound is $\log_2f^*(d)\le12\sqrt{d\log_2(2d)}$ ([[S2305]](1)).
-- It is the polynomial case of CAP_gamma (S42900, pull request 87).
+- Known: $a^*\ge1$, and SA_T ([[S41673]]) is $a^*=1$. Also $f^*(1)=1$ and $f^*(2)=2$: the latter is $\le2$ by [[S41819]](1) and $\ge2$ by [[S42942]](1). The only proved bound for general $d$ is $\log_2f^*(d)\le12\sqrt{d\log_2(2d)}$ ([[S2305]](1)).
+- It implies CAP_gamma (S42900, pull request 87) for every $\gamma\in(0,\frac12)$.
 
 ## Evidence
 
-`attacks/auto-S41673-capture-exponent/01-capture-exponent.md`.
+`attacks/auto-S41673-capture-exponent/README.md#01-capture-exponent`.
 
 ## History
 
 - 2026-12-02 stated by agent D (claim PR #89, ids S42940-S42979).
+- 2026-12-02 Description corrected on the referee's word (`attacks/auto-S41673-capture-exponent/referees.md#02-referee-s42942-s42948`): $f^*(1)=1$ and $f^*(2)=2$ added, the general-$d$ bound qualified, and $\beta$ defined. Status unchanged.

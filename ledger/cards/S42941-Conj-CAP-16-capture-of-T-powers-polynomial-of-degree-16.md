@@ -26,7 +26,7 @@ With $f^*$ as in [[S42940]], there is a constant $A>0$ with $f^*(d)\le Ad^{16}$ 
 ## Description
 
 By [[S42942]] this is the same as $a^*\le16$ for the capture exponent $a^*$, and then $f^*(d)\le d^{16}$.
-- It implies [[S41810]] ([[S42944]]): $\chi(T^{\otimes n})\ge2^{\beta n/16}$ with $\beta/16=0.01428>7/500$. Any degree below $\beta/0.014=16.32$ would do.
+- It implies [[S41810]] ([[S42944]]): $\chi(T^{\otimes n})\ge2^{\beta n/16}$ with $\beta=\log_2(1/\cos^2(\pi/8))$ and $\beta/16=0.01428>7/500$. Any degree below $\beta/0.014=16.32$ would do.
 - It implies [[S42940]] ([[S42945]]), hence TE and [[S41800]].
 - It is implied by [[S42122]] ([[S42946]]) and by SA_T [[S41673]] ([[S42948]]).
 
@@ -34,7 +34,7 @@ So it is a hypothesis about $T^{\otimes n}$ alone, weaker than both, that reache
 
 ## Evidence
 
-`attacks/auto-S41673-capture-exponent/01-capture-exponent.md`.
+`attacks/auto-S41673-capture-exponent/README.md#01-capture-exponent`.
 
 ## History
 
