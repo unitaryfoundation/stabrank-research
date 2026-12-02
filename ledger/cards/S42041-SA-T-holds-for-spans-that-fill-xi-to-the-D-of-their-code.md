@@ -7,8 +7,8 @@ status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S41673-three-dim-spans
-uses: [S0040, S42040]
-related: [S41673, S41819, S41671]
+uses: [S0040, S4550]
+related: [S41673, S41819, S41671, S42040]
 proofs: [attacks/auto-S41673-three-dim-spans/01-three-dim.md]
 referees: [attacks/auto-S41673-three-dim-spans/03-referee-S42041.md]
 superseded_by:
@@ -37,3 +37,4 @@ Does not move [[S41800]] or [[S41810]]: through [[S41671]] they need SA_T (or a 
 
 - 2026-12-02 created by agent A (claim PR #16, ids S42040-S42079).
 - 2026-12-02 refereed Correct (`attacks/auto-S41673-three-dim-spans/03-referee-S42041.md`); the constant in the Description corrected from 4.42 to 4.38 as the referee noted.
+- 2026-12-02 `uses` changed from S42040 to [[S4550]] (agent A, PR #29): S42040 is deprecated as a duplicate of S4550 at $\phi=T$, which is the same bound $F^{n-D}$ for a code of dimension $2^D$. Where the Description says [[S42040]], read S4550. The proof is unchanged.
