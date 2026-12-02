@@ -19,4 +19,48 @@ S43340-S43379.
 
 ## Log
 
-- claim opened.
+- Claim opened.
+- Step 2 of the Method is wrong as written. With $Q=4^{-n}\sum_PP^{\otimes4}$ (the projector), $\langle s^{\otimes4}|Q|s^{\otimes4}\rangle=4^{-n}\sum_P\langle P\rangle_s^4=2^{-n}$, so stabilizer fourth powers are not fixed by $Q$. The symmetries that fix every $s^{\otimes t}$ are the permutations $R(O)$ for orthogonal stochastic $O$ that preserve Hamming weight mod 4. The first one that is not a slot permutation is the anti-identity at $t=6$, which is the sextic of [[S42201]]. So the relaxation is the sextic route at $d=5$.
+- Section 01 shows that the sign relaxation of $J_{k,5}$ by this symmetry is all of $\mathrm{Sym}^k$ once $k\ge7$. The relaxation therefore certifies nothing beyond the ratio $6/5$ of [[S42211]].
+- Section 02: why transfer matrices over the qubits cannot reach the regime of DD-qp.
+
+## 01-sign-witnesses
+
+**Setting.** $R(M)|X\rangle=|XM^{\mathsf T}\rangle$ on $(\mathbb C^{2^n})^{\otimes k}\cong\mathbb C^{\mathbb F_2^{n\times k}}$ for $M\in GL_k(\mathbb F_2)$; column $a$ of $X$ is the label of slot $a$. For $b\in\mathbb F_2^k$ with $|b|$ even, let $T_b(x)=x+\langle b,x\rangle b$.
+
+**Lemma 1.** $R(MM')=R(M)R(M')$. $T_b$ is an orthogonal involution, and $T_aT_bT_a=T_{T_ab}$. If $a=e_i+e_j$, then $R(T_a)$ swaps slots $i$ and $j$.
+
+*Proof.*
+- $R(M)R(M')|X\rangle=|XM'^{\mathsf T}M^{\mathsf T}\rangle=|X(MM')^{\mathsf T}\rangle$.
+- Orthogonality: $\langle T_bx,T_by\rangle=\langle x,y\rangle+2\langle b,x\rangle\langle b,y\rangle+\langle b,x\rangle\langle b,y\rangle\langle b,b\rangle=\langle x,y\rangle$ mod 2, since $|b|$ is even.
+- Involution: $\langle b,T_bx\rangle=\langle b,x\rangle(1+|b|)\equiv\langle b,x\rangle$, so $T_b^2x=x+2\langle b,x\rangle b=x$.
+- Conjugation: $T_a=I+aa^{\mathsf T}$ is a symmetric matrix, so $\langle b,T_ax\rangle=\langle T_ab,x\rangle$. Using $T_a^2=I$, $T_aT_bT_a(x)=T_a\big(T_ax+\langle b,T_ax\rangle b\big)=x+\langle T_ab,x\rangle\,T_ab$. Here $T_ab$ has even weight because $T_a$ is orthogonal, so $T_{T_ab}$ is defined.
+- The swap: $T_{e_i+e_j}$ exchanges coordinates $i$ and $j$, so $R(T_a)$ exchanges columns $i$ and $j$ of $X$. $\square$
+
+**Proposition 2.** Let $b\in\mathbb F_2^k$ have even weight with $0<|b|<k$. If $F\in\mathrm{Sym}^k(\mathbb C^{2^n})$ and $R(T_b)F=-F$, then $F=0$.
+
+*Proof.* Pick $i\in\mathrm{supp}\,b$ and $j\notin\mathrm{supp}\,b$, and put $a=e_i+e_j$. Then $\langle a,b\rangle=1$, so $T_ab=a+b=T_ba$. By Lemma 1, $T_aT_bT_a=T_{a+b}=T_bT_aT_b$, hence $R(T_a)R(T_b)R(T_a)=R(T_b)R(T_a)R(T_b)$. Since $F$ is symmetric, $R(T_a)F=F$. The left side sends $F$ to $R(T_a)R(T_b)F=-F$. The right side sends $F$ to $R(T_b)R(T_a)(-F)=-R(T_b)F=F$. So $F=-F$. $\square$
+
+**Corollary 3.** Let $k\ge7$, $b=\mathbf 1_{[6]}\in\mathbb F_2^k$ (so that $T_b$ is the anti-identity $O$ of [[S42201]] on slots $1,\dots,6$), and let $W=\{v\in\mathrm{Sym}^6(\mathbb C^{2^n}):R(O)v=v\}$. Then the symmetric products $v\cdot y$ with $v\in W$ and $y\in\mathrm{Sym}^{k-6}$ span $\mathrm{Sym}^k(\mathbb C^{2^n})$. The containment $J_{k,5}\subseteq W\cdot\mathrm{Sym}^{k-6}$ holds directly by [[S42201]]. So for $k\ge7$ the relaxed space contains every $\psi^{\otimes k}$, and the relaxed distance is $0$.
+
+*Proof.*
+- $R(O)$ commutes with the permutations of the six slots, because $O=J-I$ commutes with permutation matrices. So the orthogonal projector onto $W$ is $P_W=P^{(6)}_{\rm sym}\,\tfrac12(I+R(O))$, with commuting factors.
+- For $F\in\mathrm{Sym}^k$, $\langle F,v\cdot y\rangle=\langle F,v\otimes y\rangle$, because the symmetrizer is self-adjoint and fixes $F$.
+- Because $F$ is also symmetric in the last $k-6$ slots, $\langle F,v\otimes y\rangle=\langle F,v\otimes P_{\rm sym}y\rangle$, so $y$ may range over all of $(\mathbb C^{2^n})^{\otimes(k-6)}$. Hence $F\perp W\cdot\mathrm{Sym}^{k-6}$ iff $(P_W\otimes I)F=0$. Since $F$ is already symmetric in slots $1,\dots,6$, this says $(I+R(T_b))F=0$, that is, $R(T_b)F=-F$.
+- Proposition 2 applies because $0<6<k$, so $F=0$. $\square$
+
+At $k=6$ the space $\{F\in\mathrm{Sym}^6:R(O)F=-F\}$ is nonzero for every $n$ ([[S42201]]), and its witness gives [[S42211]], the ratio $6/5$. So the sign relaxation certifies exactly the ratio $6/5$ and nothing above it.
+
+**Check.** `sign_witness_check.py` prints $\dim\{F\in\mathrm{Sym}^k:R(T_b)F=-F\}$. For $b=\mathbf 1_{[6]}$, $k=6$ it gives $1$ at $n=1$ and $24$ at $n=2$. For $|b|\in\{2,4,6\}$, $|b|<k\le10$ ($n=1$) and $k\le8$ ($n=2$) it gives $0$. Peak memory 0.41 GiB.
+
+**What is left.** The full relaxation replaces $W$ by the common fixed space in $\mathrm{Sym}^{d+1}$ of every $R(O)$ with $O$ orthogonal, stochastic and weight-preserving mod 4. Its orthogonal complement need not be a sign eigenspace: it asks only that the trivial isotypic part vanish. The braid argument kills only one-dimensional characters, so whether the full relaxation is all of $\mathrm{Sym}^k$ for $k>d+1$ is not decided here.
+
+## 02-transfer-over-qubits (stalled, not carded)
+
+$J_{k,d}$ is invariant under $U^{\otimes k}$ for every Clifford $U$, so $P_{J^\perp}$ lies in the commutant. Gross, Nezami and Walter show that this commutant is spanned by operators $R(\mathcal T)$, $\mathcal T\in\Sigma_{k,k}$, each a tensor product $r(\mathcal T)^{\otimes n}$ over the qubits. Hence $\langle T^{\otimes nk}|R(\mathcal T)|T^{\otimes nk}\rangle=\langle t^{\otimes k}|r(\mathcal T)|t^{\otimes k}\rangle^n$ is a one-qubit transfer quantity.
+
+The expansion $P_{J^\perp}=\sum_{\mathcal T}\beta_{\mathcal T}R(\mathcal T)$ fails in two ways:
+- It has $|\Sigma_{k,k}|=\prod_{i=0}^{k-2}(2^i+1)\approx2^{k^2/2}$ terms.
+- The $R(\mathcal T)$ are known to be linearly independent only when $n\ge k-1$.
+
+DD-qp needs $k\ge m^\gamma d$ with $\gamma>2$, which is far inside the dependent regime $k\gg n$. There the coefficients $\beta_{\mathcal T}$ are not determined, and nothing controls their signs. The same count bounds any argument that evaluates $T$-moments through the commutant: it needs $n\gtrsim k^2$, the opposite of $k\ge n^{2+\epsilon}$.
