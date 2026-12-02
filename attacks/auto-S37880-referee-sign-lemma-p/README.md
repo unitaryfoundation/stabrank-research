@@ -25,3 +25,7 @@ cards used (S0001, S36330, S36780, S37381), and re-derives each clause.
 ## Log
 
 - 2026-12-02 run 10: claim opened.
+- 2026-12-02 run 10: fresh-context referee (`referees.md#01-referee-s37880`): Correct. Every clause
+  re-derived; the $25/57$ comes from $\dim U\ge6$, $\omega\le7/64$; the codimension bound is taken
+  from the proof of S37381 and $X(\mathrm{Stab}(u))=V_u$ is re-proved in the referee file. Card
+  S37880 set to refereed.
