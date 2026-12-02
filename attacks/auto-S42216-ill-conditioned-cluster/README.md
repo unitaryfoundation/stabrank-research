@@ -19,7 +19,7 @@ The attempts on S42216 (`ledger/attempts/S42216-2026-12-02-auto-s42216-n-aware-c
 ## Log
 
 - run 26: claim opened. Ids moved to S43740-S43779 (PR 120 reserved S43700-S43739 first).
-- run 26: notes 01-04. S43740 (theorem), S43741 (proposition), S43742 (conjecture HF), S43743 (reduction HF implies S42120). Referees pending.
+- run 26: notes 01-04. S43740 (theorem), S43741 (proposition), S43742 (conjecture HF), S43743 (reduction HF implies S42120). Three fresh referees, each Correct with minor remarks (S43740, S43741, S43743 refereed); optional remarks folded into notes 00-03 and S43742's Description.
 
 # 00-notation
 
@@ -33,7 +33,7 @@ For forms $\ell_1,\dots,\ell_L$: $\psi_0=1$, $\psi_k=\prod_{j\le k}i^{\ell_j}$, 
 
 $2^{-D/2}\le\frac1{4L}$.
 
-**Gauss-sum lemma (S42820 Lemma B, in the form used here).** Let $Q=\sum_fc_ff$ be an integer combination of forms (a multiset of forms with integer coefficients), and $A_Q=\sum_fc_fff^T$ over $\mathbb F_2$. Then
+**Gauss-sum lemma (S42820 Lemma B, in the form used here).** Let $Q=\sum_fc_ff$ be an integer combination of forms, with equal forms merged (coefficients summed), so the $f$ are distinct vectors, and $A_Q=\sum_fc_fff^T$ over $\mathbb F_2$ ($A_Q$ is additive, so merging does not change it). Then
 1. $Q(x+h)\equiv Q(x)+Q(h)+2x^TA_Qh\pmod 4$, so $i^{Q(x+h)}\overline{i^{Q(x)}}=i^{Q(h)}(-1)^{x^TA_Qh}$;
 2. $|\mathbb E\,i^Q|\le2^{-\mathrm{rk}A_Q/2}$;
 3. if a form $g$ has $c_g\equiv2\pmod4$ and $g\notin\mathrm{span}\{f:f\ne g,\ c_f\not\equiv0\pmod 4\}$, then $\mathbb E\,i^Q=0$.
@@ -58,7 +58,7 @@ All are $\mathbb Z_4$-quadratic phases, hence full-support stabilizer states. $Y
 Let $L\ge2$ and $n\ge9\log_2(2L)+14$. There are forms $\ell_1,\dots,\ell_L,r_1,\dots,r_L$ such that the list $\Phi^+$ of $2L+1$ full-support stabilizer states on $n$ qubits satisfies:
 1. $\Phi^+$ is linearly independent;
 2. $\lambda_{\min}(G(\Phi^+))<2^{-L}$;
-3. $|\langle1|B_1\rangle|=2^{-1/2}$, $|\langle B_k|Y_k\rangle|=\frac12$ for $1\le k\le L$, and $|\langle Y_k|B_{k+1}\rangle|=2^{-3/2}$ for $1\le k<L$; so the close graph of $\Phi^+$ at any threshold $\eta\le2^{-3/2}$ is connected, through the path $1,B_1,Y_1,\dots,B_L,Y_L$;
+3. $|\langle1|B_1\rangle|=2^{-1/2}$, $|\langle B_k|Y_k\rangle|=\frac12$ for $1\le k\le L$, and $|\langle Y_k|B_{k+1}\rangle|=2^{-3/2}$ for $1\le k<L$; so the close graph of $\Phi^+$ (edges: overlap at least $\eta$) at any threshold $\eta\le2^{-3/2}$ is connected, through the path $1,B_1,Y_1,\dots,B_L,Y_L$;
 4. every Hermitian signed Pauli $\theta X^aZ^b$ with $(a,b)\ne(0,0)$ fixes, up to sign, at most $8n+4$ states of $\Phi^+$;
 5. $\mathrm{span}\,\Phi^+=\mathrm{span}\,F$, $\lambda_{\min}(G(F))\ge\frac12$, and every $v\in\mathrm{span}\,\Phi^+$ has $\xi(v)\le2(2L+1)\|v\|^2$.
 
@@ -88,8 +88,10 @@ On $F_1$ the total is at most $(4n+1)+(4n+1)+2=8n+4$.
 
 If $w\ge D$, $E$ gives $\mathrm{rk}A_Q\ge D$ and part 2 of the Gauss-sum lemma gives modulus at most $2^{-D/2}\le\frac1{4L}$. If $w<D$, the overlap is $0$ by part 3 of the lemma, applied to the form $g$ with coefficient $2$ listed below, as soon as $g$ is outside the span $S$ of the window forms:
 - $u_j,z_k$ ($j<k$, including $j=0$): $g=r_k$, $S=\mathrm{span}\,W_{jk}$;
-- $u_j,z_k$ ($j>k$): $g=\ell_j+r_k$ (since $(-1)^{\ell_j+r_k}=(-1)^{\ell_j\oplus r_k}$), $S=\mathrm{span}\,W_{kj}$;
+- $u_j,z_k$ ($j>k$): $g=\ell_j+r_k$, $S=\mathrm{span}\,W_{kj}$;
 - $z_j,z_k$: $g=r_j+r_k$, $S=\mathrm{span}\,W_{jk}$.
+
+In the last two cases $i^{2\ell_j+2r_k}=(-1)^{\ell_j\oplus r_k}=i^{2g}$ pointwise (resp. $i^{2r_j+2r_k}=i^{2g}$), so $Q$ is replaced by $Q'=(\text{window part})+2g$, with $i^Q=i^{Q'}$ and $A_{Q'}=A_Q$, and part 3 is applied to $Q'$.
 
 In each case $g$ is uniform on $\mathbb F_2^n$ given the $\ell$'s and the other $r$'s (it contains $r_k$ once), and $\dim S\le w<D$, so $\Pr[g\in S]\le2^{D-n}$. Let $F_4$ be the event that none of these at most $(2L+1)^2$ short-window events occurs: $\Pr[F_4^c]\le(2L+1)^22^{D-n}$. (A window of length $0$ occurs only for $u_0,z_1$, where $g=r_1$ and $S=\{0\}$.)
 
@@ -132,15 +134,15 @@ Put $u_{\rm root}=h_{\rm root}$. The *partner list* is $(u_v)_v$, with multiplic
 Let $H$ be the matrix with columns $h_v$ and $U=HR^T$ the one with columns $u_v$; then $G(u)=U^*U$ and $G(h)=H^*H$. Take a unit $y$ with $\|Hy\|^2=\lambda_{\min}(G(h))$ and put $x=(R^T)^{-1}y$, so $\|x\|\ge\|y\|/\|R\|$. Then
 $$\lambda_{\min}(G(u))\le\frac{\|Ux\|^2}{\|x\|^2}=\frac{\|Hy\|^2}{\|x\|^2}\le\|R\|^2\lambda_{\min}(G(h)).$$
 (3). Unimodular factors conjugate the Gram matrix by a diagonal unitary. $G(\Lambda)$ is then a principal submatrix of $G(h)$, and Cauchy interlacing gives $\lambda_{\min}(G(h))\le\lambda_{\min}(G(\Lambda))$.
-(4). Let $S,S'$ be the signed stabilizer groups of $h,h'$ ($2^n$ elements each, $-I\notin S,S'$). With $hh^*=2^{-n}\sum_{g\in S}g$ and $\mathrm{tr}(gg')=\pm2^n$ for $g'=\pm g$, $0$ otherwise,
+(4). Here the inner product is the standard one on $\mathbb C^{2^n}$; for unit vectors this is the same as the averaged one up to the common scale. Let $S,S'$ be the signed stabilizer groups of $h,h'$ ($2^n$ elements each, $-I\notin S,S'$). With $hh^*=2^{-n}\sum_{g\in S}g$ and $\mathrm{tr}(gg')=\pm2^n$ for $g'=\pm g$, $0$ otherwise,
 $$|\langle h|h'\rangle|^2=2^{-n}\big(|S\cap S'|-|\{g\in S:-g\in S'\}|\big).$$
-If $g\in S$ and $-g\in S'$, then $gh=h$ and $gh'=-h'$, so $\langle h|h'\rangle=\langle gh|h'\rangle=\langle h|gh'\rangle=-\langle h|h'\rangle$; so a nonzero overlap forces the second set to be empty and $|\langle h|h'\rangle|^2=|S\cap S'|/2^n$. Here $K=S\cap S'$ has $2^{n-1}$ elements, and its code $C$ has dimension $2$ and contains $h,h'$, so $C=\mathrm{span}\{h,h'\}$. Pick $g\in S\setminus K$. It commutes with $K$, so it preserves $C$. It does not act as $\pm1$ on $C$: the Paulis acting as the identity on a stabilizer code are its stabilizer group, and $g\notin K$, $-g\notin K$ (else $-I\in S$). So $C$ splits into the $\pm1$ lines of $g$. The $+1$ line is $\mathbb Ch$. The $-1$ line is stabilized by $\langle K,-g\rangle$, an abelian group of order $2^n$ without $-I$, so it is spanned by a stabilizer state, orthogonal to $h$. For phase states, $i^{\pm f}=\beta+\alpha(-1)^f$ or its conjugate, and $h(-1)^f\perp h$ for $f\ne0$. $\square$
+If $g\in S$ and $-g\in S'$, then $gh=h$ and $gh'=-h'$, so $\langle h|h'\rangle=\langle gh|h'\rangle=\langle h|gh'\rangle=-\langle h|h'\rangle$; so a nonzero overlap forces the second set to be empty and $|\langle h|h'\rangle|^2=|S\cap S'|/2^n$. Here $K=S\cap S'$ has $2^{n-1}$ elements, and its code $C$ has dimension $2$ and contains $h,h'$, so $C=\mathrm{span}\{h,h'\}$. Pick $g\in S\setminus K$. It commutes with $K$, so it preserves $C$. It does not act as a scalar on $C$: since $gh=h$ with $h\in C$, the scalar would be $+1$, so $gh'=h'$, so $g\in S'$ and $g\in K$, a contradiction. So $C$ splits into the $\pm1$ lines of $g$. The $+1$ line is $\mathbb Ch$. The $-1$ line is stabilized by $\langle K,-g\rangle$, an abelian group of order $2^n$ without $-I$, so it is spanned by a stabilizer state, orthogonal to $h$. For a tree edge $p(v)\to v$ with overlap $2^{-1/2}$, put $\alpha_v=\langle h_{p(v)}|h_v\rangle$; the remainder $h_v-\alpha_vh_{p(v)}$ is orthogonal to the parent, has norm $2^{-1/2}$, and is a multiple of this partner, which gives the partner-tree data. For phase states, $i^{\pm f}=\beta+\alpha(-1)^f$ or its conjugate, and $h(-1)^f\perp h$ for $f\ne0$. $\square$
 
 ### What it says
 
-Apply (3) to the list $\Phi^+$ of S43740, or to $\Phi$ of S40641. Every partner tree whose nodes include the list (they exist: two phase states $i^Q,i^{Q'}$ are joined by a path of phase states with steps $i^{\pm f}$, because $Q'-Q$ is an integer combination of the forms $e_a$ and $e_a+e_b$ up to a constant, using $2x_ax_b\equiv x_a+x_b-(e_a+e_b)\cdot x\pmod 4$) has a partner list with $\lambda_{\min}\le(1+\sqrt2)(\sqrt2+N)2^{-L}$. A Gram or Gershgorin certificate on the partner list of a polynomial-size tree is then impossible.
+Apply (3) to the list $\Phi^+$ of S43740, or to $\Phi$ of S40641. Every partner tree whose nodes include the list (they exist: two phase states $i^Q,i^{Q'}$ are joined by a path of phase states with steps $i^{\pm f}$, because $Q'-Q$ is an integer combination of the forms $e_a$ and $e_a+e_b$ up to a constant, using $2x_ax_b=x_a+x_b-(e_a+e_b)\cdot x$; reducing coefficients mod 4, a path has at most $2(n+\binom n2)$ steps, and the constant $i^{c_0}$ is a unimodular factor as allowed in (3); hang one such path from a common root to each list state) has a partner list with $\lambda_{\min}\le(1+\sqrt2)(\sqrt2+N)2^{-L}$. A Gram or Gershgorin certificate on the partner list of a polynomial-size tree is then impossible.
 
-The re-basis of S42820 escapes because its partner list has repeats. Its tree is the path $\psi_0,\dots,\psi_L$ with $B_k$ hung as a leaf at $\psi_{k-1}$. Both children $\psi_k$ and $B_k$ of $\psi_{k-1}$ have the partner $u_k$: they lie in the same one-qubit code. The partner list has $\lambda_{\min}=0$, as (3) requires, and S42820's frame is its de-duplication. So a re-basis lemma along trees through an ill-conditioned list must work through coincident partners (list states that share a one-qubit code with a tree node), and its frame is the de-duplicated partner list, about which (3) says nothing. A tree through the list whose partners are pairwise distinct rays can never certify it.
+The re-basis of S42820 escapes because its partner list has repeats. Its tree is the path $\psi_0,\dots,\psi_L$ with $B_k$ hung as a leaf at $\psi_{k-1}$. Both children $\psi_k$ and $B_k$ of $\psi_{k-1}$ have the partner $u_k$: they lie in the same one-qubit code. The partner list has $\lambda_{\min}=0$, consistent with (3), and S42820's frame is its de-duplication. So a re-basis lemma along trees through an ill-conditioned list must work through coincident partners (list states that share a one-qubit code with a tree node), and its frame is the de-duplicated partner list, about which (3) says nothing. A tree through the list whose partners are pairwise distinct rays can never certify it: its partner list is then its own de-duplication, and (3) makes it ill-conditioned.
 
 # 03-frame-conjecture
 
@@ -164,10 +166,10 @@ With the refereed reduction S42121 (positive answer to S42120 implies S41800) it
 
 ### Remarks
 
-- Evidence. S42820 ($|U|=L+1$, $\lambda_{\min}\ge\frac34$) and S43740 ($|U|=2L+1$, $\lambda_{\min}\ge\frac12$) are instances, on lists with $\lambda_{\min}<2^{-L}$. Spans of two states are their own frames ($\lambda_{\min}\ge1-2^{-1/2}$). Stabilizer codes are spanned by orthonormal stabilizer bases.
+- Evidence. S42820 ($|U|=L+1$, $\lambda_{\min}\ge\frac34$) and S43740 ($|U|=2L+1$, $\lambda_{\min}\ge\frac12$) are instances, on lists with $\lambda_{\min}<2^{-L}$. Spans of two non-parallel stabilizer states are their own frames ($\lambda_{\min}\ge1-2^{-1/2}$). Lists inside a small stabilizer code have its orthonormal stabilizer basis as a frame (only useful for small codes: $|0^n\rangle,|{+}^n\rangle$ lie in no proper code).
 - What a proof must do (S43741). A frame obtained as the partner list of a tree through the list is no better conditioned than the list unless partners repeat; so the frame must come from states outside the list, as the $u_k$ and $z_k$ do.
-- Converse. S42120 does not obviously imply HF: polynomial extent of every vector of the span need not come from one frame. HF is the structural form, and the one every certificate in the ledger produces.
-- A counterexample to HF needs a span of $t$ stabilizer states such that every stabilizer list containing it in its span, of size $t^{O(1)}$, has $\lambda_{\min}$ below every inverse polynomial.
+- Converse. S42120 does not obviously imply HF: polynomial extent of every vector of the span need not come from one frame. HF is the structural form, and the one the polynomial certificates cited here (S2300(1), S42820, S43740) produce.
+- A counterexample to HF is a family of lists with $t\to\infty$ such that, for every $A,C$, some list of the family has no frame with $|U|\le At^C$ and $\lambda_{\min}\ge A^{-1}t^{-C}$.
 
 # 04-numerics
 

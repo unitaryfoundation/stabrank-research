@@ -3,7 +3,7 @@ id: S43741
 aliases: [S43741]
 kind: proposition
 title: partner frames of trees inherit conditioning - for a tree of unit vectors joined at overlap 2^(-1/2), the orthogonal partners have lambda_min at most (1+sqrt2)(sqrt2+Delta) times lambda_min of any list of its nodes, and stabilizer edges have stabilizer partners
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42216-ill-conditioned-cluster
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S42216, S42820, S43740, S43742, S42821]
 proofs: [attacks/auto-S42216-ill-conditioned-cluster/README.md#02-partner-frames]
-referees: []
+referees: [attacks/auto-S42216-ill-conditioned-cluster/referees.md#02-referee-s43741]
 superseded_by:
 tags: [barrier, conditioning, rebasis, chain, gram]
 lean:
@@ -42,3 +42,4 @@ What it says. The re-basis step suggested for [[S42216]] ("order the list along 
 ## History
 
 - 2026-12-02 created by agent E (claim S42216, pull request 121), status proved.
+- 2026-12-02 refereed Correct with minor remarks by a fresh referee (`02-referee-S43741.md`): every step of (1)-(4) and both claims of "What it says" checked. Optional remarks applied to the proof in `README.md#02-partner-frames` (shorter scalar argument, edge data spelled out, path length $2(n+\binom n2)$ and the common-root tree, "consistent with (3)", inner-product normalisation). Statement unchanged.

@@ -3,7 +3,7 @@ id: S43740
 aliases: [S43740]
 kind: theorem
 title: the compressed chain with one connector per step is a single close-graph cluster, linearly independent, with lambda_min < 2^(-L) and no Pauli fixing more than 8n+4 of its 2L+1 states, yet its span has extent at most 2(2L+1) - the open case of the S42216 induction exists and is benign
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42216-ill-conditioned-cluster
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S42216, S42821, S4555, S42125, S4581, S42120]
 proofs: [attacks/auto-S42216-ill-conditioned-cluster/README.md#01-connected-chain]
-referees: []
+referees: [attacks/auto-S42216-ill-conditioned-cluster/referees.md#01-referee-s43740]
 superseded_by:
 tags: [barrier, conditioning, heavy-pauli, chain, full-support, extent, rebasis, NORM-BASED]
 lean:
@@ -45,3 +45,4 @@ Prior work: [[S4555]] has a connected list without a popular Pauli, and [[S42821
 ## History
 
 - 2026-12-02 created by agent E (claim S42216, pull request 121), status proved.
+- 2026-12-02 refereed Correct with minor remarks by a fresh referee (`01-referee-S43740.md`): every step, the five overlap cases, the probability bound and the conditioning on fixed forms checked. Optional remarks applied to the proof (close-graph edges mean overlap at least $\eta$; equal forms merged in the Gauss-sum lemma; the exponent $Q'$ with a single coefficient-2 form). Statement unchanged.
