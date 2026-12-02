@@ -2,9 +2,13 @@
 
 psi(z) = sum_x omega^{|x|} S(x, z) for a stabilizer state S on k + n qubits (x first).
 Every postselected Clifford image of |T>^{(x)k} has this form (ancilla postselection
-contracts S with a stabilizer bra, which is again stabilizer or zero).  We test whether
-psi is proportional to a target vector.  Usage: stab_contract.py k target
-targets: three (|00>+|01>+|10>), ccz, and (|a,b,ab>), w3 (B(3,1) uniform).
+contracts S with a stabilizer bra, which is again stabilizer or zero).
+Usage: stab_contract.py k target            -- is psi proportional to the target?
+       stab_contract.py k target support    -- is the nonzero set of psi exactly the
+                                               target's support (any weights)?
+targets: three (|00>+|01>+|10>), ccz, and (|a,b,ab>), w3 (B(3,1) uniform), tt (control).
+Nonzero psi(z) are sums of <= 2^k eighth roots of unity, of modulus >= 2^-k (norm in
+Q(zeta_8)), so the support threshold 0.03 is exact for k <= 3.
 """
 import itertools
 import sys
@@ -101,7 +105,7 @@ def main():
         nr = np.linalg.norm(psi, axis=1)
         ok = nr > 1e-4
         if support:
-            # psi(z) is a sum of <= 2^k eighth roots of unity: 0 or > 0.07 in modulus
+            # psi(z) is a sum of <= 2^k eighth roots of unity: 0 or >= 2^-k in modulus
             ab = np.abs(psi)
             nz = ab > 0.03
             if (~nz).any():

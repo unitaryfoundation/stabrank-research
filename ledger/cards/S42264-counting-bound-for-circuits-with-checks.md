@@ -3,14 +3,14 @@ id: S42264
 aliases: [S42264]
 kind: theorem
 title: counting bound with checks - m products and c two-way checks accept at most 3^m 2^c 2^r points of B(K,r); Q CHECK needs cost at least 0.014539 - 0.028 eps
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42086-and-count-ball
 uses: [S42088]
 related: [S42262, S42263, S42086]
-proofs: [attacks/auto-S42086-and-count-ball/03-weighted-check.md]
-referees: []
+proofs: [attacks/auto-S42086-and-count-ball/README.md#03-weighted-check]
+referees: [attacks/auto-S42086-and-count-ball/referees.md#04-referee-s42261-s42263-s42264-s42265]
 tags: [T-count, barrier]
 statement_sha: 70f254251c5ea971
 ---
@@ -25,8 +25,9 @@ Proposition 6 of the proof file, the argument of [[S42088]] with one change: at 
 
 ## Evidence
 
-`attacks/auto-S42086-and-count-ball/03-weighted-check.md`, Proposition 6.
+`attacks/auto-S42086-and-count-ball/README.md#03-weighted-check`, Proposition 6.
 
 ## History
 
 - 2026-12-02 Proved by agent D (pull request 44); awaiting a referee.
+- 2026-12-02 referee (`attacks/auto-S42086-and-count-ball/referees.md#04-referee-s42261-s42263-s42264-s42265`), fresh-context subagent: Correct (the piece $a_k=b_k=1$ has $z_k=1$ and is rejected, so a check gives two pieces; numerics $0.51925646$, $0.014539$, $0.820762$, $0.018346$ recomputed). No issues. Status set to refereed.

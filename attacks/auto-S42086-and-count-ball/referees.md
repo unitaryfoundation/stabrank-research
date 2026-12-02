@@ -1,16 +1,22 @@
-# Referee report on S42260
+# Referee reports
+
+Each section below is one referee's report, moved here unchanged by `scripts/consolidate_round.py` (only the heading levels were shifted).
+
+# 02-referee-s42260
+
+## Referee report on S42260
 
 Fresh-context referee, 2026-12-02. Card `ledger/cards/S42260-AND-check-and-ball-gadgets-need-four-T-states.md`.
 
-## Scope
+### Scope
 
-Read in full: the card, the proof file `01-gadget-cost.md`, the script `stab_contract.py`; for
+Read in full: the card, the proof file `README.md#01-gadget-cost`, the script `stab_contract.py`; for
 context the cards S42084 (via S42085), S42085, S42086, S42087. The script runs were not repeated
 by me (no shell); I take the five printed lines given in the brief as the output and check that
 the script computes what the proof says it computes, and that those numbers prove the
 Statement. All algebra below was redone by hand.
 
-## Check 1: Lemmas 1 and 2
+### Check 1: Lemmas 1 and 2
 
 **Lemma 1, ($\Rightarrow$).** Let $L=(\langle\phi|\otimes I)C(I\otimes|0^a\rangle)$, a linear
 map from $k$ qubits to $n$ qubits; then $\psi=L|T\rangle^{\otimes k}$, so
@@ -52,7 +58,7 @@ $V^\dagger(|0\rangle\langle0|\otimes I)V$ for a Clifford $V$, i.e. postselect a 
 $\langle0|$ and re-prepare a fresh $|0\rangle$; fresh ancillas move to the start and
 postselections to the end. So that model coincides with the card's, and the barrier applies to it.
 
-## Check 2: Enumeration of stabilizer vectors
+### Check 2: Enumeration of stabilizer vectors
 
 **Form.** By Dehaene-De Moor, every stabilizer vector on $m$ qubits is, up to a scalar,
 $\sum_{u\in\mathbb F_2^d}i^{l\cdot u}(-1)^{q(u)}|x_0+Gu\rangle$ with $x_0+\mathrm{span}(G)$ an
@@ -99,7 +105,7 @@ the set of all stabilizer vectors is invariant under qubit permutations, `tx` de
 $|x|$, and all targets are permutation-symmetric, so no ordering convention can change the
 result.
 
-## Check 3: The contraction test and the hit criterion
+### Check 3: The contraction test and the hit criterion
 
 **Contraction.** `np.einsum("x,sxz->sz", tx, V3)` with `V3[s,x,z]` $=S_s(x,z)$ is
 $\psi_s(z)=\sum_x\omega^{|x|}S_s(x,z)$, $x$ the first $k$ qubits. This is Lemma 1's expression.
@@ -125,7 +131,7 @@ confirms the contraction, the indexing and the hit detector end to end.
 The printed CCZ maximum $0.923879563808$ agrees with $\cos(\pi/8)=0.9238795325$ to single
 precision.
 
-## Check 4: Targets
+### Check 4: Targets
 
 **Script targets.** `three` is $[1,1,1,0]$ on $z=00,01,10,11$, i.e. $Q=|00\rangle+|01\rangle+|10\rangle$.
 `w3` puts $1$ at indices $0,1,2,4$, i.e. $|000\rangle+|001\rangle+|010\rangle+|100\rangle=B$.
@@ -155,9 +161,9 @@ With Check 2 and 3, the runs `3 three`, `3 ccz`, `3 w3` (exact_hits $=0$) show t
 $|T\rangle^{\otimes k}$ for any $k\le3$ (including $k=0$), with any number of ancillas
 (absorbed in Lemma 1). Each is an image of $|T\rangle^{\otimes4}$. The Statement is proved.
 
-## Check 4: Targets
+### Check 4: Targets
 
-## Check 5: The Reading paragraph
+### Check 5: The Reading paragraph
 
 What is fair. (i) A gadget used once per gate must be one term: $s$ terms per gate give
 $s^m$ terms with $m=aK$ linear, i.e. $2^{\Theta(K)}$ extra rank, which swamps the
@@ -199,7 +205,7 @@ computation: at $k=3$, enumerate the $315057600$ vectors $\psi$ and test whether
 exactly $\{000,010,100,111\}$ up to the output Cliffords that matter (e.g. support test after
 each of the few CNOT/$H$ frames), rather than proportionality to $A$.
 
-## Issues
+### Issues
 
 1. Gap (Reading paragraph only, not the Statement): the consequences for S42086/S42084 are
    drawn for uniform gadgets, but the route needs only support; weighted gadgets are not
@@ -217,3 +223,201 @@ proved by the proof file and the script. Issue 1 concerns only the Description a
 fixed by the coordinator; it does not affect the status.
 
 Verdict: Correct
+
+# 04-referee-s42261-s42263-s42264-s42265
+
+## Referee report: S42261, S42263, S42264, S42265
+
+Referee: fresh-context agent, 2026-12-02. Proof files read:
+`README.md#03-weighted-check`, `stab_contract.py`; inputs `README.md#01-gadget-cost`,
+`referees.md#02-referee-s42260`, card S42260, `../auto-S42161-dense-ball-synthesis/02-positive-model.md`,
+cards S42084, S42086, S42087, S42088, S42163.
+
+The script runs were not repeated (no shell). I take the five printed lines of the brief as the
+output, and check that the code computes what the proof says and that these numbers prove the
+claims. The enumeration (`subspaces`, `states`) was checked line by line in `referees.md#02-referee-s42260`,
+Check 2. I reread it and agree: RREF affine subspaces, phases $i^{c\cdot u+2\sum_{i<j}Q_{ij}u_iu_j}$,
+each stabilizer ray once. The totals 1080, 36720, 2423520 and 315057600 match
+$2^m\prod_{i\le m}(2^i+1)$ at $m=3,4,5,6$ (I recomputed $8\cdot3\cdot5\cdot9=1080$).
+
+### Shared code (`stab_contract.py`, support mode)
+
+**Contraction.** `pw` makes qubit 0 the most significant bit. `V.reshape(-1, 2^k, 2^n)` splits the
+index as $x\cdot2^n+z$, so $x$ is the first $k$ qubits. `tx[x]` $=\omega^{|x|}$ and the einsum
+gives $\psi(z)=\sum_x\omega^{|x|}S(x,z)$, the form of Lemma 1 of `README.md#01-gadget-cost` (refereed).
+$S$ is unnormalised, with entries in $\{0,\pm1,\pm i\}$, so each $\psi(z)$ is a sum of at most $2^k$
+eighth roots of unity.
+
+**Target masks.** `supp = abs(tgt) > 0` after normalising, with exact zeros kept.
+- `and`: $z\mapsto(a,b,c)=(z\gg2\,\&1,\ z\gg1\,\&1,\ z\&1)$, so $a$ is the high bit. The entry is 1
+  iff $c=ab$, so the support is $z\in\{0,2,4,7\}$, i.e. $\{000,010,100,111\}$ in $(a,b,c)$. This is
+  the support of $\sum_{a,b}|a,b,ab\rangle$. Correct.
+- `three`: $[1,1,1,0]$ on $z=00,01,10,11$, support $\{00,01,10\}$. Correct.
+- `tt`: $|T\rangle\otimes|T\rangle$, full support (control only).
+
+**Threshold 0.03.** A nonzero sum $\alpha$ of at most $N$ eighth roots of unity is a nonzero
+algebraic integer of $\mathbb Q(\zeta_8)$. Its norm $|\alpha|^2|\sigma_3(\alpha)|^2$, where
+$\sigma_3:\omega\mapsto\omega^3$, is a positive integer, and $|\sigma_3(\alpha)|\le N$. So
+$|\alpha|\ge1/N$: at least $1/8=0.125$ for $k=3$ and $1/2$ for $k=1$. The elementary bound of
+`referees.md#02-referee-s42260` (real or imaginary part $a+b/\sqrt2$ with $|a|+|b|\le8$, hence $\ge0.0366$
+when nonzero), which Proposition 7 cites as "$>0.035$", also suffices. For $k=1$ the sharp value
+is $|1+\omega^3|=2\cos(3\pi/8)=2\sin(\pi/8)=0.7654$, as Lemma 4 says. Rounding: complex64
+inputs, at most 8 unit terms, so the error is about $10^{-6}$, far below 0.03. The printed
+`max_zero` ($\le6\cdot10^{-8}$) and `min_nonzero` ($\ge0.448$) agree. So `nz = |psi| > 0.03` is
+exactly the nonzero set of the exact $\psi$.
+
+**Hit criterion.** `hit = (nz == supp[None,:]).all(axis=1) & ok` requires the nonzero set to equal
+the target support coordinate by coordinate, with no extra nonzeros and no missing ones. The
+`& ok` is redundant when the support is nonempty. `support_hits` counts these rows over the whole
+enumeration (`total` equals the known counts, so no block is skipped). The pattern sampling
+afterwards only prints and does not affect the count. Correct.
+
+**Independent check of the $k=1$ run.** For $k=1$, $\psi(z)=S(0,z)+\omega S(1,z)$. A term
+$i^e+\omega i^{e'}$ never vanishes, so $\mathrm{supp}\,\psi$ is the projection to $z$ of the
+support of $S$, an affine subspace of $\mathbb F_2^3$. Its image is affine, so it never has 3
+elements. This proves `support_hits=0` for `1 three support` by hand.
+
+**CNOT equivalence (S42265).** $(a,b,p)\mapsto(a\oplus p,b\oplus p,p)$ is CNOT $p\to a$ and
+CNOT $p\to b$. It is an involutive permutation of basis states. It sends $000,010,100,111$ to
+$000,010,100,001$, so a vector with support exactly the second set maps to one with support exactly
+the first, and back. By Lemma 2 (Cliffords on the output preserve images) the second claim
+follows from the first. Correct.
+
+Minor (code): the docstring still describes only the proportionality test and does not document
+the `support` argument. The comment "0 or > 0.07" is true (by the norm bound $\ge1/8$) but is not
+the bound the proof cites. No effect.
+
+### S42261
+
+**Phase identity, all eight $(a,b,y)$.** $G=2y-(y\oplus a)-(y\oplus b)$.
+$y=0$: $G=-(a+b)$, giving $0,-1,-1,-2$ at $ab=00,01,10,11$.
+$y=1$: $G=2-(1-a)-(1-b)=a+b$, giving $0,1,1,2$.
+Sums $\omega^{G(a,b,0)}+\omega^{G(a,b,1)}$: $1+1=2$; $\omega^{-1}+\omega=2\cos(\pi/4)=\sqrt2$ (twice);
+$\omega^{-2}+\omega^2=-i+i=0$. So the output is $2|00\rangle+\sqrt2|01\rangle+\sqrt2|10\rangle$. Correct.
+
+**Circuit and $T$ count.** $\omega^{2y}=i^y$ is $S$ on $y$. $\omega^{-(y\oplus a)}$: CNOT $a\to y$,
+then $T^\dagger=S^\dagger T$ on $y$, then CNOT $a\to y$. Same for $b$. One $T$ each: CNOT the data
+qubit onto a fresh $|T\rangle=|0\rangle+\omega|1\rangle$ and postselect it on $\langle0|$. This
+keeps $j=q$ and multiplies by $\omega^q$, a correction-free $T$. The postselected teleport qubits
+are not touched again, so their postselections move to the end. Starting from $|+\rangle^{\otimes3}$
+(from $|0\rangle$ by $H$) and postselecting $y$ on $\langle+|$ gives amplitude
+$\propto\sum_y\omega^{G(a,b,y)}$ on $|a,b\rangle$. That is one Clifford, $|0\rangle$ ancillas and one
+stabilizer bra on $|T\rangle^{\otimes2}$: the model of S42260. The first claim is proved.
+The comparison with $F$ of S42087 is right (the terms $y+(y\oplus a\oplus b)$ become $2y$).
+
+**Lemma 4.** By Lemma 1 (refereed, S42260) an image of $|T\rangle^{\otimes1}$ on 2 qubits has the
+contraction form with $S$ on 3 qubits. All 1080 such $S$ are enumerated and none hits. The
+threshold is sound (shared section), and the hand argument above (support of $\psi$ is affine when
+$k=1$) proves the same independently. "Any weights" includes complex weights: the test is on the
+support only. The second claim is proved. The case $k=0$ is not in the Statement, but it follows
+from Lemma 2.
+
+**Description.** Accurate. The controls 384 and 27648 are only controls. The weight pattern
+$(1,0.7071,0.7071)$ printed for `2 three` is $\chi/2$, consistent with Lemma 3.
+
+Issues.
+- Minor: `uses: [S0001]`. Lemma 4 rests on Lemma 1 of `README.md#01-gadget-cost`, which is the proof of
+  S42260. `uses` should list S42260 (S42265 does).
+
+### S42263
+
+**Check gadget in the simulation.** Take a fresh $\chi=\sum\chi(a',b')|a'b'\rangle$ and the wire
+qubits holding $a_k=\alpha$, $b_k=\beta$. CNOT wire $\to$ gadget gives
+$\sum\chi(a',b')|a'\oplus\alpha,b'\oplus\beta\rangle$. Postselecting both on $\langle0|$ keeps
+$a'=\alpha$, $b'=\beta$ with factor $\chi(\alpha,\beta)$. The CNOT direction (control on the wire,
+target on the gadget) is right, and the wire qubits are left unchanged. $\chi(\alpha,\beta)=0$
+iff $\alpha\beta=1$, which is iff the check condition $z_k=0$ fails. Otherwise the factor is
+$2$ or $\sqrt2$, positive. Each gadget comes with an overall nonzero scalar from Lemma 3's
+postselections. Their product is a single global scalar and does not affect relative weights.
+
+**Why the output $z_k$ may be dropped.** By the definition of S42262, $z_k$ enters no wire and only
+the condition $z_k=0$. So no later wire needs $z_k$, and the condition is enforced by the factor
+$\chi$. Check inputs may depend on earlier non-check outputs, which exist as gadget qubits. Fine.
+
+**Weights.** Non-check gates use the uniform AND state of Proposition B (after the $S$ fix every
+branch gets the same positive constant 2). Wires are functions of $(x,y)$, the other conditions
+are $Z$-postselections (0/1 factors), and the $|+\rangle$ preparations and $\langle+|$
+postselections give uniform constants. So before the final $\langle+|$ the amplitude at $(x,y)$ is
+$C\cdot2^m\prod_{\rm checks}\chi(a_k,b_k)\cdot[\text{non-check conditions}]$. This is $\ge0$, and it
+is $>0$ iff $(x,y)$ is accepted. Summing over $y$ (and over the determined wire and gadget qubits)
+gives $W(x)\ge0$, with $W(x)>0$ iff $x\in S$. No cancellation. Copies: $4m+2c$. The first sentence
+of the Statement is proved.
+
+**Consequence.** A yes to S42262 with $(a,b,\varepsilon)$ gives, for each $K$ and $w$, a single
+vector (so $1\le2^{o(K)}$ terms) with support $S_{K,w}$ in the ball and the required layer density.
+It uses $n_K\le(4a+2b)K+o(K)$ copies, and $0.02298134-\varepsilon>0.014(4a+2b)$ is the inequality of
+S42262. All of this is as S42084 demands.
+
+Issues.
+- Minor: S42084 asks for $\tau>0$ and S42262 allows $a=b=0$. In that case take any small
+  $\tau'>0$ with $0.014\tau'<0.02298134-\varepsilon$. (The case is excluded anyway by S42264.) The
+  Statement's "$\tau=4a+2b$" should read "$\tau=\max(4a+2b,\tau')$". This has no mathematical effect.
+
+### S42263
+
+(pending)
+
+### S42264
+
+**Counting with checks.** Branch on the gates in order, as in Proposition C (S42088, refereed). On
+a piece, the earlier non-check outputs are constant and the check outputs enter no wire, so $a_k,b_k$
+are affine. A non-check gate gives 3 affine pieces with $z_k$ constant. A check gives the same 3
+pieces, but on $\{a_k=b_k=1\}$ we have $z_k=1$, which violates the acceptance condition $z_k=0$. That
+piece contains no accepted point and is dropped. The two kept pieces have $z_k=0$, so the
+check's condition holds on them identically. On each of the at most $3^m2^c$ leaves every wire is
+affine, the remaining conditions cut out an affine subset, and its projection to $x$ is affine and
+lies in $S\subseteq B(K,r)$. By Lemma C1 it has at most $2^r$ points. So $|S|\le3^m2^c2^r$. Correct.
+(The argument does not even need the "no wire" clause of the check definition.)
+
+**Asymptotics.** Take $w=t_K$ and $r=t_K\le\alpha\theta K=\rho K$. Then
+$|S|\ge2^{-\varepsilon K-o(K)}\binom K{t_K}=2^{(h(\rho)-\varepsilon)K-o(K)}$, which gives
+$m\log_23+c\ge(h(\rho)-\rho-\varepsilon)K-o(K)$ and so $a\log_23+b\ge h(\rho)-\rho-\varepsilon$.
+Since $a\ge0$: $0.056a+0.028b=0.028(2a+b)\ge0.028(a\log_23+b)\ge0.028(h-\rho-\varepsilon)$. This
+is the Statement's inequality. The minimisation in the proof file is a correct LP remark: per
+bit, a product costs $0.056/1.58496=0.03533$ and a check $0.028$.
+
+**Numerics (by hand).** $\rho=0.46010\cdot0.42895=0.197359895$.
+$\log_2\rho=-2.34110$ and $\log_2(1-\rho)=-0.31718$, so $h(\rho)=0.46203+0.25458=0.71661$ and
+$h-\rho=0.51925$, matching $0.51925646$ (S42088, refereed).
+$0.028\cdot0.51925646=0.01453918$, which is $0.014539$.
+$0.02298134/0.028=0.82076214$, which is $0.820762$.
+$0.056\cdot0.32761435=0.01834640$, which is $0.018346$.
+$0.02298134/0.056=0.410381$. All correct.
+
+Issues: none. The Description's "window left open" means "not excluded by counting", which is how
+S42088 uses the phrase.
+
+### S42265
+
+**Reduction to $k=3$.** By Lemma 2, an image of $|T\rangle^{\otimes k}$ with $k\le3$ is an image of
+$|T\rangle^{\otimes3}$. By Lemma 1 it has the contraction form with $S$ on 6 qubits. All
+315057600 are enumerated (`total` equals the closed form).
+
+**Run.** `3 and support`: `support_hits=0`, with the mask $\{000,010,100,111\}$ verified above.
+The threshold is sound: $|\psi(z)|\ge1/8$ when nonzero, against rounding of about $10^{-6}$, and
+the printed separation is $6\cdot10^{-8}$ versus $0.448$. So no vector on 3 qubits with that exact
+support, whatever its complex weights, is an image of $|T\rangle^{\otimes k}$ for $k\le3$. The
+second support follows from the CNOT involution and Lemma 2 (shared section). The Statement is proved.
+
+**Description and Reading.**
+- Correct: "both supports are reached from four $T$" (uniform $A$ and $B$, S42260).
+- The junk argument needs, for each $(a,b)$, some $j$ with $w(a,b,j)>0$. Then
+  $\sum_jw(a,b,j)>0$, and $\langle+|$ on the junk gives the same support, which Proposition 7
+  excludes. This is implicit in "a gadget". Minor.
+- Minor (Reading only): "the price $0.056$ per product cannot be lowered gate by gate" is
+  established for single-term gadgets that are 3-qubit vectors with the AND support (up to output
+  Cliffords), possibly with nonnegative junk. It is not established for junk with complex weights
+  that cancel only after composition, or for gadgets that serve several gates at once. Suggest
+  "cannot be lowered by a single-term gadget whose support is that of the AND state (nonnegative
+  junk allowed)".
+
+### Verdicts
+
+No Wrong and no Gap was found. Minor issues: S42261 `uses` should include S42260; S42263 should
+handle $\tau>0$ when $a=b=0$; the S42265 Reading should be narrowed; the script's docstring and
+comment are stale. None affects a Statement.
+
+Verdict S42261: Correct
+Verdict S42263: Correct
+Verdict S42264: Correct
+Verdict S42265: Correct

@@ -3,14 +3,14 @@ id: S42261
 aliases: [S42261]
 kind: computation
 title: the weighted check state 2|00>+sqrt2|01>+sqrt2|10> is an output on two T states, and no vector with support {00,01,10} is an image of one
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42086-and-count-ball
-uses: [S0001]
+uses: [S0001, S42260]
 related: [S42087, S42260, S42263]
-proofs: [attacks/auto-S42086-and-count-ball/03-weighted-check.md, attacks/auto-S42086-and-count-ball/stab_contract.py]
-referees: []
+proofs: [attacks/auto-S42086-and-count-ball/README.md#03-weighted-check, attacks/auto-S42086-and-count-ball/stab_contract.py]
+referees: [attacks/auto-S42086-and-count-ball/referees.md#04-referee-s42261-s42263-s42264-s42265]
 tags: [T-count, T-state, computation]
 statement_sha: 743bd07ad1c883b3
 ---
@@ -29,8 +29,9 @@ Reading. The uniform check state $|00\rangle+|01\rangle+|10\rangle$ needs four $
 
 ## Evidence
 
-`attacks/auto-S42086-and-count-ball/03-weighted-check.md`, Lemmas 3 and 4; script `stab_contract.py` in support mode (`k target support`), run through `scripts/run_capped.py --gib 2`.
+`attacks/auto-S42086-and-count-ball/README.md#03-weighted-check`, Lemmas 3 and 4; script `stab_contract.py` in support mode (`k target support`), run through `scripts/run_capped.py --gib 2`.
 
 ## History
 
 - 2026-12-02 Proved by agent D (pull request 44), prompted by the Gap in the referee report on [[S42260]]; awaiting a referee.
+- 2026-12-02 referee (`attacks/auto-S42086-and-count-ball/referees.md#04-referee-s42261-s42263-s42264-s42265`), fresh-context subagent: Correct (phase identity on all eight $(a,b,y)$, one $T$ per $T^\dagger$ term, support threshold by the norm bound in $\mathbb Q(\zeta_8)$; the one-$T$ case also by hand: with $k=1$ no amplitude cancels, so the support is affine and never has 3 points). Minor: `uses` lacked [[S42260]], added. Status set to refereed.

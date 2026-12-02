@@ -9,8 +9,8 @@ date: 2026-12-02
 round: attacks/auto-S42086-and-count-ball
 uses: [S0001]
 related: [S42084, S42086, S42087, S42088, S42161]
-proofs: [attacks/auto-S42086-and-count-ball/01-gadget-cost.md, attacks/auto-S42086-and-count-ball/stab_contract.py]
-referees: [attacks/auto-S42086-and-count-ball/02-referee-S42260.md]
+proofs: [attacks/auto-S42086-and-count-ball/README.md#01-gadget-cost, attacks/auto-S42086-and-count-ball/stab_contract.py]
+referees: [attacks/auto-S42086-and-count-ball/referees.md#02-referee-s42260]
 tags: [T-count, barrier, T-state, computation]
 statement_sha: 08e11d67fca1e2df
 ---
@@ -27,9 +27,9 @@ Reading. In the gate-by-gate route to [[S42084]] ([[S42087]]), a gadget is consu
 
 ## Evidence
 
-`attacks/auto-S42086-and-count-ball/01-gadget-cost.md` (Lemmas 1, 2, table of Section 3); script `attacks/auto-S42086-and-count-ball/stab_contract.py`, runs `k target` = `2 tt` (positive control, 8 exact hits), `2 three`, `3 three`, `3 ccz`, `3 w3`, through `scripts/run_capped.py --gib 2`. Stabilizer nullity (Beverland, Campbell, Howard, Kliuchnikov, arXiv:1904.01124) gives at least 3 for CCZ; whether that paper proves 4 under postselection was not checked.
+`attacks/auto-S42086-and-count-ball/README.md#01-gadget-cost` (Lemmas 1, 2, table of Section 3); script `attacks/auto-S42086-and-count-ball/stab_contract.py`, runs `k target` = `2 tt` (positive control, 8 exact hits), `2 three`, `3 three`, `3 ccz`, `3 w3`, through `scripts/run_capped.py --gib 2`. Stabilizer nullity (Beverland, Campbell, Howard, Kliuchnikov, arXiv:1904.01124) gives at least 3 for CCZ; whether that paper proves 4 under postselection was not checked.
 
 ## History
 
 - 2026-12-02 Computed by agent D (claim pull request 44); awaiting a referee.
-- 2026-12-02 referee (`attacks/auto-S42086-and-count-ball/02-referee-S42260.md`), fresh-context subagent: Correct (Lemmas 1, 2, enumeration form, injectivity, counts against the closed form, contraction, zero filter, positive control count 8 by hand, targets and the four-$T$ constructions). Gap in the Reading only (weighted gadgets not tested); the Reading was rewritten and the weighted cases are [[S42261]] and [[S42265]]. Two minor wording issues fixed in the proof file. Status set to refereed.
+- 2026-12-02 referee (`attacks/auto-S42086-and-count-ball/referees.md#02-referee-s42260`), fresh-context subagent: Correct (Lemmas 1, 2, enumeration form, injectivity, counts against the closed form, contraction, zero filter, positive control count 8 by hand, targets and the four-$T$ constructions). Gap in the Reading only (weighted gadgets not tested); the Reading was rewritten and the weighted cases are [[S42261]] and [[S42265]]. Two minor wording issues fixed in the proof file. Status set to refereed.
