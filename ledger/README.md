@@ -24,7 +24,16 @@ ledger/
   OBJECTS.md     generated: table of object indexes
   objects/       generated: object-S0004.md, every card about one definition
   dossiers/      generated: dossier-S1125.md, one live card and its neighbourhood
+  build_site.py  uv run python ledger/build_site.py (the public site; reads the cards, writes nothing in ledger/ but site/)
+  web/           sources of the site: index.html, app.js, graph.js, md.js, style.css
+  site/          generated and git-ignored: web/ plus data/index.json and data/cards/<id>.json
 ```
+
+The site is a reader for people outside the project: the frontier map (open
+cards and the reduction cards between them), one page per card, the referee
+queue, and the graveyard of refuted, withdrawn and barrier cards. Serve
+`ledger/site/` with any static server, for example
+`uv run python -m http.server --directory ledger/site`.
 
 ## A card
 
