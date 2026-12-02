@@ -1,0 +1,2 @@
+- 2026-12-02 `attacks/auto-S42205-low-rank-test-vectors/README.md#01-proof` **stalled**: low-rank test vectors $\phi^{\otimes k}$ in the Rayleigh quotient of the fat-point frame give only an upper bound on the gap ([[S42134]]), so the method can refute DD' but cannot prove it.
+  The bound forces DD' to imply the open fidelity conjecture FLR ([[S42133]], [[S42132]]); no vector of rank $n^{2+\epsilon}$ with fidelity below $2^{-\theta n}$ was found, and the known vectors ($T^{\otimes m}\otimes|0\rangle^{\otimes(n-m)}$) leave the bound above 1.

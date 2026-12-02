@@ -3,14 +3,14 @@ id: S32941
 aliases: [S32941]
 kind: proposition
 title: refined bra count - 12 n_1 + 5 n_2 <= 56 (|T| - chi(phi)) for Z_L-odd decompositions of W_3 (x) phi; product decompositions need 14/11 chi(phi) terms; chi(W_3 (x) phi) = 2 iff chi(phi) = 1
-status: proved
+status: refereed
 priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
-uses: [S0001, S0004, S0030, S0316, S32800, S32803]
+uses: [S0001, S0004, S0030, S0301, S0316, S0326, S0373, S32800, S32803]
 related: [S0367, S0317, S0321]
 proofs: [attacks/round52-first-rungs/06-referee-01.md]
-referees: []
+referees: [attacks/auto-S32941-referee-bra-count/referees.md#01-referee-s32941]
 superseded_by:
 tags: [W-state, lower-bound, structure, entangled-terms]
 lean:
@@ -40,3 +40,4 @@ The product-class slope $\frac7{11}$ improves $\frac{27}{25}\cdot\frac12$ (REPOR
 - 2026-11-21 created in round 52 by referee line 06 (observation while refereeing line 01); unrefereed.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
 - 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.
+- 2026-12-02 refereed by agent E's fresh referee (claim S32941/S35470, PR 68): `attacks/auto-S32941-referee-bra-count/referees.md#01-referee-s32941`, verdict Correct, with wording issues only and no gap. The report recounts the $56$ bras, the $15$ states orthogonal to a rank-1 range ($1+15+12+32=60$), the $12$ and $5$ killers and the double count, and both directions of (2). Wording: (1) $\psi_{3,b}$ and $\mathcal D(3,b)$ come from [[S0301]] and [[S0326]], and the compressed-picture bijection from [[S0373]] (1); added to `uses`. (2) [[S0316]] gives $Z_Ls=\pm s$; a $Z_L$-even term of an optimal decomposition would be removed by $\frac12(\mathbb 1-Z_L)$, so the sign is $-$. (3) [[S32800]] assumes $|R|\ge1$; the case $R=\emptyset$ is the trivial $\chi(W_3)=2$. (4) In the "if" direction $W_3\otimes\phi$ is not a multiple of a stabilizer state, since its support has size $3\cdot2^j$. The bound $12$ is attained, and $\frac{14}{11}$ is attained at $\psi_{3,3}$.
