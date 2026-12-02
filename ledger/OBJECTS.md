@@ -97,8 +97,8 @@ No definition is reachable through their `uses`. Add the definitions the stateme
 - [[S40400-multi-block-bit-flip-fourier-uncertainty|S40400]] **refereed** multi-block bit-flip Fourier uncertainty - a nonzero function supported on weight at most 1 per block in an affine flat has at least 2^(max(d0 - J, 0)) nonzero Fourier coefficients (lemma, priority archived)
 - [[S40490-vertex-switching-K4-reduction-disjoint-palette-lemma-and-improved-bound-for-ZS-k|S40490]] **refereed** vertex-switching reduction ZS(k) <= 1 + ZS_{K_4}(k), monochromatic K_{s,t} disjoint-palette lemma, and sharpened bound ZS(k) <= 2^(k(2^k-1)+2) (proposition, priority archived)
 - [[S40686-random-coordinate-restriction-collapses-subspace-support-to-dimension|S40686]] **refereed** random coordinate restriction collapses subspace coordinate support to at most ((a-s)/(s+1)) dim V (lemma, priority archived)
-- [[S41803-random-linear-subcode-for-weighted-partial-swaps|S41803]] **proved** Random outer linear codes suppress the total weight of competing partial swaps (lemma)
-- [[S41808-reed-muller-weighted-moment|S41808]] **proved** A weighted RM(2,7) block on 225 pairs certifies more than 13109/500 bits (computation)
+- [[S41803-random-linear-subcode-for-weighted-partial-swaps|S41803]] **refereed** Random outer linear codes suppress the total weight of competing partial swaps (lemma)
+- [[S41808-reed-muller-weighted-moment|S41808]] **refereed** A weighted RM(2,7) block on 225 pairs certifies more than 13109/500 bits (computation)
 
 ## Tags (1764 in use)
 

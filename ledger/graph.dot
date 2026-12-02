@@ -3089,12 +3089,12 @@ digraph ledger {
   S41800 [label="S41800\nSuperquadratic stabilizer rank of T powers at fixed error", fillcolor="#ffffff", color="#616161"];
   S41801 [label="S41801\nCompatible Euclidean tensor prices in the plane, with wire costs and scaling", fillcolor="#bcd8f5", color="#1565c0"];
   S41802 [label="S41802\nA sparse price sum for partial swaps lower-bounds every character projector", fillcolor="#bcd8f5", color="#1565c0"];
-  S41803 [label="S41803\nRandom outer linear codes suppress the total weight of competing partial swaps", fillcolor="#bcd8f5", color="#1565c0"];
-  S41804 [label="S41804\nPreparing a partial-swap character sector from m(2K+L) T states", fillcolor="#bcd8f5", color="#1565c0"];
-  S41805 [label="S41805\nCompressing Bell labels with at most 2k+1 linear hashes", fillcolor="#bcd8f5", color="#1565c0"];
+  S41803 [label="S41803\nRandom outer linear codes suppress the total weight of competing partial swaps", fillcolor="#b7e4b7", color="#2e7d32"];
+  S41804 [label="S41804\nPreparing a partial-swap character sector from m(2K+L) T states", fillcolor="#b7e4b7", color="#2e7d32"];
+  S41805 [label="S41805\nCompressing Bell labels with at most 2k+1 linear hashes", fillcolor="#b7e4b7", color="#2e7d32"];
   S41806 [label="S41806\nTripartite stabilizer cap and transport to the partial-swap rectangle", fillcolor="#bcd8f5", color="#1565c0"];
   S41807 [label="S41807\nExact T-rank exponent from the weighted enumerator of a divisible code", fillcolor="#bcd8f5", color="#1565c0"];
-  S41808 [label="S41808\nA weighted RM(2,7) block on 225 pairs certifies more than 13109/500 bits", fillcolor="#bcd8f5", color="#1565c0"];
+  S41808 [label="S41808\nA weighted RM(2,7) block on 225 pairs certifies more than 13109/500 bits", fillcolor="#b7e4b7", color="#2e7d32"];
   S41809 [label="S41809\nPartial swaps give exact T-rank exponent at least 312059745/23309949007", fillcolor="#bcd8f5", color="#1565c0"];
   S41810 [label="S41810\nImprove the explicit lower bound on the exact T-rank exponent to 0.014", fillcolor="#ffffff", color="#616161"];
   S41811 [label="S41811\nA sub-square-root rank-extent bound implies superquadratic fixed-error T rank", fillcolor="#b7e4b7", color="#2e7d32"];

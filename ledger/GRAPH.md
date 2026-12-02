@@ -3095,12 +3095,12 @@ graph LR
   S41800["S41800 Superquadratic stabilizer rank of T powers at fixed error"]:::open
   S41801["S41801 Compatible Euclidean tensor prices in the plane, with wire costs and scaling"]:::proved
   S41802["S41802 A sparse price sum for partial swaps lower-bounds every character projector"]:::proved
-  S41803["S41803 Random outer linear codes suppress the total weight of competing partial swaps"]:::proved
-  S41804["S41804 Preparing a partial-swap character sector from m(2K+L) T states"]:::proved
-  S41805["S41805 Compressing Bell labels with at most 2k+1 linear hashes"]:::proved
+  S41803["S41803 Random outer linear codes suppress the total weight of competing partial swaps"]:::refereed
+  S41804["S41804 Preparing a partial-swap character sector from m(2K+L) T states"]:::refereed
+  S41805["S41805 Compressing Bell labels with at most 2k+1 linear hashes"]:::refereed
   S41806["S41806 Tripartite stabilizer cap and transport to the partial-swap rectangle"]:::proved
   S41807["S41807 Exact T-rank exponent from the weighted enumerator of a divisible code"]:::proved
-  S41808["S41808 A weighted RM(2,7) block on 225 pairs certifies more than 13109/500 bits"]:::proved
+  S41808["S41808 A weighted RM(2,7) block on 225 pairs certifies more than 13109/500 bits"]:::refereed
   S41809["S41809 Partial swaps give exact T-rank exponent at least 312059745/23309949007"]:::proved
   S41810["S41810 Improve the explicit lower bound on the exact T-rank exponent to 0.014"]:::open
   S41811["S41811 A sub-square-root rank-extent bound implies superquadratic fixed-error T rank"]:::refereed

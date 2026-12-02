@@ -9,6 +9,123 @@ Working on one card: read its dossier `ledger/dossiers/dossier-<id>.md` instead 
 - Superquadratic stabilizer rank of T powers at fixed error ([S41800](cards/S41800-Conj-fixed-error-superquadratic-rank-of-T-powers.md), [known reductions](dossiers/dossier-S41800.md))
 - Improve the explicit lower bound on the exact T-rank exponent to 0.014 ([S41810](cards/S41810-Q-improve-the-exact-T-exponent.md), [known reductions](dossiers/dossier-S41810.md))
 
+## Warnings
+
+- ledger/cards/S0010-chi-T4.md: pointer not found on disk: writeup/tclass/note.tex
+- ledger/cards/S0011-chi-T5-T6.md: pointer not found on disk: writeup/tclass/note.tex
+- ledger/cards/S0012-chi-cat7.md: pointer not found on disk: writeup/tclass/note.tex
+- ledger/cards/S0013-chi-T7-le-9.md: pointer not found on disk: writeup/tclass/note.tex
+- ledger/cards/S0014-uniform-lift-recursion.md: pointer not found on disk: writeup/tclass/note.tex
+- ledger/cards/S0030-chi-W-exact.md: pointer not found on disk: writeup/wstate/main.tex
+- ledger/cards/S0031-projection-separation-lemma.md: pointer not found on disk: writeup/wstate/main.tex
+- ledger/cards/S0032-fidelity-W.md: pointer not found on disk: writeup/wstate/main.tex
+- ledger/cards/S0034-dicke-prop45-REFUTED.md: pointer not found on disk: writeup/dicke/main.tex
+- ledger/cards/S0036-dicke-prop415-cstar-k.md: pointer not found on disk: writeup/dicke/main.tex
+- ledger/cards/S0042-robust-transfer-dicke-to-T.md: pointer not found on disk: writeup/dicke/main.tex
+- ledger/cards/S0061-dicke-rem-noevidence-REFUTED.md: pointer not found on disk: writeup/dicke/main.tex
+- ledger/cards/S0062-robust-linear-bounds.md: pointer not found on disk: writeup/wstate/main.tex
+- ledger/cards/S0302-exact-transfer-4n-minus-4h.md: pointer not found on disk: writeup/series/01_transfer.tex
+- ledger/cards/S0303-polynomial-transfer-fixed-layer.md: pointer not found on disk: writeup/series/01_transfer.tex
+- ledger/cards/S0304-csym-sandwich-and-middle-layer.md: pointer not found on disk: writeup/series/01_transfer.tex
+- ledger/cards/S0304-csym-sandwich-and-middle-layer.md: pointer not found on disk: writeup/series/02_spanning_middle_layer.tex
+- ledger/cards/S0305-converse-transfer-six-copies.md: pointer not found on disk: writeup/series/01b_converse_transfer.tex
+- ledger/cards/S0306-two-sided-transfer-single-qubit.md: pointer not found on disk: writeup/series/01b_converse_transfer.tex
+- ledger/cards/S0307-two-sided-transfer-d-qubits.md: pointer not found on disk: writeup/series/01c_all_states_transfer.tex
+- ledger/cards/S0308-universality-of-the-magic-state-exponent.md: pointer not found on disk: writeup/series/01c_all_states_transfer.tex
+- ledger/cards/S0309-layer-constant-exists.md: pointer not found on disk: writeup/series/06d_layer_constants.tex
+- ledger/cards/S0310-layer-constant-two-sided.md: pointer not found on disk: writeup/series/06d_layer_constants.tex
+- ledger/cards/S0311-linear-lower-bound-dicke.md: pointer not found on disk: writeup/series/03_linear_lower_bound.tex
+- ledger/cards/S0312-layer-constant-records-small-k.md: pointer not found on disk: writeup/series/06d_layer_constants.tex
+- ledger/cards/S0312-layer-constant-records-small-k.md: pointer not found on disk: writeup/series/06_second_layer.tex
+- ledger/cards/S0313-positivity-propagation-and-decay-exponent.md: pointer not found on disk: writeup/series/06g_layer_constants_more.tex
+- ledger/cards/S0314-slice-monotonicity.md: pointer not found on disk: writeup/series/03_linear_lower_bound.tex
+- ledger/cards/S0315-dicke-not-stabilizer-rank-ge-2.md: pointer not found on disk: writeup/series/03_linear_lower_bound.tex
+- ledger/cards/S0316-pauli-symmetries-pass-to-terms.md: pointer not found on disk: writeup/series/06e_w_product_additive.tex
+- ledger/cards/S0317-additive-W-product-bound.md: pointer not found on disk: writeup/series/06e_w_product_additive.tex
+- ledger/cards/S0318-gamma-small-values-and-product-bound.md: pointer not found on disk: writeup/series/06_second_layer.tex
+- ledger/cards/S0319-gamma-block-constructions.md: pointer not found on disk: writeup/series/06b_two_w_states.tex
+- ledger/cards/S0320-second-layer-sandwich-c-star-c-double-star.md: pointer not found on disk: writeup/series/06_second_layer.tex
+- ledger/cards/S0321-gamma-3-3-equals-3.md: pointer not found on disk: writeup/series/06b_two_w_states.tex
+- ledger/cards/S0321-gamma-3-3-equals-3.md: pointer not found on disk: writeup/series/06e_w_product_additive.tex
+- ledger/cards/S0322-gamma-3-4-and-4-4-equal-4.md: pointer not found on disk: writeup/series/06e_w_product_additive.tex
+- ledger/cards/S0323-gamma-3-5-and-3-6-equal-5.md: pointer not found on disk: writeup/series/06i_w_products_exact_cells.tex
+- ledger/cards/S0324-gamma-4-5-in-5-6.md: pointer not found on disk: writeup/series/06i_w_products_exact_cells.tex
+- ledger/cards/S0325-optimal-decomposition-lists-33-34-44.md: pointer not found on disk: writeup/series/06i_w_products_exact_cells.tex
+- ledger/cards/S0326-structured-dictionary-parity-compression.md: pointer not found on disk: writeup/series/06i_w_products_exact_cells.tex
+- ledger/cards/S0327-exact-table-n-le-8.md: pointer not found on disk: writeup/series/05_exact_values.tex
+- ledger/cards/S0328-D72-rank-4-exclusion.md: pointer not found on disk: writeup/series/05b_d72_exclusion.tex
+- ledger/cards/S0329-chi-D82-le-6-witness.md: pointer not found on disk: writeup/series/05_exact_values.tex
+- ledger/cards/S0330-five-block-identity-and-lift.md: pointer not found on disk: writeup/series/02e_spanning_beyond_13.tex
+- ledger/cards/S0331-csym-le-log2-3-over-4.md: pointer not found on disk: writeup/series/02e_spanning_beyond_13.tex
+- ledger/cards/S0332-certified-spanning-sets-7-to-14.md: pointer not found on disk: writeup/series/02d_spanning_verified.tex
+- ledger/cards/S0333-S-m-small-values.md: pointer not found on disk: writeup/series/02_spanning_middle_layer.tex
+- ledger/cards/S0334-layer-constant-decay-1-6617.md: pointer not found on disk: writeup/series/02e_spanning_beyond_13.tex
+- ledger/cards/S0335-spanning-number-is-generic-rank.md: pointer not found on disk: writeup/series/02_spanning_middle_layer.tex
+- ledger/cards/S0340-obstruction-pointwise-methods-log.md: pointer not found on disk: writeup/series/08_obstructions.tex
+- ledger/cards/S0341-obstruction-depth-not-forced-gowers-collapse.md: pointer not found on disk: writeup/series/08b_obstructions_analytic.tex
+- ledger/cards/S0342-F2-flat-ranks-exact-values.md: pointer not found on disk: writeup/series/08c_obstructions_f2_flat_rank.tex
+- ledger/cards/S0343-obstruction-profile-rank-one.md: pointer not found on disk: writeup/series/08d_obstructions_profiles.tex
+- ledger/cards/S0344-free-weights-R-free-7-2-le-5.md: pointer not found on disk: writeup/series/08e_free_weights_norms.tex
+- ledger/cards/S0345-fidelity-second-layer-225-over-32.md: pointer not found on disk: writeup/series/08e_free_weights_norms.tex
+- ledger/cards/S0346-obstruction-level-counting-cap.md: pointer not found on disk: writeup/series/08f_filtration.tex
+- ledger/cards/S0347-pair-reduction-at-7-2.md: pointer not found on disk: writeup/series/08f_filtration.tex
+- ledger/cards/S0348-block-projection-to-W-powers.md: pointer not found on disk: writeup/series/07_fidelity_and_blocks.tex
+- ledger/cards/S0349-linear-bound-equality-cells.md: pointer not found on disk: writeup/series/06h_symmetries_and_tightness.tex
+- ledger/cards/S0350-slopes-of-the-W-product.md: pointer not found on disk: writeup/series/06g_layer_constants_more.tex
+- ledger/cards/S0352-layer-constant-positive-k-ge-3-implies-goal.md: pointer not found on disk: writeup/series/06d_layer_constants.tex
+- ledger/cards/S0352-layer-constant-positive-k-ge-3-implies-goal.md: pointer not found on disk: writeup/series/01_transfer.tex
+- ledger/cards/S0353-layer-constant-positivity-propagates-down.md: pointer not found on disk: writeup/series/06g_layer_constants_more.tex
+- ledger/cards/S0354-exact-D5-superquadratic-implies-goal.md: pointer not found on disk: writeup/series/01_transfer.tex
+- ledger/cards/S0355-c-separability-implies-second-layer-constant-positive.md: pointer not found on disk: writeup/series/06_second_layer.tex
+- ledger/cards/S0356-gamma-ge-ab-over-4-implies-second-layer-constant-positive.md: pointer not found on disk: writeup/series/06_second_layer.tex
+- ledger/cards/S0362-csym-le-log2-3-over-4-corrected.md: pointer not found on disk: writeup/series/02e_spanning_beyond_13.tex
+- ledger/cards/S0371-exact-table-n-le-8-optimal-uniqueness.md: pointer not found on disk: writeup/dicke-proxy/paper/main.tex
+- ledger/cards/S0371-exact-table-n-le-8-optimal-uniqueness.md: pointer not found on disk: writeup/series/05_exact_values.tex
+- ledger/cards/S0372-gamma-3-4-and-4-4-equal-4-certified.md: pointer not found on disk: writeup/dicke-proxy/paper/main.tex
+- ledger/cards/S0372-gamma-3-4-and-4-4-equal-4-certified.md: pointer not found on disk: writeup/series/06e_w_product_additive.tex
+- ledger/cards/S0373-slice-lemma.md: pointer not found on disk: writeup/dicke-proxy/paper/main.tex
+- ledger/cards/S0623-fixed-layer-superquadratic-implies-goal.md: pointer not found on disk: writeup/series/01_transfer.tex
+- ledger/cards/S2324-walsh-modulated-peak-and-support-uncertainty.md: pointer not found on disk: writeup/qup2.tex
+- ledger/cards/S3420-sharpened-pauli-block-elimination-rank-extent-bound.md: pointer not found on disk: writeup/mod3_dicke_extent_rank.tex
+- ledger/cards/S3421-sharpened-clifford-rank-norm-and-quadratic-uncertainty-bound.md: pointer not found on disk: writeup/mod3_dicke_extent_rank.tex
+- ledger/cards/S3422-sharpened-mod3-stabilizer-rank-and-finite-n-thresholds.md: pointer not found on disk: writeup/mod3_dicke_extent_rank.tex
+- ledger/cards/S3423-real-product-probe-variational-duality-dicke-fidelity.md: pointer not found on disk: writeup/mod3_dicke_extent_rank.tex
+- ledger/cards/S3424-exact-variational-octant-phase-transition-dicke-extent.md: pointer not found on disk: writeup/mod3_dicke_extent_rank.tex
+- ledger/cards/S3425-sharpened-dicke-stabilizer-rank-and-finite-n-crossovers.md: pointer not found on disk: writeup/mod3_dicke_extent_rank.tex
+- ledger/cards/S3426-sharpened-dicke-full-support-rank-and-local-flat-bounds.md: pointer not found on disk: writeup/mod3_dicke_extent_rank.tex
+- ledger/cards/S3427-computational-verification-finite-n-crossover-thresholds.md: pointer not found on disk: writeup/mod3_dicke_extent_rank.tex
+- ledger/cards/S3440-multistep-weyl-flag-support-codimension-and-hyperbolic-healing.md: pointer not found on disk: writeup/diagonal_clifford_intrinsic_qup.tex
+- ledger/cards/S3441-greedy-flag-majorization-full-support-block-elimination.md: pointer not found on disk: writeup/diagonal_clifford_intrinsic_qup.tex
+- ledger/cards/S3442-unconditional-4sqrt2-full-support-extent-and-qup-exponent.md: pointer not found on disk: writeup/diagonal_clifford_intrinsic_qup.tex
+- ledger/cards/S3443-unconditional-constant-4-state-extent-and-regime-ii-qup.md: pointer not found on disk: writeup/diagonal_clifford_intrinsic_qup.tex
+- ledger/cards/S3444-sharpened-master-qup-and-ninefold-and-sparsity-lower-bound.md: pointer not found on disk: writeup/diagonal_clifford_intrinsic_qup.tex
+- ledger/cards/S3460-master-relative-phase-degree-and-anchor-difference-kraft-theory.md: pointer not found on disk: writeup/flat_web_slicing_and_log_law.tex
+- ledger/cards/S3461-master-varpi3-spanning-tree-and-unit-pivot-23-forest-collapse.md: pointer not found on disk: writeup/flat_web_slicing_and_log_law.tex
+- ledger/cards/S3462-master-ambient-subflat-zero-crosstalk-and-domino-cascade-pruning.md: pointer not found on disk: writeup/flat_web_slicing_and_log_law.tex
+- ledger/cards/S3463-master-single-flat-logarithmic-valuation-law-through-m8.md: pointer not found on disk: writeup/flat_web_slicing_and_log_law.tex
+- ledger/cards/S3464-master-fixed-k-dicke-layer-slicing-and-superquadratic-reductions.md: pointer not found on disk: writeup/flat_web_slicing_and_log_law.tex
+- ledger/cards/S3480-canonical-three-part-flat-gsym-krawtchouk-synthesis.md: pointer not found on disk: writeup/dicke_hull_codes_and_sunflowers.tex
+- ledger/cards/S3481-layer-hull-parity-confinement-distance4-quotient-code-synthesis.md: pointer not found on disk: writeup/dicke_hull_codes_and_sunflowers.tex
+- ledger/cards/S3482-hull-swap-uniqueness-rref-joint-incidence-steiner-synthesis.md: pointer not found on disk: writeup/dicke_hull_codes_and_sunflowers.tex
+- ledger/cards/S3483-zero-support-singleton-pinning-deeper-avoidance-swap-pruning-synthesis.md: pointer not found on disk: writeup/dicke_hull_codes_and_sunflowers.tex
+- ledger/cards/S3484-sunflower-w-layer-pullback-syndrome-rank-codim2-immunity-synthesis.md: pointer not found on disk: writeup/dicke_hull_codes_and_sunflowers.tex
+- ledger/cards/S3485-three-regime-subcube-overlap-and-odd-k-directional-star-synthesis.md: pointer not found on disk: writeup/dicke_hull_codes_and_sunflowers.tex
+- ledger/cards/S3742-low-rank-form-difference-forces-sigma-above-one-half.md: pointer not found on disk: writeup/qup2.tex
+- ledger/cards/S3796-block-projection-and-fidelity-with-range.md: pointer not found on disk: writeup/series/07_fidelity_and_blocks.tex
+- ledger/cards/S4200-pi-adic-level-relations-and-counting-optimal-depth.md: pointer not found on disk: writeup/series/08f_filtration.tex
+- ledger/cards/S4200-pi-adic-level-relations-and-counting-optimal-depth.md: pointer not found on disk: writeup/series/08b_obstructions_analytic.tex
+- ledger/cards/S4201-linear-bound-equality-cells-k-le-n-over-2.md: pointer not found on disk: writeup/series/06h_symmetries_and_tightness.tex
+- ledger/cards/S4230-F2-flat-ranks-exact-values-optimal-depth.md: pointer not found on disk: writeup/series/08c_obstructions_f2_flat_rank.tex
+- ledger/cards/S4230-F2-flat-ranks-exact-values-optimal-depth.md: pointer not found on disk: writeup/series/08b_obstructions_analytic.tex
+- ledger/cards/S4233-robust-transfer-dicke-to-T-fixed-k.md: pointer not found on disk: writeup/dicke/main.tex
+- ledger/cards/S4281-master-relative-phase-degree-and-anchor-difference-kraft-corrected.md: pointer not found on disk: writeup/flat_web_slicing_and_log_law.tex
+- ledger/cards/S4283-sharpened-dicke-full-support-rank-and-local-flat-bounds-corrected.md: pointer not found on disk: writeup/mod3_dicke_extent_rank.tex
+- ledger/cards/S4316-sfc-delta-n-k-and-arbitrary-Phi-arguments.md: pointer not found on disk: writeup/series/08_obstructions.tex
+- ledger/cards/S4584-chi-cat8.md: pointer not found on disk: writeup/tclass/note.tex
+- ledger/cards/S35346-weight-one-layer-exact.md: pointer not found on disk: writeup/wstate/main.tex
+- ledger/cards/S0001-stabilizer-rank.md: lean module of 'LeanProofs.Stabilizer.IsStabP.stabRankP' not found under the public library
+- ledger/cards/S0001-stabilizer-rank.md: lean module of 'LeanProofs.Stabilizer.IsStabP.IsStabP' not found under the public library
+
 ## Tainted: depends on something refuted or deprecated
 
 Repair the chain (new card for the dependency) or deprecate these.
@@ -159,14 +276,6 @@ A referee file in `referees:` and status `refereed` close these.
 - [[S41579-liouville-transfer-exact-rank-above-r-gives-approximate-rank-above-r-at-tiny-delta|S41579]] **Liouville transfer - if chi(T^n) > r then every span of r stabilizer states is at distance >= 2^(-n(r+1)) from T^n, so chi_delta(T^n) >= min(chi(T^n), ceil(log2(1/delta)/n) - 1)** (proposition, `attacks/round64-spectral-point`) — declared proved
 - [[S41651-binomial-truncation-around-a-stabilizer-state-bounds-the-tiny-radius-rate|S41651]] **stabilizer truncation near a stabilizer state - chi at error Pr[Bin(N, 1-f) > K]^(1/2) of Psi^N is at most sum_(k<=K) binom(N,k) r_1^k, which bounds the pair (B, rho) of TR_chi for every witness** (proposition, `attacks/round64-spectral-point`) — declared proved
 - [[S41801-compatible-planar-raw-tensor-prices|S41801]] **Compatible Euclidean tensor prices in the plane, with wire costs and scaling** (theorem, `attacks/round65-exponent`) — declared proved
-- [[S41802-partial-swap-character-projector-price|S41802]] **A sparse price sum for partial swaps lower-bounds every character projector** (lemma, `attacks/round65-exponent`) — declared proved
-- [[S41803-random-linear-subcode-for-weighted-partial-swaps|S41803]] **Random outer linear codes suppress the total weight of competing partial swaps** (lemma, `attacks/round65-exponent`) — declared proved
-- [[S41804-preparing-a-partial-swap-character-sector-from-T-states|S41804]] **Preparing a partial-swap character sector from m(2K+L) T states** (lemma, `attacks/round65-exponent`) — declared proved
-- [[S41805-compressing-Bell-labels-with-linear-hashes|S41805]] **Compressing Bell labels with at most 2k+1 linear hashes** (lemma, `attacks/round65-exponent`) — declared proved
-- [[S41806-tripartite-stabilizer-cap-and-transport-to-the-rectangle|S41806]] **Tripartite stabilizer cap and transport to the partial-swap rectangle** (proposition, `attacks/round65-exponent`) — declared proved
-- [[S41807-rate-from-a-weighted-swap-code|S41807]] **Exact T-rank exponent from the weighted enumerator of a divisible code** (theorem, `attacks/round65-exponent`) — declared proved
-- [[S41808-reed-muller-weighted-moment|S41808]] **A weighted RM(2,7) block on 225 pairs certifies more than 13109/500 bits** (computation, `attacks/round65-exponent`) — declared proved
-- [[S41809-explicit-exponent-from-partial-swaps|S41809]] **Partial swaps give exact T-rank exponent at least 312059745/23309949007** (theorem, `attacks/round65-exponent`) — declared proved
 
 ## Refereed cards resting on unrefereed dependencies
 
@@ -425,13 +534,17 @@ A referee file in `referees:` and status `refereed` close these.
 - [[S41445-simultaneous-totally-isotropic-subspace-lower-bound-for-FSQP-and-non-norm-based-MVPR|S41445]] **Simultaneous totally-isotropic subspace lower bound for non-NORM-BASED FSQP and low-Schmidt MVPR** (theorem, `attacks/round62-dicke-beyond-32-25`) — declared refereed, effective proved via [[S41322-fourier-sparse-quadratic-phase-reduction-and-exponential-M-2-and-recursive-merging-bounds-corrected|S41322]]
 - [[S41446-bent-M2-FSQP-uncertainty-bound-explicit-w6-s8-witness-and-additive-energy-wall|S41446]] **Bent M=2 FSQP uncertainty bound, explicit w=6 s=8 witness refuting M >= E(w_eff), and partial-Fourier and additive-energy walls** (theorem, `attacks/round62-dicke-beyond-32-25`) — declared refereed, effective proved via [[S41322-fourier-sparse-quadratic-phase-reduction-and-exponential-M-2-and-recursive-merging-bounds-corrected|S41322]]
 - [[S41447-tensor-monotonicity-of-chi-delta-and-constant-delta-approximate-rank-for-W-tower-tensor-Phi|S41447]] **Tensor monotonicity of chi_delta and constant-delta approximate stabilizer rank upgrade for W_m^(x)J tensor Phi (NORM-BASED in b)** (theorem, `attacks/round62-dicke-beyond-32-25`) — declared refereed, effective proved via [[S41560-exact-stabilizer-code-capture-laws-for-W-towers-Dicke-and-T-states-and-multi-code-hull-corrected|S41560]]
-- [[S41813-mod2-self-triorthogonal-rate-formula|S41813]] **Mod-2 self-triorthogonal lift of the partial-swap rate formula** (theorem, `attacks/round66-exponent-push`) — declared refereed, effective proved via [[S41803-random-linear-subcode-for-weighted-partial-swaps|S41803]]
-- [[S41814-punctured-glue-codes-and-saddle-point-moment|S41814]] **Joint punctured-glue codes, 1D saddle-point bound, and p=9 single-orbit exclusion** (theorem, `attacks/round66-exponent-push`) — declared refereed, effective proved via [[S41807-rate-from-a-weighted-swap-code|S41807]]
-- [[S41815-pure-S41807-triply-even-exponent-record|S41815]] **Pure triply-even punctured-glue gives exact T-rank exponent at least 394969618368/29389606063177** (theorem, `attacks/round66-exponent-push`) — declared refereed, effective proved via [[S41807-rate-from-a-weighted-swap-code|S41807]]
-- [[S41816-mod2-triorthogonal-punctured-glue-exponent-record|S41816]] **Mod-2 triorthogonal p=9 punctured-glue gives exact T-rank exponent at least 145521018466/10809760770219** (theorem, `attacks/round66-exponent-push`) — declared refereed, effective proved via [[S41808-reed-muller-weighted-moment|S41808]]
-- [[S41817-RM27-punctured-glue-and-RM28-compression-ceilings|S41817]] **Ceilings for RM(2,7) punctured-glue (< 0.0135 oracle) and RM(2,8) odd-multiplicity compression (< 0.013446)** (theorem, `attacks/round66-exponent-push`) — declared refereed, effective proved via [[S41807-rate-from-a-weighted-swap-code|S41807]]
+- [[S41802-partial-swap-character-projector-price|S41802]] **A sparse price sum for partial swaps lower-bounds every character projector** (lemma, `attacks/round65-exponent`) — declared refereed, effective proved via [[S41801-compatible-planar-raw-tensor-prices|S41801]]
+- [[S41806-tripartite-stabilizer-cap-and-transport-to-the-rectangle|S41806]] **Tripartite stabilizer cap and transport to the partial-swap rectangle** (proposition, `attacks/round65-exponent`) — declared refereed, effective proved via [[S41801-compatible-planar-raw-tensor-prices|S41801]]
+- [[S41807-rate-from-a-weighted-swap-code|S41807]] **Exact T-rank exponent from the weighted enumerator of a divisible code** (theorem, `attacks/round65-exponent`) — declared refereed, effective proved via [[S41801-compatible-planar-raw-tensor-prices|S41801]]
+- [[S41809-explicit-exponent-from-partial-swaps|S41809]] **Partial swaps give exact T-rank exponent at least 312059745/23309949007** (theorem, `attacks/round65-exponent`) — declared refereed, effective proved via [[S41801-compatible-planar-raw-tensor-prices|S41801]]
+- [[S41813-mod2-self-triorthogonal-rate-formula|S41813]] **Mod-2 self-triorthogonal lift of the partial-swap rate formula** (theorem, `attacks/round66-exponent-push`) — declared refereed, effective proved via [[S41801-compatible-planar-raw-tensor-prices|S41801]]
+- [[S41814-punctured-glue-codes-and-saddle-point-moment|S41814]] **Joint punctured-glue codes, 1D saddle-point bound, and p=9 single-orbit exclusion** (theorem, `attacks/round66-exponent-push`) — declared refereed, effective proved via [[S41801-compatible-planar-raw-tensor-prices|S41801]]
+- [[S41815-pure-S41807-triply-even-exponent-record|S41815]] **Pure triply-even punctured-glue gives exact T-rank exponent at least 394969618368/29389606063177** (theorem, `attacks/round66-exponent-push`) — declared refereed, effective proved via [[S41801-compatible-planar-raw-tensor-prices|S41801]]
+- [[S41816-mod2-triorthogonal-punctured-glue-exponent-record|S41816]] **Mod-2 triorthogonal p=9 punctured-glue gives exact T-rank exponent at least 145521018466/10809760770219** (theorem, `attacks/round66-exponent-push`) — declared refereed, effective proved via [[S41801-compatible-planar-raw-tensor-prices|S41801]]
+- [[S41817-RM27-punctured-glue-and-RM28-compression-ceilings|S41817]] **Ceilings for RM(2,7) punctured-glue (< 0.0135 oracle) and RM(2,8) odd-multiplicity compression (< 0.013446)** (theorem, `attacks/round66-exponent-push`) — declared refereed, effective proved via [[S41801-compatible-planar-raw-tensor-prices|S41801]]
 - [[S41818-direct-CCZ-CS-and-universal-state-exponent-records|S41818]] **Direct CCZ partial-swap gives c_CCZ >= 720/19121, c_CS >= 360/19121, and universal c_psi >= 120/19121** (theorem, `attacks/round66-exponent-push`) — declared refereed, effective proved via [[S41801-compatible-planar-raw-tensor-prices|S41801]]
-- [[S41820-catalysis-immunity-and-seed-conversion-barriers|S41820]] **Catalysis-immunity of the binary partial-swap wall and magic-seed conversion barriers for c_T** (theorem, `attacks/round66-exponent-push`) — declared refereed, effective proved via [[S41802-partial-swap-character-projector-price|S41802]]
+- [[S41820-catalysis-immunity-and-seed-conversion-barriers|S41820]] **Catalysis-immunity of the binary partial-swap wall and magic-seed conversion barriers for c_T** (theorem, `attacks/round66-exponent-push`) — declared refereed, effective proved via [[S41801-compatible-planar-raw-tensor-prices|S41801]]
 - [[S41821-ramond-collapsed-crossing-and-clifford-decoupling-to-dicke|S41821]] **Ramond zero-mode collapsed crossing and pure-unitary Clifford reduction to a single binary Dicke state** (theorem, `attacks/round66-exponent-push`) — declared refereed, effective proved via [[S41801-compatible-planar-raw-tensor-prices|S41801]]
 - [[S41822-exponential-exact-stabilizer-rank-of-binary-dicke-states|S41822]] **Exponential exact stabilizer rank of explicit binary Dicke states and non-partial-swap c_T >= 0.00574596** (theorem, `attacks/round66-exponent-push`) — declared refereed, effective proved via [[S41801-compatible-planar-raw-tensor-prices|S41801]]
 - [[S41823-general-R-ramond-hankel-cholesky-tower-and-C-splitting-collapse|S41823]] **General-R logarithmic Ramond Hankel-Cholesky tower to 1/4 and universal multi-way C-splitting collapse** (theorem, `attacks/round66-exponent-push`) — declared refereed, effective proved via [[S41801-compatible-planar-raw-tensor-prices|S41801]]

@@ -33,4 +33,22 @@ reruns nothing by hand and checks the script logic; I run the script once throug
 
 ## Log
 
-- 2026-12-02 run 3: claim opened.
+- 2026-12-02 run 3: claim opened (pull request 21). Overlap check after opening: no other claim.
+- Ran `verify-exponent.py` through `scripts/run_capped.py --gib 2` (exit 0, peak RSS under 0.01
+  GiB). Output: RM(2,7) weight counts {0: 1, 32: 10668, 48: 5291328, 56: 112881664,
+  64: 300503590, 72: 112881664, 80: 5291328, 96: 10668, 128: 1}; certified exponent
+  312059745/23309949007 = 0.013387405734, as S41809 states.
+- Five fresh-context referees started: 01/02 (S41802, S41803), 03/04 (S41804, S41805),
+  05/06 (S41806, S41807), 07/08 (S41808, S41809, with the script output above), 09 (S41801
+  against the OAI26 statement only).
+- All verdicts Correct (files 01 to 08); S41802 to S41809 set to refereed with History lines.
+  09 confirms that S41801 matches OAI26 Theorem 1.1(1)-(3) but checks no preprint proof, so
+  S41801 stays `proved` (History line only). S41806 gained a second `proofs` anchor (the
+  S41807 section of the note), where its final inequality is derived, as referee 05 noted.
+- After the rebuild, every card in the c_T chain (S41802-S41809, S41813-S41823, the record
+  S41816 included) has the effective status `proved` via S41801 alone: the only unchecked input
+  under the project's explicit exponent is now the OAI26 preprint itself.
+- Minor points from the referees, not acted on (Statements are immutable): S41804 does not
+  name the swaps $S_h$; the note uses $K$ in two senses; the verifier relies on `assert`.
+- Next (not this claim): a check of the OAI26 proof of Theorem 1.1 would make the chain
+  refereed end to end.

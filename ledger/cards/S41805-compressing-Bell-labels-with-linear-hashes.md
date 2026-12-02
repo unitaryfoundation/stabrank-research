@@ -3,13 +3,14 @@ id: S41805
 aliases: [S41805]
 kind: lemma
 title: Compressing Bell labels with at most 2k+1 linear hashes
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-27
 round: attacks/round65-exponent
 uses: [S41561, S41804]
 related: [S41802, S41806]
 proofs: [attacks/round65-exponent/exponent-proof.md#s41805-linear-hashes-shorten-the-label-register]
+referees: [attacks/auto-S41807-referee-partial-swap-chain/04-referee-S41805.md]
 tags: [T-state, lower-bound, asymptotic-spectrum, stabilizer-map, round65]
 statement_sha: f6a6c564c410e440
 ---
@@ -41,3 +42,4 @@ Assign each $v$ to a hash that isolates it. For each hash, a linear map on its t
 ## History
 
 - 2026-11-27 Recorded the compression step with an explicit count of hashes.
+- 2026-12-02 referee (`attacks/auto-S41807-referee-partial-swap-chain/04-referee-S41805.md`, fresh-context subagent, agent B's pull request 21): Correct. Minor: the proof file reuses $K$ for $|\mathcal S|$; the argument uses only monotonicity and subadditivity, so the inequality holds for spectral points on any set of parties containing $A,B,C$. Status set to refereed.
