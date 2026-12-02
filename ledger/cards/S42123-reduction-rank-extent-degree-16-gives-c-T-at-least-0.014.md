@@ -27,7 +27,7 @@ Assume [[S42122]]. Then $\chi(|T\rangle^{\otimes n})\ge2^{7n/500}$ for every int
 
 By [[S42121]](2) at $\delta=0$ with $C=16$, $\chi(T^{\otimes N})\ge A^{-1/16}2^{\kappa N}$ with $\kappa=\log_2(4-2\sqrt2)/16=0.014278\ldots>0.014$. If $\chi(T^{\otimes n})<2^{0.014n}$ for some $n$, submultiplicativity $\chi(a\otimes b)\le\chi(a)\chi(b)$ gives $\chi(T^{\otimes mn})<2^{0.014mn}$ for all $m$, contradicting the lower bound for large $m$. The constant $A$ disappears by this tensor-power step.
 
-$[[S42121]]$ is used as a proved implication, not through its hypothesis: its part 2 is proved from the polynomial bound, which [[S42122]] supplies.
+[[S42121]] enters as a proved implication: [[S42122]] is its hypothesis with $C=16$.
 
 ## Evidence
 
