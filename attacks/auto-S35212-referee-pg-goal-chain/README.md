@@ -25,3 +25,7 @@ S0622 and S0023 for definitions), each re-deriving the chain and the exponent ra
 ## Log
 
 - 2026-12-02 run 11: claim opened.
+- 2026-12-02 run 11: two independent fresh-context referees (`referees.md#01-referee-s35212-a`,
+  `referees.md#02-referee-s35212-b`): both Correct. The exponent $3/\beta$ is the degree of $\binom n3$
+  over $\beta$; the hypothesis forces $1\le\beta<3/2$; S0623 at $k=3$ loses only a constant.
+  Card S35212 set to refereed.
