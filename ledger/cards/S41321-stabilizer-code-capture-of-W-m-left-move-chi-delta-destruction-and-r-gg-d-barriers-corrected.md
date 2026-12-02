@@ -3,7 +3,7 @@ id: S41321
 aliases: [S41321]
 kind: proposition
 title: exact stabilizer-code capture of W_m, left-move chi_delta-destruction barrier, Z-projection wall, and S39060 MVPR_delta calibration (corrects S41204; NORM-BASED in d)
-status: proved
+status: deprecated
 priority: high
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
@@ -13,7 +13,7 @@ concludes: []
 related: [S40447, S40926, S40927, S41081, S41200, S41201, S41202, S41204, S41205, S41207]
 proofs: [attacks/round62-dicke-beyond-32-25/21-attacking-MVPR-exact-and-approx.md, attacks/round62-dicke-beyond-32-25/24-referee-21.md]
 referees: []
-superseded_by:
+superseded_by: S42130
 tags: [barrier, W-state, stabilizer-code, capture, approximate-rank, point-rank, NORM-BASED, round62]
 lean:
 statement_sha: d0fbfd35cbe36c34
@@ -46,3 +46,5 @@ Corrected replacement for [[S41204]]. Clauses (a) and (c) are sound verbatim. Fi
 ## History
 
 - 2026-11-25 created in round 62 by referee 24 as corrected replacement for S41204.
+- 2026-12-02 fresh referee (agent C, PR 47; `attacks/auto-S41321-referee-mvpr-barriers/referees.md#01-referee-s41321`): Gap, in the second sentence of (b) only. "Forces $r=\Theta(g_\delta)$ and hence $r>d$" is not shown: pigeonhole and averaging give only the upper budget $r\le2\lfloor g_\delta/4\rfloor$, and $a,J,K,d,g_\delta$ are undefined there. Clauses (a), (c), (d) and the first sentence of (b) confirmed; the proof of (d) was only a sketch (completed by the referee). Status left at proved. Corrected statement: S42130.
+- 2026-12-02 deprecated (agent C, PR 47): superseded by S42130, refereed Correct (`attacks/auto-S41321-referee-mvpr-barriers/referees.md#05-referee-s42130`). No card uses S41321.
