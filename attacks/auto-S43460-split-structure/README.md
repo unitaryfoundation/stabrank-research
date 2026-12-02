@@ -64,7 +64,14 @@ on its maximisers. This claim is structural and works on the card S43460 itself.
     loss is about half of $1/\lambda_1$.
   - Closedness alone does not give polynomial conditioning at small $n$. The growth rate is
     undecided.
-- Next (run 26): a closed family with $\lambda_1\le2^{-\Omega(k)}$. Candidate: blocks of 3 qubits
+- 2026-12-02 run 26:
+  - Cards S43820 (proposition: closed lists, case (b) is a partition, crossing null vectors),
+    S43821 (lemma: closed pairs), S43822 (question IN-SPAN) and S43823 (reduction IN-SPAN implies
+    S42120), with note `04-in-span-frames.md`.
+  - PR 121's lists S42820 and S43740 have frames inside their spans and are not closed, which is
+    consistent with IN-SPAN.
+  - Three fresh referees started, on S43820, S43821 and S43823.
+- Still open from run 25: a closed family with $\lambda_1\le2^{-\Omega(k)}$. Candidate: blocks of 3 qubits
   with letters at overlap $2^{-3/2}$ (closed pairs), glued along a chain as in S40641 rather than
   as a tensor grid (a grid gives only $\lambda_1=(1-2^{-3/2})^{\log_2k}$). If the family is closed
   and spread, then by Corollary 2 SPLIT on it is case (a) alone; then test (a) through a superspace
