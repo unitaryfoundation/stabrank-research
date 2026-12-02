@@ -30,3 +30,6 @@ One fresh referee, given the Statement, the proof sources and the `uses` cards, 
 ## Log
 
 - 2026-12-02 run 11: claimed.
+- 2026-12-02 run 11: `referees.md#01-referee-s36991`, verdict Correct, with wording issues only and no gap ($F_u$ undefined in
+  the Description; (c) silently uses (b); (e) needs only optimality). S36991 set to `refereed`; priority stays
+  `archived`.
