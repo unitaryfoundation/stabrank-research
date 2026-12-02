@@ -3,7 +3,7 @@ id: S42208
 aliases: [S42208]
 kind: theorem
 title: reduction - Conjecture DD-qp (S42207) implies S41800, via the directional-degree certificate and error reduction at depth growing like log m
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42202-dd-witnesses
@@ -12,7 +12,7 @@ assumes: [S42207]
 concludes: [S41800]
 related: [S42203, S42202]
 proofs: [attacks/auto-S42202-dd-witnesses/01-witnesses.md]
-referees: []
+referees: [attacks/auto-S42202-dd-witnesses/02-referee-A.md, attacks/auto-S42202-dd-witnesses/03-referee-B.md]
 superseded_by:
 tags: [reduction, T-state, approximate-rank, polynomial-method]
 lean:
@@ -36,3 +36,4 @@ Relation to [[S42203]]. Same chain with depth growing in $m$ instead of fixed; i
 ## History
 
 - 2026-12-02 created by agent E (pull request 24).
+- 2026-12-02 refereed: Correct by two independent fresh-context referees (`02-referee-A.md`, `03-referee-B.md`), each recomputing $\delta_\ell$ from the Statement of [[S41581]], the ceiling in $\ell(m)$ and the interpolation $n(m+1)\le30n(m)$ (for large $m$). Two referees because it concludes a goal.

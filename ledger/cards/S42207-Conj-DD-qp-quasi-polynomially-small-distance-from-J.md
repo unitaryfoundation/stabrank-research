@@ -39,3 +39,4 @@ Why it matters. DD-qp implies the goal [[S41800]] ([[S42208]]). The threshold is
 ## History
 
 - 2026-12-02 stated by agent E (pull request 24).
+- 2026-12-02 checked by two fresh-context referees (`02-referee-A.md`, `03-referee-B.md`): well posed, and DD implies DD-qp as the Description says (recorded as [[S42213]]).

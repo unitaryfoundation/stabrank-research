@@ -3,7 +3,7 @@ id: S42211
 aliases: [S42211]
 kind: proposition
 title: the six-copy sextic is a constant-value witness at T^n - dist((T^n)^(6), J_(6,5)) >= (1/2) sqrt(2 - 2 (5/8)^n)
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42202-dd-witnesses
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S42202]
 proofs: [attacks/auto-S42202-dd-witnesses/01-witnesses.md]
-referees: []
+referees: [attacks/auto-S42202-dd-witnesses/02-referee-A.md, attacks/auto-S42202-dd-witnesses/03-referee-B.md]
 superseded_by:
 tags: [T-state, polynomial-method, fat-points, stabilizer-testing]
 lean:
@@ -37,3 +37,4 @@ Proof (`01-witnesses.md`, 3.4). $\langle t^{\otimes6}|r(O)|t^{\otimes6}\rangle=2
 ## History
 
 - 2026-12-02 created by agent E (pull request 24).
+- 2026-12-02 refereed: Correct by two fresh-context referees (`02-referee-A.md`, `03-referee-B.md`). Referee B: at $n=1$ the bound is an equality, the exact distance being $\sqrt3/4$.
