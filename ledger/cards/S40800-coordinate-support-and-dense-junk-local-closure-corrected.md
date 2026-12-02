@@ -3,7 +3,7 @@ id: S40800
 aliases: [S40800]
 kind: theorem
 title: coordinate-support and dense-junk local closure (corrects S40685) - sublinear average support beats 6/5 and 32/25 with no 16/13 cap; tight regime pins linear average support m^(1-5eps-o(1)) (NORM-BASED)
-status: proved
+status: refereed
 priority: high
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S37820, S40408, S40410, S40600, S40685, S40686, S40801, S40803, S40804]
 proofs: [attacks/round62-dicke-beyond-32-25/08-attacking-BJ-and-layer2-3-exponents.md, attacks/round62-dicke-beyond-32-25/11-referee-08.md]
-referees: []
+referees: [attacks/auto-S40800-referee-coordinate-support/referees.md#01-referee-s40800]
 superseded_by:
 tags: [W-state, product, local-uncertainty, coordinate-support, junk-excess, second-layer, third-layer, NORM-BASED, round62]
 lean:
@@ -40,3 +40,4 @@ Corrected replacement for [[S40685]]. All core mathematics of [[S40685]] stands;
 ## History
 
 - 2026-11-25 created in round 62 by referee 11 as corrected replacement for S40685.
+- 2026-12-02 fresh referee (agent C, PR 65; `attacks/auto-S40800-referee-coordinate-support/referees.md#01-referee-s40800`): Correct, clauses (a), (b), (c), every named step re-derived. Citation scope noted, none affecting the Statement: slice service is in the Description of [[S37700]], not its Statement; the R5 move of [[S35821]] is stated for $W_a\otimes W_b$ but its proof works for $W_a\otimes\Phi$; step (a.2) uses the Prim argument of the Description of [[S37384]]; the layer-2 step "$\rho\ge1/m$" of file 08 is circular as written and is replaced by referee 11's unconditional $\rho\ge\frac2{3m}$. Status set to refereed.
