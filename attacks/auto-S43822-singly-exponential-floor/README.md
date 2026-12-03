@@ -21,4 +21,8 @@ Tool: Pauli projection descent. For $P$ in the stabilizer group of $\phi$ with $
 
 ## Log
 
-- Run 43: claim opened.
+- Run 43: claim opened (PR 149). In `01-notes.md`:
+  - Induction on $k$ with scale gaps only improves $\log_2(1/F(k))$ from $2^{O(k^2\log k)}$ to $2^{O(k\log k)}$, so the floor stays doubly exponential.
+  - Row-scaled norm bounds cannot see the absence of cancellation on chains.
+  - Pauli projection descent is set up, and its hard case is identified.
+- Next: analyse the hard case of the descent on S44580's list.
