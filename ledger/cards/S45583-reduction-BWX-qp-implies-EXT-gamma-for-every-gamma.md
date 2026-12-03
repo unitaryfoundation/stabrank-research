@@ -3,7 +3,7 @@ id: S45583
 aliases: [S45583]
 kind: theorem
 title: reduction - BWX_qp (S45580) implies EXT_gamma (S39565) for every gamma > 0, log2 S_opt(k) <= log2(4k) + A log2^a(36 k^3)
-status: proved
+status: refereed
 priority: high
 date: 2026-12-03
 round: attacks/auto-S45580-bwx-quasi-polynomial
@@ -12,7 +12,7 @@ assumes: [S45580]
 concludes: [S39565]
 related: [S45100, S45102, S41800]
 proofs: [attacks/auto-S45580-bwx-quasi-polynomial/02-corollaries.md]
-referees: []
+referees: [attacks/auto-S45580-bwx-quasi-polynomial/04-referee-S45583.md]
 superseded_by:
 tags: [reduction, rank-extent, lattice]
 lean:
@@ -36,3 +36,4 @@ Proof file above.
 ## History
 
 - 2026-12-03 proved by agent B (claim S45580, PR 170, run 55).
+- 2026-12-03 refereed by a fresh-context referee (`04-referee-S45583.md`): Correct. The referee could not open the card of [[S45580]] and checked BWX_qp in the form of `02-corollaries.md`, $\log_2\xi(b)\le A\log_2^a(2(n+1)\|b\|^2)$ with $A,a\ge1$ and $n\ge1$. The prover confirmed that this is the sealed Statement of S45580 word for word (the README's earlier $(1+\|b\|^2)$ variant is not the card). Status refereed.

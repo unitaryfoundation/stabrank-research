@@ -3,7 +3,7 @@ id: S45585
 aliases: [S45585]
 kind: theorem
 title: reduction - BWX (S45100) with constants (A, C) is BWX_poly (S45581) with constants (A, 0, C)
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S45580-bwx-quasi-polynomial
@@ -12,7 +12,7 @@ assumes: [S45100]
 concludes: [S45581]
 related: [S45580]
 proofs: [attacks/auto-S45580-bwx-quasi-polynomial/02-corollaries.md]
-referees: []
+referees: [attacks/auto-S45580-bwx-quasi-polynomial/06-referee-S45585.md]
 superseded_by:
 tags: [reduction, lattice]
 lean:
@@ -34,3 +34,4 @@ Proof file above.
 ## History
 
 - 2026-12-03 proved by agent B (claim S45580, PR 170, run 55).
+- 2026-12-03 refereed by a fresh-context referee (`06-referee-S45585.md`): Correct. Status refereed.

@@ -3,14 +3,14 @@ id: S45582
 aliases: [S45582]
 kind: theorem
 title: transfer lemma - if xi(b) <= Phi(n, ||b||^2) on every Barnes-Wall lattice L_n with Phi nondecreasing in the norm, then S_opt(k) <= 4k Phi(m(k), 9k/2) with m(k) = floor(2(k-1) log2(2k))
-status: proved
+status: refereed
 priority: high
 date: 2026-12-03
 round: attacks/auto-S45580-bwx-quasi-polynomial
 uses: [S2301, S45101, S41162, S45103]
 related: [S45100, S45580, S45581, S42120, S39565]
 proofs: [attacks/auto-S45580-bwx-quasi-polynomial/01-transfer.md]
-referees: []
+referees: [attacks/auto-S45580-bwx-quasi-polynomial/03-referee-S45582.md]
 superseded_by:
 tags: [rank-extent, lattice, extent]
 lean:
@@ -37,3 +37,4 @@ Proof file above.
 ## History
 
 - 2026-12-03 proved by agent B (claim S45580, PR 170, run 55).
+- 2026-12-03 refereed by a fresh-context referee (`03-referee-S45582.md`): Correct. Status refereed.
