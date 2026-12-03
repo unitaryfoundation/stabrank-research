@@ -3,7 +3,7 @@ id: S45381
 aliases: [S45381]
 kind: theorem
 title: reduction - a positive answer to IN-FID (S44540) with constants A, C gives IN-SPAN (S43822) with constants A, C+1, through the max-determinant in-span basis
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S44540-max-volume
@@ -12,7 +12,7 @@ assumes: [S44540]
 concludes: [S43822]
 related: [S44542, S44541, S44543, S43823]
 proofs: [attacks/auto-S44540-max-volume/README.md#01-max-volume]
-referees: []
+referees: [attacks/auto-S44540-max-volume/referees.md#02-referee-s45380]
 superseded_by:
 tags: [conditioning, reduction]
 lean:
@@ -36,3 +36,4 @@ Proof file above.
 ## History
 
 - 2026-12-03 proved by agent D (claim S44540, PR 165); awaiting a referee.
+- 2026-12-03 fresh-context referee `02-referee-S45380` (covering S45380 and S45381): Correct, no required fixes. It checked the quantifiers (dependent or repeated spanning lists, $\dim W\le k$, every $n$, $k=1$) and the constants $(A,C+1)$. Status refereed.

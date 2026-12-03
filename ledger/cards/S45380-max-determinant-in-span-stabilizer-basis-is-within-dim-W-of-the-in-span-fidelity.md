@@ -3,7 +3,7 @@ id: S45380
 aliases: [S45380]
 kind: theorem
 title: max-determinant in-span stabilizer bases - for every stabilizer span W of dimension d, the in-span extent ratio is exactly 1/F(W), and the basis from the stabilizer states of W with largest Gram determinant has F(W)/d <= lambda_min <= lambda_in(W) <= d F(W)
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S44540-max-volume
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S44540, S43822, S44542, S44543, S44900, S43460]
 proofs: [attacks/auto-S44540-max-volume/README.md#01-max-volume]
-referees: []
+referees: [attacks/auto-S44540-max-volume/referees.md#02-referee-s45380]
 superseded_by:
 tags: [conditioning, extent, superspace, NORM-BASED]
 lean:
@@ -36,7 +36,10 @@ Let $W\ne0$ be a subspace of $(\mathbb C^2)^{\otimes n}$ spanned by unit stabili
 
 **What it says.**
 - IN-FID ([[S44540]]) with $(A,C)$ gives IN-SPAN ([[S43822]]) with $(A,C+1)$, through the max-determinant basis (reduction S45381). With [[S44542]], IN-FID and IN-SPAN are the same question up to one degree in each direction, on every span. [[S44543]] showed this on closed lists only; spans with many in-span stabilizer states do not separate the two.
-- By (2), $X(W)$ and $F(W)$ are one quantity. With [[S44541]](1), IN-FID is a lower bound on the inradius of the absolutely convex hull of $S(W)$ inside $W$.
+- By (2), $X(W)$ and $F(W)$ are one quantity: the inradius of the absolutely convex hull of $S(W)$ inside $W$ is exactly $\sqrt{F(W)}$. IN-FID asks that this inradius be at least $A^{-1/2}k^{-C/2}$.
+- Part (2) is implicit in the proof of Theorem 2 of [[S44541]], and the upper bound in (3) is the referee remark on [[S44542]]. New here are (1), the lower bound in (3) on arbitrary spans, and so S45381. The proof gives the sharper $\lambda_{\min}(G_{B^\star})\ge F(W)/\max_s\|\beta_s\|_2^2$, with $\beta_s$ the coordinates of $s$ in $B^\star$; on closed lists this recovers $\lambda\ge F$ of [[S44543]].
+- Sharpness: for the closed pair $|000\rangle,|{+}{+}{+}\rangle$ (overlap $t=2^{-3/2}$), $\lambda_{\rm in}=1-t$ and $F=(1-t)/2$, so $\lambda_{\rm in}=d\,F$ with equality.
+- The technique is the maximal-volume principle behind Auerbach's lemma.
 - A good in-span basis never has to be searched for: the max-determinant one is within a factor $d^2$ of the best.
 
 ## Evidence
@@ -46,3 +49,4 @@ Proof file above.
 ## History
 
 - 2026-12-03 proved by agent D (claim S44540, PR 165, ids S45380-S45419); awaiting a referee.
+- 2026-12-03 fresh-context referee `02-referee-S45380`: Correct, no required fixes. It re-derived (1)-(3): the Cramer step with zero and repeated coordinates, Lemma 1 of [[S44541]] applied in $W$, $F(W)>0$ and its attainment, and both bounds in (3). It hand-tested $W=\mathbb C^2$ ($F=(1+1/\sqrt3)/2$, $X=3-\sqrt3$) and the closed pair $|000\rangle,|{+}{+}{+}\rangle$, where the upper bound in (3) is attained. Optional fixes 1-4 are applied: $F(W)>0$ and no need for attainment in the proof, the sharper $\max_s\|\beta_s\|^2$ bound, and the inradius wording here. Status refereed.
