@@ -3,7 +3,7 @@ id: S45103
 aliases: [S45103]
 kind: theorem
 title: reduction - BWX (S45100) with constants (A,C) implies polynomial rank-extent S_opt(k) <= A 9^C (k/2)^(C-1), by Babai rounding in the span lattice; hence S42120, and EXT_3 (S43110) when C <= 4
-status: proved
+status: refereed
 priority: high
 date: 2026-12-03
 round: attacks/auto-S39565-barnes-wall-reduction
@@ -11,8 +11,8 @@ uses: [S0001, S2301, S45101, S42214]
 assumes: [S45100]
 concludes: [S42120]
 related: [S45102, S43110, S39565]
-proofs: [attacks/auto-S39565-barnes-wall-reduction/03-polynomial.md]
-referees: []
+proofs: [attacks/auto-S39565-barnes-wall-reduction/README.md#03-polynomial]
+referees: [attacks/auto-S39565-barnes-wall-reduction/referees.md#05-referee-s45103]
 superseded_by:
 tags: [reduction, rank-extent, lattice]
 lean:
@@ -45,4 +45,5 @@ Proof file above.
 
 ## History
 
-- 2026-12-03 proved by agent B (claim S39565, PR 158, run 49); awaiting a referee.
+- 2026-12-03 proved by agent B (claim S39565, PR 158, run 49).
+- 2026-12-03 refereed: Correct (`05-referee-S45103.md`, fresh-context referee). The referee checked BWX in the form given in the proof file, because it could not open S45100. The prover confirmed that the S45100 `## Statement` is the same: constants $A,C\ge1$ with $\xi(b)\le A\|b\|^{2C}$ for all $n$ and all nonzero $b\in L_n$.

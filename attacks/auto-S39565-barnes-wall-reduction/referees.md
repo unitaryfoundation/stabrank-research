@@ -149,3 +149,95 @@ Below, $s_1,\dots,s_{k'}$ are $\mathbb C$-independent unit stabilizer states and
 Every step of the proof checks: the real lattice in $W$, rank $2k'$, both minima, the dual basis lying in $M^*$, the bounds $1\le\|b_i\|,\|\hat b_i\|\le\sigma$, the expansion, the norm property of $\xi^{1/2}$, the constant $4k^2A\bar\sigma(2k)^{2C+2}$, the reduction from $\chi(v)\le k$ to an independent list, and the corollary to S39565 for every $\gamma\in(0,\frac12)$. The only external inputs are S45101 and Seysen's theorem, both allowed. One caveat on the inputs: I checked BWX in the form stated in `README.md#02-reduction`, not from the S45100 card file. Under that form, the statement is proved.
 
 Verdict: Correct
+
+# 05-referee-s45103
+
+## Referee report on S45103 (BWX implies polynomial rank-extent)
+
+Referee: independent agent, 2026-12-03. Proof checked: `README.md#03-polynomial`.
+
+### 1. Statement and conclusion versus S42120
+
+- **Extent.** S2301 uses $\xi(v)=\Lambda_S(v)^2$ for every vector $v$, not only unit ones, with $\Lambda_S(v)$ the least $\ell^1$ norm of complex coefficients over decompositions into unit stabilizer states (as in `README.md#02-reduction`). The card's statement bounds $\xi(v)/\|v\|^2$, so the normalisation matches.
+- **S42120.** Its statement defines $\mathcal S_{\rm opt}(k)=\sup\{\xi(v)/\|v\|^2:\ n\ge1,\ v\ne0,\ \chi(v)\le k\}$ and asks for $A\ge1$, $C>0$ with $\mathcal S_{\rm opt}(k)\le Ak^C$. The S45103 bound holds for every $n$ and every nonzero $v$ with $\chi(v)\le k$, with a right side free of $n$, so it bounds exactly this supremum: $\mathcal S_{\rm opt}(k)\le A\,9^C(k/2)^{C-1}\le A\,9^C k^{C-1}$.
+  - If $C>1$ this is $A'k^{C'}$ with $A'=A9^C\ge1$, $C'=C-1>0$.
+  - If $C=1$ the bound is the constant $9A$, which is $\le 9A\,k^{C'}$ for any $C'>0$. So S42120 holds in every case (and by corollary 3 below only $C\ge2.263$ can occur anyway).
+- **BWX (S45100).** Without a shell I could not resolve the file name of card S45100 (the generated index and dossiers on this branch predate it), as the S45102 referee also reported. I checked against BWX$(A,C)$ as written in `README.md#03-polynomial` (Notation) and in `README.md#02-reduction`: $\xi(b)\le A\|b\|^{2C}$ for every $n$ and every nonzero $b\in L_n$. The coordinator should confirm the `## Statement` of S45100 reads the same way, uniform in $n$. The proof applies BWX only on the same $n$ as $v$, to vectors of $M\subseteq L_n$.
+- **S45101** is taken as given (refereed Correct in `referees.md#03-referee-s45101`): $L_n$ is a $\mathbb Z[i]$-module and every unit stabilizer state $s$ has a unimodular $\omega$ with $\omega s\in L_n$ (part 3). Part 1 (minimum 1) is not used by this proof, as its Remarks say.
+
+### 2. The span lattice M
+
+Setup: $s_1,\dots,s_k$ $\mathbb C$-linearly independent unit stabilizer states, $W$ their complex span, $\langle x,y\rangle_{\mathbb R}=\mathrm{Re}\langle x|y\rangle$ on $W$. This is real-bilinear, symmetric, positive definite, and $\langle x,x\rangle_{\mathbb R}=\|x\|^2$, so real and Hermitian norms agree. $\dim_{\mathbb R}W=2k$.
+
+- **Independence.** If $\sum_ja_jg_j+\sum_jb_jg_{k+j}=\sum_j(a_j+ib_j)\omega_js_j=0$ with $a_j,b_j\in\mathbb R$, complex independence of the $s_j$ (and $\omega_j\ne0$) gives $a_j=b_j=0$. So $g_1,\dots,g_{2k}$ are $2k$ $\mathbb R$-independent vectors in a $2k$-dimensional real space: an $\mathbb R$-basis of $W$. Correct.
+- **Rank and basis.** $M=\bigoplus_j\mathbb Zg_j$ is therefore a lattice of rank $2k$ (discrete, since it is the image of $\mathbb Z^{2k}$ under a linear isomorphism $\mathbb R^{2k}\to W$), with $(g_j)$ a $\mathbb Z$-basis that spans $W$ over $\mathbb R$. Correct.
+- **Norm 1.** $\|g_j\|=\|g_{k+j}\|=|\omega_j|\,\|s_j\|=1$. Correct.
+- **$M\subseteq L_n$.** $g_j=\omega_js_j\in L_n$ by S45101(3), and $g_{k+j}=i\,g_j\in L_n$ because $L_n$ is a $\mathbb Z[i]$-module; $\mathbb Z$-combinations stay in $L_n$. Correct.
+
+All four claims about $M$ hold.
+
+### 3. Babai covering bound
+
+Let $g^*_j$ be the Gram–Schmidt vectors of $g_1,\dots,g_{2k}$ for $\langle,\rangle_{\mathbb R}$: $g_j=g^*_j+\sum_{i<j}\mu_{ji}g^*_i$, the $g^*_j$ pairwise orthogonal and nonzero.
+
+- $g^*_j$ is the orthogonal projection of $g_j$ onto the complement of $\mathrm{span}(g_1,\dots,g_{j-1})$, so $\|g^*_j\|\le\|g_j\|=1$. Correct.
+- **Nearest-plane rounding.** Put $y^{(2k)}=y$. For $j=2k,\dots,1$: let $c_j$ be the coefficient of $g^*_j$ in $y^{(j)}$, pick $m_j\in\mathbb Z$ with $|c_j-m_j|\le\frac12$, and set $y^{(j-1)}=y^{(j)}-m_jg_j$.
+  - Since $g_j\in\mathrm{span}(g^*_1,\dots,g^*_j)$, subtracting $m_jg_j$ changes only the coefficients of $g^*_1,\dots,g^*_j$, and that of $g^*_j$ becomes $c_j-m_j$.
+  - Later steps subtract $g_{j'}$ with $j'<j$, which do not touch the coefficient of $g^*_j$. So $y-b=y^{(0)}$, with $b=\sum_jm_jg_j\in M$, has coefficient $c_j-m_j\in[-\frac12,\frac12]$ on each $g^*_j$.
+  - By orthogonality, $\|y-b\|^2=\sum_j(c_j-m_j)^2\|g^*_j\|^2\le\frac14\sum_{j=1}^{2k}\|g^*_j\|^2\le\frac14\cdot2k=\frac k2$.
+- The proof's text writes $y_{2k}$ for the original coefficient and then says the later coefficients are those of the updated $y$; read that way (as above) it is the standard argument and is correct. The coefficients are real, so "modulus" means absolute value.
+
+So every $y\in W$ has $b\in M$ with $\|y-b\|\le\rho:=\sqrt{k/2}$. Correct.
+
+### 4. The iteration
+
+$R=2\rho$. Start with $x_0=v$, $\|v\|=1$, $v\in W$.
+
+- **Step.** Given $x_t\in W$, $\|x_t\|\le1$: $Rx_t\in W$, so section 3 gives $b_t\in M$ with $\|Rx_t-b_t\|\le\rho$. Set $x_{t+1}=(Rx_t-b_t)/\rho\in W$.
+- **Invariant $\|x_{t+1}\|\le1$:** immediate from $\|Rx_t-b_t\|\le\rho$. Correct.
+- **$\|b_t\|\le3\rho$:** $\|b_t\|\le\|Rx_t\|+\|Rx_t-b_t\|\le R+\rho=3\rho$. Correct.
+- **Identity.** $Rx_t=b_t+\rho x_{t+1}$, so $x_t=b_t/R+(\rho/R)x_{t+1}=b_t/R+\frac12x_{t+1}$. Correct.
+- **Telescoping.** By induction on $T$: $T=1$ is the identity at $t=0$; if $v=\sum_{t<T}2^{-t}b_t/R+2^{-T}x_T$, substituting $x_T=b_T/R+\frac12x_{T+1}$ gives the formula for $T+1$. Correct.
+- **Limit.** $K_W=\max\{\xi^{1/2}(x):x\in W,\|x\|\le1\}$ is finite: $\xi^{1/2}$ is a norm on $\mathbb C^{2^n}$ (section 5), hence continuous, and the unit ball of $W$ is compact. So $\xi^{1/2}(2^{-T}x_T)\le2^{-T}K_W\to0$. Correct. (Finiteness of $K_W$ is all that is needed; its size may depend on $W$ and $n$, and it disappears in the limit.)
+- Note that $b_t$ may be $0$ (when $\|Rx_t\|\le\rho$); then its contribution is $0$, as the proof says. A nonzero $b_t$ lies in $L_n$, so BWX applies to it.
+
+### 5. Extent is a squared norm; final constant
+
+- **$\xi^{1/2}=\Lambda_S$ is a norm on $\mathbb C^{2^n}$.** It is the gauge (Minkowski functional) of the convex hull of the atom set $\{e^{i\theta}s\}$, $s$ unit stabilizer states. The atom set is compact, closed under unimodular phases, and spans $\mathbb C^{2^n}$, so the hull is a compact balanced convex body with $0$ in its interior. Hence: minimum attained, $\Lambda_S(x)=0$ only for $x=0$, $\Lambda_S(cx)=|c|\Lambda_S(x)$ for complex (so also real) $c$, and the triangle inequality (concatenate decompositions). So $\xi(cv)=|c|^2\xi(v)$ and $\xi^{1/2}(\sum_tx_t)\le\sum_t\xi^{1/2}(x_t)$. Correct; this agrees with the S45102 referee's check.
+- **The sum.** With BWX, $\xi^{1/2}(b_t)\le\sqrt A\|b_t\|^C\le\sqrt A(3\rho)^C$ (using $C\ge0$). Then
+  $$\xi^{1/2}(v)\le\sum_{t<T}2^{-t}\frac{\sqrt A(3\rho)^C}{R}+2^{-T}K_W<\frac{2\sqrt A(3\rho)^C}{2\rho}+2^{-T}K_W .$$
+  Letting $T\to\infty$: $\xi^{1/2}(v)\le\sqrt A\,3^C\rho^{C-1}$. Correct.
+- **Square.** $\xi(v)\le A\,9^C\rho^{2C-2}=A\,9^C(k/2)^{C-1}$, since $\rho^2=k/2$. Correct.
+- **Scaling.** For $v\in W\setminus0$, apply to $v/\|v\|$ and use $\xi(cv)=|c|^2\xi(v)$: $\xi(v)\le A\,9^C(k/2)^{C-1}\|v\|^2$. Correct.
+- **Sanity check.** At $k=1$ the bound is $A\,9^C2^{1-C}=9A\,(9/2)^{C-1}\ge9$, while the true value is $\xi=\|v\|^2$; consistent. Nothing in the argument needs $k\ge2$.
+
+The constant $A\,9^C(k/2)^{C-1}$ in the card is exactly what the proof gives.
+
+### 6. Rank-extent step
+
+- Let $v\ne0$ with $\chi(v)\le k$: $v=\sum_{i\le r}c_i\phi_i$ with $r\le k$ stabilizer states (S0001), which may be taken unit after rescaling the $c_i$.
+- Choose a maximal $\mathbb C$-linearly independent sublist $s_1,\dots,s_{k'}$ of $\phi_1,\dots,\phi_r$. It spans the same space, which contains $v$; $1\le k'\le r\le k$ because $v\ne0$. Correct.
+- The theorem for $k'$ gives $\xi(v)\le A\,9^C(k'/2)^{C-1}\|v\|^2$. Since $C-1\ge0$ and $k'\le k$, $(k'/2)^{C-1}\le(k/2)^{C-1}$. Correct (this is where $C\ge1$ is used; for $C<1$ BWX is false anyway, since $\xi(b)\ge\|b\|^2$ and $L_n$ contains $m\,\omega s$ for every integer $m$).
+- The bound is uniform in $n$, because BWX is. So $\mathcal S_{\rm opt}(k)\le A\,9^C(k/2)^{C-1}$ for every $k\ge1$. Correct.
+
+### 7. Corollaries
+
+1. **S42120 with degree $C-1$.** Shown in section 1: $\mathcal S_{\rm opt}(k)\le A9^Ck^{C-1}$, a positive answer to S42120 (for $C=1$ with any positive exponent). Correct. The further step to the goal S41800 is through refereed reductions out of S42120 (S42121 etc.) and is not part of this card's statement.
+2. **EXT_3 when $C\le4$.** S43110 asks for $A'\ge1$ with $\xi(v)\le A'k^3\|v\|^2$ whenever $\chi(v)\le k$, for every $n$. For $1\le C\le4$ and $k\ge1$: $(k/2)^{C-1}\le k^{C-1}\le k^3$, since $2^{-(C-1)}\le1$ and $0\le C-1\le3$ with $k\ge1$. So $A'=A\,9^C\ge1$ works. This is S43110 exactly as stated. Correct.
+   - The threshold $C\le4$ is sharp for this route: for $C>4$ the bound grows like $k^{C-1}$ with $C-1>3$, and does not give $k^3$.
+3. **$C\ge1+\log_2(12/5)$.** S42214 (refereed) states $\mathcal S_{\rm opt}(k)\ge\frac5{12}k^{\log_2(12/5)}$ for every $k\ge1$, from $v_*^{\otimes m}$ (rank $\le2^m$, extent $(12/5)^m\|v_*\|^{2m}$ by multiplicativity of extent on products of states of at most three qubits, Bravyi et al.) and monotonicity of $\mathcal S_{\rm opt}$. With the theorem, $\frac5{12}k^{\log_2(12/5)}\le A9^C2^{1-C}k^{C-1}$ for all $k$; letting $k\to\infty$ forces $C-1\ge\log_2(12/5)=1.26303\ldots$, so $C\ge2.263$. Correct. The proof file's phrasing ($\mathcal S_{\rm opt}(2^m)\ge(12/5)^m$) gives the same limit along $k=2^m$.
+   - Consistency: $2.263>\log_2(32/9)\approx1.830$, the earlier lower bound in `README.md`, so the new bound supersedes it. The window in which BWX would give EXT_3 is $2.263\le C\le4$.
+
+### Minor remarks (no effect on the verdict)
+
+1. **README log, line 31.** It says "With $C\le4.26$ this gives EXT_3". That is wrong: for $C\in(4,4.26]$ the bound is of degree $C-1>3$. The card and `README.md#03-polynomial` correctly say $C\le4$. The README line should read $C\le4$ (perhaps the author conflated it with $1+3.26$).
+2. In the Babai step, $y_{2k}$ denotes the original Gram–Schmidt coefficient, and later coefficients refer to the updated vector. The meaning is clear, but "write $y^{(j)}$ for the running remainder" would be cleaner.
+3. `README.md#03-polynomial` cites `README.md#02-reduction` for $\xi^{1/2}$ being a norm. The justification (gauge of a compact balanced spanning atom set) is one line and could be included.
+4. The card's `uses` lists S42214 for corollary 3. It does not list S45100, which is correctly in `assumes`.
+5. I could not open the S45100 card (file name not resolvable without a shell; see section 1). The coordinator should confirm its statement is $\xi(b)\le A\|b\|^{2C}$ for all $n$ and all nonzero $b\in L_n$.
+
+### Verdict
+
+Every step was rechecked: the span lattice $M$ (rank $2k$, norm-1 $\mathbb Z$-basis, inside $L_n$, spanning $W$), Babai's bound $\|y-b\|^2\le k/2$, the iteration invariants and identity, the limit through $K_W$, the norm property of $\xi^{1/2}$, the constant $A\,9^C(k/2)^{C-1}$, the reduction from $\chi(v)\le k$ to $k'\le k$ independent terms with monotonicity in $k$, and the three corollaries (S42120 with degree $C-1$, S43110 exactly when $C\le4$, and $C\ge1+\log_2(12/5)$). No error was found in the card's statement or its proof. The only error is in a README log line ($C\le4.26$), which is not part of the card.
+
+Verdict: Correct
