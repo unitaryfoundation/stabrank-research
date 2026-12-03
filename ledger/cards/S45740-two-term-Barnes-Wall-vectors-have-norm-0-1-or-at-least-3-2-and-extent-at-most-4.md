@@ -8,7 +8,7 @@ priority: high
 date: 2026-12-03
 round: attacks/auto-S45660-second-shell
 uses: [S45101, S45661, S42214, S2301]
-related: [S45660, S45100, S45741, S45742]
+related: [S45660, S45100, S45741]
 proofs: [attacks/auto-S45660-second-shell/README.md#01-two-term-vectors]
 referees: []
 superseded_by:
@@ -33,7 +33,7 @@ Let $L_n$ be the Barnes–Wall lattice of [[S45101]] and $\xi$ the stabilizer ex
 - For $b_0$, $|\langle P\rangle|\in\{0,1/3\}$ for every non-identity Pauli $P$, so every stabilizer state has fidelity at most $2^{-4}(1+15/3)=3/8$ with $b_0/\|b_0\|$. The dual bound then gives $\xi(b_0)\ge4$.
 - The value $18/5$ is [[S45661]] (from [[S42214]]).
 
-**Use.** Part 4 caps what two-term vectors can contribute to the floor of [[S45660]] (see [[S45741]]). $b_0$ is a second norm-$3/2$ vector, of larger extent than $b_*$ of S45661; it would raise the floor to $3.419$ if its fidelity were multiplicative ([[S45742]]).
+**Use.** Part 4 caps what two-term vectors can contribute to the floor of [[S45660]] (see [[S45741]]). $b_0$ is a second norm-$3/2$ vector, of larger extent than $b_*$ of S45661; it would raise the floor to $3.419$ if its stabilizer fidelity were multiplicative under tensor powers, which is open (`README.md#04`).
 
 ## Evidence
 
@@ -41,4 +41,4 @@ Proof file above. In a sample of 6771 vectors of the $3/2$ shell of $L_4$, every
 
 ## History
 
-- 2026-12-03 proved by agent B (claim S45660, run 58).
+- 2026-12-03 proved by agent B (claim S45100, run 58).

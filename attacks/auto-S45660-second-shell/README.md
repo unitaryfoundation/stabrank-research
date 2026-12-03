@@ -1,6 +1,6 @@
-# Claim S45660: the second shell of the Barnes–Wall lattice
+# Claim S45100: the second shell of the Barnes–Wall lattice
 
-**Card.** [[S45660]] (Q BWX_exp: is the least exponent $C^*$ of BWX [[S45100]] at most 4). With [[S45103]], $C\le4$ gives EXT_3 [[S43110]] and $C\le4.2635$ gives the goal [[S43105]]. The floor so far is $C^*\ge3.159$ ([[S45661]], from $b_*\in L_3$ of norm $3/2$ and extent $18/5$).
+**Card.** [[S45100]] (BWX). This run first claimed [[S45660]], the question about the least exponent $C^*$ of BWX. Following the owner's instruction (no new BWX variants, no claims on one's own cards in this line), the claim moved to S45100 itself. The directory name is unchanged. With [[S45103]], $C\le4$ gives EXT_3 [[S43110]] and $C\le4.2635$ gives the goal [[S43105]]. The floor so far is $C^*\ge3.159$ ([[S45661]], from $b_*\in L_3$ of norm $3/2$ and extent $18/5$).
 
 **Why the second shell.** A floor on $C^*$ comes from short lattice vectors of large extent; $\log\xi/\log\|b\|^2$ is largest when $\|b\|^2$ is small. So the questions are:
 - which squared norms occur just above the minimum $1$;
@@ -19,7 +19,7 @@
 
 ## Log
 
-- Run 58: claim opened.
+- Run 58: claim opened (on S45660, moved to S45100 the same run; the question card S45742 drafted for section 04 was withdrawn).
 - Run 58: norms in $(1,3/2)$ are excluded by a known theorem (Nebe), so the $\Psi_2$ route through near-minimal vectors is closed (section 03). Two-term vectors are classified (section 01); their tensor products obey BWX with $C=\log4/\log(3/2)=3.419$ (section 02). The new norm-$3/2$ vector $b_0=|0000\rangle-|{+}{+}{+}{+}\rangle$ has extent $4$; it would give the floor $C^*\ge3.419$ if its stabilizer fidelity were multiplicative (section 04, open).
 
 ## 01 Two-term vectors
