@@ -20,3 +20,5 @@ Target: every linearly independent list of $k$ unit stabilizer states has $\lamb
 
 - Run 42: claim opened (PR 144). Proofs in `01-floor.md`: Lemma 1 (overlap arithmetic, triangle inequality), Lemma 2 (algebraic floor $2^{-2m\Delta}m^{-5m/2}$ at diameter $\Delta$), Theorem 3 (scale gap, $n$-independent $c(k)$), Corollary 4 (IN-SPAN and in-span fidelity with $c(k)$).
   - Cards S44620 (Lemmas 1 and 2) and S44621 (Theorem 3 and Corollary 4). The build is clean. Two fresh-context referees are launched.
+  - S44621: Correct, with no required fixes; its optional fixes are applied in `01-floor.md`. S44620: Correct, with no required fixes; its wording fixes and the free sharpening are applied in `01-floor.md`. Both cards are refereed.
+- For a later claim: the polynomial question needs the true size of $\det G$. Lists with geometrically growing distances are the test case for removing the second exponential.

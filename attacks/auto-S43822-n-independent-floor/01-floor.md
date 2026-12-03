@@ -17,10 +17,10 @@ Notation:
 *Proof.*
 - (a) Write $\Pi_\phi=|\phi\rangle\langle\phi|=2^{-n}\sum_{g\in S_\phi}g$, with $S_\phi$ the signed stabilizer group.
   - Then $|\langle\phi|\psi\rangle|^2=\mathrm{tr}(\Pi_\phi\Pi_\psi)=4^{-n}\sum_{g\in S_\phi,h\in S_\psi}\mathrm{tr}(gh)$.
-  - $\mathrm{tr}(gh)\ne0$ only when $h=\pm g$ up to the identity, i.e. both lie over the same $P\in L_\phi\cap L_\psi$, and then $\mathrm{tr}(gh)=2^n\epsilon(P)$. Here $\epsilon(P)=\pm1$ compares the two signs on $P$.
-  - $\epsilon$ is a character of the group $L_\phi\cap L_\psi$, being the quotient of two sign homomorphisms. So the sum is $2^{-n}|L_\phi\cap L_\psi|=2^{-D}$ if $\epsilon$ is trivial, and $0$ otherwise.
+  - $\mathrm{tr}(gh)\ne0$ only when $gh\propto I$, i.e. both lie over the same $P\in L_\phi\cap L_\psi$. Then $\mathrm{tr}(gh)=2^n\epsilon(P)$, where $g_P,h_P$ are the elements over $P$ in the two groups and $h_P=\epsilon(P)g_P$.
+  - $\epsilon$ is a character of $L_\phi\cap L_\psi$: from $g_Pg_Q=g_{P+Q}$ and $h_Ph_Q=h_{P+Q}$ (the cocycle of fixed Hermitian representatives cancels in the ratio) we get $\epsilon(P)\epsilon(Q)=\epsilon(P+Q)$. So the sum is $2^{-n}|L_\phi\cap L_\psi|=2^{-D}$ if $\epsilon$ is trivial, and $0$ otherwise.
 - (b) $\dim(L_1\cap L_3)\ge\dim(L_1\cap L_2\cap L_3)\ge\dim(L_1\cap L_2)+\dim(L_2\cap L_3)-\dim L_2$. Subtract from $n$.
-- (c) By the standard form of stabilizer states (Dehaene and De Moor 2003), each state is a phase times $2^{-r/2}\sum_{x\in A}i^{\ell(x)}(-1)^{q(x)}|x\rangle$, with $A$ an affine subspace of dimension $r$. Drop the phase.
+- (c) By the standard form of stabilizer states (Dehaene and De Moor 2003, Theorem 5), each state is a phase times $2^{-r/2}\sum_{x\in A}i^{\ell(x)}(-1)^{q(x)}|x\rangle$, with $A$ an affine subspace of dimension $r$. Drop the phase.
   - For two such states, of dimensions $r$ and $s$, $S:=2^{(r+s)/2}\langle\phi|\psi\rangle$ is a sum of elements of $\{\pm1,\pm i\}$, so $S\in\mathbb Z[i]$.
   - By (a), $|S|^2$ is $0$ or $2^{m}$ with $m=r+s-D$ an integer.
   - In $\mathbb Z[i]$ the only prime above $2$ is $1+i$, and $|1+i|^2=2$. So $S=i^a(1+i)^m$ by unique factorization.
@@ -42,6 +42,10 @@ $$\lambda_{\min}(G)\ge2^{-2m\Delta}m^{-5m/2}.$$
 - Then $\det G=2^{-m\Delta/2}\det M\ge2^{-2m\Delta}m^{-3m/2}$.
 - $G\succeq0$ has every eigenvalue at most $\mathrm{tr}\,G=m$. So $\lambda_{\min}\ge\det G/m^{m-1}\ge2^{-2m\Delta}m^{-5m/2}$. $\square$
 
+*Sharpening* (referee). $M$ is Hermitian, so $\det M$ is real. Complex conjugation is one of the four embeddings, which gives $|\det M|^2\cdot|\sigma_3(\det M)\sigma_5(\det M)|\ge1$. Hence $|\det M|\ge(m2^\Delta)^{-m/2}$ and $\lambda_{\min}\ge2^{-m\Delta}m^{-3m/2+1}$. The stated bound is kept, and Theorem 3 does not use the sharpening.
+
+(In Lemma 1(c) the exponent $m=r+s-D$ is a local letter, unrelated to the list size $m$ of Lemma 2.)
+
 ## Theorem 3 (n-independent floor)
 
 Let $k\ge2$, and let $\phi_1,\dots,\phi_k$ be linearly independent unit stabilizer states on any number $n$ of qubits. Then
@@ -57,11 +61,12 @@ For $k=1$, $\lambda_{\min}=1$.
   - Across clusters, $D_{ij}>T_t$, hence $D_{ij}>T_{t+1}$ by the choice of $t$. By Lemma 1(a), $|G_{ij}|<2^{-T_{t+1}/2}$.
 - **Split.** $G=G_0+E$, with $G_0$ the block-diagonal part (one block per cluster) and $E$ the cross-cluster part.
   - Each block is the Gram matrix of an independent sublist of size $m\le k$ and diameter at most $\Delta=\lfloor(k-1)T_t\rfloor$. Lemma 2 gives $\lambda_{\min}\ge2^{-2k(k-1)T_t}k^{-5k/2}=:L_t$, using $m\le k$.
-  - $E$ is Hermitian with at most $k-1$ nonzero entries per row, so $\|E\|\le(k-1)2^{-T_{t+1}/2}$.
+  - The floor in $\Delta$ is there because Lemma 2 needs an integer, and the $D_{ij}$ are integers. The bound of Lemma 2 does not increase with $m$, which is why $m\le k$ may be used. Pairs with $D_{ij}=0$ (for instance $|0\rangle,|1\rangle$) always lie in one cluster and are covered by $\Delta=0$.
+  - $E$ is Hermitian with at most $k-1$ nonzero entries per row. By the Schur test (maximum absolute row sum), $\|E\|\le(k-1)2^{-T_{t+1}/2}$.
 - **Weyl.** $\lambda_{\min}(G)\ge L_t-(k-1)2^{-T_{t+1}/2}$. This is at least $L_t/2$ as soon as $T_{t+1}\ge2+2\log_2(k-1)+4k(k-1)T_t+5k\log_2k$.
   - That holds, because $aT_t\ge4k(k-1)T_t$ and $b=6k+6k\log_2k\ge2+2\log_2(k-1)+5k\log_2k$.
 - **Constants.** So $\lambda_{\min}(G)\ge L_t/2\ge L_K/2$, as $T_t$ increases in $t$.
-  - $T_K=b(a^K-1)/(a-1)$, so $2k(k-1)T_K\le\frac{2k^2}{4k^2-1}\,b\,a^K\le b\,a^K=6k\log_2(2k)(2k)^{k(k-1)}$.
+  - $T_K=b(a^K-1)/(a-1)$, so $2k(k-1)T_K\le\frac{2k(k-1)}{4k^2-1}\,b\,a^K\le b\,a^K=6k\log_2(2k)(2k)^{k(k-1)}$.
   - This gives $c(k)$. $\square$
 
 ## Corollary 4 (IN-SPAN with an n-independent function)
@@ -73,7 +78,7 @@ Let $W$ be spanned by $k\ge1$ unit stabilizer states, on any number of qubits.
 So the question [[S43822]] has a positive answer with $c(k)$ in place of $A^{-1}k^{-C}$, uniformly in $n$.
 
 *Proof.*
-- (a) A maximal linearly independent sublist is a basis of $W$ of size $d\le k$. Theorem 3 gives $\lambda_{\min}\ge c(d)\ge c(k)$, since $c$ decreases in $k$ (and $c(1)$ is read as $1$).
+- (a) A maximal linearly independent sublist is a basis of $W$ of size $d\le k$. Theorem 3 gives $\lambda_{\min}\ge c(d)\ge c(k)$, since $c$ decreases in $k$, with $c(1)=1$.
 - (b) Write $u=\sum c_ib_i$ in that basis. Then $\sum_i|\langle b_i|u\rangle|^2=c^*G^2c\ge\lambda_{\min}c^*Gc=\lambda_{\min}$, so some $i$ has $|\langle b_i|u\rangle|^2\ge\lambda_{\min}/d$. $\square$
 
 ## Remarks

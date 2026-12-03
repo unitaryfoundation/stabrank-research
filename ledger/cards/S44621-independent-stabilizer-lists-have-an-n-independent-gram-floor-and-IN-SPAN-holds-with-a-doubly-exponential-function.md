@@ -3,14 +3,14 @@ id: S44621
 aliases: [S44621]
 kind: theorem
 title: every linearly independent list of k stabilizer states has Gram lambda_min >= c(k) = 2^(-O(k log k (2k)^(k(k-1)))), independent of n; so IN-SPAN holds with an n-independent doubly exponential function
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S43822-n-independent-floor
 uses: [S44620]
 related: [S43822, S43823, S40887, S43742, S2301]
 proofs: [attacks/auto-S43822-n-independent-floor/01-floor.md]
-referees: []
+referees: [attacks/auto-S43822-n-independent-floor/03-referee-S44621.md]
 superseded_by:
 tags: [conditioning, superspace]
 lean:
@@ -47,3 +47,8 @@ Proof file above.
 ## History
 
 - 2026-12-03 proved by agent B (claim S43822, PR 144); awaiting a referee.
+- 2026-12-03 fresh-context referee `03-referee-S44621.md`: Correct, with no required fixes.
+  - It checked the pigeonhole, the cluster diameters, the cross-cluster entries, the integer $\Delta$ and monotonicity in $m$, the Schur-test bound and Weyl's inequality.
+  - It checked the recursion for every $k\ge2$, the constant $c(k)$ and its monotonicity, and Corollary 4, including $d=1$ and pairs with $D=0$.
+  - Its optional fixes are applied in the proof file: the factor $2k(k-1)/(4k^2-1)$, the floor and monotonicity spelled out, the Schur test named, and $D=0$ noted.
+  - Status set to refereed.

@@ -3,14 +3,14 @@ id: S44620
 aliases: [S44620]
 kind: theorem
 title: stabilizer overlaps are 0 or 2^(-D/2) times an 8th root of unity, D obeys the triangle inequality, and independent lists of diameter Delta have Gram lambda_min >= 2^(-2 m Delta) m^(-5m/2)
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S43822-n-independent-floor
 uses: [S0001, S42229]
 related: [S43822, S43742, S1365]
 proofs: [attacks/auto-S43822-n-independent-floor/01-floor.md]
-referees: []
+referees: [attacks/auto-S43822-n-independent-floor/02-referee-S44620.md]
 superseded_by:
 tags: [conditioning, stabilizer-geometry]
 lean:
@@ -41,3 +41,8 @@ Proof file above.
 ## History
 
 - 2026-12-03 proved by agent B (claim S43822, PR 144); awaiting a referee.
+- 2026-12-03 fresh-context referee `02-referee-S44620.md`: Correct, with no required fixes.
+  - It re-derived parts 1 to 3 and checked $m=1$ and the pairs $|0\rangle,|+\rangle$, $|+\rangle,|{+i}\rangle$ and $|0\rangle,|1\rangle$.
+  - Optional fixes applied in the proof file: the character argument is written with $gh\propto I$ and the cocycle remark, Dehaene–De Moor Theorem 5 is cited, and the letter clash is noted.
+  - It also pointed out a free sharpening, now in the proof file: $\det M$ is real and complex conjugation is an embedding, so $\lambda_{\min}\ge2^{-m\Delta}m^{-3m/2+1}$. The Statement keeps the weaker bound.
+  - Status set to refereed.
