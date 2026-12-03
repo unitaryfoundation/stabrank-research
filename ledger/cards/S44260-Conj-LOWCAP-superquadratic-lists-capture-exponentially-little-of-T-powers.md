@@ -37,7 +37,7 @@ It differs from TE ([[S41583]]), which is about mass $1-2^{-2Bm}$, close to $1$,
 
 ## Evidence
 
-`attacks/auto-S43380-mc-capture-equivalence/01-equivalence.md`.
+`attacks/auto-S43380-mc-capture-equivalence/README.md#01-equivalence`.
 
 ## History
 

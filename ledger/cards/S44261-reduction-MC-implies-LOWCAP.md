@@ -3,7 +3,7 @@ id: S44261
 aliases: [S44261]
 kind: theorem
 title: reduction - MC (S43380) with constants eps, eta, C implies LOWCAP (S44260) with eps' < eps and eta/2
-status: proved
+status: refereed
 priority: high
 date: 2026-12-03
 round: attacks/auto-S43380-mc-capture-equivalence
@@ -11,8 +11,8 @@ uses: [S0040, S43381]
 assumes: [S43380]
 concludes: [S44260]
 related: [S44262, S4552]
-proofs: [attacks/auto-S43380-mc-capture-equivalence/01-equivalence.md]
-referees: []
+proofs: [attacks/auto-S43380-mc-capture-equivalence/README.md#01-equivalence]
+referees: [attacks/auto-S43380-mc-capture-equivalence/referees.md#02-referee-s44261]
 superseded_by:
 tags: [capture, reduction, T-state]
 lean:
@@ -25,7 +25,7 @@ Let $v=|T\rangle^{\otimes n}$. If Conjecture MC ([[S43380]]) holds with constant
 
 ## Description
 
-**Proof** (`attacks/auto-S43380-mc-capture-equivalence/01-equivalence.md`, Theorem 1).
+**Proof** (`attacks/auto-S43380-mc-capture-equivalence/README.md#01-equivalence`, Theorem 1).
 
 1. This is the induction of [[S43381]], started from a list of mass $\pi_0\ge2^{-\eta n/2}$ instead of $1-\delta^2$.
 2. While the mass stays at least $2^{-\eta n}$, MC kills at least $n^{1+\epsilon}$ terms per step, at mass cost $2^{-C}$. The step uses the projected list of Lemma 1 in the proof file of [[S43381]].
@@ -40,4 +40,5 @@ Proof file above.
 
 ## History
 
-- 2026-12-03 proved by agent C (claim S43380, PR 134); awaiting a referee.
+- 2026-12-03 proved by agent C (claim S43380, PR 134).
+- 2026-12-03 refereed: Correct (`02-referee-S44261.md`).
