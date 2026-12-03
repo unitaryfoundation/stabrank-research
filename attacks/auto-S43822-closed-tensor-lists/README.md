@@ -48,3 +48,13 @@ Link to the goal: IN-SPAN $\Rightarrow$ S42120 (S43823, refereed) $\Rightarrow$ 
   - The two-point inequality $(1-\mu)[F(x)+F(y)]+\mu F(x+y)\ge F(x\oplus y)$, with $F=\|\cdot\|_2^{2+2\gamma}/\|\cdot\|_1^{2\gamma}$, that a naive tensorization of (iii) needs is false: the minimum is $0.9966$ at $x=(-0.154,-1,-0.154)$, $y=(0,0.53,0)$.
   - The operator form $\|K^{-1/2}\|_{s\to2}\le1$, which tensorizes, is false at $m=1$.
   - A fresh-context subagent is attempting a proof, in `02-word-proof.md`.
+  - **Outcome: sharp WORD is false for $\mu<\frac12$** (subagent, `02-word-proof.md`; I rechecked it by hand).
+    - The counterexample is the star $W=\{0,e_1,\dots,e_d\}$ with $c_0=1$, $c_{e_i}=-1/(\mu d)$. Then $c^*K_Wc=(1-\mu^2)/(\mu^2d)$ and $\|c\|^2=1+1/(\mu^2d)$, so $\lambda_{\min}\le(1-\mu^2)/(1+\mu^2d)$, which is of order $1/|W|$.
+    - At $\mu=2^{-3/2}$ and $d=255$ this is $0.0266<(1-\mu)^8=0.0305$. Stars fail from $d\ge151$, beyond the reach of the $|W|\le24$ searches.
+    - My remark in run 38 that this set has $\lambda_{\min}\approx1-\mu^2$ was wrong once $d\mu^2\gtrsim1$.
+  - What survives, for word lists over the closed pair:
+    - The polynomial form, $\lambda_{\min}(K_W)\ge A^{-1}|W|^{-C}$.
+    - The stars force $C\ge1$ in it, and also in IN-SPAN itself: by the tensor-power trick of `01`, $\sup_d\log\frac{1+\mu^2d}{1-\mu^2}/\log(d+1)=1$.
+    - **Tree metrics.** If the words in $W$ form a tree in which every edge flips one fresh coordinate, then $K_W=\mu^{d_{\rm tree}}$, and $K_W^{-1}=\frac1{1-\mu^2}(I-\mu A+\mu^2(D-I))$ with $A,D$ the adjacency and degree matrices. Hence $\lambda_{\min}(K_W)\ge(1-\mu^2)/(1+\mu\Delta+\mu^2\Delta)$, with $\Delta$ the largest degree. Trees cannot beat $1/|W|$. (This is a standard identity for exponential kernels on trees; I have not checked it here.)
+  - **Reformulation.** Write $b=\mu a+\nu a^\perp$ with $\nu^2=1-\mu^2$. Then $c^*K_Wc=\sum_{S}\nu^{2|S|}\,|\sum_{u\in W,\,u\supseteq S}\mu^{|u|-|S|}c_u|^2$. A super-polynomially small $\lambda_{\min}$ needs these Möbius-type sums to nearly vanish, with weight $(1-\mu^2)^{|S|}$. Maximal words $u$ pay $\nu^{2|u|}|c_u|^2$, so heavy words are cheap.
+  - Next: compute $\lambda_{\min}$ on structured families at large $|W|$: Hamming balls and layers, codes, and products of stars. Is there a family below $|W|^{-C}$ for every $C$? Words over the closed pair are closed lists, so such a family refutes IN-SPAN.
