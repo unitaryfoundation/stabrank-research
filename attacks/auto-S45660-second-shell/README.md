@@ -101,4 +101,4 @@ The same count for $v_*$ gives $|\langle P\rangle|=1/3$ for all $63$ non-identit
 **Meaning.**
 - The floor rises from $3.159$ ([[S45661]]) to $3.419$.
 - The windows left for the Barnes–Wall route through [[S45103]] are $C\in[3.419,4]$ for EXT_3 and $[3.419,4.2635]$ for [[S43105]].
-- By Theorem 2.2, a floor above $3.419$ needs lattice vectors that are not products of two-term vectors.
+- By Theorem 2.2, a floor above $3.419$ needs lattice vectors that are not products of stabilizer and two-term vectors of the lattices $L_{n_j}$.

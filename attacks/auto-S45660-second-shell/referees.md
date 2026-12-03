@@ -143,3 +143,57 @@ These concern the Description of the card and the README paragraph only; the Sta
 The Statement of S45741 is correctly proved: (a) submultiplicativity of unnormalised extent, (b) the per-factor bound with $(3/2)^{C_2}=4$ exactly and monotonicity in the norm, (c) multiplicativity of the norm, and (d) $C_2=3.41902\ldots$ all check. The Description overstates two consequences (required fixes 1 and 2), which are text in mutable sections and do not affect the theorem.
 
 Correct
+
+# 05-referee-s45743
+
+## Referee report on S45743
+
+Referee: fresh-context agent, 2026-12-03. Card: `ledger/cards/S45743-tensor-powers-of-0000-minus-plus-plus-plus-plus-force-BWX-exponent-at-least-log4-over-log1.5.md`. Proof: `README.md` of this directory, section 05 (Theorem 5.1), with Proposition 2.1 of section 02.
+
+### Taken as given
+
+- The Statements of [[S45740]] (in particular part 4: $b_0\in L_4$, $\|b_0\|^2=3/2$, $\xi(b_0)=4$), [[S43191]] (parts 1 and 2), [[S45661]] (with the tensor closure $L_n\otimes L_m\subseteq L_{n+m}$ from its proof), [[S45101]] (the recursive definition of $L_n$) and [[S2301]] ($\xi=\Lambda_S^2$).
+- For (f): the Statements of [[S45741]] and [[S45103]], and the Statement of [[S43110]] (EXT_3).
+- I also read the proof of S43191 (`attacks/auto-S43021-rank-two-fidelity/README.md`, sections 01 and 02) for its normalisation, and section 2 of `attacks/round31-argon/01-sinha-lovitz-mod3-lit.md` for the use of $\Lambda_S$ on unnormalised vectors. Neither was re-refereed.
+
+### Checks
+
+**(a) $b_0$ is the $w$ of S43191, and the normalisations agree.** S43191 part 2 sets $w=|0^4\rangle-|{+}^4\rangle$, the same vector as $b_0$ in S45743, with the same sign and no scalar. In the S43191 proof, $F(f)=\max_\phi|\langle\phi|f\rangle|^2/\|f\|^2$ (section 01, Notation), so $F$ is scale invariant. Its Proposition 1.6 gives $\max_\phi|\langle\phi|w\rangle|^2=9/16$, and $(9/16)/(3/2)=3/8$. That matches $F=3/8$ only under this normalisation, so the convention is confirmed. The extent bound of part 2 is $\xi(w^{\otimes L})\ge(8/3)^L\|w\|^{2L}$. Recomputed: $\|w\|^2=2-2\operatorname{Re}\langle0^4|{+}^4\rangle=2-2\cdot2^{-2}=3/2$, so the bound is $(8/3\cdot3/2)^m=4^m$. In the alternative route of the proof, S43191 part 1 gives $F(\hat b_0^{\otimes m})=(3/8)^m$. Here $b_0$ has rank exactly 2, which the hypothesis $\chi\le2$ allows. The dual bound then gives the same value. Its derivation: write $v=\sum c_js_j$ with unit stabilizer states $s_j$. Then $\|v\|^2=\sum c_j\langle v|s_j\rangle\le\|c\|_1\max_s|\langle s|v\rangle|$, so $\xi(v)\ge\|v\|^4/(F(\hat v)\|v\|^2)=\|v\|^2/F(\hat v)$. This is the form in line 98 of the README. It gives $(3/2)^m/(3/8)^m=4^m$. **Confirmed.**
+
+**(b) Upper bound.** $b_0=1\cdot|0^4\rangle+(-1)\cdot|{+}^4\rangle$ is a decomposition with $\ell_1$ norm 2, so $\xi(b_0)\le4$. A tensor product of stabilizer states is a stabilizer state, so tensoring decompositions gives submultiplicativity. Concretely, $b_0^{\otimes m}$ is a sum of $2^m$ product stabilizer states with coefficients $\pm1$, so $\xi(b_0^{\otimes m})\le(2^m)^2=4^m$. With (a), $\xi(b_0^{\otimes m})=4^m$ exactly. **Confirmed.** The floor in (d) uses only the lower bound; the upper bound is needed only for the equality in the Statement.
+
+**(c) Membership and norm.** I redid both rather than rely only on S45740.
+- In $L_1=\{(a,a+\varphi c)/\sqrt2\}$, the choice $a=\varphi$, $c=-1$ gives $(\varphi,0)/\sqrt2=\omega|0\rangle$ with $\omega=e^{i\pi/4}$. The choice $a=1$, $c=0$ gives $|{+}\rangle$.
+- Tensor closure, by induction on $n$. For $x=(a,a+\varphi c)/\sqrt2\in L_n$ and $y\in L_m$, we get $x\otimes y=(a\otimes y,\ a\otimes y+\varphi\,c\otimes y)/\sqrt2$, with the first qubit of $x$ leading. Here $a\otimes y,c\otimes y\in L_{n-1+m}$, so $x\otimes y\in L_{n+m}$. The base case is $L_0\otimes L_m=\mathbb Z[i]L_m\subseteq L_m$, since each $L_m$ is a $\mathbb Z[i]$-module (by induction, as $i(a,a+\varphi c)=(ia,ia+\varphi(ic))$). This agrees with S45661.
+- So $\omega^4|0^4\rangle=-|0^4\rangle\in L_4$ and $|{+}^4\rangle\in L_4$, hence $b_0\in L_4$ and $b_0^{\otimes m}\in L_{4m}$.
+- Norms multiply under $\otimes$, so $\|b_0^{\otimes m}\|^2=(3/2)^m$.
+
+**Confirmed.**
+
+**(d) Limiting argument.** Apply BWX with $(A,C)$ to the nonzero vector $b_0^{\otimes m}\in L_{4m}$. This gives $4^m\le A(3/2)^{Cm}$, so $C\ge\frac{\log4}{\log(3/2)}-\frac{\log A}{m\log(3/2)}$ for every $m$. Since $A$ is fixed, $m\to\infty$ gives $C\ge\log4/\log(3/2)$. The numbers are $\ln4=1.386294$ and $\ln1.5=0.405465$, with ratio $3.41902$; check: $1.5^{3.41902}=e^{1.38629}=4.0000$. The old floor is $\ln3.6/\ln1.5=1.280934/0.405465=3.15917$. The hypotheses $A\ge1$, $C\ge1$ play no role. **Confirmed.**
+
+**(e) Extent convention.** S2301 sets $\xi(v)=\Lambda_S(v)^2$, and its bounds take the form $\xi(v)\le c\,\|v\|^2$ for arbitrary, unnormalised $v$. The proof file of S2301 (Lemma 1.1 there) evaluates $\Lambda_S$ on unnormalised $v$ as the least $\ell_1$ norm of a coefficient vector over unit stabilizer states. Hence $\xi$ is homogeneous of degree 2, which is how the README (section 02, opening line) and S43191 part 2 use it. S43191 also takes $\xi$ from S2301. Its proof shows $\xi(\psi)\ge1/F(\psi)$ for unit $\psi$, and homogeneity turns this into the stated bound $(8/3)^L\|w\|^{2L}$. The BWX of S45100 likewise compares $\xi(b)$ with $\|b\|^{2C}$ for unnormalised lattice vectors. All conventions agree. **Confirmed.**
+
+**(f) The Meaning paragraph.**
+- *Floor raised from 3.159 to 3.419.* This is correct ((d) and S45661).
+- *Sharpness via S45741.* S45741 says that every nonzero product $b=b_1\otimes\cdots\otimes b_m$ with each $b_j\in L_{n_j}$ a stabilizer vector or a two-term vector satisfies $\xi(b)\le\|b\|^{2C_2}$. So BWX holds on that class with $(A,C)=(1,C_2)$. No family drawn from the class can therefore force $C>C_2$, and $b_0^{\otimes m}$ attains $C_2$. The card's sentence is correct, given S45740's convention that two-term vectors are lattice vectors (sums of two stabilizer vectors of $L_n$). The cap does not cover lattice vectors that factor into pieces that are not themselves in $L_{n_j}$. The card's wording does not claim them, but line 104 of the README does (optional fix 1).
+- *Windows.* By S45103, BWX with $(A,C)$ gives rank-extent of degree $C-1$, and EXT_3 (S43110) when $C\le4$. So the route to EXT_3 needs some admissible $C\in[3.419,4]$, as stated. For S43105 the upper end $4.2635$ is $1+3.2635$. The value $3.2635$ is the extent-degree threshold for $c_T\ge0.07$ in `attacks/auto-S43105-degree-thresholds/README.md#01-thresholds` (recorded as an attempt in the dossier of S43105). I did not re-check that threshold. The ledger cards it only at the integer degree 3, as EXT_3, S43110. The same window already appears in the refereed Descriptions of S45661 and S45741, so the card is consistent with the ledger (optional fix 2).
+
+**Confirmed**, with the remarks above.
+
+### Required fixes
+
+None.
+
+### Optional fixes
+
+1. README section 05, Meaning, third bullet: "lattice vectors that are not products of two-term vectors" should read "lattice vectors that are not products of stabilizer and two-term vectors of the lattices $L_{n_j}$". A lattice vector whose tensor factors lie outside the lattices is not covered by S45741.
+2. Card Meaning, third bullet: add that the upper end $4.2635$ comes from the extent-degree threshold $3.2635$ (`attacks/auto-S43105-degree-thresholds`) through S45103 (degree $C-1$). Only the integer case is carded, as EXT_3, S43110.
+3. README section 05, Consequence: note that only the lower bound $\xi(b_0^{\otimes m})\ge4^m$ is used for the floor.
+4. Check that the `proofs` anchor `#05-the-floor-c3419-run-59` resolves when `build.py` runs. The heading contains `$C^*\ge3.419$`, and I could not run the build to see its slug.
+
+### Verdict
+
+The card's Statement is proved by section 05. Membership, norm and the exact extent $4^m$ were recomputed by hand, and so was the limit $C\ge\log4/\log(3/2)=3.41902$. The normalisations of S43191 and S2301 match how they are used. The Meaning paragraph is accurate.
+
+Correct
