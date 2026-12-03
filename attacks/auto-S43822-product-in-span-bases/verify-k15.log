@@ -1,0 +1,9 @@
+$ uv run --with numpy python -u scripts/run_capped.py --gib 2 --floor 4 attacks/auto-S43822-product-in-span-bases/verify_witness.py attacks/auto-S43822-product-in-span-bases/witness-k15.txt
+n=4 k=15; stabilizer states generated: 36720
+1. each list state is a stabilizer state: True
+2. lambda_min=0.000995250 lambda_max=2.747264 log2(1/lambda)=9.9727 exponent log_k(1/lambda)=2.5526
+3. stabilizer states in the span: 15, all list elements: True; margin 0.006175; in-span residual 5.8e-16
+4. R=11773.5735, certificate ||a||_1^2/a*Ga=11773.5735, exponent log_k R=3.4614
+   a = [(0.295002+0.677231j), (-0.41455-0.287158j), (0.50815-0.175338j), (0.744492-0.616618j), (-0.333054+0.60419j), (-0.744455-0.016695j), (0.192408+0.027051j), (0.259625+0.153056j), (0.17159+0.163817j), (0.199405+0.200885j), (0.2088-0.039951j), (-0.281962-0.240486j), (-0.301042-0.587365j), (-0.982475-0.186396j), (-0.079498+0.182274j)]
+   R of the printed (rounded) a: 11773.5735
+[run_capped] done, peak RSS 0.09 GiB, exit 0
