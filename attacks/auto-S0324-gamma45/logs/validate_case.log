@@ -1,0 +1,11 @@
+start 2026-12-02T18:47:36Z
+optimal three-term decompositions of A2: 12 (expected 12)
+done: 12 bases, 344 solutions, 0 zero residuals (four-term decompositions, must be 0), 0s
+casekernel A: 344 raw solutions (numpy 344) in 0s
+done: 36 bases, 128 solutions, 0 zero residuals (four-term decompositions, must be 0), 0s
+casekernel B2: 128 raw solutions over 36 pairs (numpy 128) in 0s
+case A exact reconstruction: 0 failures of 344
+case B2 exact reconstruction: 0 failures
+[run_capped] done, peak RSS 0.04 GiB, exit 0
+rc=0
+end 2026-12-02T18:47:39Z

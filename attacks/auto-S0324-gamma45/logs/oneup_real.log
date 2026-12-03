@@ -1,0 +1,30 @@
+start 2026-12-02T18:49:26Z
+A = [10, 4, -4, 2, 3, 3, -1, 1] + i [-2, 0, -4, 2, -1, 1, -3, -3]
+B = [1, 1, -3, 3, 6, 4, -4, -2] + i [-3, 3, -1, -1, 2, -8, -4, -2]
+optimal four-term decompositions of A: 1967
+five-term candidates: 15431962
+   case B1 kernel: done: 14373106 decompositions, 70605 solutions, skipped 0 inconsistent, 1058856 zero-coefficient, 6667s (6671s)
+   case B1 raw solutions: 70605
+   case A kernel: done: 1967 bases, 4704 solutions, 0 zero residuals (four-term decompositions, must be 0), 99s (99s)
+   case A raw solutions: 4704
+   case B2 pairs (basis, ray in span): 16182
+   case B2 kernel: done: 16182 bases, 6013 solutions, 0 zero residuals (four-term decompositions, must be 0), 1571s (1571s)
+   case B2 raw solutions: 6013
+distinct candidate decompositions: 77807 from 81322 raw
+verified optimal decompositions of the rotated phi4: 77807, failures 0, cases {'A': 4704, 'B1': 70605, 'B2': 2498}
+   w4 -> phi4: 77807 decompositions carried back, 0 failures
+   verify phi4: 77807 decompositions, 77807 failures
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/-Users-vincent-russo-Projects-genesis-stabrank-research/0f34af33-b60b-4c56-93eb-86965d09b070/scratchpad/oneup_real.py", line 156, in <module>
+    main()
+    ~~~~^^
+  File "/private/tmp/claude-501/-Users-vincent-russo-Projects-genesis-stabrank-research/0f34af33-b60b-4c56-93eb-86965d09b070/scratchpad/oneup_real.py", line 143, in main
+    av.verify_all(back, phi4, 4, label="phi4")
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/claude-501/-Users-vincent-russo-Projects-genesis-stabrank-research/0f34af33-b60b-4c56-93eb-86965d09b070/scratchpad/avlift5.py", line 210, in verify_all
+    if check_stab and k in sample:
+       ^^^^^^^^
+AssertionError
+[run_capped] done, peak RSS 6.72 GiB, exit 1
+rc=1
+end 2026-12-02T21:13:27Z

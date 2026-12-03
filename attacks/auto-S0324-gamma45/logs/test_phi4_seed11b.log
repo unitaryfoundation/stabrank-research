@@ -1,0 +1,30 @@
+start 2026-12-02T17:23:12Z
+try 0: phi4 with 16 nonzero entries, max 6
+   phi3 has rank 3 after all; next try
+try 1: phi4 with 16 nonzero entries, max 4
+   slice attempt 0: rank2
+   slice attempt 1: rank2
+   phi3 has rank 3 after all; next try
+try 2: phi4 with 16 nonzero entries, max 6
+   phi3 rank 4: 1967 optimal decompositions from 1967 candidates (92s)
+   phi4 rank 5: 0 of 1967 base decompositions lift (8s)
+   FOUND a four-qubit slice of rank 5
+try 3: phi4 with 16 nonzero entries, max 9
+   phi3 has rank 3 after all; next try
+try 4: phi4 with 14 nonzero entries, max 4
+   phi3 rank 4: 4191 optimal decompositions from 4191 candidates (94s)
+   phi4 rank 5: 0 of 4191 base decompositions lift (18s)
+   FOUND a four-qubit slice of rank 5
+try 5: phi4 with 6 nonzero entries, max 2
+   slice attempt 0: rank2
+   slice attempt 1: rank2
+   slice attempt 2: rank2
+   slice attempt 3: rank2
+   slice attempt 4: rank3
+   slice attempt 5: rank2
+   slice attempt 6: rank2
+   phi3 has rank 3 after all; next try
+done in 259s; verdicts: ['phi4 rank 5', 'phi4 rank 5']
+[run_capped] done, peak RSS 0.05 GiB, exit 0
+rc=0
+end 2026-12-02T17:27:32Z

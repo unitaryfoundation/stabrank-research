@@ -1,0 +1,127 @@
+start 2026-12-02T18:04:56Z
+phi_2 slice: [2, 1, 2, 1, 2, 1, 0, 0] [-2, -1, 0, 0, 0, 0, 0, 0]
+optimal decompositions of phi_2: 41349 (expected 41349) (123s)
+reference list of phi_1 (swapped frame): 11520 (expected 11520) (327s)
+   verify reference: 11520 decompositions, 0 failures
+control frame slice rank: rank3
+   one-up r=4, m=3: 11 optimal base decompositions, 144660 independent 4-term base decompositions
+      case A: 1/11 chunks, 28 found (0s)
+      case A: 11/11 chunks, 316 found (0s)
+   case A: 316
+      case B1: 0/144660 base decompositions, 0 found (0s)
+      case B1: 2000/144660 base decompositions, 265 found (11s)
+      case B1: 4000/144660 base decompositions, 507 found (21s)
+      case B1: 6000/144660 base decompositions, 649 found (32s)
+      case B1: 8000/144660 base decompositions, 690 found (43s)
+      case B1: 10000/144660 base decompositions, 987 found (54s)
+      case B1: 12000/144660 base decompositions, 1230 found (64s)
+      case B1: 14000/144660 base decompositions, 1538 found (75s)
+      case B1: 16000/144660 base decompositions, 1842 found (85s)
+      case B1: 18000/144660 base decompositions, 1993 found (95s)
+      case B1: 20000/144660 base decompositions, 2072 found (106s)
+      case B1: 22000/144660 base decompositions, 2148 found (116s)
+      case B1: 24000/144660 base decompositions, 2218 found (127s)
+      case B1: 26000/144660 base decompositions, 2270 found (137s)
+      case B1: 28000/144660 base decompositions, 2339 found (147s)
+      case B1: 30000/144660 base decompositions, 2418 found (158s)
+      case B1: 32000/144660 base decompositions, 2501 found (168s)
+      case B1: 34000/144660 base decompositions, 2545 found (179s)
+      case B1: 36000/144660 base decompositions, 2700 found (189s)
+      case B1: 38000/144660 base decompositions, 2984 found (200s)
+      case B1: 40000/144660 base decompositions, 3290 found (210s)
+      case B1: 42000/144660 base decompositions, 3472 found (221s)
+      case B1: 44000/144660 base decompositions, 3527 found (231s)
+      case B1: 46000/144660 base decompositions, 3695 found (242s)
+      case B1: 48000/144660 base decompositions, 4009 found (252s)
+      case B1: 50000/144660 base decompositions, 4317 found (263s)
+      case B1: 52000/144660 base decompositions, 4392 found (273s)
+      case B1: 54000/144660 base decompositions, 4465 found (284s)
+      case B1: 56000/144660 base decompositions, 4717 found (294s)
+      case B1: 58000/144660 base decompositions, 5018 found (304s)
+      case B1: 60000/144660 base decompositions, 5242 found (315s)
+      case B1: 62000/144660 base decompositions, 5277 found (325s)
+      case B1: 64000/144660 base decompositions, 5414 found (336s)
+      case B1: 66000/144660 base decompositions, 5690 found (346s)
+      case B1: 68000/144660 base decompositions, 5888 found (357s)
+      case B1: 70000/144660 base decompositions, 6048 found (368s)
+      case B1: 72000/144660 base decompositions, 6273 found (379s)
+      case B1: 74000/144660 base decompositions, 6457 found (389s)
+      case B1: 76000/144660 base decompositions, 6630 found (400s)
+      case B1: 78000/144660 base decompositions, 6795 found (411s)
+      case B1: 80000/144660 base decompositions, 6846 found (421s)
+      case B1: 82000/144660 base decompositions, 6908 found (431s)
+      case B1: 84000/144660 base decompositions, 6910 found (442s)
+      case B1: 86000/144660 base decompositions, 6977 found (453s)
+      case B1: 88000/144660 base decompositions, 7049 found (463s)
+      case B1: 90000/144660 base decompositions, 7148 found (474s)
+      case B1: 92000/144660 base decompositions, 7230 found (484s)
+      case B1: 94000/144660 base decompositions, 7288 found (495s)
+      case B1: 96000/144660 base decompositions, 7389 found (505s)
+      case B1: 98000/144660 base decompositions, 7651 found (515s)
+      case B1: 100000/144660 base decompositions, 7826 found (526s)
+      case B1: 102000/144660 base decompositions, 8071 found (537s)
+      case B1: 104000/144660 base decompositions, 8297 found (547s)
+      case B1: 106000/144660 base decompositions, 8453 found (558s)
+      case B1: 108000/144660 base decompositions, 8505 found (568s)
+      case B1: 110000/144660 base decompositions, 8542 found (579s)
+      case B1: 112000/144660 base decompositions, 8592 found (589s)
+      case B1: 114000/144660 base decompositions, 8675 found (600s)
+      case B1: 116000/144660 base decompositions, 8787 found (610s)
+      case B1: 118000/144660 base decompositions, 8846 found (621s)
+      case B1: 120000/144660 base decompositions, 9060 found (631s)
+      case B1: 122000/144660 base decompositions, 9302 found (642s)
+      case B1: 124000/144660 base decompositions, 9483 found (652s)
+      case B1: 126000/144660 base decompositions, 9631 found (663s)
+      case B1: 128000/144660 base decompositions, 9726 found (674s)
+      case B1: 130000/144660 base decompositions, 9774 found (685s)
+      case B1: 132000/144660 base decompositions, 9882 found (695s)
+      case B1: 134000/144660 base decompositions, 9951 found (705s)
+      case B1: 136000/144660 base decompositions, 10348 found (716s)
+      case B1: 138000/144660 base decompositions, 10692 found (726s)
+      case B1: 140000/144660 base decompositions, 10770 found (737s)
+      case B1: 142000/144660 base decompositions, 10940 found (747s)
+      case B1: 144000/144660 base decompositions, 11090 found (758s)
+   case B1: 11112
+      case B2: 1/11 chunks, 10 found (1s)
+      case B2: 11/11 chunks, 118 found (2s)
+   case B2: 118
+   distinct decompositions: 11487
+   verification failures: 0
+one-up list: 11487; reference: 11520 (1247s)
+missing from one-up: 33; not in reference: 0
+   missing 0: visible [0, 1, 1, 1], distinct visible rays 3, span rank 3, visible slices in dictionary [None, True, True, True]
+   missing 1: visible [1, 1, 0, 1], distinct visible rays 3, span rank 3
+   missing 2: visible [1, 1, 1, 0], distinct visible rays 3, span rank 3
+   missing 3: visible [1, 1, 1, 1], distinct visible rays 3, span rank 3
+   missing 4: visible [1, 1, 0, 1], distinct visible rays 3, span rank 3
+   missing 5: visible [1, 1, 0, 1], distinct visible rays 3, span rank 3
+   missing 6: visible [1, 1, 0, 1], distinct visible rays 3, span rank 3
+   missing 7: visible [1, 1, 1, 1], distinct visible rays 3, span rank 3
+   missing 8: visible [1, 1, 1, 0], distinct visible rays 3, span rank 3
+   missing 9: visible [1, 1, 1, 0], distinct visible rays 3, span rank 3
+   missing 10: visible [1, 1, 1, 1], distinct visible rays 3, span rank 3
+   missing 11: visible [1, 1, 0, 1], distinct visible rays 3, span rank 3
+   missing 12: visible [1, 1, 0, 1], distinct visible rays 3, span rank 3
+   missing 13: visible [1, 1, 0, 1], distinct visible rays 3, span rank 3
+   missing 14: visible [1, 1, 0, 1], distinct visible rays 3, span rank 3
+   missing 15: visible [1, 1, 0, 1], distinct visible rays 3, span rank 3
+   missing 16: visible [1, 1, 1, 0], distinct visible rays 3, span rank 3
+   missing 17: visible [1, 1, 1, 1], distinct visible rays 3, span rank 3
+   missing 18: visible [1, 1, 1, 1], distinct visible rays 3, span rank 3
+   missing 19: visible [1, 1, 1, 0], distinct visible rays 3, span rank 3
+   missing 20: visible [1, 1, 1, 0], distinct visible rays 3, span rank 3
+   missing 21: visible [1, 1, 1, 0], distinct visible rays 3, span rank 3
+   missing 22: visible [1, 1, 1, 0], distinct visible rays 3, span rank 3
+   missing 23: visible [1, 1, 0, 1], distinct visible rays 3, span rank 3
+   missing 24: visible [1, 1, 1, 0], distinct visible rays 3, span rank 3
+   missing 25: visible [1, 1, 0, 1], distinct visible rays 3, span rank 3
+   missing 26: visible [1, 1, 0, 1], distinct visible rays 3, span rank 3
+   missing 27: visible [1, 1, 0, 1], distinct visible rays 3, span rank 3
+   missing 28: visible [1, 1, 0, 1], distinct visible rays 3, span rank 3
+   missing 29: visible [1, 1, 1, 0], distinct visible rays 3, span rank 3
+   missing 30: visible [1, 1, 1, 0], distinct visible rays 3, span rank 3
+   missing 31: visible [1, 1, 0, 1], distinct visible rays 3, span rank 3
+   missing 32: visible [1, 1, 0, 1], distinct visible rays 3, span rank 3
+[run_capped] done, peak RSS 0.33 GiB, exit 0
+rc=0
+end 2026-12-02T18:25:44Z
