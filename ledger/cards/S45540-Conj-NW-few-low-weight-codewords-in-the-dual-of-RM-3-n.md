@@ -8,7 +8,7 @@ priority: normal
 date: 2026-12-03
 round: attacks/auto-S45540-dual-reed-muller-low-weight
 uses: []
-related: [S45541, S45542]
+related: [S45541, S45542, S45543, S45544]
 proofs: []
 referees: []
 superseded_by:
@@ -23,7 +23,7 @@ Call $S\subseteq\mathbb F_2^n$ *3-balanced* if $\sum_{x\in S}f(x)=0$ for every p
 
 ## Description
 
-**Use.** NW implies [[S45541]] (random cubic phase states have stabilizer fidelity $2^{-(1-o(1))n}$), by the moment method of [[S45542]].
+**Use.** NW implies [[S45543]] (random cubic phase states have stabilizer fidelity $2^{-(1-o(1))n}$), by the moment method of [[S45544]]. (The first versions, [[S45541]] and [[S45542]], are deprecated: S45541 omits $\deg p\le3$.)
 
 **Constraints on $\gamma$.**
 - The affine 4-flats are the 3-balanced sets of least size, $16$, and there are $\Theta(2^{5n})$ of them. So $\gamma\ge5/16$.

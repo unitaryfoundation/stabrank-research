@@ -5,7 +5,7 @@
 - A set $S\subseteq\mathbb F_2^n$ is *3-balanced* if $\sum_{x\in S}\mathrm{ev}(x)=0$, that is, $\sum_{x\in S}f(x)=0$ for every $f$ of degree $\le3$. Equivalently, $1_S\in\mathrm{RM}(3,n)^\perp=\mathrm{RM}(n-4,n)$.
 - $N_w(n)$ is the number of 3-balanced sets of size $w$ in $\mathbb F_2^n$, with $N_0=1$.
 - **NW**: there is $\gamma<1/2$ and, for each $K\ge1$, a constant $C_K$, with $N_w(n)\le C_K^w2^{\gamma wn}$ for all $n\ge1$ and $1\le w\le Kn$.
-- **RCF1**: if the cubic coefficients $a_{ijk}$ of $p$ are uniform and independent, then for every $\epsilon>0$, $\Pr[F(u_p)>2^{-(1-\epsilon)n}]\to0$ as $n\to\infty$.
+- **RCF1** (card S45543): if $p$ has degree at most $3$ and its cubic coefficients $a_{ijk}$ are uniform and independent (the part of degree $\le2$ arbitrary), then for every $\epsilon>0$, $\Pr[F(u_p)>2^{-(1-\epsilon)n}]\to0$ as $n\to\infty$.
   - Here $F(v)=\max_s|\langle s,v\rangle|^2$ over stabilizer states, and $u_p=2^{-n/2}\sum_x(-1)^{p(x)}|x\rangle$.
 
 **Theorem.** NW implies RCF1.
@@ -37,4 +37,4 @@ $$M_t(d)\le(2t)^t2^{dt}\sum_{w\ \mathrm{even},\,0\le w\le2t}N_w(d)\,(2t)^{w/2}\,
 **Remarks.**
 - NW cannot hold with $\gamma<5/16$, because the affine 4-flats are 3-balanced and there are $\Theta(2^{5n})$ of them.
 - The theorem needs NW only for weights $w\le Kn$, and only in each dimension $d\ge\epsilon n$.
-- For weights beyond $n^2$, NW fails: random sets of size $w\gg n^2$ are 3-balanced with probability $2^{-\binom n{\le3}}$, so their count is about $2^{wn-\binom n{\le3}}/w!$.
+- Heuristically (not proved), the bound of NW cannot hold for weights well beyond $n^2$: if a random set of size $w\gg n^2$ is 3-balanced with probability about $2^{-\binom n{\le3}}$, the count is about $2^{wn-\binom n{\le3}}/w!$, which exceeds $C^w2^{\gamma wn}$. This is why NW is stated only for $w\le Kn$.
