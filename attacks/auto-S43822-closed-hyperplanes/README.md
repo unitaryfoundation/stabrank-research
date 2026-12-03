@@ -104,3 +104,29 @@ $$\|v\|^2=\tfrac12|c_m|^2+\Big\|\sum_{d<m}c_ds_d+c_ma_m\Big\|^2 .$$
 The floor can halve at level $m$ only if $a_m$ nearly cancels a near-null vector of the earlier span. That needs $g_m$ to have fidelity bounded below with a worst vector of $W_{m-1}$. This is the same self-similarity that section 04 failed to find.
 
 **Question this suggests (not carded).** Do level lists satisfy $\lambda_{\min}\ge c/k$? A proof would close the level-list route to refuting IN-SPAN. Lemma 02.1 shows level lists are easy to certify closed, so they are the natural large-$n$ test bed.
+
+## 06 Hyperplane lists of product states: the trend in $n$ (run 30)
+
+The $k=15$ witness of [[S44900]] is a hyperplane list of product states: $2^n-1$ words over the six one-qubit stabilizer rays, at $n=4$. Question: for the best *closed* such list, does $\log(1/\lambda)/\log k$ grow with $n$?
+
+**Warning: closedness against product states is not enough.** `inspan_search.py` in its product mode (`prod closed`) checks closedness only against the $6^n$ product states. Its best lists are not closed once entangled stabilizer states are counted (`verify_product.py`, all stabilizer states streamed):
+
+| $n$ | $k$ | $\log_2(1/\lambda)$ of the list | closed against products | stabilizer states in span | best in-span basis, $\log_2(1/\lambda)$ |
+|---|---|---|---|---|---|
+| 3 | 7 | 5.61 | yes | 20 | 1.66 (max-det), exponent 0.59 |
+| 5 | 31 | 18.29 | yes | 66 | 6.14 (max-det), exponent 1.24 |
+
+Product-only closedness gives the misleading fit $\log_2(1/\lambda)\approx0.6n^2$. With the extra entangled states the exponent collapses. So every search must test all stabilizer states.
+
+**Full closedness at low cost.** An independent list of $2^n-1$ states spans $\omega^\perp$. It is closed iff exactly $2^n-1$ stabilizer states are orthogonal to $\omega$. That is one inner product per stabilizer state. `hyper_anneal.py` caches the 2451 supports at $n=5$ and streams the phases, so a full check costs about a second.
+
+**Fully closed results** (`hyper_anneal.py`, annealing on $\log\lambda$; every accepted list checked against all stabilizer states):
+
+| $n$ | $k$ | best $\log_2(1/\lambda)$ | IN-SPAN exponent | IN-FID exponent ($\log R/\log k$) | run |
+|---|---|---|---|---|---|
+| 3 | 7 | 3.93 | 1.40 | | 6 restarts × 3000 steps |
+| 4 | 15 | 10.40 | 2.66 | 3.61 | 4 restarts × 3000 steps; list in `hyper-n4.txt`, re-verified closed by `verify_product.py` (margin $0.0077$) |
+| 5 | 31 | running | | | 1 restart × 3000 steps |
+
+- At $n=4$ this slightly beats the [[S44900]] witness (2.55 and 3.46). That is a constant, not the point; it will not be carded on its own.
+- What matters is the trend: $\log_2(1/\lambda)$ rose by $6.5$ from $n=3$ to $n=4$. If the closed optimum grew like $cn^2$, the exponent would diverge and IN-SPAN would fail. Two points cannot tell $cn^2$ from $cn$ with a constant offset. The $n=5$ point is needed.

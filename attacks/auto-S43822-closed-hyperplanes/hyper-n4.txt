@@ -1,0 +1,17 @@
+# closed hyperplane list, n=4, k=15, found by hyper_anneal.py 4 3000 4 1
+# letters 0 1 + - i j = |0>,|1>,|+>,|->,|+i>,|-i>, qubit 1 first
++-+1
+0-1+
+1ijj
+-10-
+1011
+i-0+
+0i00
++1i+
+ii+-
+10-0
+-00j
+i+i1
++j10
+j1+j
+0+-i
