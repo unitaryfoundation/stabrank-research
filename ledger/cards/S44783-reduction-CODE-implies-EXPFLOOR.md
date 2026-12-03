@@ -11,8 +11,8 @@ uses: [S44782]
 assumes: [S44781]
 concludes: [S44780]
 related: [S44621, S41668]
-proofs: [attacks/auto-S43822-singly-exponential-floor/03-code-projection.md]
-referees: [attacks/auto-S43822-singly-exponential-floor/05-referee-S44783.md]
+proofs: [attacks/auto-S43822-singly-exponential-floor/README.md#03-code-projection]
+referees: [attacks/auto-S43822-singly-exponential-floor/referees.md#05-referee-s44783]
 superseded_by:
 tags: [conditioning, reduction]
 lean:

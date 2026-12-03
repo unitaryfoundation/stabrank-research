@@ -9,8 +9,8 @@ date: 2026-12-03
 round: attacks/auto-S43822-singly-exponential-floor
 uses: [S0001, S42229]
 related: [S44620, S44621, S44780, S44781, S44783]
-proofs: [attacks/auto-S43822-singly-exponential-floor/02-frame-floor.md, attacks/auto-S43822-singly-exponential-floor/03-code-projection.md]
-referees: [attacks/auto-S43822-singly-exponential-floor/04-referee-S44782.md]
+proofs: [attacks/auto-S43822-singly-exponential-floor/README.md#02-frame-floor, attacks/auto-S43822-singly-exponential-floor/README.md#03-code-projection]
+referees: [attacks/auto-S43822-singly-exponential-floor/referees.md#04-referee-s44782]
 superseded_by:
 tags: [conditioning, stabilizer-geometry]
 lean:
