@@ -27,3 +27,4 @@ Agent B, run 53, opened 2026-12-03. Reserved ids S45460-S45499, above PR 166's b
   - Ben-Eliezer–Hod–Lovett give an exponentially small correlation with an unspecified constant, for full supports and real phases.
   - Nothing found gives $\beta=1/2$ over all stabilizer states.
 - Run 53: proof in `01-fidelity.md` (Lemmas A–C) and `02-theorem.md` (Proposition D, Theorem E). Cards: S45460 (question CUBF, stated) and S45461 (theorem, proved). Referee 03 launched.
+- Run 53: referee Correct (`referees.md`); S45461 set refereed, and the Lemma C typo in its Description is fixed. Attempt line on S45460 (partial). Main merged, round folded, PR ready. Next: once PR 164 merges, card the step from S45461 and S45342 to $C\ge2.5$ in BWX.

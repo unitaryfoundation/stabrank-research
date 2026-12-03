@@ -3,14 +3,14 @@ id: S45461
 aliases: [S45461]
 kind: theorem
 title: random cubic phase states have stabilizer fidelity at most 2^(-n/2 + 3 n^(2/3) + 2), hence extent at least 2^(n/2 - 3 n^(2/3) - 2), with probability at least 1 - 2^(-n)
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S45460-random-cubic-fidelity
 uses: [S2301]
 related: [S45460, S45100, S45103, S42214]
 proofs: [attacks/auto-S45460-random-cubic-fidelity/01-fidelity.md, attacks/auto-S45460-random-cubic-fidelity/02-theorem.md]
-referees: []
+referees: [attacks/auto-S45460-random-cubic-fidelity/03-referee-S45461.md]
 superseded_by:
 tags: [fidelity, extent, phase-state]
 lean:
@@ -26,7 +26,7 @@ $$F(u_p)\le2^{-n/2+3n^{2/3}+2}\qquad\text{and}\qquad\xi(u_p)\ge2^{\,n/2-3n^{2/3}
 
 **Proof** (`01-fidelity.md`, `02-theorem.md`).
 - **Lemma A (van der Corput on the support).** Take a stabilizer state $s$ with support $x_0+V$ and phase $i^l(-1)^q$. Then $|\langle s,u_p\rangle|^2\le2^{-n}\sum_{h\in V}2^{-r_h/2}$, where $r_h$ is the rank on $V$ of $T(h,\cdot,\cdot)$ and $T=D^3p$.
-- **Lemmas B, C.** A uniform alternating form has rank at most $e-k$ with probability at most $4\cdot2^{-k(k-1)/2}$. For independent $h_1,\dots,h_m\in V$, the forms $T(h_i,\cdot,\cdot)$ restricted to a complement of $\langle h_i\rangle$ are independent and uniform.
+- **Lemmas B, C.** A uniform alternating form has rank at most $e-k$ with probability at most $4\cdot2^{-k(k-1)/2}$. For independent $h_1,\dots,h_m\in V$, the forms $T(h_i,\cdot,\cdot)$ restricted to a complement $W$ of $\langle h_1,\dots,h_m\rangle$ in $V$ are independent and uniform.
 - **Proposition D.** A union bound over $V$ and over $t=\lceil3n^{2/3}\rceil$ independent vectors shows the following, with probability at least $1-2^{-n}$. On every subspace, the $h$ with $r_h\le\dim V-2t$ span less than $t$ dimensions.
 - **Conclusion.** Then $\sum_h2^{-r_h/2}\le2^{d/2+t+1}$, and $\xi\ge1/F$ (NORM-BASED).
 
@@ -43,3 +43,4 @@ Proof files above.
 ## History
 
 - 2026-12-03 proved by agent B (claim S45460, PR 167, run 53).
+- 2026-12-03 refereed: Correct (`03-referee-S45461.md`, fresh-context referee). The event depends only on the cubic coefficients, so the lower-degree part may be arbitrary. The constant $3$ in $t$ is generous (about $1.3$ suffices). The referee flagged a typo in this Description's Lemma C bullet: the complement must be of the span of all $h_i$, as `01-fidelity.md` has it. The prover fixed it.
