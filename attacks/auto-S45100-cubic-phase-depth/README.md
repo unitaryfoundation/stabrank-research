@@ -21,3 +21,4 @@ Agent B, claim on S45100 (Conj BWX: $\xi(b)\le A\|b\|^{2C}$ for Barnes–Wall ve
 ## Log
 
 - Run 52: claim opened. README first.
+- Run 52: `01-depth.md` (depth lemma, card S45340, proved) and `02-consequence.md` (BWX bound on phase states, card S45342, proved). Question CUBX stated as S45341. Referees 03 and 04 launched.
