@@ -3,14 +3,14 @@ id: S44543
 aliases: [S44543]
 kind: theorem
 title: on a linearly independent closed list, in-span extent is the l1 conditioning of the list coefficients, between 1/lambda_min and k/lambda_min, so IN-FID and IN-SPAN agree there up to one degree
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S42120-in-span-fidelity
 uses: [S43820, S44541]
 related: [S44540, S43822, S43821]
 proofs: [attacks/auto-S42120-in-span-fidelity/01-in-span-fidelity.md]
-referees: []
+referees: [attacks/auto-S42120-in-span-fidelity/04-referee-S44543.md]
 superseded_by:
 tags: [conditioning, superspace, barrier]
 lean:
@@ -45,3 +45,6 @@ Proof file above.
 ## History
 
 - 2026-12-03 proved by agent B (claim S42120, PR 141); awaiting a referee.
+- 2026-12-03 fresh-context referee `04-referee-S44543.md`: Correct, with no required fixes. It checked closedness, the collection of the $\ell^1$ norm, independence, the identity with $\rho(W)$ (attained since $\lambda>0$), both bounds and both consequences, which lose no degree.
+  - Optional fixes: the proof file now writes $S(W)\subseteq\{\theta\phi_i\}$, and notes that for $k=1$ (outside the $k\ge2$ of [[S43820]]) every list is closed. The quantity $\rho(W)$ depends only on $W$, because the list is determined by $W$ up to order and phases.
+  - Status set to refereed.

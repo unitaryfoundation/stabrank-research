@@ -3,7 +3,7 @@ id: S44541
 aliases: [S44541]
 kind: theorem
 title: reduction - IN-FID (S44540) with constants A, C is equivalent to in-span extent at most A k^C, and gives S_opt(k) <= A k^C, a positive answer to S42120
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S42120-in-span-fidelity
@@ -12,7 +12,7 @@ assumes: [S44540]
 concludes: [S42120]
 related: [S43823, S43822, S42121]
 proofs: [attacks/auto-S42120-in-span-fidelity/01-in-span-fidelity.md]
-referees: []
+referees: [attacks/auto-S42120-in-span-fidelity/02-referee-S44541.md]
 superseded_by:
 tags: [extent, rank-extent, conditioning, reduction]
 lean:
@@ -45,3 +45,6 @@ Proof file above.
 ## History
 
 - 2026-12-03 proved by agent B (claim S42120, PR 141); awaiting a referee.
+- 2026-12-03 fresh-context referee `02-referee-S44541.md`: Correct, with no required fixes. It checked Lemma 1, both directions of (1) for each $(W,k)$ (dependent or repeated lists, $v=0$), part (2) with $k'\le k$ and $C\ge0$, the $C=0$ remark, and that $\xi_W$ and $\xi$ match $\Lambda_S^2$ of [[S2301]].
+  - Optional readings, added here since the Statement is sealed: stabilizer states differing by a phase are merged, so the minimum defining $\xi_W$ is over the finite set of rays in $W$ and is attained; the terms of a rank decomposition are taken as unit vectors; $k'\ge1$ because $v\ne0$; part (2) is for every $n\ge1$ and $k\ge1$.
+  - Status set to refereed.

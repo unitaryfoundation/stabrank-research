@@ -21,4 +21,5 @@ Planned steps:
 - Run 41: claim opened (PR 141). Proofs in `01-in-span-fidelity.md`: Lemma 1 (duality), Theorem 2 (IN-FID iff polynomial in-span extent), Theorem 3 (IN-FID implies S42120, same degree), Theorem 4 (IN-SPAN implies IN-FID, degree +1), Theorem 5 (closed lists: in-span extent is the $\ell^1$ conditioning, between $1/\lambda$ and $k/\lambda$).
   - Cards: S44540 (question IN-FID), S44541 (Theorems 2 and 3), S44542 (Theorem 4), S44543 (Theorem 5). The build is clean.
   - Fresh-context referees launched: `02-referee-S44541.md`, and `03-`/`04-` for S44542 and S44543.
-- Next: act on the verdicts; then attack IN-FID on spans with many in-span states (code spaces, where IN-SPAN and IN-FID may differ), or look for a converse from S42120.
+- Verdicts: S44541, S44542 and S44543 are all Correct, with optional fixes only. Their readings are recorded in each card's History, and the proof file now has $\subseteq$ in Theorem 5. The three cards are refereed.
+- For a later claim: then attack IN-FID on spans with many in-span states (code spaces, where IN-SPAN and IN-FID may differ), or look for a converse from S42120.

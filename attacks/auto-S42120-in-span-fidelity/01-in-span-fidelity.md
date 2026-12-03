@@ -69,7 +69,7 @@ $$\rho(W)=\max_{c\ne0}\frac{\|c\|_1^2}{c^*Gc}.$$
 Then $\xi_W(\sum_ic_i\phi_i)=\|c\|_1^2$ for every $c$, $\sup_{0\ne v\in W}\xi_W(v)/\|v\|^2=\rho(W)$, and $\lambda^{-1}\le\rho(W)\le k\lambda^{-1}$.
 
 *Proof.*
-- By closedness, $S(W)=\{\theta\phi_i:|\theta|=1,i\le k\}$. A decomposition over $S(W)$ therefore collects into $v=\sum_ic'_i\phi_i$ with $|c'_i|\le$ the sum of the moduli used on $\phi_i$'s ray.
+- By closedness, $S(W)\subseteq\{\theta\phi_i:|\theta|=1,i\le k\}$. (For $k=1$ every list is closed: a stabilizer state in a line is a multiple of $\phi_1$.) A decomposition over $S(W)$ therefore collects into $v=\sum_ic'_i\phi_i$ with $|c'_i|\le$ the sum of the moduli used on $\phi_i$'s ray.
 - By independence, $c'=c$. So $\xi_W(v)\ge\|c\|_1^2$, and the decomposition $c$ itself attains it.
 - $\|v\|^2=c^*Gc$, which gives the formula for the supremum.
 - Lower bound: take $c$ a unit eigenvector for $\lambda$; then $\|c\|_1^2\ge\|c\|_2^2=1$ and $c^*Gc=\lambda$.
