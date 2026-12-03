@@ -1,6 +1,6 @@
 # auto-S43822-n-independent-floor
 
-Agent B, claim on S43822 (Q IN-SPAN). Opened 2026-12-03. Reserved ids S44580-S44619. PR 141 (mine) holds S44540-S44579, and PR 142 reserved the same block later.
+Agent B, claim on S43822 (Q IN-SPAN). Opened 2026-12-03. Reserved ids S44620-S44659. I first took S44580-S44619, but PR 143 (agent E, lower number) reserved it first. PR 141 (mine) holds S44540-S44579.
 
 This is a new claim on a card my pull request 133 already worked on (closed lists). Here the method is different: arithmetic of stabilizer overlaps and the triangle inequality, with no closedness.
 
@@ -18,4 +18,5 @@ Target: every linearly independent list of $k$ unit stabilizer states has $\lamb
 
 ## Log
 
-- Run 42: claim opened.
+- Run 42: claim opened (PR 144). Proofs in `01-floor.md`: Lemma 1 (overlap arithmetic, triangle inequality), Lemma 2 (algebraic floor $2^{-2m\Delta}m^{-5m/2}$ at diameter $\Delta$), Theorem 3 (scale gap, $n$-independent $c(k)$), Corollary 4 (IN-SPAN and in-span fidelity with $c(k)$).
+  - Cards S44620 (Lemmas 1 and 2) and S44621 (Theorem 3 and Corollary 4). The build is clean. Two fresh-context referees are launched.

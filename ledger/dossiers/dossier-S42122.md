@@ -86,5 +86,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2403 cards; by this card's tags: [[object-S0001--extent|extent]] (79), [[object-S0001--rank-extent|rank-extent]] (40)
+- [[object-S0001]] stabilizer rank chi and the T state: 2408 cards; by this card's tags: [[object-S0001--extent|extent]] (80), [[object-S0001--rank-extent|rank-extent]] (40)
 

@@ -159,8 +159,6 @@ _no live card lists it in `uses`_
 - [[S42231-pauli-distribution-rank-relaxation-and-rigidity|S42231]] **refereed** Pauli-distribution rank - chi^Xi_t(psi), the least rank of a state whose Pauli distribution is within total variation t of that of psi, satisfies chi^Xi_(sqrt2 delta) <= chi_delta; it is exact at t = 0 for T powers (Xi_f = Xi_(T^n) only for Pauli images of T^n); and TV <= t forces every one-qubit marginal to have purity >= 1 - 2t (theorem)
 - [[S42232-Q-PDR-pauli-distribution-rank-of-T-powers-superquadratic|S42232]] **open** Q PDR - is the Pauli-distribution rank of T powers superquadratic, chi^Xi_(n^(-C))(T^n) >= n^(2+eps) (question)
 - [[S42234-pauli-distribution-stability-of-T-powers-with-loss-2n|S42234]] **refereed** Pauli-distribution stability of T powers with loss 2n - if the Pauli distribution of f is within total variation t of that of T^n, some Pauli image Q T^n has fidelity at least 1 - 2nt with f, so chi(f) >= chi_delta(T^n) whenever 2nt <= delta^2 (theorem)
-- [[S42235-Conj-LIN-D-linearity-test-on-Z-free-Pauli-strings-is-stable|S42235]] **open** Conj LIN_D - the T-weighted linearity test on Z-free Pauli strings D = {I,X,Y}^n is stable with a constant independent of n (conjecture)
-- [[S42236-Conj-STAB-uniform-Pauli-distribution-stability-of-T-powers|S42236]] **open** Conj STAB - uniform Pauli-distribution stability of T powers, 1 - max_Q |<f|Q T^n>|^2 <= K TV(Xi_f, Xi_(T^n)) with K independent of n (conjecture)
 - [[S42237-reduction-LIN-D-implies-STAB|S42237]] **refereed** reduction - the linearity test LIN_D (S42235) with constant K gives uniform Pauli-distribution stability STAB (S42236) with constant 2 + 6K (theorem)
 - [[S42900-Conj-CAP-gamma-capture-of-T-powers-by-d-dimensional-stabilizer-spans|S42900]] **open** Conj CAP_gamma - a d-dimensional stabilizer span captures at most 2^(C d^gamma) F^n of T^n, gamma < 1/2, independent of n (conjecture)
 - [[S42943-reduction-CAP-poly-implies-TE|S42943]] **refereed** reduction - CAP_poly (S42940) implies TE (S41583), with B = 2 and c' = beta/(2C) (theorem)
@@ -170,17 +168,22 @@ _no live card lists it in `uses`_
 - [[S43621-reduction-FLR-implies-ESR|S43621]] **refereed** reduction - FLR (S42132) implies ESR (S43620) with the same eps and any c' in (0,theta) with c' >= c, since the normalised projection of T^m onto a near-capturing span has fidelity below 2^(-cm) (theorem)
 - [[S43860-orthonormal-pauli-split-frames-for-block-product-stabilizer-spans|S43860]] **refereed** orthonormal Pauli-split frames for block-product spans - k stabilizer states that are products over a fixed partition into blocks of at most b qubits span a subspace of the span of at most sum_(i <= d) C(n,i) orthonormal block-product stabilizer states, d <= (2^(b+1)+2) ln k (theorem)
 - [[S43861-block-local-capture-of-T-powers-needs-exp-n-over-2-to-b-log-n-terms|S43861]] **refereed** block-local capture of T powers - a span of k Clifford images of block-product stabilizer states (one partition, blocks of at most b qubits) capturing 1 - delta^2 of T^n has (2^(b+1)+2) ln k log2(n+1) >= n log2(4 - 2 sqrt2) + log2(1 - delta^2), superpolynomial at fixed error for b <= log2 n - 3 log2 log2 n (theorem)
+- [[S43900-heavy-paulis-and-orthonormal-frames-for-lists-of-bounded-block-entanglement|S43900]] **refereed** heavy Paulis and orthonormal frames for lists of bounded block entanglement - if every term has total entanglement at most W across the blocks of a partition into blocks of at most l qubits, some in-block Pauli fixes k/(2 4^l) of k terms when n >= 2W, and the span lies in the span of at most 2^(2W) (n+1)^(4^(l+1) ln k) orthonormal stabilizer states (theorem)
+- [[S43901-capture-of-T-powers-by-low-block-entanglement-terms-needs-superpolynomially-many|S43901]] **refereed** capture of T powers by terms of low block entanglement - Clifford images of k stabilizer states of block entanglement at most W (blocks of at most l qubits) capturing 1 - delta^2 of T^n have 2W + 4^(l+1) ln k log2(n+1) >= n log2(4 - 2 sqrt2) + log2(1 - delta^2), superpolynomial k at fixed error for W <= n/10 and 4^l << n/log^4 n, including log-depth 1D and sqrt-log-depth 2D local Clifford circuit outputs (theorem)
+- [[S43942-STAB-holds-with-K-152|S43942]] **refereed** STAB holds with K = 152 - uniform Pauli-distribution stability of T powers, 1 - max_Q |<f|Q T^n>|^2 <= 152 TV(Xi_f, Xi_(T^n)) for every n (theorem)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
 - [[S42005-Q-do-bilinear-rank-methods-certify-unbounded-stabilizer-rank|S42005]] **deprecated** Q - is the ratio R_2 / C_2 of a bilinear rank method bounded - largest rank of Phi(psi x psi) against largest rank on products of two stabilizer states (question), superseded by [[S42006-multilinear-rank-methods-ratio-below-two-to-the-k|S42006]]
+- [[S42235-Conj-LIN-D-linearity-test-on-Z-free-Pauli-strings-is-stable|S42235]] **deprecated** Conj LIN_D - the T-weighted linearity test on Z-free Pauli strings D = {I,X,Y}^n is stable with a constant independent of n (conjecture), superseded by [[S43941-LIN-D-holds-with-K-25|S43941]]
+- [[S42236-Conj-STAB-uniform-Pauli-distribution-stability-of-T-powers|S42236]] **deprecated** Conj STAB - uniform Pauli-distribution stability of T powers, 1 - max_Q |<f|Q T^n>|^2 <= K TV(Xi_f, Xi_(T^n)) with K independent of n (conjecture), superseded by [[S43942-STAB-holds-with-K-152|S43942]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 238 cards; by this card's tags: [[object-S0040--t-state|t-state]] (73), [[object-S0040--approximate-rank|approximate-rank]] (72), [[object-S0040--lower-bound|lower-bound]] (33)
-- [[object-S0001]] stabilizer rank chi and the T state: 2403 cards; by this card's tags: [[object-S0001--approximate-rank|approximate-rank]] (82)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 240 cards; by this card's tags: [[object-S0040--t-state|t-state]] (75), [[object-S0040--approximate-rank|approximate-rank]] (74), [[object-S0040--lower-bound|lower-bound]] (34)
+- [[object-S0001]] stabilizer rank chi and the T state: 2408 cards; by this card's tags: [[object-S0001--approximate-rank|approximate-rank]] (84)
 
