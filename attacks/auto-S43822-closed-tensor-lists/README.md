@@ -44,3 +44,7 @@ Link to the goal: IN-SPAN $\Rightarrow$ S42120 (S43823, refereed) $\Rightarrow$ 
     - (i) Split one coordinate: $Q=\|c_0\|_M^2+\|c_1\|_M^2+2\mu\,\mathrm{Re}\langle c_0,c_1\rangle_M$. Using only $\lambda_{\min}$ of the halves, unbalanced splits (a singleton inside a big half) lose a constant factor, so the bound decays exponentially. The hypothesis "$K_W\succeq g(|W|)I$" does not induct.
     - (ii) Diagonal hypothesis $K_W\succeq\mathrm{diag}((1-\mu)^{\mathrm{depth}(x)})$ along a coordinate decision tree: true trees on $\{0,e_1,\dots,e_{k-1}\}$ are paths of depth $k-1$, so this fails too.
     - (iii) Candidate that tensorizes in form: $Q(c)\ge\|c\|_2^{2+2\gamma}\|c\|_1^{-2\gamma}$ with $\gamma=\log_2\frac1{1-\mu}$, which gives WORD by $\|c\|_1^2\le k\|c\|_2^2$. It is checked at $m=1$ at a few points with equality at $(1,0)$ and $(1,-1)$. Whether it holds for non-product $c$ is open; inequalities of this shape need not tensorize.
+  - (iii) checked numerically (Nelder–Mead, 300 starts): the minimum ratio is exactly $1$ at $m=2,3$ ($\mu=2^{-3/2}$) and at $m=2$ ($\mu=0.9$), attained at point masses and signed subcubes.
+  - The two-point inequality $(1-\mu)[F(x)+F(y)]+\mu F(x+y)\ge F(x\oplus y)$, with $F=\|\cdot\|_2^{2+2\gamma}/\|\cdot\|_1^{2\gamma}$, that a naive tensorization of (iii) needs is false: the minimum is $0.9966$ at $x=(-0.154,-1,-0.154)$, $y=(0,0.53,0)$.
+  - The operator form $\|K^{-1/2}\|_{s\to2}\le1$, which tensorizes, is false at $m=1$.
+  - A fresh-context subagent is attempting a proof, in `02-word-proof.md`.
