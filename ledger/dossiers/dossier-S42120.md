@@ -127,6 +127,7 @@ _no live card lists it in `uses`_
 - [[S43742-Conj-HF-every-stabilizer-span-has-a-polynomial-well-conditioned-stabilizer-frame|S43742]] **open** Conj HF - every span of t stabilizer states lies in the span of at most A t^C unit stabilizer states whose Gram matrix has smallest eigenvalue at least 1/(A t^C) (conjecture)
 - [[S43822-Q-IN-SPAN-well-conditioned-stabilizer-basis-inside-every-stabilizer-span|S43822]] **open** Q IN-SPAN - does every span of k stabilizer states have a basis of stabilizer states lying in the span with least Gram eigenvalue at least A^(-1) k^(-C) (question)
 - [[S43860-orthonormal-pauli-split-frames-for-block-product-stabilizer-spans|S43860]] **refereed** orthonormal Pauli-split frames for block-product spans - k stabilizer states that are products over a fixed partition into blocks of at most b qubits span a subspace of the span of at most sum_(i <= d) C(n,i) orthonormal block-product stabilizer states, d <= (2^(b+1)+2) ln k (theorem)
+- [[S43900-heavy-paulis-and-orthonormal-frames-for-lists-of-bounded-block-entanglement|S43900]] **refereed** heavy Paulis and orthonormal frames for lists of bounded block entanglement - if every term has total entanglement at most W across the blocks of a partition into blocks of at most l qubits, some in-block Pauli fixes k/(2 4^l) of k terms when n >= 2W, and the span lies in the span of at most 2^(2W) (n+1)^(4^(l+1) ln k) orthonormal stabilizer states (theorem)
 
 ## Dead ends nearby
 
@@ -138,5 +139,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2403 cards; by this card's tags: [[object-S0001--extent|extent]] (79), [[object-S0001--rank-extent|rank-extent]] (40), [[object-S0001--sinha-lovitz|sinha-lovitz]] (51)
+- [[object-S0001]] stabilizer rank chi and the T state: 2408 cards; by this card's tags: [[object-S0001--extent|extent]] (80), [[object-S0001--rank-extent|rank-extent]] (40), [[object-S0001--sinha-lovitz|sinha-lovitz]] (51)
 

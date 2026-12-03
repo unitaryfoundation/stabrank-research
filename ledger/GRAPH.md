@@ -3216,8 +3216,8 @@ graph LR
   S42232["S42232 Q PDR - is the Pauli-distribution rank of T powers superquadratic, chi^Xi_(n^(-C))(T^n) ≥ n^(2+eps)"]:::open
   S42233["S42233 reduction - PDR (S42232, superquadratic Pauli-distribution rank of T powers at polynomially small total variation) implies the fixed-error goal S41800"]:::refereed
   S42234["S42234 Pauli-distribution stability of T powers with loss 2n - if the Pauli distribution of f is within total variation t of that of T^n, some Pauli image Q T^n has fidelity at least 1 - 2nt with f, so chi(f) ≥ chi_delta(T^n) whenever 2nt ≤ delta^2"]:::refereed
-  S42235["S42235 Conj LIN_D - the T-weighted linearity test on Z-free Pauli strings D = {I,X,Y}^n is stable with a constant independent of n"]:::open
-  S42236["S42236 Conj STAB - uniform Pauli-distribution stability of T powers, 1 - max_Q |‹f|Q T^n›|^2 ≤ K TV(Xi_f, Xi_(T^n)) with K independent of n"]:::open
+  S42235["S42235 Conj LIN_D - the T-weighted linearity test on Z-free Pauli strings D = {I,X,Y}^n is stable with a constant independent of n"]:::deprecated
+  S42236["S42236 Conj STAB - uniform Pauli-distribution stability of T powers, 1 - max_Q |‹f|Q T^n›|^2 ≤ K TV(Xi_f, Xi_(T^n)) with K independent of n"]:::deprecated
   S42237["S42237 reduction - the linearity test LIN_D (S42235) with constant K gives uniform Pauli-distribution stability STAB (S42236) with constant 2 + 6K"]:::refereed
   S42260["S42260 barrier - the AND state, the check state |00›+|01›+|10› and the B(3,1) gadget each need four T states as single postselected-Clifford images, so gate-by-gate gadgets cannot lower the AND threshold 0.4104"]:::refereed
   S42261["S42261 the weighted check state 2|00›+sqrt2|01›+sqrt2|10› is an output on two T states, and no vector with support {00,01,10} is an image of one"]:::refereed
@@ -3311,6 +3311,13 @@ graph LR
   S43823["S43823 reduction - IN-SPAN (S43822) with constants A, C gives S_opt(k) ≤ A k^(C+1), a positive answer to S42120"]:::refereed
   S43860["S43860 orthonormal Pauli-split frames for block-product spans - k stabilizer states that are products over a fixed partition into blocks of at most b qubits span a subspace of the span of at most sum_(i ≤ d) C(n,i) orthonormal block-product stabilizer states, d ≤ (2^(b+1)+2) ln k"]:::refereed
   S43861["S43861 block-local capture of T powers - a span of k Clifford images of block-product stabilizer states (one partition, blocks of at most b qubits) capturing 1 - delta^2 of T^n has (2^(b+1)+2) ln k log2(n+1) ≥ n log2(4 - 2 sqrt2) + log2(1 - delta^2), superpolynomial at fixed error for b ≤ log2 n - 3 log2 log2 n"]:::refereed
+  S43900["S43900 heavy Paulis and orthonormal frames for lists of bounded block entanglement - if every term has total entanglement at most W across the blocks of a partition into blocks of at most l qubits, some in-block Pauli fixes k/(2 4^l) of k terms when n ≥ 2W, and the span lies in the span of at most 2^(2W) (n+1)^(4^(l+1) ln k) orthonormal stabilizer states"]:::refereed
+  S43901["S43901 capture of T powers by terms of low block entanglement - Clifford images of k stabilizer states of block entanglement at most W (blocks of at most l qubits) capturing 1 - delta^2 of T^n have 2W + 4^(l+1) ln k log2(n+1) ≥ n log2(4 - 2 sqrt2) + log2(1 - delta^2), superpolynomial k at fixed error for W ≤ n/10 and 4^l ‹‹ n/log^4 n, including log-depth 1D and sqrt-log-depth 2D local Clifford circuit outputs"]:::refereed
+  S43940["S43940 Two-step agreement - decodings of the label cubes {X,Y}^n that agree on shared labels for 3/4-coupled pairs are 4 eta-close to a section c_i(l_i), with no loss in n"]:::refereed
+  S43941["S43941 LIN_D holds with K = 25 - the T-weighted linearity test on Z-free Pauli strings {I,X,Y}^n is stable with a constant independent of n"]:::refereed
+  S43942["S43942 STAB holds with K = 152 - uniform Pauli-distribution stability of T powers, 1 - max_Q |‹f|Q T^n›|^2 ≤ 152 TV(Xi_f, Xi_(T^n)) for every n"]:::refereed
+  S43980["S43980 gamma(4,5) = 6 - W_4 (x) W_5 has stabilizer rank six, so the product construction is optimal and gamma(a,b) ≥ 6 for a ≥ 4, b ≥ 5"]:::refereed
+  S43981["S43981 g_2 (x) g_4 has exactly 3,892 and g_2 (x) g_5 exactly 40 optimal five-term decompositions - the complete lists at (3,5) and (3,6)"]:::refereed
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -34672,6 +34679,59 @@ graph LR
   S2305 -.-> S43861
   S41811 -.-> S43861
   S0011 -.-> S43861
+  S0001 --> S43900
+  S2301 --> S43900
+  S40887 --> S43900
+  S4581 -.-> S43900
+  S4555 -.-> S43900
+  S4544 -.-> S43900
+  S43380 -.-> S43900
+  S42120 -.-> S43900
+  S41800 -.-> S43900
+  S43860 -.-> S43900
+  S0001 --> S43901
+  S0040 --> S43901
+  S4550 --> S43901
+  S43900 --> S43901
+  S41800 -.-> S43901
+  S4581 -.-> S43901
+  S41811 -.-> S43901
+  S4544 -.-> S43901
+  S42235 -.-> S43940
+  S42236 -.-> S43940
+  S42237 -.-> S43940
+  S43940 --> S43941
+  S42235 -.-> S43941
+  S42236 -.-> S43941
+  S42237 -.-> S43941
+  S42234 --> S43942
+  S42237 --> S43942
+  S43941 --> S43942
+  S42236 -.-> S43942
+  S41800 -.-> S43942
+  S0001 --> S43980
+  S0004 --> S43980
+  S0301 --> S43980
+  S0318 --> S43980
+  S0326 --> S43980
+  S0373 --> S43980
+  S0324 -.-> S43980
+  S0339 -.-> S43980
+  S0372 -.-> S43980
+  S34161 -.-> S43980
+  S0321 -.-> S43980
+  S43981 -.-> S43980
+  S0001 --> S43981
+  S0004 --> S43981
+  S0301 --> S43981
+  S0318 --> S43981
+  S0326 --> S43981
+  S0373 --> S43981
+  S43980 -.-> S43981
+  S0324 -.-> S43981
+  S0321 -.-> S43981
+  S0325 -.-> S43981
+  S0372 -.-> S43981
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000
