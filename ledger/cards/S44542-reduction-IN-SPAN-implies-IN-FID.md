@@ -11,8 +11,8 @@ uses: [S0001]
 assumes: [S43822]
 concludes: [S44540]
 related: [S43823, S44541]
-proofs: [attacks/auto-S42120-in-span-fidelity/01-in-span-fidelity.md]
-referees: [attacks/auto-S42120-in-span-fidelity/03-referee-S44542.md]
+proofs: [attacks/auto-S42120-in-span-fidelity/README.md#01-in-span-fidelity]
+referees: [attacks/auto-S42120-in-span-fidelity/referees.md#03-referee-s44542]
 superseded_by:
 tags: [conditioning, reduction]
 lean:
@@ -25,7 +25,7 @@ If [[S43822]] has a positive answer with constants $(A,C)$, then [[S44540]] has 
 
 ## Description
 
-**Proof** (`attacks/auto-S42120-in-span-fidelity/01-in-span-fidelity.md`, Theorem 4). NORM-BASED.
+**Proof** (`attacks/auto-S42120-in-span-fidelity/README.md#01-in-span-fidelity`, Theorem 4). NORM-BASED.
 - Take the in-span basis $b_1,\dots,b_d$ ($d\le k$) given by [[S43822]], with Gram $G$ and $\lambda=\lambda_{\min}(G)\ge A^{-1}k^{-C}$. Write $u=\sum c_ib_i$, so $c^*Gc=1$.
 - The overlaps are $g=Gc$. Since $G^2\succeq\lambda G$, $\|g\|^2=c^*G^2c\ge\lambda$.
 - So some $b_i$ has $|\langle b_i|u\rangle|^2\ge\lambda/d\ge A^{-1}k^{-C-1}$.

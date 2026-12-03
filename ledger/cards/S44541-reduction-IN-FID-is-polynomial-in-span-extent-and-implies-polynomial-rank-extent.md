@@ -11,8 +11,8 @@ uses: [S0001, S2301]
 assumes: [S44540]
 concludes: [S42120]
 related: [S43823, S43822, S42121]
-proofs: [attacks/auto-S42120-in-span-fidelity/01-in-span-fidelity.md]
-referees: [attacks/auto-S42120-in-span-fidelity/02-referee-S44541.md]
+proofs: [attacks/auto-S42120-in-span-fidelity/README.md#01-in-span-fidelity]
+referees: [attacks/auto-S42120-in-span-fidelity/referees.md#02-referee-s44541]
 superseded_by:
 tags: [extent, rank-extent, conditioning, reduction]
 lean:
@@ -30,7 +30,7 @@ For a subspace $W$ of $(\mathbb C^2)^{\otimes n}$ let $\xi_W(v)=\min\{(\sum_s|c_
 
 ## Description
 
-**Proof** (`attacks/auto-S42120-in-span-fidelity/01-in-span-fidelity.md`, Lemma 1 and Theorems 2 and 3).
+**Proof** (`attacks/auto-S42120-in-span-fidelity/README.md#01-in-span-fidelity`, Lemma 1 and Theorems 2 and 3).
 - Lemma 1 is atomic-norm duality: for a finite spanning set $X$ of unit vectors in $E$, the least $\ell^1$ norm of a decomposition of $v$ equals $\max_{\omega\ne0}|\langle\omega|v\rangle|/\max_{x\in X}|\langle\omega|x\rangle|$. It follows from the supporting hyperplane theorem and the phase invariance of the unit ball.
 - (a)$\Rightarrow$(b): apply Lemma 1 inside $W$ with $X$ the stabilizer states of $W$. Bound the denominator by (a) and the numerator by Cauchy–Schwarz.
 - (b)$\Rightarrow$(a): $1=\langle u|u\rangle=\sum c_s\langle u|s\rangle\le\sqrt{\xi_W(u)}\max_s|\langle s|u\rangle|$.

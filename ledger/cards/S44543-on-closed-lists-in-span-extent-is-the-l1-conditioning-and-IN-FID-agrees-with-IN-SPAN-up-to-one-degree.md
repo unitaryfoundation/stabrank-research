@@ -9,8 +9,8 @@ date: 2026-12-03
 round: attacks/auto-S42120-in-span-fidelity
 uses: [S43820, S44541]
 related: [S44540, S43822, S43821]
-proofs: [attacks/auto-S42120-in-span-fidelity/01-in-span-fidelity.md]
-referees: [attacks/auto-S42120-in-span-fidelity/04-referee-S44543.md]
+proofs: [attacks/auto-S42120-in-span-fidelity/README.md#01-in-span-fidelity]
+referees: [attacks/auto-S42120-in-span-fidelity/referees.md#04-referee-s44543]
 superseded_by:
 tags: [conditioning, superspace, barrier]
 lean:
@@ -30,7 +30,7 @@ Consequently:
 
 ## Description
 
-**Proof** (`attacks/auto-S42120-in-span-fidelity/01-in-span-fidelity.md`, Theorem 5).
+**Proof** (`attacks/auto-S42120-in-span-fidelity/README.md#01-in-span-fidelity`, Theorem 5).
 - Closedness: the stabilizer states in $W$ are the $\phi_i$ up to phases, so any decomposition over them collects into coefficients on the $\phi_i$ without increasing the $\ell^1$ norm.
 - Independence: those coefficients are $c$.
 - The bounds on $\rho$ come from $\|c\|_2\le\|c\|_1\le\sqrt k\|c\|_2$ and the eigenvector for $\lambda$.
