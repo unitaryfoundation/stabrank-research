@@ -18,4 +18,9 @@ Expected outcome: a reduction between open cards. PDR is the goal restated, so i
 
 ## Log
 
-- 2026-12-03 run 33: claimed.
+- 2026-12-03 run 33: claimed (PR 146).
+- 2026-12-03 run 33: `01-pdr-equivalence.md`.
+  - Theorem A, the sandwich, is carded as S44700.
+  - Theorem B, the goal implies PDR for every $C>0$, is carded as S44701.
+  - Remark 2: the constant-total-variation equivalence.
+  - One fresh-context referee was started on both cards.
