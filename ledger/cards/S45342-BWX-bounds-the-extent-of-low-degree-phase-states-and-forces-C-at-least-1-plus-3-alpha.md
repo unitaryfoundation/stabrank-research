@@ -9,8 +9,8 @@ date: 2026-12-03
 round: attacks/auto-S45100-cubic-phase-depth
 uses: [S2301, S45340]
 related: [S45100, S45341, S45103, S43110, S42214]
-proofs: [attacks/auto-S45100-cubic-phase-depth/02-consequence.md]
-referees: [attacks/auto-S45100-cubic-phase-depth/04-referee-S45342.md]
+proofs: [attacks/auto-S45100-cubic-phase-depth/README.md#02-consequence]
+referees: [attacks/auto-S45100-cubic-phase-depth/referees.md#04-referee-s45342]
 superseded_by:
 tags: [reduction, extent, phase-state, lattice]
 lean:

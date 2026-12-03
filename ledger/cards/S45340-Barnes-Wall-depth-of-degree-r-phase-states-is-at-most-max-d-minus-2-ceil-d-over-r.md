@@ -9,8 +9,8 @@ date: 2026-12-03
 round: attacks/auto-S45100-cubic-phase-depth
 uses: [S45101]
 related: [S45100, S45341, S45342]
-proofs: [attacks/auto-S45100-cubic-phase-depth/01-depth.md]
-referees: [attacks/auto-S45100-cubic-phase-depth/03-referee-S45340.md]
+proofs: [attacks/auto-S45100-cubic-phase-depth/README.md#01-depth]
+referees: [attacks/auto-S45100-cubic-phase-depth/referees.md#03-referee-s45340]
 superseded_by:
 tags: [lattice, phase-state, barnes-wall]
 lean:
