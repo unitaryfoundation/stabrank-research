@@ -18,6 +18,7 @@
 
 - Run 27: claim opened.
 - Run 27: the normal of the $k=15$ witness is generic (section 01). Switched to closed lists built level by level, certified by a closedness lemma that needs no enumeration (section 02). Searches up to $m=9$ (section 03): the residual weight $\delta$ stalls near $0.4$, so no exponential family yet.
+- Run 28: dropped orthogonality and chased the residual (section 04). The relative gain decays and $\delta\approx0.27$ at $m=11$. Still no exponential family. Next: either prove the residual obstruction as a barrier, or close with attempt lines.
 
 ## 01 The normal of the $k=15$ witness
 
@@ -68,3 +69,20 @@ Then the only stabilizer rays in $V+\mathbb Ce$ are those of $L$ and $e$.
 **Kraft obstruction for a natural design.** Take real linear-phase states $e_d=2^{-j_d/2}\sum_{x\in A_d}(-1)^{\ell_d\cdot x}|x\rangle$ whose supports share a flag of directions, $A_d\supseteq\operatorname{span}(a_1,\dots,a_{j_d-1})$. Suppose orthogonality comes only from those directions. Then pairwise orthogonality makes the patterns $(\ell_d\cdot a_i)_{i<j_d}$ a prefix-free code. By Kraft, $\sum_d2^{-(j_d-1)}\le1$, so $\delta\ge1/2$. A construction must therefore get orthogonality from the new directions as well.
 
 **Next.** Build orthogonality in by design rather than by random draws, for example by pairing each new direction with an earlier state so that the phases cancel on the intersection. Then recheck the level constraint above.
+
+## 04 Dropping orthogonality: residual chasing (run 28)
+
+Orthogonality is not needed. Let $E$ be the list without $s^*$, $r=s^*-P_Es^*$ and $\delta=\|r\|^2$; the bound $F(W)\le\delta$ of section 03 holds for any $E$. Add $e=(g\otimes|0\rangle_d+g\otimes|1\rangle_d)/\sqrt2$, with $g$ a unit stabilizer state on qubits $1,\dots,d-1$ of any support. Let $g_\perp=g-P_Eg$. Since the half $x_d=1$ is orthogonal to everything before,
+$$\delta_{\rm new}=\delta-\frac{|\langle g|r\rangle|^2}{1+\|g_\perp\|^2}.$$
+Because $\|g_\perp\|^2\ge|\langle g|\hat r\rangle|^2$, each step removes at most half of $\delta$, as in section 03. A geometric decay needs, at every level, a stabilizer state $g$ with fidelity bounded below with the current normalised residual $\hat r$ that passes lemma 02.1.
+
+`greedy2.py` hill-climbs over $(\text{support},\ell,Q)$ to maximise this gain, then takes the best candidate that passes lemma 02.1. Closedness agreed with the streaming check at $m=4,5$. Run with seed 2, 40 restarts of 3000 steps:
+
+| $d$ | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
+|---|---|---|---|---|---|---|---|---|
+| $\delta$ | 0.875 | 0.667 | 0.542 | 0.453 | 0.370 | 0.325 | 0.294 | 0.274 |
+| gain$/\delta_{\rm prev}$ | 0.125 | 0.238 | 0.188 | 0.163 | 0.184 | 0.121 | 0.096 | 0.067 |
+
+- The relative gain falls steadily after $d=8$, so $\delta$ looks like it levels off near $1/4$ rather than decaying geometrically. At $k=9$ the exponent $\log(1/\delta)/\log k$ is $0.59$, far below the $3.46$ of [[S44900]].
+- Interpretation, not proved: each step removes the part of $\hat r$ that a stabilizer state captures. The residual becomes less stabilizer-like, and its best stabilizer fidelity decays. This is the obstruction to look at.
+- **Not shown:** that no better choice exists. The hill climb is heuristic, and the scheme allows one new qubit per state. A barrier would say: in every one-qubit-per-state closed list, the residual's best stabilizer fidelity tends to $0$. No proof is known.
