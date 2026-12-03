@@ -3381,6 +3381,44 @@ graph LR
   S45140["S45140 Conj TBF_1 - every unit vector of a span of computational and Hadamard basis states has fidelity at least c / dim V with a stabilizer state lying in that span"]:::open
   S45180["S45180 Stabilizer lists with at most L distinct Lagrangians have frames of at most k (16 L^2 k^2)^(L-1) stabilizer states with Gram eigenvalues in (7/8, 9/8), uniformly in n - exponent 2L-1 in place of 3^(L-1), and HF_qp's conclusion with exponent a for lists with at most log_2^(a-1)(2k) Lagrangians"]:::refereed
   S45220["S45220 Stabilizer lists whose Lagrangians lie on one geodesic of the Lagrangian distance (more generally in one interval, with subspaces having a common adapted basis) are Clifford images of product lists, so they have frames of 2^(O(log^2 k)) stabilizer states with Gram eigenvalues in (1/2, 3/2), uniformly in n"]:::refereed
+  S45260["S45260 Gram floor of a laminar family - if every member keeps a fraction theta of its measure outside its children, the normalised indicators have Gram least eigenvalue at least theta/(4 - 2 theta)"]:::refereed
+  S45261["S45261 tree families of product stabilizer states have linear frames - k nodes of a decision tree, as subcube states with a common Z4 character, lie in the span of at most 4k-3 nodes with Gram floor 1/6; extent at most 6(4k-3), uniformly in n"]:::refereed
+  S45262["S45262 laminar product lists reduce to zero sets of hitting families - E(c) ≤ S_lam(c+1) and S_lam(k) ≤ k max E(c), so rank-extent of laminar subcube lists is polynomial iff the extent of uniform states on zero sets of c disjoint subcubes is"]:::refereed
+  S45263["S45263 Q HIT - is the extent of the uniform state on the zero set of c pairwise disjoint subcubes bounded by a polynomial in c, uniformly in n"]:::open
+  S45264["S45264 frame inequality for junta projections - a vector in the sum of the spaces of functions of y_R1, ..., y_Rk has sum of squared norms of its projections onto these spaces at least its squared norm"]:::refereed
+  S45265["S45265 zero sets of hitting families have polynomial product fidelity - the complement Z of c pairwise disjoint subcubes has a subcube A with |A| › |Z|/(4c^2) and zero density at least 1/(4c), so the uniform state on Z has overlap squared above 1/(64 c^4) with a product stabilizer state"]:::refereed
+  S45266["S45266 junta projections of nonnegative vectors are cheap, and the intersection-lattice bound - Lambda_S(P_R g) ≤ |g|_1 2^(-(n-|R|)/2) for g ≥ 0; for the zero set of c disjoint subcubes, 1_Z is a Moebius combination of P_R 1_Z over intersections of the fixed sets"]:::refereed
+  S45267["S45267 hitting families with few multiplicities have polynomial extent - if the number of tiles whose fixed set contains S takes s distinct positive values, the uniform state on the zero set has extent at most 4 (1+c)^(2s+2)"]:::refereed
+  S45300["S45300 Stabilizer frames glue additively over classes of Lagrangians whose common codes are pairwise far in pairing rank (threshold log2(64k^5)), with each class framed on its logical qubits; so frames for cohesive lists give frames for all lists, and far unions of geodesic chains have quasi-polynomial frames, uniformly in n"]:::refereed
+  S45301["S45301 Conj HF_qp^coh - every log2(64k^5)-cohesive list of at most k unit stabilizer states has a frame of at most 2^(A log2^a(2k)) unit stabilizer states with Gram eigenvalues in [1/2, 3/2], constants independent of n"]:::open
+  S45302["S45302 reduction - Conjecture HF_qp^coh (S45301, frames for cohesive lists) with constants (A, a) gives HF_qp (S44101) with constants (A+1, a)"]:::refereed
+  S45340["S45340 Barnes-Wall depth of degree-r phase states - phi^(j_r(n)) u_p lies in L_n with j_r(n) = max_{d≤n}(d - 2 ceil(d/r)), which is floor(n/3) for cubics"]:::refereed
+  S45341["S45341 Q CUBX - are there A and beta ‹ 1 with xi(u_p) ≤ A 2^(beta n) for every cubic phase state u_p on n qubits"]:::open
+  S45342["S45342 reduction - BWX (S45100) with constants (A,C) implies xi(u_p) ≤ A 2^((C-1) j_r(n)) for degree-r phase states; a cubic family with xi ≥ 2^(alpha n - o(n)) forces C ≥ 1 + 3 alpha"]:::refereed
+  S45380["S45380 max-determinant in-span stabilizer bases - for every stabilizer span W of dimension d, the in-span extent ratio is exactly 1/F(W), and the basis from the stabilizer states of W with largest Gram determinant has F(W)/d ≤ lambda_min ≤ lambda_in(W) ≤ d F(W)"]:::refereed
+  S45381["S45381 reduction - a positive answer to IN-FID (S44540) with constants A, C gives IN-SPAN (S43822) with constants A, C+1, through the max-determinant in-span basis"]:::refereed
+  S45420["S45420 Stabilizer frames survive thickening - lists whose Lagrangians lie within distance d of a set of at most L Lagrangians, or of a geodesic chain, have frames of the size given by S45180, resp. S45220, for k 2^d states; HF_qp's conclusion for d polylogarithmic in k, uniformly in n"]:::refereed
+  S45460["S45460 Q CUBF - is there beta › 1/2 and cubic phase states u_p on n qubits, for infinitely many n, with stabilizer fidelity F(u_p) ≤ 2^(-beta n)"]:::open
+  S45461["S45461 random cubic phase states have stabilizer fidelity at most 2^(-n/2 + 3 n^(2/3) + 2), hence extent at least 2^(n/2 - 3 n^(2/3) - 2), with probability at least 1 - 2^(-n)"]:::refereed
+  S45540["S45540 Conj NW - the dual code RM(3,n)-perp has at most C_K^w 2^(gamma w n) codewords of weight w ≤ K n, for some gamma ‹ 1/2"]:::open
+  S45541["S45541 Conj RCF1 - random cubic phase states have stabilizer fidelity at most 2^(-(1-eps) n) with probability tending to 1, for every eps › 0"]:::deprecated
+  S45542["S45542 reduction - NW (S45540) implies RCF1 (S45541), by the 2t-th moment of the overlap with each stabilizer state and a union bound over stabilizer states"]:::deprecated
+  S45543["S45543 Conj RCF1 - for p of degree at most 3 with uniform random cubic coefficients, the phase state u_p has stabilizer fidelity at most 2^(-(1-eps) n) with probability tending to 1"]:::open
+  S45544["S45544 reduction - NW (S45540) implies RCF1 (S45543) for phase states of degree at most 3, by the 2t-th moment of the overlap with each stabilizer state and a union bound over stabilizer states"]:::refereed
+  S45580["S45580 Conj BWX_qp - Barnes-Wall lattice vectors have stabilizer extent quasi-polynomial in their norm and in the number of qubits, log2 xi(b) ≤ A log2^a(2(n+1)||b||^2)"]:::open
+  S45581["S45581 Conj BWX_poly - Barnes-Wall lattice vectors have stabilizer extent polynomial in their norm and in the number of qubits, xi(b) ≤ A (n+1)^C1 ||b||^(2 C2)"]:::open
+  S45582["S45582 transfer lemma - if xi(b) ≤ Phi(n, ||b||^2) on every Barnes-Wall lattice L_n with Phi nondecreasing in the norm, then S_opt(k) ≤ 4k Phi(m(k), 9k/2) with m(k) = floor(2(k-1) log2(2k))"]:::refereed
+  S45583["S45583 reduction - BWX_qp (S45580) implies EXT_gamma (S39565) for every gamma › 0, log2 S_opt(k) ≤ log2(4k) + A log2^a(36 k^3)"]:::refereed
+  S45584["S45584 reduction - BWX_poly (S45581) with constants (A, C1, C2) implies polynomial rank-extent S_opt(k) ≤ A 4^(1+C1) (9/2)^C2 k^(1+2 C1+C2), hence S42120"]:::refereed
+  S45585["S45585 reduction - BWX (S45100) with constants (A, C) is BWX_poly (S45581) with constants (A, 0, C)"]:::refereed
+  S45586["S45586 reduction - BWX_poly (S45581) with constants (A, C1, C2) implies BWX_qp (S45580) with a = 1 and constant log2 A + C1 + C2 + 1"]:::refereed
+  S45620["S45620 Conj BWX_flat - flat Barnes-Wall vectors (every stabilizer overlap below sqrt 2) have extent polynomial in their norm, xi(r) ≤ A ||r||^(2C)"]:::open
+  S45621["S45621 greedy stabilizer subtraction in the Barnes-Wall lattice - every b in L_n is at most ||b||^2 lattice stabilizer states plus a flat remainder, so sqrt xi(b) ≤ ||b||^2 + sqrt xi(r); flat r has ||r||^2 ‹ 2^(n+1) and ||r||^4/2 ‹ xi(r) ≤ 2^n ||r||^2"]:::refereed
+  S45622["S45622 reduction - BWX_flat (S45620) with constants (A, C) implies BWX (S45100) with constants ((1 + sqrt A)^2, max(C, 2))"]:::refereed
+  S45623["S45623 reduction - BWX (S45100) with constants (A, C) implies BWX_flat (S45620) with the same constants"]:::refereed
+  S45624["S45624 flat Barnes-Wall vectors carry the BWX exponent - BWX_flat (S45620) fails for every C ‹ 1 + log2(12/5)"]:::refereed
+  S45660["S45660 Q BWX_exp - is the least exponent C* of BWX (S45100) at most 4"]:::open
+  S45661["S45661 a Barnes-Wall vector of squared norm 3/2 and extent 18/5 - its tensor powers force the BWX exponent C ≥ log(18/5)/log(3/2) = 3.159"]:::refereed
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -35251,6 +35289,254 @@ graph LR
   S44101 -.-> S45220
   S43742 -.-> S45220
   S44860 -.-> S45220
+  S4543 -.-> S45260
+  S45261 -.-> S45260
+  S45262 -.-> S45260
+  S44580 -.-> S45260
+  S0001 --> S45261
+  S2301 --> S45261
+  S40887 --> S45261
+  S45260 --> S45261
+  S43742 -.-> S45261
+  S42120 -.-> S45261
+  S43822 -.-> S45261
+  S44580 -.-> S45261
+  S44100 -.-> S45261
+  S44380 -.-> S45261
+  S44460 -.-> S45261
+  S4543 -.-> S45261
+  S45262 -.-> S45261
+  S0001 --> S45262
+  S2301 --> S45262
+  S45260 -.-> S45262
+  S45261 -.-> S45262
+  S45263 -.-> S45262
+  S45265 -.-> S45262
+  S42120 -.-> S45262
+  S43742 -.-> S45262
+  S44100 -.-> S45262
+  S0001 --> S45263
+  S2301 --> S45263
+  S45262 -.-> S45263
+  S45265 -.-> S45263
+  S45266 -.-> S45263
+  S45267 -.-> S45263
+  S45261 -.-> S45263
+  S42120 -.-> S45263
+  S43742 -.-> S45263
+  S43822 -.-> S45263
+  S44100 -.-> S45263
+  S44101 -.-> S45263
+  S45265 -.-> S45264
+  S45266 -.-> S45264
+  S45267 -.-> S45264
+  S45263 -.-> S45264
+  S0001 --> S45265
+  S0040 --> S45265
+  S45264 --> S45265
+  S45263 -.-> S45265
+  S45262 -.-> S45265
+  S45266 -.-> S45265
+  S45267 -.-> S45265
+  S42120 -.-> S45265
+  S43742 -.-> S45265
+  S43822 -.-> S45265
+  S0001 --> S45266
+  S2301 --> S45266
+  S45264 --> S45266
+  S45263 -.-> S45266
+  S45265 -.-> S45266
+  S45267 -.-> S45266
+  S45262 -.-> S45266
+  S45261 -.-> S45266
+  S0001 --> S45267
+  S2301 --> S45267
+  S45264 --> S45267
+  S45266 --> S45267
+  S45263 -.-> S45267
+  S45265 -.-> S45267
+  S45262 -.-> S45267
+  S45261 -.-> S45267
+  S0001 --> S45300
+  S44620 --> S45300
+  S45180 --> S45300
+  S45220 --> S45300
+  S44101 -.-> S45300
+  S45301 -.-> S45300
+  S45302 -.-> S45300
+  S44860 -.-> S45300
+  S44100 -.-> S45300
+  S43742 -.-> S45300
+  S0001 --> S45301
+  S45300 --> S45301
+  S44101 -.-> S45301
+  S45302 -.-> S45301
+  S45180 -.-> S45301
+  S45220 -.-> S45301
+  S43742 -.-> S45301
+  S0001 --> S45302
+  S45300 --> S45302
+  S44102 -.-> S45302
+  S45180 -.-> S45302
+  S45220 -.-> S45302
+  S45301 ==> S45302
+  S45302 ==> S44101
+  S45101 --> S45340
+  S45100 -.-> S45340
+  S45341 -.-> S45340
+  S45342 -.-> S45340
+  S2301 --> S45341
+  S45100 -.-> S45341
+  S45340 -.-> S45341
+  S45342 -.-> S45341
+  S45103 -.-> S45341
+  S2301 --> S45342
+  S45340 --> S45342
+  S45100 -.-> S45342
+  S45341 -.-> S45342
+  S45103 -.-> S45342
+  S43110 -.-> S45342
+  S42214 -.-> S45342
+  S0001 --> S45380
+  S44541 --> S45380
+  S44540 -.-> S45380
+  S43822 -.-> S45380
+  S44542 -.-> S45380
+  S44543 -.-> S45380
+  S44900 -.-> S45380
+  S43460 -.-> S45380
+  S0001 --> S45381
+  S45380 --> S45381
+  S44542 -.-> S45381
+  S44541 -.-> S45381
+  S44543 -.-> S45381
+  S43823 -.-> S45381
+  S44540 ==> S45381
+  S45381 ==> S43822
+  S0001 --> S45420
+  S44620 --> S45420
+  S45180 --> S45420
+  S45220 --> S45420
+  S44101 -.-> S45420
+  S44860 -.-> S45420
+  S44100 -.-> S45420
+  S43742 -.-> S45420
+  S2301 --> S45460
+  S45461 -.-> S45460
+  S45100 -.-> S45460
+  S45103 -.-> S45460
+  S42214 -.-> S45460
+  S2301 --> S45461
+  S45460 -.-> S45461
+  S45100 -.-> S45461
+  S45103 -.-> S45461
+  S42214 -.-> S45461
+  S45541 -.-> S45540
+  S45542 -.-> S45540
+  S45543 -.-> S45540
+  S45544 -.-> S45540
+  S2301 --> S45541
+  S45540 -.-> S45541
+  S45542 -.-> S45541
+  S45543 -.-> S45541
+  S45544 -.-> S45541
+  S45100 -.-> S45541
+  S45103 -.-> S45541
+  S45100 -.-> S45542
+  S45540 -.-> S45542
+  S45541 -.-> S45542
+  S45543 -.-> S45542
+  S45544 -.-> S45542
+  S2301 --> S45543
+  S45540 -.-> S45543
+  S45541 -.-> S45543
+  S45544 -.-> S45543
+  S45100 -.-> S45543
+  S45103 -.-> S45543
+  S45100 -.-> S45544
+  S45541 -.-> S45544
+  S45542 -.-> S45544
+  S45540 ==> S45544
+  S45544 ==> S45543
+  S45101 --> S45580
+  S2301 --> S45580
+  S45100 -.-> S45580
+  S45581 -.-> S45580
+  S45582 -.-> S45580
+  S45583 -.-> S45580
+  S39565 -.-> S45580
+  S45101 --> S45581
+  S2301 --> S45581
+  S45100 -.-> S45581
+  S45580 -.-> S45581
+  S45582 -.-> S45581
+  S45584 -.-> S45581
+  S42120 -.-> S45581
+  S2301 --> S45582
+  S45101 --> S45582
+  S41162 --> S45582
+  S45103 --> S45582
+  S45100 -.-> S45582
+  S45580 -.-> S45582
+  S45581 -.-> S45582
+  S42120 -.-> S45582
+  S39565 -.-> S45582
+  S45582 --> S45583
+  S45100 -.-> S45583
+  S45102 -.-> S45583
+  S41800 -.-> S45583
+  S45580 ==> S45583
+  S45583 ==> S39565
+  S45582 --> S45584
+  S45100 -.-> S45584
+  S45103 -.-> S45584
+  S41800 -.-> S45584
+  S45581 ==> S45584
+  S45584 ==> S42120
+  S45580 -.-> S45585
+  S45100 ==> S45585
+  S45585 ==> S45581
+  S45101 --> S45586
+  S45100 -.-> S45586
+  S45581 ==> S45586
+  S45586 ==> S45580
+  S45101 --> S45620
+  S2301 --> S45620
+  S45100 -.-> S45620
+  S45101 --> S45621
+  S2301 --> S45621
+  S45620 -.-> S45621
+  S45100 -.-> S45621
+  S45621 --> S45622
+  S45101 --> S45622
+  S45102 -.-> S45622
+  S45103 -.-> S45622
+  S45620 ==> S45622
+  S45622 ==> S45100
+  S45622 -.-> S45623
+  S45100 ==> S45623
+  S45623 ==> S45620
+  S45622 --> S45624
+  S45103 --> S45624
+  S42214 --> S45624
+  S45101 --> S45624
+  S45620 -.-> S45624
+  S45100 -.-> S45624
+  S45621 -.-> S45624
+  S45101 --> S45660
+  S2301 --> S45660
+  S45100 -.-> S45660
+  S45103 -.-> S45660
+  S43110 -.-> S45660
+  S43105 -.-> S45660
+  S45101 --> S45661
+  S42214 --> S45661
+  S2301 --> S45661
+  S45660 -.-> S45661
+  S45100 -.-> S45661
+  S45103 -.-> S45661
+  S43110 -.-> S45661
+  S43105 -.-> S45661
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000

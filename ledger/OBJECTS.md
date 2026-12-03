@@ -6,12 +6,12 @@ One index per definition card that some card is about: `ledger/objects/object-<i
 
 | definition | title | cards | open | refuted or deprecated | index |
 |---|---|---|---|---|---|
-| [[S0001-stabilizer-rank|S0001]] | stabilizer rank chi and the T state | 2459 | 233 | 511 | [[object-S0001]] |
+| [[S0001-stabilizer-rank|S0001]] | stabilizer rank chi and the T state | 2490 | 242 | 512 | [[object-S0001]] |
 | [[S0002-cat-state|S0002]] | cat_m (even part of T^m, QPG) | 11 | 1 | 0 | [[object-S0002]] |
 | [[S0003-unit-rank|S0003]] | unit rank nu (Pauli-pair rank) | 3 | 1 | 0 | [[object-S0003]] |
 | [[S0004-W-and-Dicke-states|S0004]] | W_n and Dicke states D^n_k | 1131 | 157 | 223 | [[object-S0004]] |
 | [[S0039-E-h-exact-spanning|S0039]] | E(h), Clifford phases needed to span delta_0 exactly | 22 | 4 | 4 | [[object-S0039]] |
-| [[S0040-capture-and-approximate-rank|S0040]] | capture cap_M, approximate rank chi_delta, fidelity F | 254 | 22 | 71 | [[object-S0040]] |
+| [[S0040-capture-and-approximate-rank|S0040]] | capture cap_M, approximate rank chi_delta, fidelity F | 255 | 22 | 71 | [[object-S0040]] |
 | [[S0041-layer-decomposition-notation|S0041]] | layer Lambda_k, pieces, high/low threshold T, multiplicity K, depth | 714 | 26 | 253 | [[object-S0041]] |
 | [[S0100-exchange-minimal-depth-and-stabilizer-lattice|S0100]] | exchange-minimal depth e_min(V,t), e_min(t); integral and stabilizer lattices L_V, L_S(V) | 665 | 33 | 223 | [[object-S0100]] |
 | [[S0120-rigid-span|S0120]] | rigid span (exactly dim V stabilizer rays) and lattice-rigid basis | 47 | 3 | 27 | [[object-S0120]] |
@@ -57,7 +57,7 @@ One index per definition card that some card is about: `ledger/objects/object-<i
 | [[S41561-spectral-points-spectral-distance-and-tripartite-qubit-tensors|S41561]] | spectral points on a party set, spectral distance d_phi, the tensors E_ab and G, the spaces V_j, asymptotic rank | 40 | 2 | 3 | [[object-S41561]] |
 | [[S41640-robust-regularisations-phi-flat-and-chi-flat-and-the-tiny-radius-targets|S41640]] | robust regularisations phi^flat and chi~^flat (largest level that stays excluded on balls of radius 2^(-BN) around tensor powers) and the tiny-radius targets TR_phi, TR_chi | 6 | 0 | 0 | [[object-S41640]] |
 
-## Cards in no object index (51)
+## Cards in no object index (58)
 
 No definition is reachable through their `uses`. Add the definitions the statement is about to `uses` (frontmatter is not sealed).
 
@@ -112,9 +112,16 @@ No definition is reachable through their `uses`. Add the definitions the stateme
 - [[S43940-two-step-agreement-for-label-cube-decodings|S43940]] **refereed** Two-step agreement - decodings of the label cubes {X,Y}^n that agree on shared labels for 3/4-coupled pairs are 4 eta-close to a section c_i(l_i), with no loss in n (lemma)
 - [[S43941-LIN-D-holds-with-K-25|S43941]] **refereed** LIN_D holds with K = 25 - the T-weighted linearity test on Z-free Pauli strings {I,X,Y}^n is stable with a constant independent of n (theorem)
 - [[S45020-independent-product-vectors-stay-independent-on-at-most-k-minus-1-factors|S45020]] **refereed** Restriction lemma - k linearly independent product vectors, with arbitrary (possibly dependent) letters, stay linearly independent on some set of at most k-1 tensor factors (lemma)
+- [[S45260-gram-floor-of-a-laminar-family|S45260]] **refereed** Gram floor of a laminar family - if every member keeps a fraction theta of its measure outside its children, the normalised indicators have Gram least eigenvalue at least theta/(4 - 2 theta) (lemma)
+- [[S45264-frame-inequality-for-junta-projections|S45264]] **refereed** frame inequality for junta projections - a vector in the sum of the spaces of functions of y_R1, ..., y_Rk has sum of squared norms of its projections onto these spaces at least its squared norm (lemma)
+- [[S45540-Conj-NW-few-low-weight-codewords-in-the-dual-of-RM-3-n|S45540]] **open** Conj NW - the dual code RM(3,n)-perp has at most C_K^w 2^(gamma w n) codewords of weight w <= K n, for some gamma < 1/2 (conjecture)
+- [[S45542-reduction-NW-implies-RCF1-by-moments-and-a-union-bound-over-stabilizer-states|S45542]] **deprecated** reduction - NW (S45540) implies RCF1 (S45541), by the 2t-th moment of the overlap with each stabilizer state and a union bound over stabilizer states (theorem), superseded by [[S45544-reduction-NW-implies-RCF1-for-degree-3-phase-states-by-moments-and-a-union-bound|S45544]]
+- [[S45544-reduction-NW-implies-RCF1-for-degree-3-phase-states-by-moments-and-a-union-bound|S45544]] **refereed** reduction - NW (S45540) implies RCF1 (S45543) for phase states of degree at most 3, by the 2t-th moment of the overlap with each stabilizer state and a union bound over stabilizer states (theorem)
+- [[S45585-reduction-BWX-implies-BWX-poly|S45585]] **refereed** reduction - BWX (S45100) with constants (A, C) is BWX_poly (S45581) with constants (A, 0, C) (theorem)
+- [[S45623-reduction-BWX-implies-BWX-flat|S45623]] **refereed** reduction - BWX (S45100) with constants (A, C) implies BWX_flat (S45620) with the same constants (theorem)
 
-## Tags (1784 in use)
+## Tags (1790 in use)
 
 Most frequent first, with the number of cards carrying each.
 
-Dicke (933), W-state (604), reduction (349), exact (302), NORM-BASED (293), lower-bound (292), 2-adic (291), third-layer (284), barrier (268), T-state (265), second-layer (262), open (242), round31 (207), full-support (199), round35 (196), exchange (195), structure (180), product (167), successor (165), W-tower (153), computation (142), round62 (128), round29 (120), approximate-rank (105), extent (96), conjecture (85), round30 (84), conditioning (83), capture (82), junk (82), round36 (80), question (77), reed-muller (76), round39 (76), exact-values (74), upper-bound (74), single-flat (72), chain (67), round38 (66), lattice (64), tower (64), general-k (60), exponent (58), 0/1-target (57), sinha-lovitz (57), fidelity (56), round60 (56), stabilizer-rank (56), dicke-state (55), rank-extent (55), tensor (55), uncertainty-principle (53), stability (52), gram (51), transfer (50), multiplicity (49), relaxed (49), round32 (49), restricted-class (48), support-rank (48), definition (47), padding (47), symmetry (47), zero-crosstalk (46), layer-hull (45), round64 (44), AND (43), closure (43), entangled-terms (43), project-b (43), T-count (42), walsh-hadamard (41), 4-cell (40), ambient-subflat (40), unit-pivot (40), cells (39), k7 (38), super-quadratic (38), fixed-k (37), pencil (37)
+Dicke (933), W-state (604), reduction (360), NORM-BASED (305), exact (302), lower-bound (292), 2-adic (291), third-layer (284), barrier (268), T-state (265), second-layer (262), open (249), round31 (207), full-support (199), round35 (196), exchange (195), structure (180), product (167), successor (165), W-tower (153), computation (142), round62 (128), round29 (120), extent (117), approximate-rank (105), conditioning (91), conjecture (88), round30 (84), capture (82), junk (82), lattice (80), question (80), round36 (80), reed-muller (79), round39 (76), exact-values (74), upper-bound (74), single-flat (72), chain (67), rank-extent (66), round38 (66), tower (64), fidelity (63), general-k (60), exponent (58), 0/1-target (57), gram (57), sinha-lovitz (57), round60 (56), stabilizer-rank (56), dicke-state (55), tensor (55), uncertainty-principle (53), stability (52), transfer (50), multiplicity (49), relaxed (49), round32 (49), restricted-class (48), support-rank (48), definition (47), padding (47), symmetry (47), zero-crosstalk (46), layer-hull (45), round64 (44), AND (43), closure (43), entangled-terms (43), project-b (43), T-count (42), walsh-hadamard (41), 4-cell (40), ambient-subflat (40), superspace (40), unit-pivot (40), cells (39), k7 (38), super-quadratic (38), fixed-k (37)

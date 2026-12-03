@@ -84,6 +84,8 @@ _no live card lists it in `uses`_
 - [[S43231-stabilizer-nullity-of-dicke-states|S43231]] **refereed** stabilizer nullity of the Dicke state D^K_d is K - 1 (K - 2 at d = K/2), so a single postselected Clifford circuit needs at least K - 2 T states to prepare it (proposition)
 - [[S43232-barrier-the-ball-cover-route-gives-c-T-at-most-0.0287|S43232]] **refereed** barrier - the ball-cover route (S42163, S41822, S42047, S42085) gives c_T at most 0.0287 with single circuits, ball-supported sums or Vandermonde certificates; 7/100 needs sums of at least two outputs on at most 0.3283 K T states, some leaving the ball (theorem)
 - [[S43780-aligned-fidelity-is-multiplicative-and-gives-FID-poly-degree-floors-without-alignment|S43780]] **refereed** The aligned fidelity a = max_m F_m is multiplicative for all states, is the exact tensor-power fidelity rate of real states, and gives FID_poly degree floors without alignment (theorem)
+- [[S45660-Q-BWX-exp-least-exponent-of-the-Barnes-Wall-extent-conjecture|S45660]] **open** Q BWX_exp - is the least exponent C* of BWX (S45100) at most 4 (question, priority high)
+- [[S45661-a-Barnes-Wall-vector-of-norm-3-2-and-extent-18-5-forces-BWX-exponent-at-least-3.159|S45661]] **refereed** a Barnes-Wall vector of squared norm 3/2 and extent 18/5 - its tensor powers force the BWX exponent C >= log(18/5)/log(3/2) = 3.159 (theorem, priority high)
 
 ## Dead ends nearby
 
@@ -96,5 +98,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0300]] spanning number S(U), S(m); exponents c_T, c_sym, c_psi: 62 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2459 cards; by this card's tags: [[object-S0001--exponent|exponent]] (48)
+- [[object-S0001]] stabilizer rank chi and the T state: 2490 cards; by this card's tags: [[object-S0001--exponent|exponent]] (48)
 

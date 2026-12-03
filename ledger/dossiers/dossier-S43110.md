@@ -59,6 +59,9 @@ _no live card lists it in `uses`_
 - [[S44900-closed-stabilizer-lists-force-IN-SPAN-exponent-at-least-2.55-and-IN-FID-exponent-at-least-3.46|S44900]] **refereed** barrier - a closed list of 15 stabilizer states on 4 qubits forces exponent C >= 2.55 in IN-SPAN and C >= 3.46 in IN-FID, so neither in-span route gives rank-extent of degree 3 (theorem)
 - [[S44980-two-Lagrangian-stabilizer-lists-have-frames-of-size-k-plus-k-squared-and-extent-of-degree-two|S44980]] **refereed** Stabilizer lists whose states have at most two distinct stabilizer groups modulo phases lie in the span of at most k + k^2 stabilizer states with Gram eigenvalues in [1/2, 3/2], so every vector in their span has extent at most 4 k^2 times its squared norm - EXT of degree 2 on two-Lagrangian vectors (theorem)
 - [[S45103-reduction-BWX-implies-polynomial-rank-extent-of-degree-C-minus-1|S45103]] **refereed** reduction - BWX (S45100) with constants (A,C) implies polynomial rank-extent S_opt(k) <= A 9^C (k/2)^(C-1), by Babai rounding in the span lattice; hence S42120, and EXT_3 (S43110) when C <= 4 (theorem, priority high)
+- [[S45342-BWX-bounds-the-extent-of-low-degree-phase-states-and-forces-C-at-least-1-plus-3-alpha|S45342]] **refereed** reduction - BWX (S45100) with constants (A,C) implies xi(u_p) <= A 2^((C-1) j_r(n)) for degree-r phase states; a cubic family with xi >= 2^(alpha n - o(n)) forces C >= 1 + 3 alpha (theorem)
+- [[S45660-Q-BWX-exp-least-exponent-of-the-Barnes-Wall-extent-conjecture|S45660]] **open** Q BWX_exp - is the least exponent C* of BWX (S45100) at most 4 (question, priority high)
+- [[S45661-a-Barnes-Wall-vector-of-norm-3-2-and-extent-18-5-forces-BWX-exponent-at-least-3.159|S45661]] **refereed** a Barnes-Wall vector of squared norm 3/2 and extent 18/5 - its tensor powers force the BWX exponent C >= log(18/5)/log(3/2) = 3.159 (theorem, priority high)
 
 ## Dead ends nearby
 
@@ -70,5 +73,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2459 cards; by this card's tags: [[object-S0001--extent|extent]] (96), [[object-S0001--rank-extent|rank-extent]] (55)
+- [[object-S0001]] stabilizer rank chi and the T state: 2490 cards; by this card's tags: [[object-S0001--extent|extent]] (117), [[object-S0001--rank-extent|rank-extent]] (66)
 
