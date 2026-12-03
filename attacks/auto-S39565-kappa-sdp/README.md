@@ -54,10 +54,10 @@ Computation through `scripts/run_capped.py`, one background job at a time.
   - $k=3$: $4.0145$;
   - $k=4$: $5.4561$;
   - $k=5$: $6.7213$;
-  - $k=6$: at least $7.66$ (still running).
+  - $k=6$: $7.7352$, idx $[0,5051,5865,21273,48,4730]$ (job done, peak RSS 0.25 GiB).
 
-  Increments $1.35,\,1.44,\,1.27,\,\ge0.94$: roughly linear in $k$, with no sign yet of super-linear growth at $n=4$.
+  Increments $1.35,\,1.44,\,1.27,\,1.01$: about linear in $k$ and slowing down, so no super-linear growth at $n=4$. Upper cap: $\kappa\le2^n=16$.
 
   Rank-2 maxima grow with the overlap exponent: $2$ ($n=2$), $\frac{12}5$ ($n=3$), $\frac83$ ($n=4$). So far $\kappa=\xi_V$ on these spans.
   - Main now has PR 113 merged, and another round answered part of SPLIT: "closed lists confine SPLIT case (b) to partitions; IN-SPAN implies S42120". This matches the remark in `01-split` of round auto-S42120.
-  - Next: the dual $Y$ and the SPLIT test on the maximisers.
+  - Next (run 37): on each maximiser, go over the balanced splits $V=A+B$. For each split compute the Friedrichs cosine $c=\|P_AP_B-P_{A\cap B}\|$, then check the angle bound $\kappa(V)\le(\kappa(A)+\kappa(B))/(1-c)$ and how tight it is. Also read the dual $Y$.
