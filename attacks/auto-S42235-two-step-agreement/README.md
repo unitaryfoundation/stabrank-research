@@ -14,6 +14,21 @@
 ## Log
 
 - 2026-12-02 claim opened.
+- 2026-12-03 Lemma A and Theorem B written. The build refuses `proved` on a conjecture card, so the results are carded as the theorems S43941 (LIN$_D$, $K=25$) and S43942 (STAB, $K=152$), with the lemma S43940. The conjectures [[S42235]] and [[S42236]] stay `stated` until a referee confirms; they are then closed as `deprecated`, with `superseded_by` pointing at the theorems, as was done for S41810.
+
+## Novelty
+
+Searched on 2026-12-03 (web search):
+- direct sum and direct product testing with constant soundness;
+- biased BLR and linearity testing;
+- Pauli distribution, Bell sampling and stabilizer testing.
+
+Nearest literature:
+- **Direct sum testing.** A character of [[S42235]] is exactly a direct sum $P\mapsto\sum_jc_j(P_j)$ over $\mathbb F_2$ with $c_j(I)=0$. Dinur and Golubev ("Direct sum testing: the general case", arXiv:1904.12747, APPROX/RANDOM 2019) prove constant soundness for the 4-query "square in a cube" test on $[d]^n$ under the uniform measure. Bogdanov and Prakriya (ECCC TR20-164) improve the soundness to optimal up to constants. Both prove it, as here, by BLR on subcubes followed by an agreement or direct product step.
+- **The test here** has 3 queries, the letterwise constraint $PQR=I$ with $I$ forced on one letter of each $X$ or $Y$ pair, and the biased measure $(\frac12,\frac14,\frac14)$. We did not find it in those papers, and did not check whether their general theorems cover it after a change of test.
+- **Pauli side.** Bu, Gu and Jaffe (arXiv:2306.09292) treat stabilizer testing as a quantum BLR test. Hinsche et al. (arXiv:2405.06544) treat Pauli sampling. Neither states a uniform bound of the form [[S42236]] for $T^{\otimes n}$.
+
+Verdict: the technique is standard (BLR on subcubes plus agreement). The two-step chain and the complement trick are a short self-contained substitute for the direct product test. The constant-$K$ statements S43941 and S43942 for this weighted test and for $T^{\otimes n}$ were not found in the literature.
 
 # 01-agreement
 
