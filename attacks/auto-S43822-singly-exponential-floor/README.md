@@ -37,4 +37,5 @@ Tool: Pauli projection descent. For $P$ in the stabilizer group of $\phi$ with $
   - Cards: S44780 (stated, EXPFLOOR), S44781 (stated, CODE), S44782 (proved, Lemmas A and B), S44783 (proved, reduction CODE ⇒ EXPFLOOR). Two fresh-context referees launched.
   - S41668 already records $\Lambda(k)\le e^{-0.549k}$, stronger than S44580's bound.
   - The build shows only the duplicate-id errors S44540–S44543 from main, which the coordinator's PR 148 fixes.
+- Run 46: both referees returned Correct (`04-referee-S44782.md`, `05-referee-S44783.md`). S44782 and S44783 are now refereed, with the optional fixes applied in 02 and 03. Attempts file written. Ready for review.
 - Older next step: a direct argument for $2^{-O(k)}$ that avoids scale gaps. Candidates: control the kernel angle in $G=G_++G_-$; or induct on $k$ by distance to span using only the nearest-cluster frame.

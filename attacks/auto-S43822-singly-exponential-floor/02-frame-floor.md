@@ -7,11 +7,13 @@ where $D(L_0,L)=n-\dim(L_0\cap L)$. In particular, with $L_0=L_1$ and diameter $
 *Proof.*
 - Fix a Clifford $U$ with $UL_0$ equal to the $Z$-type Lagrangian $\{(0,z)\}$; Gram matrices are Clifford invariant.
 - By the standard form (Dehaene–De Moor 2003, Theorem 5), each $U\phi_i$ is a phase times $2^{-r_i/2}\sum_{x\in A_i}i^{\ell_i(x)}(-1)^{q_i(x)}|x\rangle$, with $A_i$ affine of dimension $r_i$. Drop the phase.
-- The $Z$-type elements of the stabilizer group of such a state form a subspace of dimension $n-r_i$. These are the $Z$-strings constant on $A_i$, i.e. the annihilator of the direction space of $A_i$, together with the signs fixed by $A_i$. So $D(L_0,L_i)=r_i$.
+- The $Z$-type elements of the stabilizer group of such a state form a subspace of dimension $n-r_i$. These are the $Z$-strings constant on $A_i$, i.e. the annihilator of the direction space of $A_i$ (signs do not matter modulo phases). So $D(L_0,L_i)=r_i$.
 - Let $\Phi$ be the $2^n\times k$ matrix with columns $U\phi_i$. By Cauchy–Binet, $\det G=\det\Phi^*\Phi=\sum_{|S|=k}|\det\Phi_S|^2$ over $k$-sets $S$ of rows.
 - Column $i$ is $2^{-r_i/2}$ times a vector with entries in $\{0,\pm1,\pm i\}$. So $\det\Phi_S\in2^{-\sum r_i/2}\mathbb Z[i]$.
 - $\Phi$ has rank $k$, so some $\det\Phi_S\ne0$. A nonzero Gaussian integer has modulus at least $1$, so $\det G\ge2^{-\sum r_i}$.
-- The eigenvalues of $G\succeq0$ sum to $k$. By AM–GM, $\det G\le\lambda_{\min}\big(\frac{k-\lambda_{\min}}{k-1}\big)^{k-1}\le\lambda_{\min}(1+\frac1{k-1})^{k-1}<e\,\lambda_{\min}$. $\square$
+- For $k=1$, $G=(1)$ and both bounds are trivial. For $k\ge2$: the eigenvalues of $G\succeq0$ sum to $k$. By AM–GM, $\det G\le\lambda_{\min}\big(\frac{k-\lambda_{\min}}{k-1}\big)^{k-1}\le\lambda_{\min}(1+\frac1{k-1})^{k-1}<e\,\lambda_{\min}$. $\square$
+
+The determinant bound is attained: for $(|0\rangle,|{+}\rangle)$ with $L_0$ the $Z$-type Lagrangian, $\sum_iD=1$ and $\det G=1/2$.
 
 **Comparison.**
 - Lemma 2 of S44620 gives $2^{-2m\Delta}m^{-5m/2}$; the referee's sharpening gives $2^{-m\Delta}m^{-3m/2+1}$. Lemma A gives $e^{-1}2^{-(m-1)\Delta}$, with no factor polynomial in $m$ and no Galois theory.

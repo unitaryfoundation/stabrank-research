@@ -7,10 +7,10 @@ Call $Q$ **separating** for the list if, for every $\sigma$, the nonzero vectors
 **Lemma B.** If $Q$ is separating with $s$ logical qubits, then $\lambda_{\min}(G)\ge e^{-1}2^{-ks}$.
 
 *Proof.*
-- **Projected states.** For one Pauli $P$, $\frac{1\pm P}2\phi$ is $0$, $\phi$, or $2^{-1/2}$ times a stabilizer state that is a $\pm1$ eigenvector of $P$. Iterating over $j$, each nonzero $\Pi_\sigma\phi_i$ equals $\|\Pi_\sigma\phi_i\|\,\phi_i^\sigma$ for a unit stabilizer state $\phi_i^\sigma$ in the range of $\Pi_\sigma$. So the stabilizer group of $\phi_i^\sigma$ contains $\sigma_jP_j$ for all $j$, and its Lagrangian contains $Q$.
+- **Projected states.** For one Pauli $P$, $\frac{1\pm P}2\phi$ is $0$, $\phi$, or $2^{-1/2}$ times a stabilizer state that is a $\pm1$ eigenvector of $P$. Iterating over $j$, each nonzero $\Pi_\sigma\phi_i$ equals $\|\Pi_\sigma\phi_i\|\,\phi_i^\sigma$ for a unit stabilizer state $\phi_i^\sigma$ in the range of $\Pi_\sigma$. Each $\sigma_jP_j$ fixes $\phi_i^\sigma$ with eigenvalue $+1$, and a Pauli with eigenvalue $+1$ on a stabilizer state lies in its stabilizer group (otherwise it anticommutes with some stabilizer and has expectation $0$). So the stabilizer group of $\phi_i^\sigma$ contains $\sigma_jP_j$ for all $j$, and its Lagrangian contains $Q$.
 - **Local floor.** Fix $\sigma$ and a Lagrangian $L_0\supseteq Q$. For each $i$ in the support $S_\sigma=\{i:\Pi_\sigma\phi_i\ne0\}$, $D(L_0,L(\phi_i^\sigma))\le n-\dim Q=s$. The list $(\phi_i^\sigma)_{i\in S_\sigma}$ is linearly independent because $Q$ is separating. Lemma A (`02-frame-floor.md`) gives $\hat\lambda_\sigma:=\lambda_{\min}\big(\langle\phi_i^\sigma|\phi_j^\sigma\rangle\big)_{i,j\in S_\sigma}\ge e^{-1}2^{-|S_\sigma|s}$.
 - **Sum over syndromes.** For $c\in\mathbb C^k$, $\|\sum_ic_i\phi_i\|^2=\sum_\sigma\|\sum_{i\in S_\sigma}c_i\|\Pi_\sigma\phi_i\|\,\phi^\sigma_i\|^2\ge\sum_\sigma\hat\lambda_\sigma\sum_{i\in S_\sigma}|c_i|^2\|\Pi_\sigma\phi_i\|^2$.
-- Since $\sum_\sigma\|\Pi_\sigma\phi_i\|^2=1$, this is at least $\min_\sigma\hat\lambda_\sigma\,\|c\|^2\ge e^{-1}2^{-ks}\|c\|^2$. $\square$
+- Since $\sum_\sigma\|\Pi_\sigma\phi_i\|^2=1$, this is at least $\min_{\sigma:S_\sigma\ne\emptyset}\hat\lambda_\sigma\,\|c\|^2\ge e^{-1}2^{-ks}\|c\|^2$. Syndromes with $S_\sigma=\emptyset$ contribute nothing and are left out of the minimum. $\square$
 
 **Remarks.**
 - $Q=0$ is always separating, with $s=n$. Then Lemma B is Lemma A with $L_0$ arbitrary, giving $2^{-kn}$, which depends on $n$.

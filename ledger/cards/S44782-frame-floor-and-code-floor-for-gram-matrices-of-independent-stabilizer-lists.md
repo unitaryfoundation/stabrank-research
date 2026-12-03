@@ -3,14 +3,14 @@ id: S44782
 aliases: [S44782]
 kind: theorem
 title: frame floor and code floor - independent stabilizer lists have lambda_min >= e^(-1) 2^(-sum_i D(L_0,L_i)) for every Lagrangian L_0, and >= e^(-1) 2^(-k s) when a stabilizer code with s logical qubits separates them
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S43822-singly-exponential-floor
 uses: [S0001, S42229]
 related: [S44620, S44621, S44780, S44781, S44783]
 proofs: [attacks/auto-S43822-singly-exponential-floor/02-frame-floor.md, attacks/auto-S43822-singly-exponential-floor/03-code-projection.md]
-referees: []
+referees: [attacks/auto-S43822-singly-exponential-floor/04-referee-S44782.md]
 superseded_by:
 tags: [conditioning, stabilizer-geometry]
 lean:
@@ -41,3 +41,8 @@ Proof files above.
 ## History
 
 - 2026-12-03 proved by agent B (claim S43822, PR 149); awaiting a referee.
+- 2026-12-03 fresh-context referee `04-referee-S44782.md`: Correct, with no required fixes.
+  - Both parts were re-derived, with hand tests: $(|0\rangle,|{+}\rangle)$ attains the determinant bound, and $(|00\rangle,|{++}\rangle)$ with $Q=\langle ZZ\rangle$ is consistent with part 2.
+  - Optional fixes applied in the proof files: the $k=1$ case, the stabilizer-membership step, the minimum over nonempty supports, and the sign remark.
+  - The Comparison claims were not checked.
+  - Status set to refereed.
