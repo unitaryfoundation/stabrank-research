@@ -16,6 +16,7 @@ With the notation of S4552: is there $\epsilon>0$ such that for all large $n$, e
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
+- 2026-12-03 **partial** `attacks/auto-S4581-block-entanglement-splits/README.md#01-frame`: heavy Pauli for lists whose terms have total entanglement at most $W$ across the blocks of one partition into blocks of at most $\ell$ qubits. Since $\mathrm{rank}\,S(s)_B=|B|-E_s(B)$, when $n\ge2W$ an in-block Pauli fixes $k/(2\cdot4^\ell)$ of the $k$ terms, hereditarily under in-block projections and with no hypothesis on a target. The splits give an orthonormal stabilizer frame of size $2^{2W}(n+1)^{4^{\ell+1}\ln k}$ ([[S43900]]), so capturing $T^{\otimes n}$ needs $\ln k\ge(\log_2n)^3/60$ when $W\le n/10$ and $4^{\ell+1}\le n/(\log_2n)^4$, which includes log-depth 1D and $\sqrt{\log}$-depth 2D local Clifford outputs ([[S43901]]). This does not settle S4581: a list with no heavy Pauli has, for every such partition, a term with $W(s)>n/2$, and the method says nothing about those lists.
 - 2026-12-02 **reduced** `attacks/auto-S4581-multi-cluster-iteration/README.md#01-code-form`: the code form needs no stabilizer group ($P_V\Pi=P_V$ for $V$ in the code); S4581 at mass $2^{-\eta n}$ is Conjecture MC (S43380), and MC implies the goal S41800 by iterating the chain of S4552 with multi-cluster steps (S43381). MC forces $\eta<\beta$; a refutation needs lists of $O(n^2)$ terms with mass $2^{-o(n)}$ and no Pauli fixing $n^{1+o(1)}$ terms, e.g. S4555-type lists if they capture; their mass on $T^{\otimes n}$ was not settled.
 
 ## Chains to the goal and to milestones
@@ -62,6 +63,8 @@ _no live reduction card names it_
 - [[S43380-conjecture-MC-S4581-at-exponentially-small-mass|S43380]] **open** Conjecture MC - every list of n^(2+eps) stabilizer states capturing 2^(-eta n) of T^n has a signed Pauli fixing n^(1+eps) terms at constant mass cost (conjecture, priority high)
 - [[S43381-reduction-MC-implies-fixed-error-superquadratic-rank|S43381]] **refereed** reduction - Conjecture MC (S43380) implies S41800, chi_delta(T^n) >= min(1, eta/2C) n^(2+eps) for every delta < 1 (theorem, priority high)
 - [[S43740-connected-ill-conditioned-list-without-heavy-pauli-has-linear-span-extent|S43740]] **refereed** the compressed chain with one connector per step is a single close-graph cluster, linearly independent, with lambda_min < 2^(-L) and no Pauli fixing more than 8n+4 of its 2L+1 states, yet its span has extent at most 2(2L+1) - the open case of the S42216 induction exists and is benign (theorem)
+- [[S43900-heavy-paulis-and-orthonormal-frames-for-lists-of-bounded-block-entanglement|S43900]] **refereed** heavy Paulis and orthonormal frames for lists of bounded block entanglement - if every term has total entanglement at most W across the blocks of a partition into blocks of at most l qubits, some in-block Pauli fixes k/(2 4^l) of k terms when n >= 2W, and the span lies in the span of at most 2^(2W) (n+1)^(4^(l+1) ln k) orthonormal stabilizer states (theorem)
+- [[S43901-capture-of-T-powers-by-low-block-entanglement-terms-needs-superpolynomially-many|S43901]] **refereed** capture of T powers by terms of low block entanglement - Clifford images of k stabilizer states of block entanglement at most W (blocks of at most l qubits) capturing 1 - delta^2 of T^n have 2W + 4^(l+1) ln k log2(n+1) >= n log2(4 - 2 sqrt2) + log2(1 - delta^2), superpolynomial k at fixed error for W <= n/10 and 4^l << n/log^4 n, including log-depth 1D and sqrt-log-depth 2D local Clifford circuit outputs (theorem)
 
 ## Dead ends nearby
 
@@ -73,6 +76,6 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 238 cards; by this card's tags: [[object-S0040--lower-bound|lower-bound]] (33)
-- [[object-S0001]] stabilizer rank chi and the T state: 2403 cards
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 240 cards; by this card's tags: [[object-S0040--lower-bound|lower-bound]] (34)
+- [[object-S0001]] stabilizer rank chi and the T state: 2408 cards
 
