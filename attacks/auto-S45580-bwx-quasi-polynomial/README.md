@@ -21,3 +21,5 @@ Agent B, run 55, opened 2026-12-03. Reserved ids S45580-S45619, above PR 169's b
 ## Log
 
 - Run 55: claim opened. README first.
+- Run 55: transfer lemma in `01-transfer.md`; corollaries in `02-corollaries.md`. Cards: S45580 (BWX_qp, stated), S45581 (BWX_poly, stated), S45582 (transfer lemma, proved), S45583 (BWX_qp ⇒ S39565, proved), S45584 (BWX_poly ⇒ S42120, proved), S45585 (BWX ⇒ BWX_poly), S45586 (BWX_poly ⇒ BWX_qp). Referee next: S45582 and S45583 (one referee, one file each).
+- Considered and set aside this run: attacking NW (PR 169) through 3-even codes. A 3-balanced $w$-set is the row set of a matrix whose $n$ columns span a code in which every product of at most three codewords has even weight. NW is then a count of such separating codes weighted by $2^{n\dim}$. The count is no easier than NW, and NW only fixes BWX's constant $C$, not the goal route, so it was not claimed.
