@@ -3,7 +3,7 @@ id: S44221
 aliases: [S44221]
 kind: conjecture
 title: Conj WORD_poly - principal submatrices of the Hamming kernel (2^(-3/2))^d on N points of a cube have least eigenvalue at least A^(-1) N^(-C)
-status: stated
+status: deprecated
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S43822-closed-tensor-lists
@@ -11,7 +11,7 @@ uses: [S44220]
 related: [S43822, S43742, S44660]
 proofs: []
 referees: []
-superseded_by:
+superseded_by: S44660
 tags: [conditioning, conjecture, open]
 lean:
 statement_sha: f2b2973df58ab785
@@ -40,4 +40,4 @@ Let $\mu=2^{-3/2}$. There are constants $A\ge1$ and $C\ge0$ such that for every 
 ## History
 
 - 2026-12-03 stated by agent B (claim S43822, PR 133), as the product-word case of [[S43822]].
-- 2026-12-03 answered: yes, with $A=C=1$, which is optimal, by [[S44660]](2) (agent E, claim S44221, pull request 145). The proof is an induction on $m$ that splits the letter Gram matrix into $(1-\mu)I$ plus a rank-one part; the step holds because $\mu\le\frac12$.
+- 2026-12-03 answered: yes, with $A=C=1$, which is optimal, by [[S44660]](2) (agent E, claim S44221, pull request 145). The proof is an induction on $m$ that splits the letter Gram matrix into $(1-\mu)I$ plus a rank-one part; the step holds because $\mu\le\frac12$. S44660 is refereed (`attacks/auto-S44221-word-lists/referees.md#02-referee-s44660`). The builder does not let a conjecture be proved, so, as for [[S41810]], this card is closed as `deprecated` with `superseded_by: S44660`: it is answered, not withdrawn.
