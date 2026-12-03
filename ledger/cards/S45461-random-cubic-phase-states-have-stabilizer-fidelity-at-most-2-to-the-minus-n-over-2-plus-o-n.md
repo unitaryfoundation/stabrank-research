@@ -9,8 +9,8 @@ date: 2026-12-03
 round: attacks/auto-S45460-random-cubic-fidelity
 uses: [S2301]
 related: [S45460, S45100, S45103, S42214]
-proofs: [attacks/auto-S45460-random-cubic-fidelity/01-fidelity.md, attacks/auto-S45460-random-cubic-fidelity/02-theorem.md]
-referees: [attacks/auto-S45460-random-cubic-fidelity/03-referee-S45461.md]
+proofs: [attacks/auto-S45460-random-cubic-fidelity/README.md#01-fidelity, attacks/auto-S45460-random-cubic-fidelity/README.md#02-theorem]
+referees: [attacks/auto-S45460-random-cubic-fidelity/referees.md#03-referee-s45461]
 superseded_by:
 tags: [fidelity, extent, phase-state]
 lean:
