@@ -10,8 +10,8 @@ uses: [S45020, S44782, S0001]
 assumes: []
 concludes: []
 related: [S44780, S44621, S44580, S41668, S4561, S44781, S44100]
-proofs: [attacks/auto-S44780-product-gram-floor/01-product-floor.md]
-referees: [attacks/auto-S44780-product-gram-floor/03-referee-s45021.md]
+proofs: [attacks/auto-S44780-product-gram-floor/README.md#01-product-floor]
+referees: [attacks/auto-S44780-product-gram-floor/referees.md#03-referee-s45021]
 superseded_by:
 tags: [conditioning]
 lean:
@@ -39,7 +39,7 @@ In particular, every linearly independent list of $k$ product stabilizer states,
 
 ## Evidence
 
-`attacks/auto-S44780-product-gram-floor/01-product-floor.md` (Lemma 2, Theorem 3).
+`attacks/auto-S44780-product-gram-floor/README.md#01-product-floor` (Lemma 2, Theorem 3).
 
 ## History
 

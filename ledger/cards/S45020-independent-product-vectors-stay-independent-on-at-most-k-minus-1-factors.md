@@ -10,8 +10,8 @@ uses: []
 assumes: []
 concludes: []
 related: [S4561, S4564, S44780, S44781]
-proofs: [attacks/auto-S44780-product-gram-floor/01-product-floor.md]
-referees: [attacks/auto-S44780-product-gram-floor/02-referee-s45020.md]
+proofs: [attacks/auto-S44780-product-gram-floor/README.md#01-product-floor]
+referees: [attacks/auto-S44780-product-gram-floor/referees.md#02-referee-s45020]
 superseded_by:
 tags: [conditioning]
 lean:
@@ -37,7 +37,7 @@ If $\phi_1,\dots,\phi_k$ are linearly independent, then there is a set $B\subset
 
 ## Evidence
 
-`attacks/auto-S44780-product-gram-floor/01-product-floor.md` (Lemma 1).
+`attacks/auto-S44780-product-gram-floor/README.md#01-product-floor` (Lemma 1).
 
 ## History
 

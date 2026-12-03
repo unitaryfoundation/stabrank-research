@@ -3,15 +3,15 @@ id: S45022
 aliases: [S45022]
 kind: theorem
 title: EXPFLOOR holds - every linearly independent list of k unit stabilizer states, on any number of qubits, has Gram det >= pi^k/(4^k k!) and lambda_min >= pi^k/(e 4^k k!) >= e^(-1) (pi/(4k))^k, by Minkowski on the Barnes-Wall lattice
-status: proved
+status: refereed
 date: 2026-12-03
 round: attacks/auto-S44780-product-gram-floor
 uses: [S0001]
 assumes: []
 concludes: []
 related: [S44780, S44621, S44580, S44782, S44783, S44781, S45021, S43822]
-proofs: [attacks/auto-S44780-product-gram-floor/04-barnes-wall-floor.md]
-referees: []
+proofs: [attacks/auto-S44780-product-gram-floor/README.md#04-barnes-wall-floor]
+referees: [attacks/auto-S44780-product-gram-floor/referees.md#05-referee-s45022]
 superseded_by:
 tags: [conditioning]
 lean:
@@ -42,8 +42,9 @@ In particular, the conjecture EXPFLOOR ([[S44780]]) holds with $A=3$ and $C=2$.
 
 ## Evidence
 
-`attacks/auto-S44780-product-gram-floor/04-barnes-wall-floor.md` (Lemma A, Theorem B).
+`attacks/auto-S44780-product-gram-floor/README.md#04-barnes-wall-floor` (Lemma A, Theorem B).
 
 ## History
 
 - 2026-12-03 proved by agent D (claim PR #156, ids S45020-S45059).
+- 2026-12-03 refereed: fresh-context referee, verdict Correct, no fixes required. It redid the Pauli generators, every case of the stabilizer containment, and the hand tests on $|0\rangle$, $|+\rangle$, $|{+}i\rangle$, a 2-qubit graph state and $(|00\rangle+i|11\rangle)/\sqrt2$. It also checked the Minkowski covolume and the full constant chain.
