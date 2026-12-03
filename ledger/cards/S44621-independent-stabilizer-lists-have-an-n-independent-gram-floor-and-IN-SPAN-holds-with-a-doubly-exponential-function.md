@@ -9,8 +9,8 @@ date: 2026-12-03
 round: attacks/auto-S43822-n-independent-floor
 uses: [S44620]
 related: [S43822, S43823, S40887, S43742, S2301]
-proofs: [attacks/auto-S43822-n-independent-floor/01-floor.md]
-referees: [attacks/auto-S43822-n-independent-floor/03-referee-S44621.md]
+proofs: [attacks/auto-S43822-n-independent-floor/README.md#01-floor]
+referees: [attacks/auto-S43822-n-independent-floor/referees.md#03-referee-s44621]
 superseded_by:
 tags: [conditioning, superspace]
 lean:
@@ -27,7 +27,7 @@ $$c(k)=\tfrac12\,k^{-5k/2}\,2^{-6k\log_2(2k)\,(2k)^{k(k-1)}}.$$
 
 ## Description
 
-**Proof** (`attacks/auto-S43822-n-independent-floor/01-floor.md`, Theorem 3 and Corollary 4).
+**Proof** (`attacks/auto-S43822-n-independent-floor/README.md#01-floor`, Theorem 3 and Corollary 4).
 - Among the $\binom k2$ distances $D_{ij}$ of [[S44620]], pigeonhole a scale gap $(T_t,T_{t+1}]$ that holds none of them, with $T_{t+1}=4k^2T_t+6k\log_2(2k)$.
 - Cluster by $D\le T_t$. By the triangle inequality, clusters have diameter at most $(k-1)T_t$, and cross-cluster overlaps are below $2^{-T_{t+1}/2}$.
 - [[S44620]](3) bounds each block. Weyl's inequality absorbs the cross terms.

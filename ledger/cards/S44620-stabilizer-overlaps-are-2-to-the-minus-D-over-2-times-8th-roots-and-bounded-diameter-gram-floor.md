@@ -9,8 +9,8 @@ date: 2026-12-03
 round: attacks/auto-S43822-n-independent-floor
 uses: [S0001, S42229]
 related: [S43822, S43742, S1365]
-proofs: [attacks/auto-S43822-n-independent-floor/01-floor.md]
-referees: [attacks/auto-S43822-n-independent-floor/02-referee-S44620.md]
+proofs: [attacks/auto-S43822-n-independent-floor/README.md#01-floor]
+referees: [attacks/auto-S43822-n-independent-floor/referees.md#02-referee-s44620]
 superseded_by:
 tags: [conditioning, stabilizer-geometry]
 lean:
@@ -27,7 +27,7 @@ For unit stabilizer states $\phi,\psi$ on $n$ qubits let $D(\phi,\psi)=n-\dim(L_
 
 ## Description
 
-**Proof** (`attacks/auto-S43822-n-independent-floor/01-floor.md`, Lemmas 1 and 2).
+**Proof** (`attacks/auto-S43822-n-independent-floor/README.md#01-floor`, Lemmas 1 and 2).
 - (1): $|\langle\phi|\psi\rangle|^2=\mathrm{tr}(\Pi_\phi\Pi_\psi)$ is $2^{-n}$ times a character sum over $L_\phi\cap L_\psi$. The triangle inequality is a dimension count for intersections.
 - (2): in the standard form $2^{-r/2}\sum_{x\in A}i^{\ell(x)}(-1)^{q(x)}|x\rangle$, the scaled overlap $2^{(r+s)/2}\langle\phi|\psi\rangle$ is a Gaussian integer of squared modulus a power of $2$, hence $i^a(1+i)^m$.
 - (3): with the phases of (2), $M=2^{\Delta/2}G$ has entries in $\mathbb Z[\omega]$. The norm of $\det M$ from $\mathbb Q(\omega)$ is a nonzero integer, and each conjugate is bounded by Hadamard's inequality. So $|\det G|\ge2^{-2m\Delta}m^{-3m/2}$, and $\lambda_{\min}\ge\det G/m^{m-1}$.
