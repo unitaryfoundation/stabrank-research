@@ -32,3 +32,4 @@ $(\frac12,\frac32)$, uniformly in $n$. This is HF_qp for every list with $W=O(\l
 ## Log
 
 - 2026-12-03 claim opened.
+- 2026-12-03 proof written (`01-entangled-frames.md`), card S44180 (proved); referee pending.
