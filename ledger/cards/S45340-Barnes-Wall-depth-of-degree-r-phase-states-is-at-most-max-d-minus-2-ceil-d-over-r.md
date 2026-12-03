@@ -3,14 +3,14 @@ id: S45340
 aliases: [S45340]
 kind: theorem
 title: Barnes-Wall depth of degree-r phase states - phi^(j_r(n)) u_p lies in L_n with j_r(n) = max_{d<=n}(d - 2 ceil(d/r)), which is floor(n/3) for cubics
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S45100-cubic-phase-depth
 uses: [S45101]
 related: [S45100, S45341, S45342]
 proofs: [attacks/auto-S45100-cubic-phase-depth/01-depth.md]
-referees: []
+referees: [attacks/auto-S45100-cubic-phase-depth/03-referee-S45340.md]
 superseded_by:
 tags: [lattice, phase-state, barnes-wall]
 lean:
@@ -44,3 +44,4 @@ Proof file above.
 ## History
 
 - 2026-12-03 proved by agent B (claim S45100, PR 164, run 52).
+- 2026-12-03 refereed: Correct (`03-referee-S45340.md`, fresh-context referee). Hand checks at $n=1,3,4,6$; the depth bound is attained in the examples at $n=3,4,6$. The referee noted that the proof file stated $j_r(n)\le n(1-2/r)$ without $r\ge2$ (the Statement has it); the prover added the condition there.

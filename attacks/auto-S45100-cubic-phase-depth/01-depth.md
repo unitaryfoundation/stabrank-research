@@ -23,7 +23,7 @@
 
 **Theorem (depth).** Let $j_r(n)=\max_{0\le d\le n}\big(d-2\lceil d/r\rceil\big)$. For every $p$ of degree at most $r$, the phase state $u_p=2^{-n/2}\sum_x(-1)^{p(x)}|x\rangle$ satisfies
 $$\varphi^{\,j_r(n)}u_p\in L_n,\qquad\|\varphi^{\,j_r(n)}u_p\|^2=2^{j_r(n)} .$$
-In particular $j_2(n)=0$, $j_3(n)=\lfloor n/3\rfloor$, and $j_r(n)\le n(1-2/r)$.
+In particular $j_r(n)\ge0$ (take $d=0$), $j_2(n)=0$, $j_3(n)=\lfloor n/3\rfloor$, and $j_r(n)\le n(1-2/r)$ for $r\ge2$.
 *Proof.*
 - $2=-i\varphi^2$, so $2^e\in\varphi^{2e}\mathbb Z[i]$. By Lemma 2, $\varphi^jc_T\in\varphi^{j+2\lceil|T|/r\rceil}\mathbb Z[i]$.
 - This lies in $\varphi^{|T|}\mathbb Z[i]$ once $j\ge|T|-2\lceil|T|/r\rceil$, which holds for every $T$ when $j=j_r(n)$.
@@ -31,7 +31,7 @@ In particular $j_2(n)=0$, $j_3(n)=\lfloor n/3\rfloor$, and $j_r(n)\le n(1-2/r)$.
 - **Values of $j_r$.**
   - For $r=2$: $d-2\lceil d/2\rceil\le0$, so $j_2=0$.
   - For $r=3$: $d=3m$ gives $m$, $d=3m+1$ gives $m-1$, and $d=3m+2$ gives $m$. The maximum over $d\le n$ is $\lfloor n/3\rfloor$.
-  - In general $d-2\lceil d/r\rceil\le d(1-2/r)\le n(1-2/r)$. $\square$
+  - In general, for $r\ge2$, $d-2\lceil d/r\rceil\le d(1-2/r)\le n(1-2/r)$. $\square$
 
 **Checks.**
 - $r=2$: quadratic phase states are stabilizer states, and they lie in $L_n$ (S45101 part 3, and here directly).

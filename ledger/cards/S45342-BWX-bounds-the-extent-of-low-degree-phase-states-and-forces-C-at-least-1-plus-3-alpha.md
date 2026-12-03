@@ -3,14 +3,14 @@ id: S45342
 aliases: [S45342]
 kind: theorem
 title: reduction - BWX (S45100) with constants (A,C) implies xi(u_p) <= A 2^((C-1) j_r(n)) for degree-r phase states; a cubic family with xi >= 2^(alpha n - o(n)) forces C >= 1 + 3 alpha
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S45100-cubic-phase-depth
 uses: [S2301, S45340]
 related: [S45100, S45341, S45103, S43110, S42214]
 proofs: [attacks/auto-S45100-cubic-phase-depth/02-consequence.md]
-referees: []
+referees: [attacks/auto-S45100-cubic-phase-depth/04-referee-S45342.md]
 superseded_by:
 tags: [reduction, extent, phase-state, lattice]
 lean:
@@ -43,3 +43,5 @@ Proof file above.
 ## History
 
 - 2026-12-03 proved by agent B (claim S45100, PR 164, run 52).
+- 2026-12-03 refereed: Correct (`04-referee-S45342.md`, fresh-context referee). The corollary holds for either sign of $C-1$. The referee could not open S45100 and checked BWX in the form restated here. The prover confirmed that S45100's `## Statement` is the same, constants $A,C\ge1$ included. The referee noted that the CUBX remark needs $C\ge1$, which S45100 gives.
+- 2026-12-03 note: BWX is a hypothesis inside the Statement. The card has no `assumes` field because the build requires `assumes` and `concludes` together, and this card concludes no ledger card. S45100 is listed under `related`.
