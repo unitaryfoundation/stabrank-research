@@ -35,7 +35,7 @@ Let $L_n$ be the Barnes–Wall lattice of [[S45101]] and $\xi$ the stabilizer ex
 
 **Prior work.** The value $\xi(b_0/\|b_0\|)=8/3$ is already in the round of [[S42214]] (its `02`, Prop. B10, quoted in that card's Description), along with the remark that extent multiplicativity is unknown on four qubits. What is new here: the lattice restriction (parts 1 to 3, the norm table and the classification at norm $3/2$), and the Pauli-spectrum proof of $F=3/8$.
 
-**Use.** Part 4 caps what two-term vectors can contribute to the floor of [[S45660]] (see [[S45741]]). $b_0$ is a second norm-$3/2$ vector, of larger extent than $b_*$ of S45661; it would raise the floor to $3.419$ if its stabilizer fidelity were multiplicative under tensor powers, which is open (`README.md#04`).
+**Use.** Part 4 caps what two-term vectors can contribute to the floor of [[S45660]] (see [[S45741]]). $b_0$ is a second norm-$3/2$ vector, of larger extent than $b_*$ of S45661; its tensor powers raise the floor to $3.419$ ([[S45743]], using the fidelity multiplicativity of S43191).
 
 ## Evidence
 

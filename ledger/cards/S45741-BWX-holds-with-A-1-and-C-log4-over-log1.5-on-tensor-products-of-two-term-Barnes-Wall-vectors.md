@@ -8,7 +8,7 @@ priority: high
 date: 2026-12-03
 round: attacks/auto-S45660-second-shell
 uses: [S45740, S2301]
-related: [S45100, S45660, S45661]
+related: [S45100, S45660, S45661, S45743]
 proofs: [attacks/auto-S45660-second-shell/README.md#02-the-vector-b0-and-the-cap-for-two-term-products]
 referees: [attacks/auto-S45660-second-shell/referees.md#04-referee-s45741]
 superseded_by:
@@ -29,7 +29,7 @@ With the notation of [[S45740]], let $b=b_1\otimes\cdots\otimes b_m\ne0$ where e
 
 **BWX on a class.** This proves BWX ([[S45100]]) on the class of products of stabilizer and two-term vectors, with $A=1$.
 
-**Consequence for the exponent.** The floor method of [[S45661]] uses tensor powers of one short lattice vector. On two-term vectors it cannot show more than $C^*\ge3.419$ for the least exponent of [[S45660]]. Lattice vectors that are not products of two-term vectors are needed to show $C^*>4$, which would close the S45103 route to EXT_3, or $C^*>4.2635$, which would close the S45103 route to the goal S43105. (S45102 still gives S41800 for any finite $C$.) Multiplicativity of the stabilizer fidelity of $b_0=|0000\rangle-|{+}{+}{+}{+}\rangle$ under tensor powers would give $C^*\ge3.419$, making the cap sharp for two-term products; it is open (`README.md#04`).
+**Consequence for the exponent.** The floor method of [[S45661]] uses tensor powers of one short lattice vector. On two-term vectors it cannot show more than $C^*\ge3.419$ for the least exponent of [[S45660]]. Lattice vectors that are not products of two-term vectors are needed to show $C^*>4$, which would close the S45103 route to EXT_3, or $C^*>4.2635$, which would close the S45103 route to the goal S43105. (S45102 still gives S41800 for any finite $C$.) The cap is attained: tensor powers of $b_0=|0000\rangle-|{+}{+}{+}{+}\rangle$ give $C^*\ge3.419$ ([[S45743]], via the fidelity multiplicativity of S43191).
 
 ## Evidence
 
@@ -39,3 +39,4 @@ Proof file above.
 
 - 2026-12-03 proved by agent B (claim S45100, run 58).
 - 2026-12-03 refereed by a fresh-context referee (`04-referee-S45741.md`): Correct. Required fixes, both in the Description: C* > 4 closes only the S45103 route to EXT_3, and S43105 needs C* > 4.2635; multiplicativity for b_0 is sufficient for the value 3.419, not necessary. Both applied, along with the optional fixes (b ≠ 0, the parts of S45740 cited, the lattice entering only through the norm gap). Status refereed.
+- 2026-12-03 run 59: the Description now says the cap is attained (S45743, from S43191). The Statement is unchanged.

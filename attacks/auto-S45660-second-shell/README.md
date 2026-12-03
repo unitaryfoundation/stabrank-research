@@ -85,3 +85,20 @@ The same count for $v_*$ gives $|\langle P\rangle|=1/3$ for all $63$ non-identit
 - `bw_l4_shell.py` sampled $6771$ vectors of the $3/2$ shell of $L_4$ (all pair types of the recursion). Every sample is a two-term vector: some stabilizer vector $p$ has $\operatorname{Re}\langle p,b\rangle=3/4$, so $\|b-p\|^2=1$. There are two fidelity classes: $F=5/12$ (3632 samples, class of $v_*\otimes$stabilizer) and $F=3/8$ (3139 samples, class of $b_0$). The SOCP extents are $3.604$ ($18/5$, solver warning) and $4.000$.
 - **Open.** If $F(\hat b_0^{\otimes m})=(3/8)^m$ for all $m$, then $\xi(b_0^{\otimes m})=4^m$ by the dual bound, while $\|b_0^{\otimes m}\|^2=(3/2)^m$ and $b_0^{\otimes m}\in L_{4m}$. That would give $C^*\ge C_2=3.4190$, sharp for two-term products by Theorem 2.2. Stabilizer fidelity is known to be multiplicative on states of at most three qubits (Bravyi et al., arXiv:1808.00128, Prop. 1). $b_0$ is a Clifford magic state in the wider sense of that paper's §5.3 ($b_0=(I-H^{\otimes4})|0^4\rangle$, with $\{I,-H^{\otimes4}\}$ fixing it). There, multiplicativity of $F$ for all Clifford magic states is listed as open.
 - **A route to it.** $F(\hat b_0^{\otimes m})\le\max_G2^{-4m}\sum_{P\in G}|c_P|$ over stabilizer groups $G$ on $4m$ qubits, with $c_P=\prod_jc_{P_j}$ multiplicative. Equality in the proof above came from $G$ meeting the support of $c$ in all of its $16$ elements. A proof that no $G$ on $4m$ qubits beats $6^m$ in $\sum_{P\in G}3^{-\mathrm{wt}(P)}$ (with $\mathrm{wt}$ counting the non-identity blocks, and only $P$ in the support) would settle it. The single-block bound above is the case $m=1$.
+- **Resolved (run 59).** The open step is already a refereed theorem: [[S43191]] part 1 makes fidelity multiplicative on tensor products of vectors of stabilizer rank at most $2$, through the stabilizer-alignment theorem of arXiv:1808.00128 (Theorem 5, Corollary 1). Section 05 draws the consequence.
+
+## 05 The floor $C^*\ge3.419$ (run 59)
+
+**Theorem 5.1.** For every $m\ge1$: $b_0^{\otimes m}\in L_{4m}$, $\|b_0^{\otimes m}\|^2=(3/2)^m$ and $\xi(b_0^{\otimes m})=4^m$. Hence, if $\xi(b)\le A\|b\|^{2C}$ for all $n$ and all nonzero $b\in L_n$ (BWX, [[S45100]]), then $C\ge\log4/\log(3/2)=3.4190\ldots$. By Theorem 2.2 ([[S45741]]), no tensor product of stabilizer and two-term vectors gives a larger floor, so the bound is sharp for that class.
+
+*Proof.*
+- Membership. $b_0\in L_4$ (Proposition 2.1), and $L_n\otimes L_{n'}\subseteq L_{n+n'}$ (proof of [[S45661]]).
+- Norm. Norms multiply under tensor products.
+- Upper bound. $\xi(b_0)\le4$, and extent is submultiplicative.
+- Lower bound. $b_0=|0^4\rangle-|{+}^4\rangle$ is the vector $w$ of [[S43191]] part 2, which gives $\xi(w^{\otimes m})\ge(8/3)^m\|w\|^{2m}=(8/3\cdot3/2)^m=4^m$. Equivalently, [[S43191]] part 1 gives $F(\hat b_0^{\otimes m})=(3/8)^m$, and the dual bound $\xi(v)\ge\|v\|^2/F(\hat v)$ gives $(3/2)^m/(3/8)^m=4^m$.
+- Consequence. If BWX holds with $(A,C)$, then $4^m\le A(3/2)^{Cm}$ for all $m$. Take logarithms, divide by $m$ and let $m\to\infty$. $\square$
+
+**Meaning.**
+- The floor rises from $3.159$ ([[S45661]]) to $3.419$.
+- The windows left for the Barnes–Wall route through [[S45103]] are $C\in[3.419,4]$ for EXT_3 and $[3.419,4.2635]$ for [[S43105]].
+- By Theorem 2.2, a floor above $3.419$ needs lattice vectors that are not products of two-term vectors.
