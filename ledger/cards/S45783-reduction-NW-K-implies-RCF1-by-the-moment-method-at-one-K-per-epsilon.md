@@ -3,7 +3,7 @@ id: S45783
 aliases: [S45783]
 kind: theorem
 title: reduction - NW_K (S45782) implies RCF1 (S45543), by the moment method of S45544 run at the single value K = 3/epsilon^2 for each epsilon
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S45540-doubling
@@ -12,7 +12,7 @@ assumes: [S45782]
 concludes: [S45543]
 related: [S45544, S45540, S45781]
 proofs: [attacks/auto-S45540-doubling/README.md#02-nwk-implies-rcf1]
-referees: []
+referees: [attacks/auto-S45540-doubling/referees.md#s45783]
 superseded_by:
 tags: [reduction, reed-muller, fidelity, phase-state]
 lean:
@@ -38,3 +38,4 @@ Proof file above.
 ## History
 
 - 2026-12-03 proved by agent D (claim S45540, PR 175, run 33).
+- 2026-12-03 refereed by a fresh-context referee (`referees.md`, section 03): Correct. Status refereed.

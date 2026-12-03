@@ -3,14 +3,14 @@ id: S45781
 aliases: [S45781]
 kind: theorem
 title: NW is false - for every gamma < 1/2 and every K >= 12 with K > 1/(1-2 gamma), RM(3,n)-perp has more than C^W 2^(gamma W n) codewords of some weight W <= K n, for every C and all large n
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S45540-doubling
 uses: [S45780]
 related: [S45540, S45782, S45783]
 proofs: [attacks/auto-S45540-doubling/README.md#01-doubling]
-referees: []
+referees: [attacks/auto-S45540-doubling/referees.md#s45781]
 superseded_by:
 tags: [reed-muller, coding-theory, phase-state, counterexample]
 lean:
@@ -36,3 +36,4 @@ Proof file above.
 ## History
 
 - 2026-12-03 proved by agent D (claim S45540, PR 175, run 33).
+- 2026-12-03 refereed by a fresh-context referee (`referees.md`, section 03): Correct. Status refereed.

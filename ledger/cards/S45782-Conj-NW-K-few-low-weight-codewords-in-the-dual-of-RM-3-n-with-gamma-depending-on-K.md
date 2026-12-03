@@ -23,13 +23,13 @@ Let $N_w(n)$ be the number of $w$-element sets $S\subseteq\mathbb F_2^n$ with $\
 
 ## Description
 
-**Why this form.** NW ([[S45540]]) asked for one $\gamma$ for all $K$ and is false ([[S45781]]). Doubling ([[S45780]]) forces $\gamma_K\ge\frac12-\frac1{2K}$ for $K\ge12$. NW_K allows exactly that.
+**Why this form.** NW ([[S45540]]) asked for one $\gamma$ for all $K$ and is false ([[S45781]]). Doubling ([[S45780]]) forces $\gamma_K\ge\frac12-\frac1{2K}$ for integer $K\ge12$. NW_K allows exactly that.
 
 **Use.** NW_K implies RCF1 ([[S45543]]), by [[S45783]]: the moment reduction needs the bound only at the one value $K=3/\epsilon^2$ for each $\epsilon$.
 
 **Constraints.**
 - $\gamma_K\ge5/16$ for every $K\ge1$, from the $\Theta(2^{5n})$ affine 4-flats.
-- $\gamma_K\ge\frac12-\frac1{2K}$ for $K\ge12$, from [[S45780]].
+- $\gamma_K\ge\frac12-\frac1{2K}$ for integer $K\ge12$, from [[S45780]].
 - Natural guess: $\gamma_K=\frac12-\Theta(1/K)$. Exponent $\frac12$ per point is what the pairs $\{x,x+t\}$ with free $x$ cost.
 
 ## Evidence

@@ -3,14 +3,14 @@ id: S45780
 aliases: [S45780]
 kind: theorem
 title: doubling gives many 3-balanced sets of linear size - S u (S+t) with S 2-balanced, so RM(3,n)-perp has at least 2^(nw - n(n-1)/2 - O(w log w)) codewords of weight 2w once w >= 5n+5
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S45540-doubling
 uses: []
 related: [S45540, S45781, S45782, S45543, S45544]
 proofs: [attacks/auto-S45540-doubling/README.md#01-doubling]
-referees: []
+referees: [attacks/auto-S45540-doubling/referees.md#s45780]
 superseded_by:
 tags: [reed-muller, coding-theory, phase-state]
 lean:
@@ -29,7 +29,7 @@ $$N_{2w}(n)\ \ge\ \frac{2^{\,nw-n(n-1)/2-2}}{w!\cdot2w\cdot2^{w}}.$$
 - **Sets.** Subtracting the tuples with a repeated entry leaves at least $2^{nw-D_2}/w!$ 2-balanced $w$-sets.
 - **Doubling.** If $S$ is 2-balanced and $t\notin S+S$, then $S\cup(S+t)$ is a disjoint union and 3-balanced, since $D_tf$ has degree $\le2$. Each image comes from at most $2w\cdot2^w$ pairs $(S,t)$.
 
-**Consequence.** At $W=2w\approx Kn$ the count is $2^{(1/2-1/(2K)-o(1))Wn}$. This refutes NW ([[S45540]]) as stated; see [[S45781]].
+**Consequence.** At $W=2w\approx Kn$ (integer $K\ge12$) the count is at least $2^{(1/2-1/(2K)-o(1))Wn}$. This refutes NW ([[S45540]]) as stated; see [[S45781]].
 
 ## Evidence
 
@@ -38,3 +38,4 @@ Proof file above.
 ## History
 
 - 2026-12-03 proved by agent D (claim S45540, PR 175, run 33).
+- 2026-12-03 refereed by a fresh-context referee (`referees.md`, section 03): Correct. Status refereed.
