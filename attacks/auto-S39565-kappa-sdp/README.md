@@ -60,4 +60,25 @@ Computation through `scripts/run_capped.py`, one background job at a time.
 
   Rank-2 maxima grow with the overlap exponent: $2$ ($n=2$), $\frac{12}5$ ($n=3$), $\frac83$ ($n=4$). So far $\kappa=\xi_V$ on these spans.
   - Main now has PR 113 merged, and another round answered part of SPLIT: "closed lists confine SPLIT case (b) to partitions; IN-SPAN implies S42120". This matches the remark in `01-split` of round auto-S42120.
-  - Next (run 37): on each maximiser, go over the balanced splits $V=A+B$. For each split compute the Friedrichs cosine $c=\|P_AP_B-P_{A\cap B}\|$, then check the angle bound $\kappa(V)\le(\kappa(A)+\kappa(B))/(1-c)$ and how tight it is. Also read the dual $Y$.
+- 2026-12-03 run 37: partition splits of the five $n=4$ maximisers (`split_angles.py`).
+  Columns: $\mu$ is the least Gram eigenvalue of the list, $c$ the least Friedrichs cosine over balanced partitions, $\rho$ the best ratio of the angle bound $(\kappa(A)+\kappa(B))/(1-c)$ to $\kappa(V)$.
+
+  | $k$ | $\kappa(V)$ | $\mu$ | min $c$ | $1/(1-c)$ | $\rho$ |
+  |---|---|---|---|---|---|
+  | 2 | 2.667 | 0.750 | 0.250 | 1.33 | 1.00 |
+  | 3 | 4.015 | 0.567 | 0.365 | 1.58 | 1.44 |
+  | 4 | 5.456 | 0.524 | 0.412 | 1.70 | 1.66 |
+  | 5 | 6.721 | 0.500 | 0.460 | 1.85 | 1.84 |
+  | 6 | 7.735 | 0.226 | 0.614 | 2.59 | 2.68 |
+
+  - On these spans, $\kappa$ is large because the states are spread out (well-conditioned lists, $\mu\ge0.22$), not because of near-dependencies. SPLIT (S43460) case (b) holds on them at once, with a partition split, and the recursion of S43461 overshoots by at most $2.7$.
+  - So the small-$n$ maximisers say nothing against SPLIT, and they do not point to a proof either. The hard instances for SPLIT are ill-conditioned spans with a near-dependency that crosses every balanced partition (S43460, Description). At $n\le4$ and $k\le6$ the search does not reach those, because they have small $\kappa$.
+
+## Closing (run 37)
+
+This claim closes as `[attempts]` under the six-run rule: runs 32 to 37 produced no proved card and no carded reduction. The attempt lines are in `ledger/attempts/S39565-2026-12-03-auto-s39565-kappa-sdp.md` and `ledger/attempts/S43460-2026-12-03-auto-s39565-kappa-sdp.md`.
+- The script `kappa_sdp.py` (column-generation SDP for $\kappa$, with local search) was removed to keep the repository lean. It is in the history of branch `auto/S39565-kappa-sdp` (PR 119).
+- `split_angles.py` was never committed. It is about 30 lines on top of `kappa_sdp.py`. For each balanced partition, $c$ is the $(\dim A\cap B+1)$-st singular value of $P_AP_B$.
+- The maximiser index lists refer to the breadth-first order of `stabilizer_states(4)` in that script. Run 36 records them.
+- Run time: $n=4$, $k\le6$ takes about 1 h in 0.25 GiB.
+- What would help next: a family of spans at $n\ge6$ whose $\kappa$ grows faster than linearly in $k$, built by design rather than found by search (for example tensor powers of the $\frac83$ span, which multiply $\kappa$ but also multiply $k$). Or a proof of SPLIT for well-conditioned lists ($\mu\ge\mu_0$), where partitions already give $1-c\ge\mu/k$.
