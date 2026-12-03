@@ -5,7 +5,7 @@
 S43742, Conj HF: every span of $t$ stabilizer states lies in the span of at most $At^C$ unit
 stabilizer states with Gram matrix $\lambda_{\min}\ge A^{-1}t^{-C}$, with constants independent of $n$.
 Chain: S43743 (refereed) gives S42120, which gives S41800 through S42121 (refereed).
-Reserved ids: S44060-S44099.
+Reserved ids: S44100-S44139. The first choice, S44060-S44099, was given up to PR 127.
 
 ## Why
 
@@ -33,3 +33,10 @@ Then extend it to block-product lists with blocks of $\ell$ qubits.
 ## Log
 
 - 2026-12-03 claim opened.
+- 2026-12-03 Proved S44100 (`01-qp-frames.md`): block-product lists have frames of size
+  $2^{O(c_b\log k\log(bk))}$ with Gram eigenvalues in $(\frac12,\frac32)$, uniformly in $n$. The method
+  merges clusters while they differ on fewer than $M$ blocks outside their active sets; [[S43860]]
+  is applied on the active blocks only, and Gershgorin handles the rest. Stated HF_qp (S44101).
+  Proved the reduction HF_qp ⇒ S39565 (S44102, `02-hf-qp.md`). Referees pending.
+- Next: polynomial frames (HF itself) for product lists need a splitting of constant depth.
+  Open: is $\lambda_{\min}$ of a closed product list at least $1/\mathrm{poly}(k)$?
