@@ -31,3 +31,15 @@ Target card: block-product stabilizer lists (blocks of at most $b$ qubits) have 
 ## Log
 
 - 2026-12-03 claim opened.
+- 2026-12-03 `01-product-floor.md`: restriction lemma (S45020) and the block-product floor $e^{-1}2^{-b(k-1)^2}$ (S45021). A fresh-context referee found both Correct (`02-referee-s45020.md`, `03-referee-s45021.md`).
+- 2026-12-03 **Novelty search changed the picture.**
+  - Mehraban–Tahmasbi (arXiv:2410.24202, Lemma 4.1) prove only $\lambda_k^*>0$, and conjecture $2^{-k}/C$.
+  - Kalra–Sinha (arXiv:2503.04101, Theorem 1, accepted in Quantum, 2026) bound $\|c\|_1\le\sqrt e(2k)^{(2k+1)/2}$ for unit vectors in the span of $k$ independent stabilizer states. That gives $\lambda_{\min}\ge e^{-1}(2k)^{-(2k+1)}$ for *every* list, uniformly in $n$: EXPFLOOR holds, by Minkowski on the Barnes–Wall lattice.
+  - So S44780 is answered in the literature, and the ledger did not know it.
+- 2026-12-03 `04-barnes-wall-floor.md`: a self-contained proof (S45022).
+  - The Barnes–Wall lattice is built by the $(u,u+\varphi v)$ recursion, with minimum 1.
+  - Pauli invariance and the congruence $(P-I)L_n\subseteq\varphi L_n$ are proved by induction, and so is the containment of the phase-corrected stabilizer states.
+  - Minkowski then gives $\det G\ge\pi^k/(4^kk!)$ and $\lambda_{\min}\ge\pi^k/(e4^kk!)$.
+  - The product floor S45021 is weaker from $k=3$ on. It is kept as a refereed side result, with S45020 as a general lemma.
+- **Link to the goal, reassessed.** The floor is exponential in $k\log k$, so it feeds no polynomial statement ([[S43822]], [[S42120]]) directly. It closes the conditioning question S44780 and removes the doubly exponential loss of [[S44621]] wherever that card is used.
+- **Next.** The lattice gives $n$-independent integrality. Whether it gives short integrality certificates for [[S44741]] (E2) is a question for a later claim.

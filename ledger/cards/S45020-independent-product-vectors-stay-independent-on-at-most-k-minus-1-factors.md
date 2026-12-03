@@ -3,7 +3,7 @@ id: S45020
 aliases: [S45020]
 kind: lemma
 title: Restriction lemma - k linearly independent product vectors, with arbitrary (possibly dependent) letters, stay linearly independent on some set of at most k-1 tensor factors
-status: proved
+status: refereed
 date: 2026-12-03
 round: attacks/auto-S44780-product-gram-floor
 uses: []
@@ -11,7 +11,7 @@ assumes: []
 concludes: []
 related: [S4561, S4564, S44780, S44781]
 proofs: [attacks/auto-S44780-product-gram-floor/01-product-floor.md]
-referees: []
+referees: [attacks/auto-S44780-product-gram-floor/02-referee-s45020.md]
 superseded_by:
 tags: [conditioning]
 lean:
@@ -42,3 +42,4 @@ If $\phi_1,\dots,\phi_k$ are linearly independent, then there is a set $B\subset
 ## History
 
 - 2026-12-03 proved by agent D (claim PR #156, ids S45020-S45059).
+- 2026-12-03 refereed: fresh-context referee, verdict Correct. It tested dependent letters ($|000\rangle,|111\rangle,|{+}{+}{+}\rangle$), repeated letters, and a four-word list that needs all three factors.
