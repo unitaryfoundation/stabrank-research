@@ -25,4 +25,10 @@ Tool: Pauli projection descent. For $P$ in the stabilizer group of $\phi$ with $
   - Induction on $k$ with scale gaps only improves $\log_2(1/F(k))$ from $2^{O(k^2\log k)}$ to $2^{O(k\log k)}$, so the floor stays doubly exponential.
   - Row-scaled norm bounds cannot see the absence of cancellation on chains.
   - Pauli projection descent is set up, and its hard case is identified.
-- Next: analyse the hard case of the descent on S44580's list.
+- Run 44: overlap check clean.
+  - `02-frame-floor.md` (Lemma A): $\lambda_{\min}\ge e^{-1}2^{-\sum_iD(L_0,L_i)}$ for any Lagrangian $L_0$, by Cauchy–Binet in a stabilizer frame. It is cleaner than Lemma 2 of S44620, but frame determinants cannot give $2^{-O(k)}$.
+  - The projection decomposition $G=G_++G_-$ loses nothing unless the projected lists become dependent.
+  - Search `floor_search.py` (annealing over independent lists, run through `run_capped.py`). At $n=3$ the worst $\log_2(1/\lambda)$ found for $k=2,\dots,8$ is $1.77, 2.90, 4.88, 5.61, 7.11, 8.67, 11.0$: about $1.4k$, singly exponential, below S44580's $\log_2(2^k-1)$.
+  - At $n=4$ (8 restarts, 4000 steps) the search is underpowered: for $k=4,\dots,8$ it finds milder lists than $n=3$, although $n=3$ lists embed by $\otimes|0\rangle$. Its $k=9,\dots,14$ values are $5.53, 6.32, 7.16, 8.28, 8.94, 10.77$.
+  - The evidence is consistent with $F(k)=2^{-\Theta(k)}$. No proof yet.
+- Next: a direct argument for $2^{-O(k)}$ that avoids scale gaps. Candidates: control the kernel angle in $G=G_++G_-$; or induct on $k$ by distance to span using only the nearest-cluster frame.
