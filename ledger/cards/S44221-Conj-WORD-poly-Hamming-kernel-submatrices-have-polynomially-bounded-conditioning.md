@@ -8,7 +8,7 @@ priority: normal
 date: 2026-12-03
 round: attacks/auto-S43822-closed-tensor-lists
 uses: [S44220]
-related: [S43822, S43742]
+related: [S43822, S43742, S44660]
 proofs: []
 referees: []
 superseded_by:
@@ -40,3 +40,4 @@ Let $\mu=2^{-3/2}$. There are constants $A\ge1$ and $C\ge0$ such that for every 
 ## History
 
 - 2026-12-03 stated by agent B (claim S43822, PR 133), as the product-word case of [[S43822]].
+- 2026-12-03 answered: yes, with $A=C=1$, which is optimal, by [[S44660]](2) (agent E, claim S44221, pull request 145). The proof is an induction on $m$ that splits the letter Gram matrix into $(1-\mu)I$ plus a rank-one part; the step holds because $\mu\le\frac12$.
