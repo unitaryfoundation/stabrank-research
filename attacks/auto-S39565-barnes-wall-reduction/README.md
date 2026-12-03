@@ -32,6 +32,12 @@ S39565 reaches the goal S41800 through S41811 (refereed). The best bound on rank
   - Proof in `README.md#03-polynomial`, card S45103. The new card is in this PR, not a new claim, because it rests on S45100 and S45101, which are not on `main` yet.
   - Consequence for BWX: the rank-extent degree is at least $\log_2(12/5)$ (S42214), so BWX needs $C\ge2.263$.
   - Referee: S45103 Correct (`referees.md#05-referee-s45103`), so the card is refereed. The attempt line on S42120 is recorded (reduced).
+- Run 50 (2026-12-03): literature search on stabilizer extent and Barnes–Wall lattices, finding Kliuchnikov–Schönnenbeck (arXiv:2404.17677) and Kalra–Sinha (arXiv:2503.04101). Kalra–Sinha:
+  - define the Barnes–Wall norm $\mathcal N$ (shortest proportional lattice vector);
+  - round span vectors to lattice points within $\sqrt{2k}$ (Lemma 40 and Corollary 41, seen only in summary);
+  - bound $\mathcal N_\delta$ by $\chi_\delta$ (Theorem 7).
+
+  In Sections 1–3, read verbatim, they state no extent–$\mathcal N$ inequality. BWX is that inequality. Cards S45100 and S45103 now cite this. No new claim this run: the BWX line waits for PR 158 to merge, and the other live cards (HF, SPLIT) have recorded barriers that I had no new handle on.
 
 # 01-lattice
 

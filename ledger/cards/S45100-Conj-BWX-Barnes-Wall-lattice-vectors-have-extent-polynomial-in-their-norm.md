@@ -31,6 +31,8 @@ Let $L_n\subset\mathbb C^{2^n}$ be the Barnes–Wall lattice of [[S45101]] ($L_0
 
 **What it says.** A vector of $L_n$ is a $\mathbb Z[i]$-combination of phase-corrected stabilizer states, which are the minimal vectors ([[S45101]]). BWX asks that a lattice vector of squared norm $N$ also have a complex $\ell^1$ stabilizer decomposition of cost $\mathrm{poly}(N)$, with no dependence on $n$.
 
+**Literature.** Kalra–Sinha (arXiv:2503.04101, Quantum 10, 2179 (2026)) define the Barnes–Wall norm $\mathcal N(\psi)$ of a state: the length of the shortest vector of the Barnes–Wall lattice proportional to $\psi$, with stabilizer states at norm 1. In their terms BWX reads $\xi(\psi)\le A\,\mathcal N(\psi)^{2C-2}$ for unit $\psi$ (with $\mathcal N$ a length). Their Theorem 7 bounds the approximate norm $\mathcal N_\delta$ by the approximate rank. In the part of the paper read verbatim (Sections 1–3, read 2026-12-03), no inequality between extent and $\mathcal N$ is stated or conjectured. Sections 4–7 were seen only in summary.
+
 **Evidence (heuristic, not part of any proof).**
 - **Integer vectors.** $e^{in\pi/4}\mathbb Z[i]^{2^n}\subseteq L_n$, and these vectors have $\xi(b)\le\|b\|_1^2\le\|b\|^4$.
 - **Lower bound $C\ge\log_2(32/9)\approx1.83$.**

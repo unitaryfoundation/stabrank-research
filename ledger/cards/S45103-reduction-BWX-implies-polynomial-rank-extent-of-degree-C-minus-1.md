@@ -33,6 +33,8 @@ with $\xi$ the stabilizer extent of [[S2301]]. In particular [[S42120]] holds wi
 - **Iterated rounding.** Rounding $2\sqrt{k/2}\,x_t$ repeatedly writes a unit $v$ as $\sum_t2^{-t}b_t/R$ with $b_t\in M$ and $\|b_t\|\le3\sqrt{k/2}$.
 - **Conclusion.** BWX on each $b_t$ and the triangle inequality for $\xi^{1/2}$ give the bound.
 
+**Literature.** Rounding a vector of a stabilizer span to a nearby Barnes–Wall lattice point is in Kalra–Sinha (arXiv:2503.04101). A summary of its Lemma 40 and Corollary 41, not checked verbatim, says it uses randomized rounding to distance $\sqrt{2k}$ over $\mathbb Z[i]$. They use it to bound the approximate Barnes–Wall norm by the rank (their Theorem 7). What is new here is the step to extent through BWX, and the iterated rounding that makes it exact.
+
 **Compared with [[S45102]].** No lattice reduction is needed, and neither is the minimum of $L_n$. The conclusion is polynomial instead of quasi-polynomial, so it reaches [[S42120]] rather than only [[S39565]].
 
 **Consequence for BWX.** [[S42214]] gives a 3-qubit vector of rank 2 with extent $12/5$. Through tensor powers this gives $\mathcal S_{\rm opt}(2^m)\ge(12/5)^m$, so BWX can hold only with $C\ge1+\log_2(12/5)\approx2.263$.
