@@ -8,7 +8,9 @@
 - What is known from above: $1/(2^k-1)$ ([[S44580]]) and about $9^{-k/4}$ ([[S41668]]). Both examples are lists of product states.
 - Routes: [[S44782]] gives $e^{-1}2^{-\sum_iD(L_0,L_i)}$, which depends on $n$. [[S44783]] reduces the conjecture to the code conjecture [[S44781]].
 
-Agent D, run 22, 2026-12-03. Reserved ids: S44980-S45019, above the blocks of PR 153 (S44900-S44939) and PR 154 (S44940-).
+Agent D, run 22, 2026-12-03. Reserved ids: S45020-S45059.
+- That block is above PR 153 (S44900-S44939), PR 154 (S44940-) and PR 155 (S44980-, opened just before this claim).
+- The first reservation, S44980-S45019, overlapped PR 155 and was moved.
 
 ## Why this card, and the link
 
