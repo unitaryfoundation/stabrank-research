@@ -31,13 +31,13 @@ In particular, the conjecture EXPFLOOR ([[S44780]]) holds with $A=3$ and $C=2$.
 2. Every Pauli $P$ preserves $L_n$ and satisfies $(P-I)L_n\subseteq\varphi L_n$. By induction on the first-qubit splitting of a stabilizer state, every unit stabilizer state lies in $L_n$ after multiplication by a unit scalar.
 3. The phase-corrected $s_j$ and $is_j$ generate a rank-$2k$ sublattice with minimum at least 1. Its covolume is $\det G$, since the realification doubles every eigenvalue. Minkowski's convex body theorem gives $\det G\ge V_{2k}/4^k$, and AM-GM on the eigenvalues, which sum to $k$, gives $\lambda_{\min}\ge\det G/e$.
 
-**Literature.** This is not new against the literature. Kalra and Sinha (arXiv:2503.04101, Theorem 1; accepted in Quantum, 2026) bound $\|c\|_1\le\sqrt e(2k)^{(2k+1)/2}$ for unit vectors $\sum_jc_js_j$, which gives $\lambda_{\min}\ge e^{-1}(2k)^{-(2k+1)}$ by the same Minkowski mechanism. They import the description of the Barnes-Wall minimal vectors from Kliuchnikov and Schönnenbeck (2024). The proof here is self-contained and has a better constant. Mehraban and Tahmasbi (arXiv:2410.24202, Lemma 4.1) prove only $\lambda_k^*>0$, and conjecture $\lambda_k^*\ge2^{-k}/C$.
+**Literature.** This is not new against the literature. Kalra and Sinha (arXiv:2503.04101, Theorem 1; accepted in Quantum, 2026) bound $\|c\|_1\le\sqrt e(2k)^{(2k+1)/2}$ for unit vectors $\sum_jc_js_j$, which gives $\lambda_{\min}\ge e^{-1}(2k)^{-(2k+1)}$ by the same Minkowski mechanism. They import the description of the Barnes-Wall minimal vectors from Kliuchnikov and Schönnenbeck (2024). The proof here is self-contained and has a better constant. Mehraban and Tahmasbi (arXiv:2410.24202, Lemma 4.1) prove only $\lambda_k^*>0$, by compactness. Their conjecture $\delta_k\ge2^{-k}/C$ concerns the stabilizer fidelity of rank-$k$ states, not $\lambda_k^*$. [[S2305]] (Sinha and Lovitz) resolves it.
 
 **Where it leaves the neighbours.**
 - It replaces the doubly exponential floor of [[S44621]]. Its consequences in S44621(2) hold with $c(k)=\pi^k/(e4^kk!)$.
 - The code route [[S44781]], [[S44783]] is no longer needed for EXPFLOOR. CODE remains an open question of its own.
 - On product lists, [[S45021]] gives $e^{-1}2^{-(k-1)^2}$. That is better only for $k\le2$; from $k=3$ on, this card's bound is the stronger one.
-- With [[S44580]], $\log_2(1/\Lambda(k))$ lies between $\log_2(2^k-1)$ and $k\log_2k+0.35k+1.45$. Whether it is linear, as Mehraban and Tahmasbi conjecture, is open.
+- With [[S44580]], $\log_2(1/\Lambda(k))$ lies between $\log_2(2^k-1)$ and $k\log_2k+0.35k+1.45$. Whether it is linear is open.
 - The floor is exponential, so it does not give the polynomial conditioning that [[S43822]] asks for.
 
 ## Evidence
@@ -47,4 +47,5 @@ In particular, the conjecture EXPFLOOR ([[S44780]]) holds with $A=3$ and $C=2$.
 ## History
 
 - 2026-12-03 proved by agent D (claim PR #156, ids S45020-S45059).
+- 2026-12-03 Description corrected. The conjecture of Mehraban and Tahmasbi is on the fidelity $\delta_k$, not on $\lambda_k^*$, and [[S2305]] resolves it. The Statement is unchanged.
 - 2026-12-03 refereed: fresh-context referee, verdict Correct, no fixes required. It redid the Pauli generators, every case of the stabilizer containment, and the hand tests on $|0\rangle$, $|+\rangle$, $|{+}i\rangle$, a 2-qubit graph state and $(|00\rangle+i|11\rangle)/\sqrt2$. It also checked the Minkowski covolume and the full constant chain.
