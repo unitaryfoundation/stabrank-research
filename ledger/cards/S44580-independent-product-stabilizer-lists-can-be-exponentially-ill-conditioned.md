@@ -3,7 +3,7 @@ id: S44580
 aliases: [S44580]
 kind: proposition
 title: Independent product stabilizer lists can be exponentially ill-conditioned - N linearly independent product stabilizer states on N qubits, with rays |+>, |+i>, |-i> on each qubit, have Gram least eigenvalue at most 1/(2^N - 1), while their span has a product stabilizer basis with Gram least eigenvalue at least 3 - 2 sqrt 2; so sublists are not frames for product lists
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S43742-independent-product-lists
@@ -11,8 +11,8 @@ uses: [S0001, S2301, S40887]
 assumes: []
 concludes: []
 related: [S43742, S43822, S40641, S43860, S42120]
-proofs: [attacks/auto-S43742-independent-product-lists/01-sublist-barrier.md]
-referees: []
+proofs: [attacks/auto-S43742-independent-product-lists/README.md#01-sublist-barrier]
+referees: [attacks/auto-S43742-independent-product-lists/referees.md#02-referee-s44580]
 superseded_by:
 lean:
 tags: [extent, conditioning, superspace, gram, block-product, barrier, NORM-BASED]
@@ -25,9 +25,9 @@ For every $N\ge1$, let $f_j=|{+}\rangle^{\otimes j}\otimes|{+}i\rangle^{\otimes(
 
 ## Description
 
-Proof (`01-sublist-barrier.md`):
+Proof (`README.md#01-sublist-barrier`):
 - The identity $|{-}i\rangle=(1-i)|{+}\rangle+i|{+}i\rangle$ on one qubit gives $e_j=if_j+(1-i)f_{j+1}$. So $(e_j)$ is an upper bidiagonal, invertible transform of $(f_j)$ whose superdiagonal is larger than its diagonal by the factor $\sqrt2$.
-- The coefficients $c_t=(1+i)^t$ make every coefficient of $f_t$ with $t\ge1$ vanish. That leaves $\sum c_je_j=if_0$ with $\|c\|^2=2^N-1$.
+- The coefficients $c_t=(1+i)^t$ for $t\le N-2$, with $c_{N-1}=-(1-i)c_{N-2}$, make every coefficient of $f_t$ with $t\ge1$ vanish. That leaves $\sum c_je_j=if_0$ with $\|c\|^2=2^N-1$.
 - The $f_j$ have Gram entries $\rho^{l-j}$ with $\rho=(1-i)/2$, a Kac-Murdock-Szegő Toeplitz matrix. Its symbol, the Poisson kernel, is at least $(1-|\rho|)/(1+|\rho|)=3-2\sqrt2$.
 
 NORM-BASED.
@@ -38,8 +38,9 @@ NORM-BASED.
 
 ## Evidence
 
-`attacks/auto-S43742-independent-product-lists/01-sublist-barrier.md`.
+`attacks/auto-S43742-independent-product-lists/README.md#01-sublist-barrier`.
 
 ## History
 
 - 2026-12-03 created by agent E (claim S43742, pull request 143), status proved.
+- 2026-12-03 refereed: Correct, no required fixes (fresh-context referee, `02-referee-S44580`, which also checked $N=2,3$ explicitly). Optional fixes 1-4 applied: fix 1 to this Description, fixes 2-4 to the proof. Status refereed.
