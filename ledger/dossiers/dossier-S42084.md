@@ -34,12 +34,11 @@ Methods already tried on this card that did not settle it. Read the notes before
 - [[S41810-Q-improve-the-exact-T-exponent|S41810]]: 2026-11-28 **partial** `attacks/round66-exponent-push/23-boosting-ramond-crossing-numerator-and-tetrahedral-T4.md`: Ramond zero-mode collapsed free-fermion crossings decouple pure-unitarily to a single binary Dicke state ([[S41821]]) and prove $c_T \ge 0.00574596$ plus $\chi(|D^{2K}_K\rangle)\ge 2^{0.02298384 K - O(\log K)}$ ([[S41822]]), with general-$R$ tower reaching $0.25 N$ and multi-way $C$-splitting collapsed ([[S41823]]); reaching $0.014$ via this route requires binary-Dicke synthesis $\tau_{\mathrm{Dicke}_2} < 1.6417$.
 - [[S41810-Q-improve-the-exact-T-exponent|S41810]]: 2026-12-02 **stalled** `attacks/auto-S41810-triorthogonal-completion/README.md`: completing good triorthogonal-type codes inside the partial-swap formula [[S41807]]; pre-empted by round 66, whose universal ceilings (disjoint odd groups, all Z-checked codes, $\tau=2$) stay below $0.019$ and whose $\mathrm{RM}(2,7)$ caps are [[S41817]].
 - [[S41810-Q-improve-the-exact-T-exponent|S41810]]: 2026-12-02 **reduced** `attacks/auto-S41810-triorthogonal-completion/01-ball-cover-reduction.md`: the Ramond route needs only a state nonzero on the Hamming ball of radius $0.197K$ with support at most $2^{0.7166K}$ ([[S42163]], refereed), so synthesis of such a state from fewer than $1.6415K$ $T$ states gives $c_T>0.014$ ([[S42164]], refereed; open question [[S42161]]); AND-based comparators cost about $4K$.
+- [[S41810-Q-improve-the-exact-T-exponent|S41810]]: 2026-12-02 **reduced** `attacks/auto-S41810-fidelity-degree-16/README.md#01-fidelity-degree-16`: multiplicativity of the stabilizer fidelity on $T^{\otimes n}$ ([[S4550]]) turns a fidelity bound of degree 16, $F(v)\ge A^{-1}\chi(v)^{-16}$ (FID_16, [[S43060]]), into $c_T\ge7/500$ ([[S43061]]), a route that avoids the import [[S43101]] behind [[S43103]]. FID_16 is implied by the rank-extent conjecture of degree 16 ([[S43062]] from [[S42122]]) and implies the polynomial stabilizer-Renyi bound [[S42221]] ([[S43063]]), which reaches [[S41800]]. FID_16 itself is open: nothing in the run bounds the fidelity of a low-rank vector from below.
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S42085-reduction-dense-ball-synthesis-implies-c-T-above-0014|S42085]] (refereed) -> [[S41810-Q-improve-the-exact-T-exponent|S41810]]
-
-Proving it would settle: [[S41810-Q-improve-the-exact-T-exponent|S41810]] (`*`: only through a reduction that is not proved).
+No chain of reduction cards leads from this card to a goal or a milestone.
 
 Open cards that would settle it: [[S42086-Q-nondeterministic-AND-count-of-dense-ball-subsets|S42086]] [[S42262-Q-dense-ball-subsets-by-circuits-with-cheap-checks|S42262]].
 
@@ -66,7 +65,6 @@ _no live card lists it in `uses`_
 - [[S42164-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014-corrected|S42164]] **refereed** Ball-cover synthesis below 1.6415 T per qubit would give c_T > 0.014 (corrected constant) (theorem)
 - [[S42085-reduction-dense-ball-synthesis-implies-c-T-above-0014|S42085]] **refereed** Dense ball-supported synthesis (Q DENSE) implies c_T >= (0.02298134 - eps)/tau > 0.014 (theorem)
 - [[S42086-Q-nondeterministic-AND-count-of-dense-ball-subsets|S42086]] **open** Q AND - is a dense subset of the Hamming ball accepted by a nondeterministic XOR-AND circuit with fewer than 0.4104 K AND gates (question)
-- [[S41810-Q-improve-the-exact-T-exponent|S41810]] **open** Improve the explicit lower bound on the exact T-rank exponent to 0.014 (question, priority goal)
 - [[S42047-vandermonde-reduction-power-state-rates-give-c-T-bounds|S42047]] **refereed** Vandermonde reduction - cheap power states (|0>+lambda|1>)^l for enough lambda give lower bounds on c_T through the ball-cover theorem (theorem)
 - [[S42088-counting-bound-for-AND-circuits-accepting-ball-subsets|S42088]] **refereed** counting bound - a nondeterministic XOR-AND circuit with m product gates accepting a subset of B(K,r) accepts at most 3^m 2^r points, so Q AND needs a >= 0.3276 (window 0.3276 to 0.4104 open) (proposition)
 - [[S42089-stabilizer-nullity-bound-for-ball-supported-T-circuit-outputs|S42089]] **refereed** stabilizer nullity - one postselected stabilizer circuit on n copies of T whose output is supported in B(K,t_K) and fills the top layer up to 2^(-eps K) needs n >= (0.80264 - 3.1528 eps) K; same for sums of 2^(o(K)) ball-supported outputs (proposition)
@@ -79,16 +77,18 @@ _no live card lists it in `uses`_
 - [[S42097-HALF-holds-for-seven-T-states|S42097]] **refereed** HALF for k = 7 - the support of any postselected-Clifford image of seven T states contains through each point an affine subspace of codimension at most 3 in its hull, and 3 is attained, so c*(7) = 3 (computation)
 - [[S42260-AND-check-and-ball-gadgets-need-four-T-states|S42260]] **refereed** barrier - the AND state, the check state |00>+|01>+|10> and the B(3,1) gadget each need four T states as single postselected-Clifford images, so gate-by-gate gadgets cannot lower the AND threshold 0.4104 (computation)
 - [[S42262-Q-dense-ball-subsets-by-circuits-with-cheap-checks|S42262]] **open** Q CHECK - is a layer-dense subset of the ball B(K,t_K) accepted by a nondeterministic XOR-AND circuit with aK products and bK two-way checks, 0.056a+0.028b below 0.02298134-eps? (question)
+- [[S43232-barrier-the-ball-cover-route-gives-c-T-at-most-0.0287|S43232]] **refereed** barrier - the ball-cover route (S42163, S41822, S42047, S42085) gives c_T at most 0.0287 with single circuits, ball-supported sums or Vandermonde certificates; 7/100 needs sums of at least two outputs on at most 0.3283 K T states, some leaving the ball (theorem)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
+- [[S41810-Q-improve-the-exact-T-exponent|S41810]] **deprecated** Improve the explicit lower bound on the exact T-rank exponent to 0.014 (question), superseded by [[S43103-exact-rank-exponent-at-least-0.0656-for-every-non-stabilizer-qubit|S43103]]
 - [[S42090-rank-bound-for-XOR-AND-circuits-accepting-ball-subsets|S42090]] **deprecated** rank bound - a nondeterministic XOR-AND circuit with m products and c checks accepting a layer-dense subset of B(K,t) has 2m + c >= K - t - O(eps K), so Q CHECK and Q AND need eps < 0.000557 (window 0.022474 to 0.022981) (theorem), superseded by [[S42091-rank-bound-for-XOR-AND-circuits-accepting-ball-subsets-corrected|S42091]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2336 cards; by this card's tags: [[object-S0001--t-state|t-state]] (165), [[object-S0001--exponent|exponent]] (38)
+- [[object-S0001]] stabilizer rank chi and the T state: 2403 cards; by this card's tags: [[object-S0001--exponent|exponent]] (48)
 

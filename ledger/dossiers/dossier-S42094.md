@@ -19,10 +19,16 @@ Methods already tried on this card that did not settle it. Read the notes before
 - 2026-12-02 **partial** `attacks/auto-S42094-half-cost/README.md`: exact enumeration of all images of $k\le6$ $T$ states, reduced to a $k$-dimensional quotient by the translation invariance of the zero sets, gives maximal cost $\lfloor k/2\rfloor$ for $k\le6$ ([[S42095]]); $k=7$ ($2^{28}$ functions at $d=7$) not run.
 - 2026-12-02 **stalled** `attacks/auto-S42094-half-cost/README.md`: counting stabilizer terms ($|T\rangle^{\otimes2}$ is a sum of two stabilizer states, so an image of $2m$ $T$ states is a sum of $2^m$ stabilizer functions) does not bound the cost, since a sum of two stabilizer functions $1+(-1)^{Q}$ with $Q$ of rank $2r$ already has cost $r$; the greedy bound $\lceil\log_2(|Z|+1)\rceil$ is too weak for large zero sets.
 - 2026-12-02 **partial** `attacks/auto-S42094-half-k7/README.md`: exact enumeration of all images of seven $T$ states. Coordinate-permutation symmetry plus the quotient of [[S42095]] reduce it to $131721495$ functions and $350051$ zero sets, and the maximal cost is $3$, so HALF holds for $k\le7$ ([[S42097]]). $k=8$ was not run; it needs a further symmetry reduction, for example isomorphism classes of the forms $q$ at $d=8$.
+- 2026-12-02 **stalled** `attacks/auto-S42094-half-pairing/README.md`: $(1-\omega)$-adic valuation of $F(g)$ as a bound for the cost. $v_\pi(F)\ge d$ always, but $v_\pi(F(g))-d$ reaches $7$ at $k=4$ while the cost is at most $2$.
+- 2026-12-02 **stalled** `attacks/auto-S42094-half-pairing/README.md`: induction $c^*(k)\le c^*(k-2)+1$ by pairing two $T$ states, $|T\rangle^{\otimes2}=(I+\omega U)s_0$. Proved here, unrefereed: - full-hull lemma: the support of $F_{E,l,q}$ lies in no affine hyperplane; - the step for a zero row of $E$, and for two equal rows that are not a check pair.
+- 2026-12-02 **partial** `attacks/auto-S42094-half-pairing/README.md`: strengthened HALF to the zero-sum packing conjecture [[S42098]] for products of fused $T$ states, which is closed under the fusions of the pairing step. Proved ZSP $\Rightarrow$ HALF ([[S42099]]) and checked ZSP for $m=3$, $n_j\le9$, for $m\le5$, $n_j\le5$, and for $n_j\in\{1,2\}$, $m\le6$ ([[S42100]]).
+- 2026-12-02 **stalled** `attacks/auto-S42094-half-pairing/README.md`: Hadamard frame, image $=P_{a,\nu}(\tan(\pi/8))$ for a weight enumerator $P$ over $\mathbb Z[i]$. Zeros are not formal identities in $x$ (620 of 1076 at $k=4$ are accidental), so a purely combinatorial argument on weight enumerators cannot prove HALF.
 
 ## Chains to the goal and to milestones
 
 No chain of reduction cards leads from this card to a goal or a milestone.
+
+Open cards that would settle it: [[S42098-Conj-ZSP-affine-cost-of-images-of-fused-T-states-at-most-the-zero-sum-packing|S42098]].
 
 ## What it rests on (2 cards in the `uses` cone)
 
@@ -40,7 +46,7 @@ Call a vector $\psi$ on $n$ qubits a postselected-Clifford image of $|T\rangle^{
 
 ## Reductions
 
-_no live reduction card names it_
+- into it: [[S42099-ZSP-implies-HALF|S42099]] **refereed** ZSP implies HALF - the zero-sum packing bound for products of fused T states, at n = (1,...,1), gives the floor(k/2) affine-cost bound for images of k T states (theorem); assumes [[S42098-Conj-ZSP-affine-cost-of-images-of-fused-T-states-at-most-the-zero-sum-packing|S42098]]
 
 ## Related
 
@@ -53,6 +59,8 @@ _no live reduction card names it_
 - [[S42095-HALF-holds-for-at-most-six-T-states|S42095]] **refereed** HALF for k <= 6 - the support of any postselected-Clifford image of k <= 6 T states contains through each point an affine subspace of codimension at most floor(k/2) in its hull, and floor(k/2) is attained (c* = 0, 1, 1, 2, 2, 3) (computation)
 - [[S42096-HALF-confines-ball-supported-syntheses-to-the-narrow-window|S42096]] **stated** HALF implies the T-count of every ball-supported synthesis is at least 2(K - t) - O(eps K), so under HALF the ball-supported route of S42084 needs eps < 0.00055655 and tau in (1.6017, 1.6416) (theorem, declared refereed)
 - [[S42097-HALF-holds-for-seven-T-states|S42097]] **refereed** HALF for k = 7 - the support of any postselected-Clifford image of seven T states contains through each point an affine subspace of codimension at most 3 in its hull, and 3 is attained, so c*(7) = 3 (computation)
+- [[S42098-Conj-ZSP-affine-cost-of-images-of-fused-T-states-at-most-the-zero-sum-packing|S42098]] **open** Conj ZSP - the affine cost of a postselected-Clifford image of a product of fused T states Psi_n1 x ... x Psi_nm is at most the largest number of disjoint index sets with a vanishing signed sum of the n_j (conjecture)
+- [[S42100-ZSP-holds-for-small-products-of-fused-T-states|S42100]] **refereed** ZSP holds for m = 3 with n_j <= 9, for m <= 5 with n_j <= 5, and for n_j in {1,2} with m <= 6, and the computed bound equals the zero-sum packing in every case (computation)
 
 ## Dead ends nearby
 
@@ -64,5 +72,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2336 cards; by this card's tags: [[object-S0001--t-state|t-state]] (165)
+- [[object-S0001]] stabilizer rank chi and the T state: 2403 cards
 

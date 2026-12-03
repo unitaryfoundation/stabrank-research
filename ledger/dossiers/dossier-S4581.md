@@ -16,7 +16,7 @@ With the notation of S4552: is there $\epsilon>0$ such that for all large $n$, e
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/round40-conditioning`._
+- 2026-12-02 **reduced** `attacks/auto-S4581-multi-cluster-iteration/README.md#01-code-form`: the code form needs no stabilizer group ($P_V\Pi=P_V$ for $V$ in the code); S4581 at mass $2^{-\eta n}$ is Conjecture MC (S43380), and MC implies the goal S41800 by iterating the chain of S4552 with multi-cluster steps (S43381). MC forces $\eta<\beta$; a refutation needs lists of $O(n^2)$ terms with mass $2^{-o(n)}$ and no Pauli fixing $n^{1+o(1)}$ terms, e.g. S4555-type lists if they capture; their mass on $T^{\otimes n}$ was not settled.
 
 ## Chains to the goal and to milestones
 
@@ -58,6 +58,10 @@ _no live reduction card names it_
 - [[S0023-Conj-superquadratic|S0023]] **refereed** Superquadratic exact stabilizer rank of T powers (theorem)
 - [[S2300-code-merging-and-state-clustering-dichotomy|S2300]] **refereed** stabilizer code merging and the state clustering dichotomy at threshold (2K)^(-1) (lemma, priority high)
 - [[S2301-pauli-block-elimination-and-rank-extent-bound|S2301]] **refereed** Pauli block elimination and the subexponential stabilizer rank-extent bound xi(v) <= 2^(12 sqrt(k log2(2k))) ||v||^2 (theorem, priority high)
+- [[S42821-psi-chain-connected-list-no-heavy-pauli-linear-extent|S42821]] **refereed** the psi-chain of S40641 is one close-graph cluster with no Pauli fixing more than 4n+1 of its states, yet its span has extent at most (4/3)(L+1) - heavy-Pauli splitting barrier (theorem)
+- [[S43380-conjecture-MC-S4581-at-exponentially-small-mass|S43380]] **open** Conjecture MC - every list of n^(2+eps) stabilizer states capturing 2^(-eta n) of T^n has a signed Pauli fixing n^(1+eps) terms at constant mass cost (conjecture, priority high)
+- [[S43381-reduction-MC-implies-fixed-error-superquadratic-rank|S43381]] **refereed** reduction - Conjecture MC (S43380) implies S41800, chi_delta(T^n) >= min(1, eta/2C) n^(2+eps) for every delta < 1 (theorem, priority high)
+- [[S43740-connected-ill-conditioned-list-without-heavy-pauli-has-linear-span-extent|S43740]] **refereed** the compressed chain with one connector per step is a single close-graph cluster, linearly independent, with lambda_min < 2^(-L) and no Pauli fixing more than 8n+4 of its 2L+1 states, yet its span has extent at most 2(2L+1) - the open case of the S42216 induction exists and is benign (theorem)
 
 ## Dead ends nearby
 
@@ -69,6 +73,6 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 195 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2336 cards
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 238 cards; by this card's tags: [[object-S0040--lower-bound|lower-bound]] (33)
+- [[object-S0001]] stabilizer rank chi and the T state: 2403 cards
 

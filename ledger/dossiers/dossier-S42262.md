@@ -27,9 +27,9 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 ## Chains to the goal and to milestones
 
-- to the goal, 2 hops: [[S42263-reduction-check-circuits-imply-dense-ball-synthesis|S42263]] (refereed) -> [[S42084-Q-dense-ball-supported-synthesis|S42084]]; [[S42085-reduction-dense-ball-synthesis-implies-c-T-above-0014|S42085]] (refereed) -> [[S41810-Q-improve-the-exact-T-exponent|S41810]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S41810-Q-improve-the-exact-T-exponent|S41810]] [[S42084-Q-dense-ball-supported-synthesis|S42084]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S42084-Q-dense-ball-supported-synthesis|S42084]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (1 cards in the `uses` cone)
 

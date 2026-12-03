@@ -1,0 +1,3 @@
+- 2026-12-02 `attacks/auto-S42940-symmetric-capture/README.md` **partial**: symmetrise over qubit permutations, then use the structure of near-symmetric stabilizer states (S43700); gives CAP_poly with exponent 9 on permutation-orbit spans (S43701).
+  It does not reach general spans: a $d$-dimensional stabilizer span is not permutation-invariant, and its symmetrisation can have dimension up to $n!\,d$.
+- 2026-12-02 `attacks/auto-S42940-symmetric-capture/README.md` **barrier**: SA_T on orbit spans through the orbit weight $d\|\Pi_{\rm sym}s\|^2\ge1$ alone, with no use of the overlap with $T^{\otimes n}$; false at $n=4$ (S43703).

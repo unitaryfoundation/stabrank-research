@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S42205, S42134, S42132, S42202, S42206]
 proofs: [attacks/auto-S42205-bosonic-frame/README.md#03-symmetrization-constant]
-referees: [attacks/auto-S42205-bosonic-frame/03-referee-S43542.md]
+referees: [attacks/auto-S42205-bosonic-frame/referees.md#03-referee-s43542]
 superseded_by:
 tags: [polynomial-method, fat-points, spectral, NORM-BASED]
 lean:
