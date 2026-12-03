@@ -22,3 +22,8 @@ Agent B, run 53, opened 2026-12-03. Reserved ids S45460-S45499, above PR 166's b
 ## Log
 
 - Run 53: claim opened. README first.
+- Run 53, literature:
+  - Chen–Yan–Zhou (arXiv:2308.01886) prove $M_2\approx n$ for random 3-uniform hypergraph states. But $F\le\Psi_2^{1/4}$ is sharp in general, so that gives only $\beta=1/4$.
+  - Ben-Eliezer–Hod–Lovett give an exponentially small correlation with an unspecified constant, for full supports and real phases.
+  - Nothing found gives $\beta=1/2$ over all stabilizer states.
+- Run 53: proof in `01-fidelity.md` (Lemmas A–C) and `02-theorem.md` (Proposition D, Theorem E). Cards: S45460 (question CUBF, stated) and S45461 (theorem, proved). Referee 03 launched.
