@@ -1,6 +1,6 @@
 ---
-id: S43900
-aliases: [S43900]
+id: S44060
+aliases: [S44060]
 kind: conjecture
 title: Conj SYN_16 - every large stabilizer span has a frame, hull or syndrome-split certificate of degree 16
 status: stated
@@ -28,7 +28,7 @@ Let $F=\cos^2(\pi/8)$ and $\xi=1/F$. There is $d_0$ such that every subspace $W\
 
 ## Description
 
-SYN_16 implies CAP_16 ([[S42941]]) by [[S43901]]. The capture of $T^{\otimes n}$ is bounded through (a) by the frame inequality, through (b) by code capture ([[S4550]]), and through (c) by induction on the dimension, since the syndrome images $P_\sigma W$ are orthogonal stabilizer spans whose sum contains $W$.
+SYN_16 implies CAP_16 ([[S42941]]) by [[S44061]]. The capture of $T^{\otimes n}$ is bounded through (a) by the frame inequality, through (b) by code capture ([[S4550]]), and through (c) by induction on the dimension, since the syndrome images $P_\sigma W$ are orthogonal stabilizer spans whose sum contains $W$.
 
 It is weaker than IN-SPAN ([[S43822]]) at matching degree: IN-SPAN with degree $C'<15$ gives (a) for all large $d$. It also admits spans with no good frame inside, provided they have a hull of dimension $2^{O(\log d)}$ or a balanced split.
 
@@ -38,8 +38,8 @@ Spans invariant under a Pauli $g$ split at no cost. Otherwise, a term that is no
 
 ## Evidence
 
-`attacks/auto-S42941-small-d-capture/01-syndrome-split.md`, Definition and Remarks.
+`attacks/auto-S42941-small-d-capture/README.md#01-syndrome-split`, Definition and Remarks.
 
 ## History
 
-- 2026-12-03 stated by agent C (claim S42941, PR 127, ids S43900-S43939).
+- 2026-12-03 stated by agent C (claim S42941, PR 127). Drafted as S43900; renumbered before merge because PR 125 used S43900 on main. Ids now from S44060-S44099. The Statement is unchanged.
