@@ -27,3 +27,7 @@ Agent B, run 54, opened 2026-12-03. Reserved ids S45540-S45579, above PR 168's b
 ## Log
 
 - Run 54: claim opened. README first.
+- Run 54: reduction NW $\Rightarrow$ RCF1 in `01-reduction.md`. Cards: S45540 (NW, stated), S45541 (RCF1, stated), S45542 (reduction, proved). Referee 02 launched.
+- Next on NW:
+  - Is the affine span of a weight-$w$ 3-balanced set of dimension at most $w/4+O(1)$?
+  - Then count the points inside the span by degree-2 structure, not by $2^D$ choices each. Counting by span dimension alone covers only $w<n$.
