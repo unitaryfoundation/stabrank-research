@@ -11,7 +11,7 @@ uses: [S0001, S41561]
 assumes: []
 concludes: []
 related: [S43146, S43147, S43102]
-proofs: [attacks/auto-S43146-koszul-floor/01-floor.md]
+proofs: [attacks/auto-S43146-koszul-floor/README.md#01-floor]
 referees: []
 superseded_by: S44023
 tags: [T-state, tensor, asymptotic-spectrum, pauli-spectrum]
@@ -25,7 +25,7 @@ For $b\ge1$ and $k\in\mathbb Z_4^b$ let $v_k=\bigotimes_{j=1}^b(|0\rangle+i^{k_j
 
 ## Description
 
-**Proof** (`attacks/auto-S43146-koszul-floor/01-floor.md`, Section 2). With $\omega=e^{i\pi/4}$, each one-qubit Pauli sends $|T\rangle$ to a nonzero multiple of $|0\rangle+\omega i^{\kappa(\sigma)}|1\rangle$. The map $\mathrm{diag}(1,\omega)^{\otimes b}$ at $A$, a diagonal rescaling at $B$ and a relabelling of the bases of $B$ and $C$ finish the proof.
+**Proof** (`attacks/auto-S43146-koszul-floor/README.md#01-floor`, Section 2). With $\omega=e^{i\pi/4}$, each one-qubit Pauli sends $|T\rangle$ to a nonzero multiple of $|0\rangle+\omega i^{\kappa(\sigma)}|1\rangle$. The map $\mathrm{diag}(1,\omega)^{\otimes b}$ at $A$, a diagonal rescaling at $B$ and a relabelling of the bases of $B$ and $C$ finish the proof.
 
 **Use.** CONF ([[S43146]]) is a question about subsets $S$ of the group $\mathbb Z_4^{2P}$: is $M_{P,Q}$ a degeneration of $\Theta_S$ for some $S$ with $32\log_2|S|\le32Q+37P$?
 - The $A$-vectors form one orbit of the diagonal group $\langle\Delta\rangle^{\otimes b}\cong\mathbb Z_4^b$. They lie on the Segre variety, and each factor takes one of four harmonic points of $\mathbb P^1$.
@@ -34,7 +34,7 @@ For $b\ge1$ and $k\in\mathbb Z_4^b$ let $v_k=\bigotimes_{j=1}^b(|0\rangle+i^{k_j
 
 ## Evidence
 
-`attacks/auto-S43146-koszul-floor/01-floor.md`, Section 2.
+`attacks/auto-S43146-koszul-floor/README.md#01-floor`, Section 2.
 
 ## History
 

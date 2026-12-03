@@ -11,8 +11,8 @@ uses: [S41561]
 assumes: []
 concludes: []
 related: [S43146, S43147, S43148, S43104]
-proofs: [attacks/auto-S43146-koszul-floor/01-floor.md]
-referees: [attacks/auto-S43146-koszul-floor/03-referee-S44020.md]
+proofs: [attacks/auto-S43146-koszul-floor/README.md#01-floor]
+referees: [attacks/auto-S43146-koszul-floor/referees.md#03-referee-s44020]
 superseded_by:
 tags: [T-state, lower-bound, exponent, asymptotic-spectrum, tensor, matrix-multiplication, barrier]
 lean:
@@ -27,7 +27,7 @@ Let $P\ge1$ and $Q\ge0$ be integers, let $G$ be a set of pairwise non-proportion
 
 **What it says.** The question CONF ([[S43146]]) has no positive answer on blocks of at most $12$ qubits. Through [[S43148]], a positive answer would give $c_T\ge0.07$. A search for a witness must therefore use blocks of at least $14$ qubits.
 
-**Proof** (`attacks/auto-S43146-koszul-floor/01-floor.md`, Section 1).
+**Proof** (`attacks/auto-S43146-koszul-floor/README.md#01-floor`, Section 1).
 1. A degeneration of a sum of $|G|$ product tensors has border rank at most $|G|$.
 2. $M_{P,Q}$ is the matrix multiplication tensor $M_{\langle2^P,2^P,2^Q\rangle}$ up to invertible local maps.
 3. Landsberg and Ottaviani's Koszul-flattening bound (arXiv:1112.6007, Corollary 1.2) gives $\underline R(M_{\langle n,n,l\rangle})\ge2nl-l$.
@@ -41,7 +41,7 @@ Let $P\ge1$ and $Q\ge0$ be integers, let $G$ be a set of pairwise non-proportion
 
 ## Evidence
 
-`attacks/auto-S43146-koszul-floor/01-floor.md`, Section 1.
+`attacks/auto-S43146-koszul-floor/README.md#01-floor`, Section 1.
 
 ## History
 

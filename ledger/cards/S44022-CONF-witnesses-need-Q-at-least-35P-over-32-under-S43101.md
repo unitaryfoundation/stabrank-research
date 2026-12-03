@@ -11,8 +11,8 @@ uses: [S41561, S43101, S43147, S44020]
 assumes: []
 concludes: []
 related: [S43146, S43148]
-proofs: [attacks/auto-S43146-koszul-floor/02-window.md]
-referees: [attacks/auto-S43146-koszul-floor/03-referee-S44020.md]
+proofs: [attacks/auto-S43146-koszul-floor/README.md#02-window]
+referees: [attacks/auto-S43146-koszul-floor/referees.md#03-referee-s44020]
 superseded_by:
 tags: [T-state, lower-bound, exponent, asymptotic-spectrum, tensor, matrix-multiplication, barrier]
 lean:
@@ -29,7 +29,7 @@ If the spectral point of [[S43101]] at $k=1$ exists, then $32Q\ge35P$. Together 
 
 ## Description
 
-**Proof** (`attacks/auto-S43146-koszul-floor/02-window.md`). Take the point of [[S43101]] at $k=1$, so $t_A+t_B+t_C\ge\frac94$. A degeneration does not raise a spectral point, and $\phi(\Lambda_G\psi)\le|G|$, so $P(t_B+t_C)+Qt_A\le Q+\frac{37}{32}P$. Since $0\le t_A\le1$:
+**Proof** (`attacks/auto-S43146-koszul-floor/README.md#02-window`). Take the point of [[S43101]] at $k=1$, so $t_A+t_B+t_C\ge\frac94$. A degeneration does not raise a spectral point, and $\phi(\Lambda_G\psi)\le|G|$, so $P(t_B+t_C)+Qt_A\le Q+\frac{37}{32}P$. Since $0\le t_A\le1$:
 - the case $Q<P$ forces $\frac54\le\frac{37}{32}$, which is false;
 - the case $Q\ge P$ gives $Q\ge\frac{35}{32}P$.
 
@@ -46,7 +46,7 @@ The smallest admissible case is $P=7$, $8\le Q\le20$, with $|G|\ge255\cdot2^Q$.
 
 ## Evidence
 
-`attacks/auto-S43146-koszul-floor/02-window.md`.
+`attacks/auto-S43146-koszul-floor/README.md#02-window`.
 
 ## History
 

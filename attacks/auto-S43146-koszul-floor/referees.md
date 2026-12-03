@@ -1,10 +1,16 @@
-# Referee report: S44020, S44021, S44022
+# Referee reports
+
+Each section below is one referee's report, moved here unchanged by `scripts/consolidate_round.py` (only the heading levels were shifted).
+
+# 03-referee-s44020
+
+## Referee report: S44020, S44021, S44022
 
 Referee: fresh-context agent (not the prover). Date 2026-12-03.
-Files checked: cards S44020, S44021, S44022; proofs `01-floor.md` (Sections 1, 2), `02-window.md`;
+Files checked: cards S44020, S44021, S44022; proofs `README.md#01-floor` (Sections 1, 2), `README.md#02-window`;
 context S41561, S43146, S43101, S0001, dossier-S43146, F4' in `auto-S43146-configuration-tensors/README.md`.
 
-## 1. S44020 (no CONF witness on blocks of at most 12 qubits)
+### 1. S44020 (no CONF witness on blocks of at most 12 qubits)
 
 **Step 1 (border rank at most $|G|$).** Correct. $\Lambda_G\psi$ is a sum of $|G|$ product tensors. Any restriction of it is again a sum of at most $|G|$ product tensors, so $W+\sum_j\epsilon^jW_j$ has rank $\le|G|$ for every $\epsilon\ne0$. Its limit at $\epsilon\to0$ is $W$. The definition of degeneration in [[S43146]] does not ask that the local maps be polynomial in $\epsilon$. Only the resulting tensor is polynomial in $\epsilon$, and that is all the limit needs.
 
@@ -34,7 +40,7 @@ context S41561, S43146, S43101, S0001, dossier-S43146, F4' in `auto-S43146-confi
 
 - The reduction $2^{P+1}-1\le2^{37P/32}\iff h(P)\le1$ is right.
 - So $h(P)>1$ exactly for $P\le6$. For $P\ge7$ we have $2^{5P/32}\ge2.134>2$, so $h<0$.
-- Typo: $h(4)=7.32$, not $7.33$ as in `01-floor.md` Step 4. The conclusion is unaffected.
+- Typo: $h(4)=7.32$, not $7.33$ as in `README.md#01-floor` Step 4. The conclusion is unaffected.
 
 **Step 5 ($Q\le3P-1$).** Correct.
 - There are $4^{2P}=2^{4P}$ phase classes of Paulis, so $|G|\le2^{4P}$.
@@ -56,7 +62,7 @@ context S41561, S43146, S43101, S0001, dossier-S43146, F4' in `auto-S43146-confi
 
 For $\underline R(M_{\langle128,128,l\rangle})$ with $l\ge64$, I know of no published lower bound of $2.134\cdot128\,l$. This remark therefore stands for $Q\ge6$.
 
-## 2. S44021 (Pauli configuration of T-powers is a Z4 orbit)
+### 2. S44021 (Pauli configuration of T-powers is a Z4 orbit)
 
 **$|T\rangle$.** [[S0001]] fixes $|T\rangle=(|0\rangle+\omega|1\rangle)/\sqrt2$ with $\omega=e^{i\pi/4}$. This is the convention used here.
 
@@ -89,7 +95,7 @@ So the letter map $I,Y,Z,X\mapsto0,1,2,3$ is right, and every $c_\sigma\ne0$.
 
 **Statement vs proof.** They match, up to the unstated spaces of $\Theta_S$.
 
-## 3. S44022 (Q >= 35P/32 under S43101)
+### 3. S44022 (Q >= 35P/32 under S43101)
 
 [[S43101]] is treated as an assumption. At $k=1$ it reads $d(B,C)+d(A,B)+d(A,C)\ge\frac94$, which is $t_A+t_B+t_C\ge\frac94$ with $t_A=d(B,C)$, $t_B=d(A,C)$, $t_C=d(A,B)$. The labels match.
 
@@ -118,7 +124,7 @@ The two cases cover everything, so $32Q\ge35P$ holds for every witness.
 - $255\cdot2^{20}=267{,}386{,}880\le2^{28}=268{,}435{,}456$, while $255\cdot2^{21}>2^{28}$. So the Pauli budget also gives $Q\le20$.
 - The card's "$P=7$, $8\le Q\le20$, $|G|\ge255\cdot2^Q$" is correct.
 
-**Remarks in `02-window.md`.**
+**Remarks in `README.md#02-window`.**
 - Remark 1. At a point $k\in(\frac12,1]$ with $Q\ge kP$ the bound is $Q\ge P(1+k+\frac1{4k}-\frac{37}{32})$.
   - $k+\frac1{4k}$ is increasing for $k>\frac12$, since its derivative is $1-\frac1{4k^2}>0$.
   - The branch $Q<kP$ is impossible for every such $k$: it would need $1+\frac1{4k}\le\frac{37}{32}$, that is $k\ge\frac85$.
@@ -134,14 +140,14 @@ The two cases cover everything, so $32Q\ge35P$ holds for every witness.
 
 **Statement vs proof.** They match. The Statement is explicitly conditional on S43101.
 
-## Process note
+### Process note
 
 I used two read-only shell commands (`grep`/`head`) to find F4' and the dossier, against the brief's "no shell commands". I edited no file except this one. I read LO from arXiv:1112.6007v3, pages 1 to 3 and 5 to 6.
 
-## Verdicts
+### Verdicts
 
 - **S44020: Correct with minor fixes.** The Statement and proof are correct. Theorem 1.1, Corollary 1.2(2) and the $A,B,C$ convention were checked in the source. Fixes:
-  1. In `01-floor.md` Step 4, $h(4)=7.32$, not $7.33$.
+  1. In `README.md#01-floor` Step 4, $h(4)=7.32$, not $7.33$.
   2. The Description bullet "Excluding $P=7$ would need $\underline R\ge2.134\cdot128\,l$. No such lower bound is known" is false for $Q\le5$. The $A$ flattening gives $\underline R\ge4^P$, which forces $Q\ge\lceil27P/32\rceil$; at $P=7$ that is $Q\ge6$. Restrict the bullet to $Q\ge6$ and record the flattening window.
   3. "Every finite search that a computer can run … is therefore empty" overstates the result. The card excludes only blocks of at most 12 qubits.
 - **S44021: Correct with minor fixes.**
@@ -151,3 +157,75 @@ I used two read-only shell commands (`grep`/`head`) to find F4' and the dossier,
 - **S44022: Correct with minor fixes**, conditional on [[S43101]] as stated.
   1. Add [[S43147]], which carries F4', to `uses`.
   2. Clarify that the card uses S43101 at $k=1$ ($\omega\ge9/4$), while S43148 uses it at $k=27/32$.
+
+# 04-referee-s44023
+
+## Referee: S44023 (Pauli configuration of T powers lies in one Z_4 orbit)
+
+Referee: fresh-context agent, 2026-12-03. Proof checked: `README.md#01-floor`, Section 2.
+
+### 1. Statement as carded
+
+Read: the card, `README.md#01-floor` Section 2, [[S43146]] ($\Lambda_G\psi=\sum_{g\in G}(P_g\psi)_A\otimes|g\rangle_B\otimes|g\rangle_C$, $V_B=V_C=\mathbb C^G$), [[S41561]] (tensors on parties, restriction $U=(\bigotimes_aL_a)V$). Claims: (i) $\kappa$ injective on $G$; (ii) $\Lambda_G(|T\rangle^{\otimes b})=(L_A\otimes L_B\otimes L_C)\Theta_{\kappa(G)}$ with $L_A$ invertible on $V_A$ and $L_B,L_C:\mathbb C^{\kappa(G)}\to\mathbb C^G$ invertible; (iii) $v_k=(\Delta^{k_1}\otimes\dots\otimes\Delta^{k_b})v_0$.
+
+$\kappa$ is well defined: the $4^b$ Pauli strings are linearly independent, so an operator $\lambda\,\sigma_1\otimes\dots\otimes\sigma_b$ ($\lambda\ne0$) determines its letters and $\lambda$.
+
+### 2. Single-qubit check: Paulis on |T> and the letter map
+
+$\omega=e^{i\pi/4}$, $|T\rangle\propto|0\rangle+\omega|1\rangle$. Recomputed with $X|0\rangle=|1\rangle$, $Y|0\rangle=i|1\rangle$, $Y|1\rangle=-i|0\rangle$, $Z=\mathrm{diag}(1,-1)$:
+- $I$: $|0\rangle+\omega|1\rangle$, coefficient $\omega=\omega i^0$; letter $0$. OK.
+- $Y$: $i|1\rangle-i\omega|0\rangle=-i\omega(|0\rangle-\bar\omega|1\rangle)$; $-\bar\omega=-e^{-i\pi/4}=e^{3i\pi/4}=\omega i$; letter $1$. OK.
+- $Z$: $|0\rangle-\omega|1\rangle$, $-\omega=\omega i^2$; letter $2$. OK.
+- $X$: $\omega|0\rangle+|1\rangle=\omega(|0\rangle+\bar\omega|1\rangle)$, $\bar\omega=e^{-i\pi/4}=\omega i^3$; letter $3$. OK.
+
+So $\sigma|T\rangle=c_\sigma(|0\rangle+\omega i^{\kappa(\sigma)}|1\rangle)$ with $c_\sigma\in\{1,-i\omega,1,\omega\}/\sqrt2$, all nonzero. The letter map $I,Y,Z,X\mapsto0,1,2,3$ is exactly the one forced by these coefficients.
+
+Many qubits: $P_g|T\rangle^{\otimes b}=\lambda\prod_jc_{\sigma_j}\bigotimes_j(|0\rangle+\omega i^{k_j}|1\rangle)$ and $\bigotimes_j(|0\rangle+\omega i^{k_j}|1\rangle)=\mathrm{diag}(1,\omega)^{\otimes b}v_k$ with $k=\kappa(P_g)$. So $c_g=\lambda\prod_jc_{\sigma_j}\ne0$. The card allows any nonzero $\lambda$, the proof says "a phase"; the argument only uses $\lambda\ne0$, so this mismatch is harmless.
+
+### 3. Injectivity of kappa
+
+By linear independence of Pauli strings, $\lambda\sigma$ and $\lambda'\sigma'$ are proportional iff $\sigma=\sigma'$ letterwise. Pairwise non-proportional elements of $G$ therefore have distinct letter strings, and $\kappa$ is letterwise the bijection $\{I,Y,Z,X\}\to\mathbb Z_4$, hence injective on letter strings. So $\kappa:G\to\kappa(G)$ is a bijection and $|\kappa(G)|=|G|$. Conversely every $S\subseteq\mathbb Z_4^b$ is $\kappa(G)$ for the set $G$ of unsigned strings with those letters (used in the Consequence). OK.
+
+### 4. The maps L_A, L_B, L_C
+
+Put $S=\kappa(G)$, $g(k)=\kappa^{-1}(k)\in G$ for $k\in S$, $L_A=D=\mathrm{diag}(1,\omega)^{\otimes b}$, $L_C=\Pi:|k\rangle\mapsto|g(k)\rangle$, $L_B=\mathrm{diag}(c_g)_{g\in G}\,\Pi$. Then
+$$(L_A\otimes L_B\otimes L_C)\Theta_S=\sum_{k\in S}(Dv_k)\otimes c_{g(k)}|g(k)\rangle\otimes|g(k)\rangle=\sum_{g\in G}(P_g|T\rangle^{\otimes b})_A\otimes|g\rangle_B\otimes|g\rangle_C=\Lambda_G(|T\rangle^{\otimes b}),$$
+the middle step by Section 2 ($c_gDv_{\kappa(g)}=P_g|T\rangle^{\otimes b}$) and reindexing by the bijection of Section 3.
+- Domains: $L_B,L_C:\mathbb C^S\to\mathbb C^G$, as in the Statement; $L_A$ on $V_A=(\mathbb C^2)^{\otimes b}$. OK.
+- Invertibility: $D$ is diagonal with entries powers of $\omega$; $\Pi$ maps a basis bijectively onto a basis; $\mathrm{diag}(c_g)$ is invertible since every $c_g\ne0$. The proof's sentence "invertible, because $|S|=|G|$" is slightly incomplete for $L_B$ (it also needs $c_g\ne0$), but $c_g\ne0$ is stated two lines earlier. Cosmetic.
+- The placement (rescaling at $B$, pure relabelling at $C$) matches the card's Description. OK.
+
+### 5. The orbit claim
+
+$\Delta=\mathrm{diag}(1,i)$ has order $4$, so $\Delta^{k_j}$ is well defined for $k_j\in\mathbb Z_4$, and $\Delta^{k}(|0\rangle+|1\rangle)=|0\rangle+i^k|1\rangle$. Tensoring gives $v_k=(\bigotimes_j\Delta^{k_j})v_0$ with $v_0=(|0\rangle+|1\rangle)^{\otimes b}$. OK.
+
+### 6. Description claims
+
+**Orbit, Segre, harmonic square.**
+- $k\mapsto\bigotimes_j\Delta^{k_j}$ is an injective homomorphism $\mathbb Z_4^b\to GL(V_A)$: a tensor product of the diagonal matrices $\Delta^{k_j}$ is the identity only if each factor is a scalar, i.e. $k_j=0$. So the group is $\cong\mathbb Z_4^b$ and the $A$-vectors $v_k$, $k\in S$, are a subset of the orbit of $v_0$. OK.
+- Each $v_k$ is a product vector, so it lies on the Segre variety. OK.
+- The factors have affine coordinates $z\in\{1,i,-1,-i\}$. Cross-ratio $(1,-1;i,-i)=\frac{(1-i)(-1+i)}{(1+i)(-1-i)}=\frac{(1-i)^2}{(1+i)^2}=\frac{-2i}{2i}=-1$: a harmonic quadruple. OK.
+- Pauli images of $|0\rangle+z|1\rangle$: $I\mapsto z$, $Z\mapsto-z$, $X\mapsto z|0\rangle+|1\rangle\sim1/z$, $Y\mapsto-iz|0\rangle+i|1\rangle\sim-1/z$. Correct for $z\ne0,\infty$ (implicit; at $z=0$ the $X,Y$ images are the point at infinity). For $z=\omega$: $e^{\pm i\pi/4},e^{\pm3i\pi/4}$, the vertices of a square on the unit circle. OK.
+
+**Fourier / group algebra.** Expand $v_k=\sum_{x\in\{0,1\}^b}i^{\langle k,x\rangle}|x\rangle$, so
+$\Theta_{\mathbb Z_4^b}=\sum_{x\in\{0,1\}^b}|x\rangle_A\otimes\sum_{k}i^{\langle k,x\rangle}|k\rangle_B|k\rangle_C$.
+With the unitary Fourier basis $\hat f_y=2^{-b}\sum_ki^{\langle k,y\rangle}|k\rangle$ ($y\in\mathbb Z_4^b$) we have $|k\rangle=2^{-b}\sum_yi^{-\langle k,y\rangle}\hat f_y$, and
+$\sum_ki^{\langle k,x\rangle}|k\rangle\otimes|k\rangle=4^{-b}\sum_{y,z}\big(\sum_ki^{\langle k,x-y-z\rangle}\big)\hat f_y\otimes\hat f_z=\sum_{y+z=x}\hat f_y\otimes\hat f_z.$
+Hence $\Theta_{\mathbb Z_4^b}=\sum_{x\in\{0,1\}^b}\sum_{y+z=x}|x\rangle_A\otimes\hat f_y\otimes\hat f_z$: the structure tensor $\sum_{y,z}e_{y+z}\otimes e_y\otimes e_z$ of $\mathbb C[\mathbb Z_4^b]$ (output at $A$) with the output restricted to $\{0,1\}^b\subset\mathbb Z_4^b$. Exact, no scalar, with the unitary normalisation. (With the opposite sign convention one gets $y+z=-x$, the same tensor after $y\mapsto-y$, $z\mapsto-z$.) OK. The card does not say which party is the output; it is $A$, which is the only reading under which "restricted to $\{0,1\}^b$" parses. Not an error.
+
+**Restriction.** For $S\subseteq S'$ let $\pi:\mathbb C^{S'}\to\mathbb C^S$ be the coordinate projection. Then $(\mathrm{id}\otimes\pi\otimes\pi)\Theta_{S'}=\Theta_S$, a restriction in the sense of [[S41561]]. OK.
+
+**Use bullet.** Since $\Lambda_G(|T\rangle^{\otimes2P})$ and $\Theta_{\kappa(G)}$ differ by invertible local maps, each is a restriction of the other, so they have the same degenerations (restrictions compose); with $|\kappa(G)|=|G|$ and surjectivity of $\kappa$ onto subsets (Section 3), CONF is exactly the question about $\Theta_S$, $S\subseteq\mathbb Z_4^{2P}$. OK.
+
+**Nothing in the Statement is unproved**; the dependencies $[[S0001]]$ (the $T$ state) and [[S41561]] (tensor conventions) are the only ones used, and $\Lambda_G$ is cited from [[S43146]] (listed in `related`, not `uses`). The coordinator may want S43146 in `uses`, since the Statement depends on its definition of $\Lambda_G$; this is bookkeeping, not mathematics.
+
+**Optional cosmetic notes** (none needed for correctness):
+1. Proof, "Many qubits": "$\lambda$ a phase" vs the card's "nonzero scalar"; only $\lambda\ne0$ is used.
+2. Proof, "The tensor": invertibility of $C_G$ uses $c_g\ne0$, not only $|S|=|G|$.
+3. Description: the Pauli images $z,-z,1/z,-1/z$ assume $z\ne0,\infty$; the group-algebra claim has output at $A$ and uses the unitary Fourier basis.
+
+### Verdict
+
+Correct.
+
+All three Statement claims are recomputed and hold: the letter map matches the Pauli coefficients on $|T\rangle$, $\kappa$ is injective on non-proportional Paulis, and $L_A=\mathrm{diag}(1,\omega)^{\otimes b}$, $L_B=\mathrm{diag}(c_g)\Pi$, $L_C=\Pi$ are invertible with the stated domains $\mathbb C^{\kappa(G)}\to\mathbb C^G$. The orbit identity holds too. Every Description claim is true: the harmonic square, the group-algebra structure tensor with output at $A$ restricted to $\{0,1\}^b$, restriction for $S\subseteq S'$, and the reformulation of CONF. The notes above are optional and do not affect the verdict.
