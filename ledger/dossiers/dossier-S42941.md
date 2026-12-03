@@ -16,7 +16,7 @@ With $f^*$ as in [[S42940]], there is a constant $A>0$ with $f^*(d)\le Ad^{16}$ 
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/auto-S41673-capture-exponent`._
+- 2026-12-03 **reduced** `attacks/auto-S42941-small-d-capture/README.md#01-syndrome-split`: syndrome splits of a stabilizer span over an abelian Pauli group lose no capture of $T^{\otimes n}$ ($\mathrm{cap}_W\le\sum_\sigma\mathrm{cap}_{P_\sigma W}$, each $P_\sigma W$ a stabilizer span), so by induction on $d$, CAP_16 follows from SYN_16 ([[S44060]], via [[S44061]]): every large span has a frame inside it with $|B|/\lambda^+\le d^{16}$, a hull of dimension $2^D$ with $\xi^D\le d^{16}$, or a split with $\sum_\sigma(\dim P_\sigma W)^{16}\le d^{16}$; one-Pauli case: both eigenspaces of $g$ meet $W$ in dimension $\ge0.0424\,d$. IN-SPAN [[S43822]] at degree $<15$ implies SYN_16. Hierarchical clustering at distance scales was not pursued: it is the merge bound of the S41673 attempts, which stalled at $2^{O(d\log d)}$. No span failing SYN_16 is known, and no class beyond those already certified by frames was proved.
 
 ### On cards one reduction away
 
@@ -44,10 +44,11 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 - to the goal, 3 hops: [[S42945-reduction-CAP-16-implies-CAP-poly|S42945]] (refereed) -> [[S42940-Conj-CAP-poly-polynomial-capture-of-T-powers-by-stabilizer-spans|S42940]]; [[S42943-reduction-CAP-poly-implies-TE|S42943]] (refereed) -> [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]]; [[S41584-reduction-TE-implies-superpolynomial-approximate-rank-at-constant-delta|S41584]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
 - to the goal, 4 hops: [[S42945-reduction-CAP-16-implies-CAP-poly|S42945]] (refereed) -> [[S42940-Conj-CAP-poly-polynomial-capture-of-T-powers-by-stabilizer-spans|S42940]]; [[S42943-reduction-CAP-poly-implies-TE|S42943]] (refereed) -> [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]]; [[S42083-reduction-TE-implies-WTE|S42083]] (refereed) -> [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]]; [[S42081-reduction-WTE-implies-fixed-error-goal-forward-exponent-dictionary|S42081]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
+- to the goal, 4 hops: [[S42945-reduction-CAP-16-implies-CAP-poly|S42945]] (refereed) -> [[S42940-Conj-CAP-poly-polynomial-capture-of-T-powers-by-stabilizer-spans|S42940]]; [[S44263-reduction-CAP-poly-implies-LOWCAP|S44263]] (refereed) -> [[S44260-Conj-LOWCAP-superquadratic-lists-capture-exponentially-little-of-T-powers|S44260]]; [[S44262-reduction-LOWCAP-implies-MC|S44262]] (refereed) -> [[S43380-conjecture-MC-S4581-at-exponentially-small-mass|S43380]]; [[S43381-reduction-MC-implies-fixed-error-superquadratic-rank|S43381]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
 
-Proving it would settle: [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]] [[S42940-Conj-CAP-poly-polynomial-capture-of-T-powers-by-stabilizer-spans|S42940]] [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]] [[S42940-Conj-CAP-poly-polynomial-capture-of-T-powers-by-stabilizer-spans|S42940]] [[S43380-conjecture-MC-S4581-at-exponentially-small-mass|S43380]] [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] [[S44260-Conj-LOWCAP-superquadratic-lists-capture-exponentially-little-of-T-powers|S44260]] [[S44741-Conj-E2-superquadratic-approximate-rank-of-T-powers-at-error-2-to-the-minus-m-squared|S44741]] (`*`: only through a reduction that is not proved).
 
-Open cards that would settle it: [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] [[S42122-Conj-rank-extent-degree-16|S42122]].
+Open cards that would settle it: [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] [[S42122-Conj-rank-extent-degree-16|S42122]] [[S44060-Conj-SYN-16-every-large-stabilizer-span-has-a-frame-hull-or-syndrome-split-certificate|S44060]].
 
 ## What it rests on (3 cards in the `uses` cone)
 
@@ -68,6 +69,7 @@ _no live card lists it in `uses`_
 
 - into it: [[S42946-reduction-rank-extent-degree-16-implies-CAP-16|S42946]] **refereed** reduction - rank-extent of degree 16 (S42122) implies CAP_16 (S42941), since f*(d) <= S_opt(d) (theorem); assumes [[S42122-Conj-rank-extent-degree-16|S42122]]
 - into it: [[S42948-reduction-SA-T-implies-CAP-16|S42948]] **refereed** reduction - SA_T (S41673) implies CAP_16 (S42941), with capture exponent 1 (theorem); assumes [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]]
+- into it: [[S44061-reduction-SYN-C-implies-capture-exponent-at-most-C|S44061]] **refereed** reduction - SYN_C gives f*(d) <= d^C, so SYN_16 (S44060) implies CAP_16; IN-SPAN of degree C' gives SYN_C for C > C'+1 (theorem); assumes [[S44060-Conj-SYN-16-every-large-stabilizer-span-has-a-frame-hull-or-syndrome-split-certificate|S44060]]
 - out of it: [[S42944-reduction-CAP-16-implies-c-T-at-least-0.014|S42944]] **refereed** reduction - CAP_16 (S42941) implies chi(T^n) >= 2^(beta n/16) >= 2^(7n/500), settling S41810 (theorem); assumes [[S42941-Conj-CAP-16-capture-of-T-powers-polynomial-of-degree-16|S42941]]; concludes [[S41810-Q-improve-the-exact-T-exponent|S41810]]
 - out of it: [[S42945-reduction-CAP-16-implies-CAP-poly|S42945]] **refereed** reduction - CAP_16 (S42941) implies CAP_poly (S42940) (theorem); assumes [[S42941-Conj-CAP-16-capture-of-T-powers-polynomial-of-degree-16|S42941]]; concludes [[S42940-Conj-CAP-poly-polynomial-capture-of-T-powers-by-stabilizer-spans|S42940]]
 
@@ -80,6 +82,7 @@ _no live card lists it in `uses`_
 - [[S42946-reduction-rank-extent-degree-16-implies-CAP-16|S42946]] **refereed** reduction - rank-extent of degree 16 (S42122) implies CAP_16 (S42941), since f*(d) <= S_opt(d) (theorem)
 - [[S42948-reduction-SA-T-implies-CAP-16|S42948]] **refereed** reduction - SA_T (S41673) implies CAP_16 (S42941), with capture exponent 1 (theorem)
 - [[S42940-Conj-CAP-poly-polynomial-capture-of-T-powers-by-stabilizer-spans|S42940]] **open** Conj CAP_poly - a d-dimensional stabilizer span captures at most A d^C F^n of T^n, independent of n (finite capture exponent) (conjecture)
+- [[S44060-Conj-SYN-16-every-large-stabilizer-span-has-a-frame-hull-or-syndrome-split-certificate|S44060]] **open** Conj SYN_16 - every large stabilizer span has a frame, hull or syndrome-split certificate of degree 16 (conjecture)
 
 ## Dead ends nearby
 
@@ -91,6 +94,6 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 240 cards; by this card's tags: [[object-S0040--t-state|t-state]] (75), [[object-S0040--capture|capture]] (48)
-- [[object-S0001]] stabilizer rank chi and the T state: 2408 cards; by this card's tags: [[object-S0001--capture|capture]] (41)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 254 cards; by this card's tags: [[object-S0040--t-state|t-state]] (89), [[object-S0040--capture|capture]] (57)
+- [[object-S0001]] stabilizer rank chi and the T state: 2459 cards; by this card's tags: [[object-S0001--capture|capture]] (42)
 

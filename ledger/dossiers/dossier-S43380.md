@@ -16,7 +16,7 @@ Let $v=|T\rangle^{\otimes n}$ and, for a signed Pauli $g$, $Q_g=\frac{I-g}2$. Th
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/auto-S4581-multi-cluster-iteration`._
+- 2026-12-03 **reduced** `attacks/auto-S43380-mc-capture-equivalence/README.md`: rerunning the S43381 induction from mass $2^{-\eta n/2}$ shows that MC is equivalent, up to constants, to the Pauli-free capture bound LOWCAP (S44260), by S44261 and S44262. CAP_poly implies LOWCAP (S44263). The popular Pauli adds nothing, so MC is no easier than a capture bound at exponentially small mass.
 
 ### On cards one reduction away
 
@@ -33,12 +33,15 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-12-02 **reduced** `attacks/auto-S42007-symmetric-rank-methods/03-directional-degree.md`: a pattern-refined certificate outside [[S42002]] and [[S42006]]: forms of degree at most $d$ along every stabilizer direction (fat points of order $k-d$ at the stabilizer points) vanish on all spans of fewer than $k/d$ stabilizer states, robustly at error below $k^{-1/2}$ ([[S42200]]), with no constant ceiling ([[S42204]]); the goal follows from Conjecture DD, a polynomial lower bound on the distance from $(T^{\otimes n})^{\otimes k}$ to the inverse system $J_{k,d}$ at $k=n^C$, $d=k/n^{2+\epsilon}$ ([[S42202]], via [[S42203]]). Broke at lower-bounding that distance; a spectral gap of the Clifford-twirled frame would suffice ([[S42205]], [[S42206]]).
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-12-02 **reduced** `attacks/auto-S42202-dd-witnesses/01-witnesses.md`: weakened the hypothesis of the directional-degree route; running [[S41581]] at depth growing like $\log m$, a distance $e^{-c(\ln m)^2}$ from $J_{k,d}$ at $k/d\ge m^\gamma$, $k\le e^{C'(\ln m)^2}$, $c+C'/2<(\gamma-2)(\gamma+2)/(8\ln15)$, suffices (Conjecture DD-qp [[S42207]], via [[S42208]]). Witness constructions broke: products certify at most 2 ([[S42209]]), forms built from vanishing forms at most $5/4$ ([[S42210]]).
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-12-02 **reduced** `attacks/auto-S42231-pauli-distribution-rank/README.md`: relaxed approximate rank to the Pauli distribution $\Xi_P=\langle P\rangle^2/2^n$ ([[S42231]]). The relaxed rank $\chi^\Xi_t$ is the least rank of a state whose $\Xi$ is within total variation $t$ of that of $T^{\otimes n}$, and $\chi^\Xi_{\sqrt2\delta}\le\chi_\delta$. Every TV-continuous Pauli-distribution argument bounds only $\chi^\Xi$. The relaxation is exact at $t=0$ ($\Xi_f=\Xi_{T^{\otimes n}}$ only for Pauli images of $T^{\otimes n}$) and per qubit at small $t$ (one-qubit purity $\ge1-2t$). A superquadratic $\chi^\Xi$ at polynomially small $t$ (question [[S42232]]) gives this goal ([[S42233]], via [[S41581]] and [[S41577]]). Whether $\chi^\Xi$ is stable (close Pauli distributions forcing close states, uniformly in $n$) is open, and no lower bound on $\chi^\Xi$ beyond the exact case was found.
+- [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-12-03 **partial** `attacks/auto-S41800-error-ladder/README.md#01-ladder`: the error ladder $\chi_{\eta(m)}(T^{\otimes m})\ge m^{2+\epsilon}$. It is a theorem for $\eta=2^{-m^B}$, $B>2$, by integrality and the exact exponential bound ([[S44740]]), and it is equivalent to the goal for every $\eta\to0$ down to $2^{-(\log_2m)^a}$, $a<2$, by error reduction with a growing number of levels ([[S44743]]). In between it is open: ESR ([[S43620]]) and the first unknown rung E$_2$ at $\eta=2^{-m^2}$ ([[S44741]], implied by ESR, [[S44744]]). No new bound at an error above $2^{-m^{2+o(1)}}$.
 
 ## Chains to the goal and to milestones
 
 - to the goal, 1 hop: [[S43381-reduction-MC-implies-fixed-error-superquadratic-rank|S43381]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
 
-Proving it would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] [[S44260-Conj-LOWCAP-superquadratic-lists-capture-exponentially-little-of-T-powers|S44260]] [[S44741-Conj-E2-superquadratic-approximate-rank-of-T-powers-at-error-2-to-the-minus-m-squared|S44741]] (`*`: only through a reduction that is not proved).
+
+Open cards that would settle it: [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] [[S42120-Q-polynomial-rank-extent|S42120]] [[S42122-Conj-rank-extent-degree-16|S42122]] [[S42940-Conj-CAP-poly-polynomial-capture-of-T-powers-by-stabilizer-spans|S42940]] [[S42941-Conj-CAP-16-capture-of-T-powers-polynomial-of-degree-16|S42941]] [[S43742-Conj-HF-every-stabilizer-span-has-a-polynomial-well-conditioned-stabilizer-frame|S43742]] [[S43822-Q-IN-SPAN-well-conditioned-stabilizer-basis-inside-every-stabilizer-span|S43822]] [[S44060-Conj-SYN-16-every-large-stabilizer-span-has-a-frame-hull-or-syndrome-split-certificate|S44060]] [[S44260-Conj-LOWCAP-superquadratic-lists-capture-exponentially-little-of-T-powers|S44260]] [[S44540-Q-IN-FID-every-vector-of-a-stabilizer-span-has-polynomial-fidelity-with-a-stabilizer-state-of-that-span|S44540]] [[S45100-Conj-BWX-Barnes-Wall-lattice-vectors-have-extent-polynomial-in-their-norm|S45100]].
 
 ## What it rests on (5 cards in the `uses` cone)
 
@@ -62,7 +65,9 @@ _no live card lists it in `uses`_
 
 ## Reductions
 
+- into it: [[S44262-reduction-LOWCAP-implies-MC|S44262]] **refereed** reduction - LOWCAP (S44260) with constants eps, eta implies MC (S43380) with eps, eta and every C, vacuously (theorem); assumes [[S44260-Conj-LOWCAP-superquadratic-lists-capture-exponentially-little-of-T-powers|S44260]]
 - out of it: [[S43381-reduction-MC-implies-fixed-error-superquadratic-rank|S43381]] **refereed** reduction - Conjecture MC (S43380) implies S41800, chi_delta(T^n) >= min(1, eta/2C) n^(2+eps) for every delta < 1 (theorem, priority high); assumes [[S43380-conjecture-MC-S4581-at-exponentially-small-mass|S43380]]; concludes [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
+- out of it: [[S44261-reduction-MC-implies-LOWCAP|S44261]] **refereed** reduction - MC (S43380) with constants eps, eta, C implies LOWCAP (S44260) with eps' < eps and eta/2 (theorem, priority high); assumes [[S43380-conjecture-MC-S4581-at-exponentially-small-mass|S43380]]; concludes [[S44260-Conj-LOWCAP-superquadratic-lists-capture-exponentially-little-of-T-powers|S44260]]
 
 ## Related
 
@@ -70,6 +75,13 @@ _no live card lists it in `uses`_
 - [[S4554-anatomy-of-pauli-recursions|S4554]] **refereed** Anatomy of Pauli recursions - any product of Pauli projections is a Clifford times one code projector, depth at most n, and for T the certificate barrier holds for all stabilizer states (theorem, priority high)
 - [[S4555-connected-list-without-popular-pauli|S4555]] **refereed** A chain of quadratic phases connected at overlap 1/2 in which no Pauli fixes more than 8/9 (n + 1 + log2 t) + 1 terms, for t up to 2^(n-4) (theorem)
 - [[S43900-heavy-paulis-and-orthonormal-frames-for-lists-of-bounded-block-entanglement|S43900]] **refereed** heavy Paulis and orthonormal frames for lists of bounded block entanglement - if every term has total entanglement at most W across the blocks of a partition into blocks of at most l qubits, some in-block Pauli fixes k/(2 4^l) of k terms when n >= 2W, and the span lies in the span of at most 2^(2W) (n+1)^(4^(l+1) ln k) orthonormal stabilizer states (theorem)
+- [[S44260-Conj-LOWCAP-superquadratic-lists-capture-exponentially-little-of-T-powers|S44260]] **open** Conj LOWCAP - lists of n^(2+eps) stabilizer states capture less than 2^(-eta n) of T^n (conjecture, priority high)
+- [[S44263-reduction-CAP-poly-implies-LOWCAP|S44263]] **refereed** reduction - CAP_poly (S42940) implies LOWCAP (S44260) for every eps > 0 and every eta < beta (theorem)
+- [[S44300-Conj-NEAR1-heavy-Pauli-for-lists-nearly-containing-a-Pauli-projected-T-power|S44300]] **open** Conj NEAR1 - lists of m^(2+eps) stabilizer states capturing 3/4 of a Pauli-projected T^m have a Pauli fixing m^(1+eps) terms at mass cost 1/4 (conjecture)
+- [[S44301-reduction-NEAR1-implies-ESR|S44301]] **refereed** reduction - NEAR1 (S44300) implies ESR (S43620) by a descent with a moving Pauli-projected target (theorem)
+- [[S44421-heavy-pauli-dichotomies-for-span-extent-collapse-under-padding|S44421]] **refereed** heavy-Pauli dichotomies for span extent collapse under padding - a bound on a monotone quantity for lists with no heavy Pauli holds for all lists after a polynomial change of length, so "a Pauli fixes a fraction alpha of the list or the span has polynomial extent" is equivalent to polynomial rank-extent (S42120), and EXT_lin may assume a list with no heavy Pauli (theorem)
+- [[S44500-Conj-NEARF-fractional-heavy-Pauli-for-lists-nearly-containing-a-Pauli-projected-T-power|S44500]] **open** Conj NEARF - lists of at most 2^(c1 m) stabilizer states capturing 3/4 of a Pauli-projected T^m have a Pauli fixing a constant fraction of the terms at mass cost 1/4 (conjecture)
+- [[S44501-reduction-NEARF-implies-TE|S44501]] **refereed** reduction - NEARF (S44500) implies TE (S41583) by a fractional descent with a moving Pauli-projected target (theorem, priority high)
 
 ## Dead ends nearby
 
@@ -81,5 +93,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 240 cards; by this card's tags: [[object-S0040--capture|capture]] (48), [[object-S0040--lower-bound|lower-bound]] (34), [[object-S0040--t-state|t-state]] (75)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 254 cards; by this card's tags: [[object-S0040--capture|capture]] (57), [[object-S0040--lower-bound|lower-bound]] (38), [[object-S0040--t-state|t-state]] (89)
 
