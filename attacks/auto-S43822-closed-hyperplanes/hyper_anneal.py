@@ -79,11 +79,19 @@ def main():
     st = Stab(n)
     best_all = (1.0, None)
     for rs in range(R):
+        tries = full = 0
         while True:
+            tries += 1
             idx = list(rng.choice(N, k, replace=False))
             w = normal(P[idx])
-            if w is not None and st.orth_count(w, k) == k:
+            if w is None or int((np.abs(P.conj() @ w) < 1e-9).sum()) != k:
+                continue
+            full += 1
+            if st.orth_count(w, k) == k:
                 break
+            if full % 20 == 0:
+                print(f"  init: {tries} draws, {full} product-closed, none fully closed yet", flush=True)
+        print(f"  init: closed start after {tries} draws ({full} full checks)", flush=True)
         cur = lam(P[idx])
         best = (cur, list(idx))
         for t in range(steps):

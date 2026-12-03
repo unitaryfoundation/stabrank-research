@@ -20,6 +20,7 @@
 - Run 27: the normal of the $k=15$ witness is generic (section 01). Switched to closed lists built level by level, certified by a closedness lemma that needs no enumeration (section 02). Searches up to $m=9$ (section 03): the residual weight $\delta$ stalls near $0.4$, so no exponential family yet.
 - Run 28: dropped orthogonality and chased the residual (section 04). The relative gain decays and $\delta\approx0.27$ at $m=11$. Still no exponential family. Next: either prove the residual obstruction as a barrier, or close with attempt lines.
 - Run 29: minimised the Gram floor directly over level lists (section 05). $\lambda_{\min}\approx0.094$ at $k=10$, so the exponent tends to about $1$. Level lists look well conditioned.
+- Run 30: product hyperplanes (section 06). Closedness against products alone is misleading. The fully closed optima have exponent $1.40$ ($n=3$) and $2.66$ ($n=4$, IN-FID $3.61$). At $n=5$, none of 13640 product-closed random hyperplanes was closed. No trend can be read yet.
 
 ## 01 The normal of the $k=15$ witness
 
@@ -126,7 +127,9 @@ Product-only closedness gives the misleading fit $\log_2(1/\lambda)\approx0.6n^2
 |---|---|---|---|---|---|
 | 3 | 7 | 3.93 | 1.40 | | 6 restarts × 3000 steps |
 | 4 | 15 | 10.40 | 2.66 | 3.61 | 4 restarts × 3000 steps; list in `hyper-n4.txt`, re-verified closed by `verify_product.py` (margin $0.0077$) |
-| 5 | 31 | running | | | 1 restart × 3000 steps |
+| 5 | 31 | none found | | | no closed start: see below |
 
 - At $n=4$ this slightly beats the [[S44900]] witness (2.55 and 3.46). That is a constant, not the point; it will not be carded on its own.
 - What matters is the trend: $\log_2(1/\lambda)$ rose by $6.5$ from $n=3$ to $n=4$. If the closed optimum grew like $cn^2$, the exponent would diverge and IN-SPAN would fail. Two points cannot tell $cn^2$ from $cn$ with a constant offset. The $n=5$ point is needed.
+- **At $n=5$, product hyperplanes are almost never closed.** I drew random sets of 31 product states. About 1 in 5.6 independent draws was closed against product states, and 13640 such draws were tested against all stabilizer states: **none** was closed. Every hyperplane spanned by them contained an entangled stabilizer state. At $n=3$ and $n=4$ a closed random start turned up within a few draws. Observation, not proved: entangled stabilizer states fill $n=5$ hyperplanes of product type. A hyperplane $\omega^\perp$ contains roughly $|\{s\}|\cdot\Pr[\langle s|\omega\rangle=0]$ stabilizer states; the number of stabilizer states grows like $2^{n^2/2}$, while a product hyperplane fixes only $2^n-1$ of them.
+- So the $n=5$ comparison needs non-hyperplane closed lists. `cospan_anneal.py` tests closedness through the orthogonal complement. Its first start, `hyper-n4.txt` $\otimes\{|0\rangle,|{+}\rangle\}$, is **not** closed: the pair $\{|0\rangle,|{+}\rangle\}$ spans $\mathbb C^2$ ([[S43821]], $j=1$), and the span holds 90 stabilizer states. [[S44220]] needs both factors closed. The smallest closed one-qubit extension is trivial ($\otimes|0\rangle$, same $k$). A closed pair needs overlap at most $2^{-3/2}$, so three extra qubits ($\otimes\{|000\rangle,|{+}{+}{+}\rangle\}$ at $n=7$). The $n=5$ point is therefore still open.
