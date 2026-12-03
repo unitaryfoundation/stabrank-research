@@ -19,6 +19,7 @@
 - Run 27: claim opened.
 - Run 27: the normal of the $k=15$ witness is generic (section 01). Switched to closed lists built level by level, certified by a closedness lemma that needs no enumeration (section 02). Searches up to $m=9$ (section 03): the residual weight $\delta$ stalls near $0.4$, so no exponential family yet.
 - Run 28: dropped orthogonality and chased the residual (section 04). The relative gain decays and $\delta\approx0.27$ at $m=11$. Still no exponential family. Next: either prove the residual obstruction as a barrier, or close with attempt lines.
+- Run 29: minimised the Gram floor directly over level lists (section 05). $\lambda_{\min}\approx0.094$ at $k=10$, so the exponent tends to about $1$. Level lists look well conditioned.
 
 ## 01 The normal of the $k=15$ witness
 
@@ -86,3 +87,20 @@ Because $\|g_\perp\|^2\ge|\langle g|\hat r\rangle|^2$, each step removes at most
 - The relative gain falls steadily after $d=8$, so $\delta$ looks like it levels off near $1/4$ rather than decaying geometrically. At $k=9$ the exponent $\log(1/\delta)/\log k$ is $0.59$, far below the $3.46$ of [[S44900]].
 - Interpretation, not proved: each step removes the part of $\hat r$ that a stabilizer state captures. The residual becomes less stabilizer-like, and its best stabilizer fidelity decays. This is the obstruction to look at.
 - **Not shown:** that no better choice exists. The hill climb is heuristic, and the scheme allows one new qubit per state. A barrier would say: in every one-qubit-per-state closed list, the residual's best stabilizer fidelity tends to $0$. No proof is known.
+
+## 05 Level lists minimising the Gram floor (run 29)
+
+Call a list a *level list* if its $d$-th state lies in $F_d$ and meets the half $x_d=1$; all lists in sections 02-04 are of this kind. `greedy3.py` drops $s^*$ as a target. Starting from $|00\rangle$, at each level it hill-climbs over $g$ to minimise $\lambda_{\min}$ of the enlarged Gram matrix, among the $g$ that pass lemma 02.1. Run with seed 2, 40 restarts of 3000 steps:
+
+| $k$ | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|
+| $\lambda_{\min}$ | 0.646 | 0.360 | 0.235 | 0.178 | 0.136 | 0.117 | 0.105 | 0.100 | 0.094 |
+| $\log(1/\lambda)/\log k$ | 0.63 | 0.93 | 1.04 | 1.07 | 1.12 | 1.10 | 1.08 | 1.05 | 1.03 |
+
+The floor behaves like $c/k$: the exponent peaks at $1.12$ and then falls. Earlier, `closed_search.py` without the level structure reached $k^{-1.6}$ at $k=8$ ([[S43460]] attempts), and [[S44900]] reached $k^{-2.55}$ at $k=15$. So level lists look *better* conditioned than general closed lists.
+
+**Why: a triangular structure.** Order the points of $\mathbb F_2^m$ by their level $\max\{i:x_i=1\}$. Then the matrix whose rows are the list states is block lower-triangular. Its diagonal blocks are the halves $b_d$ on $x_d=1$, with $\|b_d\|^2\ge\frac12$. Write $v=\sum_dc_ds_d$ and $s_m=a_m+b_m$. Then
+$$\|v\|^2=\tfrac12|c_m|^2+\Big\|\sum_{d<m}c_ds_d+c_ma_m\Big\|^2 .$$
+The floor can halve at level $m$ only if $a_m$ nearly cancels a near-null vector of the earlier span. That needs $g_m$ to have fidelity bounded below with a worst vector of $W_{m-1}$. This is the same self-similarity that section 04 failed to find.
+
+**Question this suggests (not carded).** Do level lists satisfy $\lambda_{\min}\ge c/k$? A proof would close the level-list route to refuting IN-SPAN. Lemma 02.1 shows level lists are easy to certify closed, so they are the natural large-$n$ test bed.
