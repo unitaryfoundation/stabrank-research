@@ -1,0 +1,2 @@
+- 2026-12-03 `attacks/auto-S45460-random-cubic-fidelity/README.md#02-theorem` **partial**: van der Corput on the affine support of each stabilizer state, plus a union bound on the ranks of $T(h,\cdot,\cdot)$ for a random cubic. This proves $\beta=1/2-o(1)$ (S45461).
+  It stops at $1/2$: the single Cauchy–Schwarz step loses a square root, since the full-rank terms alone give $2^{d/2}$. Reaching $\beta>1/2$ needs a second moment over quadratic phases. The stabilizer Rényi entropy gives only $F\le\Psi_2^{1/4}$, that is, $\beta\le1/4$ by that route.
