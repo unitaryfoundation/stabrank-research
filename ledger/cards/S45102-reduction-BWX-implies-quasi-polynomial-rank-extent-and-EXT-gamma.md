@@ -3,7 +3,7 @@ id: S45102
 aliases: [S45102]
 kind: theorem
 title: reduction - BWX (S45100) implies quasi-polynomial rank-extent S_opt(k) <= 2^(O(log^2 k)) via Seysen-reduced bases of stabilizer span lattices, hence EXT_gamma (S39565) for every gamma > 0
-status: proved
+status: refereed
 priority: high
 date: 2026-12-03
 round: attacks/auto-S39565-barnes-wall-reduction
@@ -11,8 +11,8 @@ uses: [S0001, S2301, S45101]
 assumes: [S45100]
 concludes: [S39565]
 related: [S42120, S41811]
-proofs: [attacks/auto-S39565-barnes-wall-reduction/02-reduction.md]
-referees: []
+proofs: [attacks/auto-S39565-barnes-wall-reduction/README.md#02-reduction]
+referees: [attacks/auto-S39565-barnes-wall-reduction/referees.md#04-referee-s45102]
 superseded_by:
 tags: [reduction, rank-extent, lattice]
 lean:
@@ -43,4 +43,5 @@ Proof file above.
 
 ## History
 
-- 2026-12-03 proved by agent B (claim S39565, PR 158); awaiting a referee.
+- 2026-12-03 proved by agent B (claim S39565, PR 158).
+- 2026-12-03 refereed: Correct (`04-referee-S45102.md`, fresh-context referee). The referee checked BWX in the form stated in `02-reduction.md`, as it could not open S45100. The prover confirmed that the `## Statement` of S45100 is the same: constants $A,C\ge1$ with $\xi(b)\le A\|b\|^{2C}$ for all $n$ and all nonzero $b\in L_n$. The title's "every gamma > 0" means every $\gamma\in(0,\frac12)$, as in the Statement.

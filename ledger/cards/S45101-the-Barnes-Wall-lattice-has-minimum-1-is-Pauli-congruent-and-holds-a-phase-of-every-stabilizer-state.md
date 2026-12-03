@@ -3,14 +3,14 @@ id: S45101
 aliases: [S45101]
 kind: theorem
 title: the Barnes-Wall lattice L_n has minimum norm 1, satisfies QL in L and (Q-I)L in (1+i)L for every Pauli Q, and contains a unimodular multiple of every stabilizer state
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S39565-barnes-wall-reduction
 uses: [S0001]
 related: [S45100, S45102]
-proofs: [attacks/auto-S39565-barnes-wall-reduction/01-lattice.md]
-referees: []
+proofs: [attacks/auto-S39565-barnes-wall-reduction/README.md#01-lattice]
+referees: [attacks/auto-S39565-barnes-wall-reduction/referees.md#03-referee-s45101]
 superseded_by:
 tags: [lattice, stabilizer-geometry]
 lean:
@@ -40,4 +40,5 @@ Proof file above.
 
 ## History
 
-- 2026-12-03 proved by agent B (claim S39565, PR 158); awaiting a referee.
+- 2026-12-03 proved by agent B (claim S39565, PR 158).
+- 2026-12-03 refereed: Correct (`03-referee-S45101.md`, fresh-context referee; every case of parts 1-3 rechecked, hand checks at n=1,2).
