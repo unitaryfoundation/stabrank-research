@@ -9,8 +9,8 @@ date: 2026-12-03
 round: attacks/auto-S45580-bwx-quasi-polynomial
 uses: [S2301, S45101, S41162, S45103]
 related: [S45100, S45580, S45581, S42120, S39565]
-proofs: [attacks/auto-S45580-bwx-quasi-polynomial/01-transfer.md]
-referees: [attacks/auto-S45580-bwx-quasi-polynomial/03-referee-S45582.md]
+proofs: [attacks/auto-S45580-bwx-quasi-polynomial/README.md#01-transfer]
+referees: [attacks/auto-S45580-bwx-quasi-polynomial/referees.md#03-referee-s45582]
 superseded_by:
 tags: [rank-extent, lattice, extent]
 lean:

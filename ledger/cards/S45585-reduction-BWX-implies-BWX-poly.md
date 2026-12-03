@@ -11,8 +11,8 @@ uses: []
 assumes: [S45100]
 concludes: [S45581]
 related: [S45580]
-proofs: [attacks/auto-S45580-bwx-quasi-polynomial/02-corollaries.md]
-referees: [attacks/auto-S45580-bwx-quasi-polynomial/06-referee-S45585.md]
+proofs: [attacks/auto-S45580-bwx-quasi-polynomial/README.md#02-corollaries]
+referees: [attacks/auto-S45580-bwx-quasi-polynomial/referees.md#06-referee-s45585]
 superseded_by:
 tags: [reduction, lattice]
 lean:
