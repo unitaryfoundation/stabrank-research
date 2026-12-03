@@ -14,8 +14,7 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from greedy2 import admissible, state  # noqa: E402
-from tail2 import basis  # noqa: E402
+from greedy2 import admissible, basis, state  # noqa: E402
 
 
 def lam_with(sv, A, G):

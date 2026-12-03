@@ -18,10 +18,22 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from nested import closedness, phase_table  # noqa: E402
-from tail2 import basis, parity  # noqa: E402
 
 TOL = 1e-9
 IPOW = np.array([1, 1j, -1, -1j])
+
+
+def parity(a):
+    p = np.zeros_like(a)
+    while np.any(a):
+        p ^= a & 1
+        a = a >> 1
+    return p
+
+
+def basis(L):
+    U, s, _ = np.linalg.svd(np.array(L).T, full_matrices=False)
+    return U[:, s > 1e-9]
 
 
 def state(n, M, a, l, Q):
