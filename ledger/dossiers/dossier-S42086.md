@@ -31,9 +31,9 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 ## Chains to the goal and to milestones
 
-- to the goal, 2 hops: [[S42087-reduction-AND-count-implies-dense-ball-synthesis|S42087]] (refereed) -> [[S42084-Q-dense-ball-supported-synthesis|S42084]]; [[S42085-reduction-dense-ball-synthesis-implies-c-T-above-0014|S42085]] (refereed) -> [[S41810-Q-improve-the-exact-T-exponent|S41810]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S41810-Q-improve-the-exact-T-exponent|S41810]] [[S42084-Q-dense-ball-supported-synthesis|S42084]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S42084-Q-dense-ball-supported-synthesis|S42084]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (0 cards in the `uses` cone)
 
@@ -53,7 +53,6 @@ _nothing: `uses` is empty_
 - [[S42087-reduction-AND-count-implies-dense-ball-synthesis|S42087]] **refereed** Q AND implies Q DENSE with tau = 4a - a nondeterministic XOR-AND circuit with m product gates gives its accepted set as a support from 4m T states (theorem)
 - [[S42088-counting-bound-for-AND-circuits-accepting-ball-subsets|S42088]] **refereed** counting bound - a nondeterministic XOR-AND circuit with m product gates accepting a subset of B(K,r) accepts at most 3^m 2^r points, so Q AND needs a >= 0.3276 (window 0.3276 to 0.4104 open) (proposition)
 - [[S42161-Q-cheap-T-synthesis-of-a-hamming-ball-cover-state|S42161]] **open** Can a Hamming-ball cover state on K qubits be prepared from fewer than 1.6415K T states (question)
-- [[S41810-Q-improve-the-exact-T-exponent|S41810]] **open** Improve the explicit lower bound on the exact T-rank exponent to 0.014 (question, priority goal)
 - [[S42089-stabilizer-nullity-bound-for-ball-supported-T-circuit-outputs|S42089]] **refereed** stabilizer nullity - one postselected stabilizer circuit on n copies of T whose output is supported in B(K,t_K) and fills the top layer up to 2^(-eps K) needs n >= (0.80264 - 3.1528 eps) K; same for sums of 2^(o(K)) ball-supported outputs (proposition)
 - [[S42091-rank-bound-for-XOR-AND-circuits-accepting-ball-subsets-corrected|S42091]] **refereed** rank bound (corrected constants) - a nondeterministic XOR-AND circuit with m products and c checks accepting a layer-dense subset of B(K,t) has 2m + c >= K - t - O(eps K), so Q CHECK and Q AND need eps < 0.00055655 (cost window about 0.02247 to 0.02298) (theorem)
 - [[S42093-rank-bound-for-T-gadget-circuits-accepting-ball-subsets|S42093]] **refereed** rank bound for gadget circuits - circuits of products and constraints by images of at most five T states that accept a layer-dense subset of B(K,t) use at least 2(K - t) - O(eps K) T states, so in that model S42084 needs eps < 0.00055655 (theorem)
@@ -67,6 +66,7 @@ _nothing: `uses` is empty_
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
+- [[S41810-Q-improve-the-exact-T-exponent|S41810]] **deprecated** Improve the explicit lower bound on the exact T-rank exponent to 0.014 (question), superseded by [[S43103-exact-rank-exponent-at-least-0.0656-for-every-non-stabilizer-qubit|S43103]]
 - [[S42090-rank-bound-for-XOR-AND-circuits-accepting-ball-subsets|S42090]] **deprecated** rank bound - a nondeterministic XOR-AND circuit with m products and c checks accepting a layer-dense subset of B(K,t) has 2m + c >= K - t - O(eps K), so Q CHECK and Q AND need eps < 0.000557 (window 0.022474 to 0.022981) (theorem), superseded by [[S42091-rank-bound-for-XOR-AND-circuits-accepting-ball-subsets-corrected|S42091]]
 
 ## Object indexes

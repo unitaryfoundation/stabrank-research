@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S43540, S43542, S42205]
 proofs: [attacks/auto-S42205-bosonic-frame/README.md#02-riesz]
-referees: [attacks/auto-S42205-bosonic-frame/02-referee-S43541.md]
+referees: [attacks/auto-S42205-bosonic-frame/referees.md#02-referee-s43541]
 superseded_by:
 tags: [stabilizer-geometry, spectral, fat-points, NORM-BASED]
 lean:

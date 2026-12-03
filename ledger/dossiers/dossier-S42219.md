@@ -28,12 +28,11 @@ Methods already tried on this card that did not settle it. Read the notes before
 - [[S41810-Q-improve-the-exact-T-exponent|S41810]]: 2026-11-28 **partial** `attacks/round66-exponent-push/23-boosting-ramond-crossing-numerator-and-tetrahedral-T4.md`: Ramond zero-mode collapsed free-fermion crossings decouple pure-unitarily to a single binary Dicke state ([[S41821]]) and prove $c_T \ge 0.00574596$ plus $\chi(|D^{2K}_K\rangle)\ge 2^{0.02298384 K - O(\log K)}$ ([[S41822]]), with general-$R$ tower reaching $0.25 N$ and multi-way $C$-splitting collapsed ([[S41823]]); reaching $0.014$ via this route requires binary-Dicke synthesis $\tau_{\mathrm{Dicke}_2} < 1.6417$.
 - [[S41810-Q-improve-the-exact-T-exponent|S41810]]: 2026-12-02 **stalled** `attacks/auto-S41810-triorthogonal-completion/README.md`: completing good triorthogonal-type codes inside the partial-swap formula [[S41807]]; pre-empted by round 66, whose universal ceilings (disjoint odd groups, all Z-checked codes, $\tau=2$) stay below $0.019$ and whose $\mathrm{RM}(2,7)$ caps are [[S41817]].
 - [[S41810-Q-improve-the-exact-T-exponent|S41810]]: 2026-12-02 **reduced** `attacks/auto-S41810-triorthogonal-completion/01-ball-cover-reduction.md`: the Ramond route needs only a state nonzero on the Hamming ball of radius $0.197K$ with support at most $2^{0.7166K}$ ([[S42163]], refereed), so synthesis of such a state from fewer than $1.6415K$ $T$ states gives $c_T>0.014$ ([[S42164]], refereed; open question [[S42161]]); AND-based comparators cost about $4K$.
+- [[S41810-Q-improve-the-exact-T-exponent|S41810]]: 2026-12-02 **reduced** `attacks/auto-S41810-fidelity-degree-16/README.md#01-fidelity-degree-16`: multiplicativity of the stabilizer fidelity on $T^{\otimes n}$ ([[S4550]]) turns a fidelity bound of degree 16, $F(v)\ge A^{-1}\chi(v)^{-16}$ (FID_16, [[S43060]]), into $c_T\ge7/500$ ([[S43061]]), a route that avoids the import [[S43101]] behind [[S43103]]. FID_16 is implied by the rank-extent conjecture of degree 16 ([[S43062]] from [[S42122]]) and implies the polynomial stabilizer-Renyi bound [[S42221]] ([[S43063]]), which reaches [[S41800]]. FID_16 itself is open: nothing in the run bounds the fidelity of a low-rank vector from below.
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S42220-reduction-SRE-poly-gives-c-T-at-least-0.014|S42220]] (refereed) -> [[S41810-Q-improve-the-exact-T-exponent|S41810]]
-
-Proving it would settle: [[S41810-Q-improve-the-exact-T-exponent|S41810]] (`*`: only through a reduction that is not proved).
+No chain of reduction cards leads from this card to a goal or a milestone.
 
 ## What it rests on (21 cards in the `uses` cone)
 
@@ -98,18 +97,21 @@ _no live card lists it in `uses`_
 - [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] **open** Conj SRE_gamma - every unit vector of stabilizer rank at most s obeys the degree-4 Bell-projector / Gowers-U3 bound Psi_2(|f>) >= 2^(-C s^gamma) for some gamma < 1/2 (conjecture, priority high)
 - [[S41401-direct-Psi-q-holder-dp-halving-S41165-and-beating-S4391-on-T-state|S41401]] **refereed** Direct Psi_q Holder DP - unconditional Sinha-Lovitz-free bounds halving S41165(4) to 4 sqrt(2 s log2(2s)) + 8 and beating S4391 on chi(T^n) by 65 percent via Psi_4 (theorem, priority high)
 - [[S41480-Psi2-calibrations-refutation-of-xi-minus-3-and-massive-cancellation-dichotomy-corrected|S41480]] **refereed** Tight calibrations of Psi_2^min(s) (s^-3 Kerdock multiplexer and s^-3.400 destructive-interference tensor power), refutation of Psi_2 >= xi^-3, and massive-cancellation dichotomy for SRE_gamma (corrects S41403) (theorem, priority high)
-- [[S41810-Q-improve-the-exact-T-exponent|S41810]] **open** Improve the explicit lower bound on the exact T-rank exponent to 0.014 (question, priority goal)
 - [[S42225-rank-two-stabilizer-renyi-calibration-degree-3.401|S42225]] **refereed** rank-two calibration of the stabilizer Renyi moment - normal form for rank-2 states, closed form for |0^r> + c|+^r>, and a complex phase giving Psi_2 <= chi^(-3.4010) (theorem)
+- [[S43060-Conj-FID-16-stabilizer-fidelity-at-least-rank-to-the-minus-16|S43060]] **open** Conj FID_16 - stabilizer fidelity of degree 16, F(v) >= A^(-1) chi(v)^(-16) for every unit vector v (conjecture)
+- [[S43063-reduction-FID-16-implies-SRE-poly|S43063]] **refereed** reduction - stabilizer fidelity of degree 16 (S43060) implies the polynomial stabilizer-Renyi bound S42221, with constants A^4 and 64 (theorem)
+- [[S43108-Conj-SRE-5-stabilizer-renyi-moment-at-least-rank-to-the-minus-5|S43108]] **open** Conj SRE_5 - the stabilizer Renyi moment is polynomial in the rank with degree 5, Psi_2(f) >= A^(-1) chi(f)^(-5) (conjecture)
+- [[S43109-reduction-SRE-5-gives-c-T-at-least-0.07|S43109]] **refereed** reduction - stabilizer Renyi moment of degree 5 (S43108) gives chi(T^n) >= 2^(7n/100) for every n, the goal S43105 (theorem)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S41810-Q-improve-the-exact-T-exponent|S41810]] **deprecated** Improve the explicit lower bound on the exact T-rank exponent to 0.014 (question), superseded by [[S43103-exact-rank-exponent-at-least-0.0656-for-every-non-stabilizer-qubit|S43103]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2336 cards; by this card's tags: [[object-S0001--t-state|t-state]] (165), [[object-S0001--exponent|exponent]] (38)
+- [[object-S0001]] stabilizer rank chi and the T state: 2403 cards; by this card's tags: [[object-S0001--exponent|exponent]] (48)
 

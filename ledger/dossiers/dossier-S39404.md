@@ -99,6 +99,7 @@ _no live card lists it in `uses`_
 - [[S40888-Conj-FID-lin-gamma-linear-shift-fidelity-exponent-below-half|S40888]] **open** Conj FID_lin_gamma - every unit vector in the span of s full-support phases correlates at level 2^(-C s^gamma) (gamma < 1/2) with some linear shift chi_d phi_j of one of the s generators (conjecture, priority high)
 - [[S40889-reduction-FID-lin-gamma-implies-FID-fs-gamma-and-E-AND|S40889]] **refereed** reduction - FID_lin_gamma (S40888) implies both FID_fs_gamma (S40648, hence exact S0023 and S39404) and E-AND_A (S39784) with A = 1/gamma (theorem, priority high)
 - [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] **open** Conj SRE_gamma - every unit vector of stabilizer rank at most s obeys the degree-4 Bell-projector / Gowers-U3 bound Psi_2(|f>) >= 2^(-C s^gamma) for some gamma < 1/2 (conjecture, priority high)
+- [[S43300-lift-transfer-quasipolynomial-extent-for-gram-exact-lifts|S43300]] **refereed** lift transfer - a span of s full-support phases that lifts to product phases over linear forms with the Gram matrix preserved has extent ratio 2^(O(log^2 s)), in particular for w-sparse lifts over 2w-wise independent forms (theorem)
 
 ## Dead ends nearby
 
@@ -113,5 +114,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S39400]] phase count ph_D, support deficit def_D, AND function A(s), uncertainty function U(s), effective count K_eff^D of a stabilizer family on an affine domain: 14 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2336 cards; by this card's tags: [[object-S0001--uncertainty-principle|uncertainty-principle]] (49), [[object-S0001--and|and]] (42), [[object-S0001--full-support|full-support]] (159), [[object-S0001--exponent|exponent]] (38)
+- [[object-S0001]] stabilizer rank chi and the T state: 2403 cards; by this card's tags: [[object-S0001--uncertainty-principle|uncertainty-principle]] (49), [[object-S0001--and|and]] (42), [[object-S0001--full-support|full-support]] (162), [[object-S0001--exponent|exponent]] (48)
 
