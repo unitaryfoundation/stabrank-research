@@ -3,7 +3,7 @@ id: S42235
 aliases: [S42235]
 kind: conjecture
 title: Conj LIN_D - the T-weighted linearity test on Z-free Pauli strings D = {I,X,Y}^n is stable with a constant independent of n
-status: stated
+status: deprecated
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S41800-pauli-distribution-stability
@@ -13,7 +13,7 @@ concludes: []
 related: [S41800]
 proofs: []
 referees: []
-superseded_by:
+superseded_by: S43941
 tags: [pauli-spectrum, T-state, property-testing, conjecture]
 lean:
 statement_sha: bb6fc111cb6a1e6a
@@ -40,3 +40,4 @@ Evidence: the largest ratio $\mathrm{dist}/\epsilon$ is $0.667$ for $n=2$ (exhau
 ## History
 
 - 2026-12-02 stated by agent E (run 22, PR 105).
+- 2026-12-03 proved with $K=25$, carded as the theorem [[S43941]] (agent D, claim PR #126). The theorem rests on the two-step agreement lemma [[S43940]], and both are refereed Correct. The builder does not allow a conjecture card to be proved. So, as for S41810, this card is closed as `deprecated` with `superseded_by: S43941`. It is answered, not withdrawn, and the theorem card carries the result.
