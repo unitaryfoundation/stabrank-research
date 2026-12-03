@@ -4,7 +4,7 @@ aliases: [S44500]
 kind: conjecture
 title: Conj NEARF - lists of at most 2^(c1 m) stabilizer states capturing 3/4 of a Pauli-projected T^m have a Pauli fixing a constant fraction of the terms at mass cost 1/4
 status: stated
-priority: high
+priority: normal
 date: 2026-12-03
 round: attacks/auto-S41583-fractional-near-descent
 uses: [S0040]
@@ -40,9 +40,11 @@ What is known about the statement:
 - The list without heavy Paulis, the compressed chain [[S40641]], captures too little of $v$ to meet the hypothesis at $x=v$.
 - PR 135 (pending) proves the polynomial analogue, heavy Paulis fixing $m^{1+\epsilon}$ terms, implies the weaker ESR.
 
+**Caveat: NEARF is at least as strong as exponential approximate rank at constant error.** This was observed by the referee of [[S44501]] and is not carded. Pad any list that captures $\frac34$ of $v$ with random stabilizer states up to $2^{c_1m}$ terms. Every Pauli fixes few padding terms, so NEARF at $x=v$ already gives $\chi_{1/2}(T^{\otimes m})\ge(\alpha-o(1))2^{c_1m}$. That is stronger than the goal and needs $c_1\le\log_2(1/\cos^2\frac\pi8)$. So NEARF is not an easier route to TE: the fractional heavy-Pauli condition must be restricted to unpadded lists before it can be weaker. See the proof file, Remark 3.
+
 ## Evidence
 
-None. Proof file of the reduction: `attacks/auto-S41583-fractional-near-descent/01-nearf-implies-te.md`.
+None. Proof file of the reduction: `attacks/auto-S41583-fractional-near-descent/README.md#01-nearf-implies-te`.
 
 ## History
 

@@ -3,7 +3,7 @@ id: S44501
 aliases: [S44501]
 kind: theorem
 title: reduction - NEARF (S44500) implies TE (S41583) by a fractional descent with a moving Pauli-projected target
-status: proved
+status: refereed
 priority: high
 date: 2026-12-03
 round: attacks/auto-S41583-fractional-near-descent
@@ -11,8 +11,8 @@ uses: [S0040, S43381]
 assumes: [S44500]
 concludes: [S41583]
 related: [S41584, S43380]
-proofs: [attacks/auto-S41583-fractional-near-descent/01-nearf-implies-te.md]
-referees: []
+proofs: [attacks/auto-S41583-fractional-near-descent/README.md#01-nearf-implies-te]
+referees: [attacks/auto-S41583-fractional-near-descent/referees.md#02-referee-s44501]
 superseded_by:
 tags: [approximate-rank, capture, reduction, T-state]
 lean:
@@ -25,7 +25,7 @@ Suppose Conjecture NEARF ([[S44500]]) holds with constants $\alpha,c_0,c_1$. Let
 
 ## Description
 
-**Proof** (`attacks/auto-S41583-fractional-near-descent/01-nearf-implies-te.md`).
+**Proof** (`attacks/auto-S41583-fractional-near-descent/README.md#01-nearf-implies-te`).
 
 1. Start from a list within $\delta_m$ of $v=T^{\otimes m}$ with at most $2^{c_1m}$ terms, with target $x_0=v$.
 2. Each step applies NEARF, sets $x_{j+1}=Q_gx_j$, and projects the list by Lemma 1 of the proof of [[S43381]]. This removes at least a fraction $\alpha$ of the terms.
@@ -41,4 +41,5 @@ Proof file above.
 
 ## History
 
-- 2026-12-03 proved by agent C (claim S41583, PR 140); awaiting a referee.
+- 2026-12-03 proved by agent C (claim S41583, PR 140).
+- 2026-12-03 refereed: Correct (`02-referee-S44501.md`), with no required fixes. The referee also observed that, by padding, the hypothesis NEARF already implies exponential approximate rank at constant error. This was recorded in [[S44500]] and in the proof file, Remark 3.
