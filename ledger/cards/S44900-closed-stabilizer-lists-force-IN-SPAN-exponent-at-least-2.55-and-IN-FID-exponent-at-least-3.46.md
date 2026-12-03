@@ -3,14 +3,14 @@ id: S44900
 aliases: [S44900]
 kind: theorem
 title: barrier - a closed list of 15 stabilizer states on 4 qubits forces exponent C >= 2.55 in IN-SPAN and C >= 3.46 in IN-FID, so neither in-span route gives rank-extent of degree 3
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S43822-product-in-span-bases
 uses: [S0001, S44220]
 related: [S43822, S44540, S43823, S44541, S43110, S42120, S43820]
-proofs: [attacks/auto-S43822-product-in-span-bases/01-exponent-barrier.md]
-referees: []
+proofs: [attacks/auto-S43822-product-in-span-bases/README.md#01-exponent-barrier]
+referees: [attacks/auto-S43822-product-in-span-bases/referees.md#02-referee-s44900]
 superseded_by:
 tags: [conditioning, barrier, computation]
 lean:
@@ -37,13 +37,14 @@ Call a list of unit stabilizer states closed as in [[S44220]]. For a linearly in
 **What it closes.**
 - Through [[S43823]], IN-SPAN gives rank-extent of degree $C+1\ge3.55$. Through [[S44541]] part 2, IN-FID gives degree $C\ge3.46$.
 - So neither in-span route can give rank-extent of degree 3 ([[S43110]]), which would reach the goal S43105.
+- More precisely, by the Description of [[S43110]], rank-extent of degree $C$ reaches $c_T\ge0.07$ through S42121(2) only when $C\le3.2635$. Both $3.46$ and $3.55$ exceed this, so neither in-span route reaches S43105 this way at any degree it can give.
 - Polynomial rank-extent ([[S42120]]) and the degree-16 cards are untouched.
 - This improves $C\ge1$ of [[S44220]] part 5.
 - The bound concerns in-span decompositions only. The global extent of $v$ may use stabilizer states outside the span.
 
 ## Evidence
 
-- Script: `attacks/auto-S43822-product-in-span-bases/verify_witness.py`.
+- Script: `attacks/auto-S43822-product-in-span-bases/verify_witness.py`, which imports the stabilizer-state generator from `attacks/auto-S43822-product-in-span-bases/check_closed.py`.
 - Log: `attacks/auto-S43822-product-in-span-bases/verify-k15.log`.
 - Witness: `attacks/auto-S43822-product-in-span-bases/witness-k15.txt`.
 - Search: `attacks/auto-S43822-product-in-span-bases/inspan_search.py`, annealing over closed lists at $n=4$. The best $\log_2(1/\lambda)$ found for $k=3,\dots,15$ is $1.66, 2.13, 2.57, 3.32, 4.07, 4.52, 4.98, 5.22, 5.82, 7.75, 8.08, 8.90, 9.97$.
@@ -51,3 +52,8 @@ Call a list of unit stabilizer states closed as in [[S44220]]. For a linearly in
 ## History
 
 - 2026-12-03 proved by agent B (claim S43822, PR 153); awaiting a referee.
+- 2026-12-03 fresh-context referee `02-referee-S44900.md`: Correct, with no required fixes.
+  - It checked Lemma 1, the tensor-power limit and the computation's margins, and re-proved the closedness of tensor products independently.
+  - It could not open S44540 and covered both readings of IN-FID, fidelity and in-span extent. The Statement of S44540 is the squared-fidelity form $|\langle s|u\rangle|^2\ge A^{-1}k^{-C}$, one of those two.
+  - Its optional fix, the 3.2635 threshold remark from S43110, is applied.
+  - Status set to refereed.
