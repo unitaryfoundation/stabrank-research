@@ -2,11 +2,13 @@
 
 Each section below is one referee's report, moved here unchanged by `scripts/consolidate_round.py` (only the heading levels were shifted).
 
-# 02-referee-s44540
+Renumbered 2026-12-03 by the coordinator: the reports were written when the cards had the ids S44540 to S44543. Those ids collided with pull request 141, and the cards are now S44740 to S44743; the ids in the headings and links below were changed to match, and nothing else. The reduction refereed in `03-referee-s44742` is carried by S44744, which replaces S44742 (deprecated for a link in its sealed Statement).
 
-## Referee report on S44540
+# 02-referee-s44740
 
-Card: [[S44540]], approximate rank of $T^{\otimes m}$ at error $2^{-m^B}$.
+## Referee report on S44740
+
+Card: [[S44740]], approximate rank of $T^{\otimes m}$ at error $2^{-m^B}$.
 Proof refereed: `attacks/auto-S41800-error-ladder/README.md#01-ladder`, Proposition 1 and Corollary 2.
 Date: 2026-12-03. Fresh-context referee: I did not write the proof. I read the cards, the proof file, and Section 4 of the proof file of [[S41585]].
 
@@ -67,11 +69,11 @@ One false sentence outside the Statement: the remark after Proposition 1 in `REA
 
 Verdict: Correct
 
-# 03-referee-s44542
+# 03-referee-s44742
 
-## Referee report on S44542
+## Referee report on S44742
 
-Card: [[S44542]], reduction: ESR ([[S43620]]) implies E$_2$ ([[S44541]]).
+Card: [[S44742]], reduction: ESR ([[S43620]]) implies E$_2$ ([[S44741]]).
 Proof refereed: `attacks/auto-S41800-error-ladder/README.md#01-ladder`, Proposition 3.
 Date: 2026-12-03. Fresh-context referee: I did not write the proof and saw only the cards and the proof file.
 
@@ -82,8 +84,8 @@ Date: 2026-12-03. Fresh-context referee: I did not write the proof and saw only 
 3. Comparison of the errors. $2^{-m^2}\le\delta_m$ if and only if $m^2\ge\frac{cm}2+1$. For $m\ge2$: $m^2-\frac m2-1\ge4-1-1=2>0$ and the left side increases with $m$, so $m^2\ge\frac m2+1\ge\frac{cm}2+1$. At $m=1$ the inequality fails ($1<\frac c2+1$), which is harmless because the conclusion is for large $m$. Only $c\le3$ is needed here; $c<\theta$ is more than enough.
 4. Direction of monotonicity. By [[S0040]], $\chi_\delta(\psi)=\min\{M:\mathrm{cap}_M(\psi)\ge1-\delta^2\}$. If $\delta\le\delta'$ then $1-\delta^2\ge1-\delta'^2$, the admissible set for $\delta$ is contained in the one for $\delta'$, and $\chi_\delta\ge\chi_{\delta'}$. So $\chi_\delta$ is non-increasing in $\delta$, and the smaller error $2^{-m^2}$ gives the larger rank: $\chi_{2^{-m^2}}(T^{\otimes m})\ge\chi_{\delta_m}(T^{\otimes m})$. The direction used in the proof is the right one.
 5. Conclusion. For all $m\ge2$ large enough for ESR: $\chi_{2^{-m^2}}(T^{\otimes m})\ge\chi_{\delta_m}(T^{\otimes m})>m^{2+\epsilon}$, with the same $\epsilon$ and a strict inequality, as in the Statement.
-6. "In particular E$_2$". The Statement of [[S44541]] is: there is $\epsilon>0$ with $\chi_{2^{-m^2}}(T^{\otimes m})\ge m^{2+\epsilon}$ for all sufficiently large $m$. It follows from check 5 with the same $\epsilon$, since $>$ implies $\ge$. Correct.
-7. Card form. The implication is between two open statements, the card has `assumes: [S43620]` and `concludes: [S44541]`, and the proof pointer is a file in the repository. Both errors lie in $[0,1)$, so both ranks are defined. The only hypothesis is ESR; it is used once, in check 5.
+6. "In particular E$_2$". The Statement of [[S44741]] is: there is $\epsilon>0$ with $\chi_{2^{-m^2}}(T^{\otimes m})\ge m^{2+\epsilon}$ for all sufficiently large $m$. It follows from check 5 with the same $\epsilon$, since $>$ implies $\ge$. Correct.
+7. Card form. The implication is between two open statements, the card has `assumes: [S43620]` and `concludes: [S44741]`, and the proof pointer is a file in the repository. Both errors lie in $[0,1)$, so both ranks are defined. The only hypothesis is ESR; it is used once, in check 5.
 8. Attempt at a counterexample. The statement is a monotonicity statement, so it could fail only if the errors were compared the wrong way round or the inequality signs of the two conjectures did not match. Checks 3, 4 and 6 exclude both.
 
 ### Errors and gaps
@@ -101,11 +103,11 @@ None found.
 
 Verdict: Correct
 
-# 04-referee-s44543
+# 04-referee-s44743
 
-## Referee report on S44543
+## Referee report on S44743
 
-Card: [[S44543]], quasi-polynomial error is goal strength for $T$ powers.
+Card: [[S44743]], quasi-polynomial error is goal strength for $T$ powers.
 Proof refereed: `attacks/auto-S41800-error-ladder/README.md#01-ladder`, Lemma 4 and Theorem 5.
 Date: 2026-12-03. Fresh-context referee: I did not write the proof. I read the cards, the proof file, and for check 4 the proof of Theorem 2.2 in the proof file of [[S41581]].
 

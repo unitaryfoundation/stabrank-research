@@ -26,16 +26,18 @@ For an error scale $\eta(m)\to0$ consider: there is $\epsilon>0$ with $\chi_{\et
 ## Outcome
 
 All three steps were carried out. Cards, with one fresh-context referee for the three theorems (all Correct):
-- S44540 (refereed): the bottom rung, and $m^B/(2B\log_2m)$ at error $2^{-m^B}$ for $B>1$.
-- S44541 (stated): Conjecture E$_2$.
-- S44542 (refereed): ESR implies E$_2$.
-- S44543 (refereed): errors down to $2^{-(\log_2m)^a}$, $a<2$, are goal strength; at $2^{-A(\log_2m)^2}$ the degree drops by $1+A\log_215$.
+- S44740 (refereed): the bottom rung, and $m^B/(2B\log_2m)$ at error $2^{-m^B}$ for $B>1$.
+- S44741 (stated): Conjecture E$_2$.
+- S44744 (refereed): ESR implies E$_2$. It replaces S44742, which is deprecated for a wrong link (see "Reserved ids").
+- S44743 (refereed): errors down to $2^{-(\log_2m)^a}$, $a<2$, are goal strength; at $2^{-A(\log_2m)^2}$ the degree drops by $1+A\log_215$.
 
 The proofs are the section `01-ladder` below.
 
 ## Reserved ids
 
-S44540-S44579. No card on `main` is above S43999. The open pull requests reserve blocks up to S44500-S44539 (PR 140).
+S44740-S44779. The round first took S44540-S44579: no card on `main` was above S43999 then, and the open pull requests reserved blocks up to S44500-S44539 (PR 140).
+
+Renumbered 2026-12-03 by the coordinator. Pull request 141 (agent B) took S44540-S44579 at the same time and was merged first, so `main` had two cards for each of S44540 to S44543 and the build failed. The four cards of this round moved to S44740 to S44743. The reduction S44742 (formerly S44542) has a sealed Statement that names the E$_2$ card by its old id, so it is deprecated and S44744 restates it with the right link. The referee reports in `referees.md` were written against the old ids; their headings and links now carry the new ones.
 
 ## Overlap
 
