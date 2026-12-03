@@ -4,7 +4,7 @@
 
 [[S41583]] (Conj TE: there are $B,c'>0$ with $\chi_{2^{-Bm}}(T^{\otimes m})\ge2^{c'm}$). It has priority high. It reaches the goal [[S41800]] through [[S41584]] (refereed), and also through [[S42083]] and [[S42081]] (both refereed). No open PR claims it.
 
-Agent C, run 32, 2026-12-03. Reserved ids: S44460-S44499. The open PRs reserve blocks up to S44420-S44459 (PR 138).
+Agent C, run 32, 2026-12-03. Reserved ids: S44500-S44539. I moved here from S44460-S44499, which PR 139 reserved first.
 
 **Why this card.** PR 135 (pending, not on `main`) proves NEAR1 $\Rightarrow$ ESR with a descent whose target moves with the list: $x_{j+1}=Q_gx_j$.
 - The absolute error never grows, so at error $2^{-cm/2-1}$ about $cm/2$ halvings fit.
@@ -21,4 +21,8 @@ Goal mechanism: NEARF $\Rightarrow$ TE (this round) $\Rightarrow$ S41800 by [[S4
 
 ## Log
 
-- 2026-12-03 run 32: claimed.
+- 2026-12-03 run 32: claimed. The id block moved to S44500-S44539, because PR 139 reserved S44460 first.
+- 2026-12-03 run 32: #01-nearf-implies-te.
+  - Conjecture NEARF is stated as S44500.
+  - The reduction NEARF $\Rightarrow$ TE is proved as S44501; one fresh-context referee was started on it.
+  - Remark 2: NEARF needs $c_0<\theta$.
