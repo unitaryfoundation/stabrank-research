@@ -5,7 +5,7 @@
 S43742, Conj HF: every span of $t$ stabilizer states lies in the span of $\mathrm{poly}(t)$
 unit stabilizer states whose Gram matrix has $\lambda_{\min}\ge1/\mathrm{poly}(t)$, independent of $n$.
 Chain: S43743 (refereed) → S42120 → S41800 via S42121 (refereed).
-Reserved ids: S44300-S44339.
+Reserved ids: S44380-S44419 (moved from S44300-S44339, which PR 135 reserved first).
 
 ## Why
 
@@ -32,3 +32,4 @@ $\tau_{\rm stab}\le k^3$.
 ## Log
 
 - 2026-12-03 claim opened.
+- 2026-12-03 proof written (`01-two-letter-lists.md`): $\lambda_{\min}\ge k^{-2}$ for letters of overlap at most $\frac34$; card S44380 (proved). Referee pending.
