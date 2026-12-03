@@ -32,3 +32,7 @@ Goal mechanism: ESR is a consequence of S41800, not a step towards it (S43622). 
   - Averaging the vector over $G$ loses the rank.
   - The symmetric projection certifies only $m+1$.
   - Next: the averaged projector $A=\frac1{|G|}\sum_gP_{gV}$ on the Dicke basis.
+- 2026-12-03 run 31: the averaged projector was dropped. Every $G$-invariant positive operator is allowed, and $|T\rangle\langle T|^{\otimes m}$ is one, so data invariant under $G$ alone certifies nothing. The new method is a descent with a moving target (#02-near-one-descent and #03-near-one-remarks):
+  - Conjecture NEAR1 (S44300, stated): lists that capture $\frac34$ of a Pauli-projected $T^{\otimes m}$ have a Pauli fixing $m^{1+\epsilon}$ terms at mass cost $\frac14$.
+  - Reduction S44301 (proved): NEAR1 implies ESR.
+  - One fresh-context referee was started on S44301.
