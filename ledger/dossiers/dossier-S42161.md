@@ -17,6 +17,7 @@ With $\theta=42895/10^5$, $\alpha=46010/10^5$, $t_K=\lfloor\alpha\lfloor\theta K
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
 - 2026-12-02 **stalled** `attacks/auto-S41810-triorthogonal-completion/README.md`: Hamming-weight comparators built from AND gadgets cost 4 $T$ states per AND and need multiplicative complexity at least the degree minus one, so they need at least about $2K$ and the known comparator uses about $4K$ (Boyar–Peralta give $K-H(K)$ ANDs for the Hamming weight itself); a rank lower bound cannot close the route, since that would need $\chi\ge2^{0.6505K}$ against $c_T\le0.3963$.
+- 2026-12-02 **barrier** `attacks/auto-S42161-ball-cover-nullity/README.md#01-ball-cover-nullity`: a support containing the ball kills every $Z$-type stabilizer and is a union of cosets of the $X$-part, so stabilizer nullity is at least $K-1.21\log_2K-9$ for the states of this card ([[S43230]]) and $K-2$ for binary Dicke states ([[S43231]]); a single circuit therefore needs about $K$ copies of $|T\rangle$. With [[S42089]](3), [[S42052]] and [[S42085]] the ball-cover route gives at most $0.0287$ ([[S43232]]); $7/100$ would need sums of at least two outputs on at most $0.3283K$ copies, some of them not supported in the ball. This question itself (threshold $1.6415$) is not settled: sums of several outputs are not covered, since nullity is not subadditive.
 - 2026-12-02 **reduced** `attacks/auto-S42161-dense-ball-synthesis/01-dense-relaxation.md`: dense relaxation; a ball-supported state that fills each layer up to $2^{-\varepsilon K}$ suffices after covering by coordinate permutations, at a cost of $\varepsilon$ in the exponent (question [[S42084]], reduction [[S42085]] into S41810). No synthesis below $1.6415K$ was found for it either.
 - 2026-12-02 **reduced** `attacks/auto-S42161-dense-ball-synthesis/02-positive-model.md`: AND-gadget (positive) constructions are a classical question: a nondeterministic XOR-AND circuit with fewer than $0.4104K$ products accepting a dense subset of the ball suffices ([[S42086]], reduction [[S42087]], 4 $T$ per product). The counting bound [[S42088]] needs at least $0.3276K$ products, so counting leaves the window open; the known comparator uses about $K$. Constructions tried and lossy: per-pair caps ($x_1x_2=0$, density loss $0.035$ per qubit, then a recursion that costs at least $0.68K$ products), block products of balls (loss $\log_2\sqrt{b}/b$ per qubit, needs blocks of about $10^3$ qubits), coordinate subcubes (one top-layer point each).
 - 2026-12-02 **reduced** `attacks/auto-S42161-vandermonde-heights/README.md#01-vandermonde-heights`: confluent Vandermonde writes the ball cover state as $\sum_\lambda2^{h(\delta_\lambda)K}$ product states $|1\rangle^S\otimes(|0\rangle+\lambda|1\rangle)^{\otimes S^c}$, which bypasses this card and gives $c_T\ge c$ through [[S42163]] whenever enough $\lambda$ have cheap amortised power states ([[S42047]], question [[S42050]], reduction [[S42051]]); it cannot give $2^{o(K)}$ terms, since only finitely many $\lambda$ have bounded rate.
@@ -29,12 +30,11 @@ Methods already tried on this card that did not settle it. Read the notes before
 - [[S41810-Q-improve-the-exact-T-exponent|S41810]]: 2026-11-28 **partial** `attacks/round66-exponent-push/23-boosting-ramond-crossing-numerator-and-tetrahedral-T4.md`: Ramond zero-mode collapsed free-fermion crossings decouple pure-unitarily to a single binary Dicke state ([[S41821]]) and prove $c_T \ge 0.00574596$ plus $\chi(|D^{2K}_K\rangle)\ge 2^{0.02298384 K - O(\log K)}$ ([[S41822]]), with general-$R$ tower reaching $0.25 N$ and multi-way $C$-splitting collapsed ([[S41823]]); reaching $0.014$ via this route requires binary-Dicke synthesis $\tau_{\mathrm{Dicke}_2} < 1.6417$.
 - [[S41810-Q-improve-the-exact-T-exponent|S41810]]: 2026-12-02 **stalled** `attacks/auto-S41810-triorthogonal-completion/README.md`: completing good triorthogonal-type codes inside the partial-swap formula [[S41807]]; pre-empted by round 66, whose universal ceilings (disjoint odd groups, all Z-checked codes, $\tau=2$) stay below $0.019$ and whose $\mathrm{RM}(2,7)$ caps are [[S41817]].
 - [[S41810-Q-improve-the-exact-T-exponent|S41810]]: 2026-12-02 **reduced** `attacks/auto-S41810-triorthogonal-completion/01-ball-cover-reduction.md`: the Ramond route needs only a state nonzero on the Hamming ball of radius $0.197K$ with support at most $2^{0.7166K}$ ([[S42163]], refereed), so synthesis of such a state from fewer than $1.6415K$ $T$ states gives $c_T>0.014$ ([[S42164]], refereed; open question [[S42161]]); AND-based comparators cost about $4K$.
+- [[S41810-Q-improve-the-exact-T-exponent|S41810]]: 2026-12-02 **reduced** `attacks/auto-S41810-fidelity-degree-16/README.md#01-fidelity-degree-16`: multiplicativity of the stabilizer fidelity on $T^{\otimes n}$ ([[S4550]]) turns a fidelity bound of degree 16, $F(v)\ge A^{-1}\chi(v)^{-16}$ (FID_16, [[S43060]]), into $c_T\ge7/500$ ([[S43061]]), a route that avoids the import [[S43101]] behind [[S43103]]. FID_16 is implied by the rank-extent conjecture of degree 16 ([[S43062]] from [[S42122]]) and implies the polynomial stabilizer-Renyi bound [[S42221]] ([[S43063]]), which reaches [[S41800]]. FID_16 itself is open: nothing in the run bounds the fidelity of a low-rank vector from below.
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S42164-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014-corrected|S42164]] (refereed) -> [[S41810-Q-improve-the-exact-T-exponent|S41810]]
-
-Proving it would settle: [[S41810-Q-improve-the-exact-T-exponent|S41810]] (`*`: only through a reduction that is not proved).
+No chain of reduction cards leads from this card to a goal or a milestone.
 
 ## What it rests on (1 cards in the `uses` cone)
 
@@ -52,13 +52,11 @@ _no live card lists it in `uses`_
 
 ## Related
 
-- [[S41810-Q-improve-the-exact-T-exponent|S41810]] **open** Improve the explicit lower bound on the exact T-rank exponent to 0.014 (question, priority goal)
 - [[S41822-exponential-exact-stabilizer-rank-of-binary-dicke-states|S41822]] **refereed** Exponential exact stabilizer rank of explicit binary Dicke states and non-partial-swap c_T >= 0.00574596 (theorem)
 - [[S42163-hamming-ball-cover-states-have-exponential-stabilizer-rank-corrected|S42163]] **refereed** Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298134K) (theorem)
 - [[S42164-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014-corrected|S42164]] **refereed** Ball-cover synthesis below 1.6415 T per qubit would give c_T > 0.014 (corrected constant) (theorem)
 - [[S42047-vandermonde-reduction-power-state-rates-give-c-T-bounds|S42047]] **refereed** Vandermonde reduction - cheap power states (|0>+lambda|1>)^l for enough lambda give lower bounds on c_T through the ball-cover theorem (theorem)
 - [[S42049-symmetric-vandermonde-route-ceiling-0-01736-and-457-cheap-lambdas|S42049]] **refereed** barrier - the symmetric Vandermonde route cannot prove c_T >= 0.01736, and at 0.014 it needs at least 457 values lambda in Q(zeta_8) of T-rate strictly between 1 and 1.6415 (theorem)
-- [[S42050-Q-enough-lambda-with-cheap-amortised-power-states|S42050]] **open** Q RATES - are there enough lambda in Q(zeta_8) whose power states (|0>+lambda|1>)^l have amortised exact T-rate below 1.6415 (question)
 - [[S42052-T-rate-of-power-states-at-least-max-one-and-log-weil-height-corrected|S42052]] **refereed** amortised T-rate of (|0>+lambda|1>)^l is at least max(1, log2 H(lambda)) for non-stabilizer lambda, H the Weil height over all places (corrected) (theorem)
 - [[S42084-Q-dense-ball-supported-synthesis|S42084]] **open** Q DENSE - can states supported in the Hamming ball and exponentially dense in each layer be made from tau K T states with 0.02298134 - eps > 0.014 tau (question)
 - [[S42085-reduction-dense-ball-synthesis-implies-c-T-above-0014|S42085]] **refereed** Dense ball-supported synthesis (Q DENSE) implies c_T >= (0.02298134 - eps)/tau > 0.014 (theorem)
@@ -66,18 +64,22 @@ _no live card lists it in `uses`_
 - [[S42088-counting-bound-for-AND-circuits-accepting-ball-subsets|S42088]] **refereed** counting bound - a nondeterministic XOR-AND circuit with m product gates accepting a subset of B(K,r) accepts at most 3^m 2^r points, so Q AND needs a >= 0.3276 (window 0.3276 to 0.4104 open) (proposition)
 - [[S42089-stabilizer-nullity-bound-for-ball-supported-T-circuit-outputs|S42089]] **refereed** stabilizer nullity - one postselected stabilizer circuit on n copies of T whose output is supported in B(K,t_K) and fills the top layer up to 2^(-eps K) needs n >= (0.80264 - 3.1528 eps) K; same for sums of 2^(o(K)) ball-supported outputs (proposition)
 - [[S42260-AND-check-and-ball-gadgets-need-four-T-states|S42260]] **refereed** barrier - the AND state, the check state |00>+|01>+|10> and the B(3,1) gadget each need four T states as single postselected-Clifford images, so gate-by-gate gadgets cannot lower the AND threshold 0.4104 (computation)
+- [[S43230-stabilizer-nullity-of-ball-cover-states-is-K-minus-O-log-K|S43230]] **refereed** stabilizer nullity of a state whose support contains a Hamming ball of radius t - nu >= K - L with L = log_(4/3)(|supp| / V(K,t)) whenever 3t - 1 < K - L; the states of S42163 have nu >= K - 1.21 log2 K - 9, so a single output needs that many T states (proposition)
+- [[S43232-barrier-the-ball-cover-route-gives-c-T-at-most-0.0287|S43232]] **refereed** barrier - the ball-cover route (S42163, S41822, S42047, S42085) gives c_T at most 0.0287 with single circuits, ball-supported sums or Vandermonde certificates; 7/100 needs sums of at least two outputs on at most 0.3283 K T states, some leaving the ball (theorem)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
+- [[S41810-Q-improve-the-exact-T-exponent|S41810]] **deprecated** Improve the explicit lower bound on the exact T-rank exponent to 0.014 (question), superseded by [[S43103-exact-rank-exponent-at-least-0.0656-for-every-non-stabilizer-qubit|S43103]]
 - [[S42160-hamming-ball-cover-states-have-exponential-stabilizer-rank|S42160]] **deprecated** Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298K) (theorem), superseded by [[S42163-hamming-ball-cover-states-have-exponential-stabilizer-rank-corrected|S42163]]
 - [[S42162-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014|S42162]] **deprecated** Ball-cover synthesis below 1.6415 T per qubit would give c_T > 0.014 (theorem), superseded by [[S42164-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014-corrected|S42164]]
 - [[S42048-T-rate-of-power-states-at-least-max-one-and-log-height|S42048]] **deprecated** amortised T-rate of (|0>+lambda|1>)^l is at least max(1, log2 H(lambda)) for non-stabilizer lambda, via Weil height and stabilizer nullity (theorem), superseded by [[S42052-T-rate-of-power-states-at-least-max-one-and-log-weil-height-corrected|S42052]]
+- [[S42050-Q-enough-lambda-with-cheap-amortised-power-states|S42050]] **refuted** Q RATES - are there enough lambda in Q(zeta_8) whose power states (|0>+lambda|1>)^l have amortised exact T-rate below 1.6415 (question)
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2336 cards; by this card's tags: [[object-S0001--t-state|t-state]] (165), [[object-S0001--exponent|exponent]] (38)
+- [[object-S0001]] stabilizer rank chi and the T state: 2403 cards; by this card's tags: [[object-S0001--exponent|exponent]] (48)
 

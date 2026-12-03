@@ -16,7 +16,9 @@ There are constants $\epsilon\in(0,1)$ and $C>0$ such that for every $n\ge1$, ev
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/auto-S39565-square-rank`._
+- 2026-12-02 **stalled** `attacks/auto-S42125-square-rank-splitting/README.md#01-cluster-splitting`: single-Pauli splitting with a qubit count and S2300 cluster codes as leaves; the binomial path count cancels the qubit halving and the S2300 merging cost is tight for chains, so $\log_2S\ge4\sqrt{t\log_2(2t)}$, no gain over S2301.
+- 2026-12-02 **stalled** `attacks/auto-S42125-square-rank-splitting/README.md#02-bootstrapped-leaves`: leaves bounded by the optimal rank-extent bound of the cluster rank; the $+$ branches keep every state and staged halving stops at $m_*\approx\sqrt{8t\log t}$ qubits, so the exponent stays $\Theta(\sqrt{t\log t}\log n)$; MESO would need Paulis fixing $m^{1+\delta}$ states at the non-leaf nodes.
+- 2026-12-02 **barrier** `attacks/auto-S42125-square-rank-splitting/README.md#03-connected-chain-barrier`: S42821, the psi-chain is a single close-graph cluster in the MESO rank regime with no Pauli fixing more than $4n+1$ states and linear span extent, so code-certified splitting (notes 01, 02) cannot reach MESO; it is well-conditioned, so splitting with Gram-matrix leaves is not closed, and an ill-conditioned single-cluster counterexample is open.
 
 ### On cards one reduction away
 
@@ -32,10 +34,11 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 - to the goal, 2 hops: [[S42126-reduction-MESO-implies-EXT-gamma|S42126]] (refereed) -> [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
 - to the goal, 3 hops: [[S42126-reduction-MESO-implies-EXT-gamma|S42126]] (refereed) -> [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; [[S42218-reduction-EXT-gamma-implies-EXT-lin|S42218]] (refereed) -> [[S42216-Conj-EXT-lin-linear-exponent-extent-at-superquadratic-rank|S42216]]; [[S42217-reduction-EXT-lin-implies-fixed-error-superquadratic-rank|S42217]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
+- to the goal, 3 hops: [[S42126-reduction-MESO-implies-EXT-gamma|S42126]] (refereed) -> [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; [[S42902-reduction-EXT-gamma-implies-CAP-gamma|S42902]] (refereed) -> [[S42900-Conj-CAP-gamma-capture-of-T-powers-by-d-dimensional-stabilizer-spans|S42900]]; [[S42901-reduction-CAP-gamma-implies-fixed-error-superquadratic-rank|S42901]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
 
-Proving it would settle: [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S42132-Conj-FLR-low-rank-vectors-keep-fidelity-above-the-T-rate|S42132]] [[S42216-Conj-EXT-lin-linear-exponent-extent-at-superquadratic-rank|S42216]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S42132-Conj-FLR-low-rank-vectors-keep-fidelity-above-the-T-rate|S42132]] [[S42216-Conj-EXT-lin-linear-exponent-extent-at-superquadratic-rank|S42216]] [[S42900-Conj-CAP-gamma-capture-of-T-powers-by-d-dimensional-stabilizer-spans|S42900]] [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] (`*`: only through a reduction that is not proved).
 
-Open cards that would settle it: [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S42120-Q-polynomial-rank-extent|S42120]] [[S4580-Q-tau-subexponential-in-root-s|S4580]].
+Open cards that would settle it: [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S42120-Q-polynomial-rank-extent|S42120]] [[S43460-Q-SPLIT-balanced-splits-of-stabilizer-spans-with-subexponential-angle-loss|S43460]] [[S43742-Conj-HF-every-stabilizer-span-has-a-polynomial-well-conditioned-stabilizer-frame|S43742]] [[S43822-Q-IN-SPAN-well-conditioned-stabilizer-basis-inside-every-stabilizer-span|S43822]] [[S4580-Q-tau-subexponential-in-root-s|S4580]].
 
 ## What it rests on (3 cards in the `uses` cone)
 
@@ -70,6 +73,8 @@ _no live card lists it in `uses`_
 - [[S42132-Conj-FLR-low-rank-vectors-keep-fidelity-above-the-T-rate|S42132]] **open** Conj FLR - unit vectors of stabilizer rank at most n^(2+eps) on n qubits have stabilizer fidelity at least 2^(-c n) with c < log2(1/cos^2(pi/8)) (conjecture)
 - [[S42135-reduction-EXT-gamma-implies-FLR|S42135]] **refereed** reduction - Conjecture EXT_gamma (S39565) implies Conjecture FLR (S42132), via F(phi) >= 1/xi(phi) (theorem)
 - [[S42216-Conj-EXT-lin-linear-exponent-extent-at-superquadratic-rank|S42216]] **open** Conj EXT_lin - n-qubit vectors of stabilizer rank at most n^(2+eps) have extent at most 2^(theta' n) with theta' < log2(1/cos^2(pi/8)) (conjecture)
+- [[S42821-psi-chain-connected-list-no-heavy-pauli-linear-extent|S42821]] **refereed** the psi-chain of S40641 is one close-graph cluster with no Pauli fixing more than 4n+1 of its states, yet its span has extent at most (4/3)(L+1) - heavy-Pauli splitting barrier (theorem)
+- [[S43740-connected-ill-conditioned-list-without-heavy-pauli-has-linear-span-extent|S43740]] **refereed** the compressed chain with one connector per step is a single close-graph cluster, linearly independent, with lambda_min < 2^(-L) and no Pauli fixing more than 8n+4 of its 2L+1 states, yet its span has extent at most 2(2L+1) - the open case of the S42216 induction exists and is benign (theorem)
 
 ## Dead ends nearby
 
@@ -81,5 +86,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2336 cards; by this card's tags: [[object-S0001--extent|extent]] (66), [[object-S0001--sinha-lovitz|sinha-lovitz]] (51)
+- [[object-S0001]] stabilizer rank chi and the T state: 2403 cards; by this card's tags: [[object-S0001--extent|extent]] (79), [[object-S0001--rank-extent|rank-extent]] (40), [[object-S0001--sinha-lovitz|sinha-lovitz]] (51)
 
