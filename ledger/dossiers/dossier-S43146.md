@@ -16,7 +16,7 @@ For $b\ge1$, a set $G$ of pairwise non-proportional $b$-qubit Pauli operators $P
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/auto-S43146-configuration-tensors`._
+- 2026-12-03 **partial** `attacks/auto-S43146-koszul-floor/README.md#01-floor`: border-rank floor from the Koszul flattening of Landsberg–Ottaviani, $\underline R\langle n,n,l\rangle\ge(2n-1)l$. It excludes every witness with $P\le6$ and forces $Q\le3P-1$ ([[S44020]]). Under [[S43101]] it also forces $Q\ge35P/32$ ([[S44022]]). The configuration of $T$ lies in one $\mathbb Z_4^{2P}$-orbit ([[S44023]]). It breaks at $P\ge7$, where the Koszul ratio $2-2^{-P}$ is below the allowed $2^{5P/32}$, and no better rectangular border-rank lower bound is known. Deciding $P\ge7$ needs the configuration itself.
 
 ### On cards one reduction away
 
@@ -57,17 +57,20 @@ _no live card lists it in `uses`_
 - [[S43147-configuration-bound-rank-from-any-degeneration-of-a-Pauli-configuration-tensor|S43147]] **refereed** Configuration bound - log chi(psi^m) >= m (log phi(W) - b(1 - d(B,C)) - d(B,C) log|G|) for any degeneration W of the Pauli-configuration tensor Lambda_G psi and any spectral point (theorem, priority high)
 - [[S43148-reduction-CONF-implies-c-T-at-least-0.07|S43148]] **proved** reduction - a positive answer to CONF (S43146) gives c_T >= 121/1728 > 7/100, answering S43105, through the configuration bound S43147 and the spectral point S43101 (theorem, priority high, declared refereed)
 - [[S43101-VW26-spectral-point-from-the-rectangular-matrix-multiplication-exponents|S43101]] **proved** VW26 rectangular exponents, spectral form - for 1/2 < k <= 1 a spectral point with k d(B,C) + d(A,B) + d(A,C) >= 1 + k + 1/(4k), the lower bound on omega(1,k,1) (theorem)
+- [[S44020-CONF-has-no-witness-on-blocks-of-at-most-12-qubits|S44020]] **refereed** Koszul floor for CONF - every witness of S43146 has |G| >= (2^(P+1) - 1) 2^Q, so P >= 7 and Q <= 3P - 1; no witness lives on blocks of at most 12 qubits (theorem, priority high)
+- [[S44022-CONF-witnesses-need-Q-at-least-35P-over-32-under-S43101|S44022]] **proved** Window for CONF under S43101 - every witness of S43146 has 32Q >= 35P, so with S44020 ceil(35P/32) <= Q <= 3P - 1 and P >= 7 (theorem, declared refereed)
+- [[S44023-the-Pauli-configuration-of-T-powers-lies-in-one-Z4-orbit|S44023]] **refereed** The Pauli configuration of T powers lies in one Z_4^b orbit - Lambda_G(T^b) equals (L_A x L_B x L_C) Theta_S with V_B = V_C = C^S, Theta_S = sum over k in S of (tensor_j (|0> + i^(k_j)|1>)) x |k> x |k>, S the letter image of G (lemma)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S44021-the-Pauli-configuration-of-T-powers-is-a-Z4-orbit|S44021]] **deprecated** The Pauli configuration of T powers is a Z_4^b orbit - Lambda_G(T^b) equals sum over k in S of (tensor_j (|0> + i^(k_j)|1>)) x |k> x |k> up to invertible local maps, S the letter image of G in Z_4^b (lemma), superseded by [[S44023-the-Pauli-configuration-of-T-powers-lies-in-one-Z4-orbit|S44023]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S41561]] spectral points on a party set, spectral distance d_phi, the tensors E_ab and G, the spaces V_j, asymptotic rank: 36 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2408 cards; by this card's tags: [[object-S0001--exponent|exponent]] (48)
+- [[object-S41561]] spectral points on a party set, spectral distance d_phi, the tensors E_ab and G, the spaces V_j, asymptotic rank: 40 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2459 cards; by this card's tags: [[object-S0001--exponent|exponent]] (48)
 

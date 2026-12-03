@@ -102,6 +102,7 @@ _no live card lists it in `uses`_
 - [[S43063-reduction-FID-16-implies-SRE-poly|S43063]] **refereed** reduction - stabilizer fidelity of degree 16 (S43060) implies the polynomial stabilizer-Renyi bound S42221, with constants A^4 and 64 (theorem)
 - [[S43108-Conj-SRE-5-stabilizer-renyi-moment-at-least-rank-to-the-minus-5|S43108]] **open** Conj SRE_5 - the stabilizer Renyi moment is polynomial in the rank with degree 5, Psi_2(f) >= A^(-1) chi(f)^(-5) (conjecture)
 - [[S43109-reduction-SRE-5-gives-c-T-at-least-0.07|S43109]] **refereed** reduction - stabilizer Renyi moment of degree 5 (S43108) gives chi(T^n) >= 2^(7n/100) for every n, the goal S43105 (theorem)
+- [[S44140-frame-renyi-inequality-and-degree-3-on-near-orthogonal-spans|S44140]] **refereed** Frame Renyi inequality - Psi_2(f) >= (sum_i |<s_i|f>|^2)^4 / (k (sum_ij |<s_i|s_j>|^2)^2) for any k stabilizer states, so near-orthogonal rank-k decompositions have Psi_2 >= k^(-3)/25 (theorem)
 
 ## Dead ends nearby
 
@@ -113,5 +114,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2408 cards; by this card's tags: [[object-S0001--exponent|exponent]] (48)
+- [[object-S0001]] stabilizer rank chi and the T state: 2459 cards; by this card's tags: [[object-S0001--exponent|exponent]] (48)
 
