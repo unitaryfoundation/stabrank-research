@@ -1,0 +1,4 @@
+- 2026-12-03 `attacks/auto-S43108-low-rank-renyi-adversary/README.md` **stalled**: adversary search for low-rank states with small $\Psi_2$ beyond rank 2, using exact type sums and an exact $O(k^8n)$ tensor for superpositions of product stabilizer states.
+  - Best ratios $\log_2(1/\Psi_2)/\log_2k$: symmetric superpositions give $3.134$ at rank 3 and $2.135$ at rank 6; product superpositions give $3.3595$ at rank 3 ($n=12$) and about $3.08$ at rank 4 ($n=12$).
+  - All of these are below the rank-2 floor $3.3997$ of [[S41480]]. No candidate against SRE_5.
+  - Near-orthogonal decompositions are now ruled out as counterexamples: they have degree exactly 3 ([[S44140]], [[S44141]]).
