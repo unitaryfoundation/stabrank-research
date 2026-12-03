@@ -9,8 +9,8 @@ date: 2026-12-03
 round: attacks/auto-S43822-closed-tensor-lists
 uses: [S0001, S43820, S43821]
 related: [S43822, S43823, S43742, S43460]
-proofs: [attacks/auto-S43822-closed-tensor-lists/01-tensor-closure.md]
-referees: [attacks/auto-S43822-closed-tensor-lists/03-referee-S44220.md]
+proofs: [attacks/auto-S43822-closed-tensor-lists/README.md#01-tensor-closure]
+referees: [attacks/auto-S43822-closed-tensor-lists/referees.md#03-referee-s44220]
 superseded_by:
 tags: [conditioning, superspace, rank-extent, barrier]
 lean:
@@ -29,7 +29,7 @@ Call a list of unit stabilizer states *closed* as in [[S43820]]: every stabilize
 
 ## Description
 
-**Proof** (`attacks/auto-S43822-closed-tensor-lists/01-tensor-closure.md`).
+**Proof** (`attacks/auto-S43822-closed-tensor-lists/README.md#01-tensor-closure`).
 - (1) is linear algebra.
 - (2): a stabilizer state $\psi$ in $V_1\otimes V_2$ has reduced range in $V_1$, and that range is the code space of the stabilizer subgroup supported on the first factor.
   - If $\psi$ is entangled across the cut, this code space has dimension at least $2$. It then holds six distinct stabilizer rays (the logical Pauli eigenstates of one logical qubit), which closedness turns into six list elements in a plane; that contradicts independence.
@@ -61,7 +61,7 @@ The proof file numbers the same facts differently: its (4) is the closed pair an
 
 ## Evidence
 
-`attacks/auto-S43822-closed-tensor-lists/01-tensor-closure.md`.
+`attacks/auto-S43822-closed-tensor-lists/README.md#01-tensor-closure`.
 
 ## History
 

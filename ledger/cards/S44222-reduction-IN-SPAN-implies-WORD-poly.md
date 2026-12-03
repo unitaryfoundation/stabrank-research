@@ -11,8 +11,8 @@ uses: [S44220]
 assumes: [S43822]
 concludes: [S44221]
 related: [S43823]
-proofs: [attacks/auto-S43822-closed-tensor-lists/01-tensor-closure.md]
-referees: [attacks/auto-S43822-closed-tensor-lists/04-referee-S44222.md]
+proofs: [attacks/auto-S43822-closed-tensor-lists/README.md#01-tensor-closure]
+referees: [attacks/auto-S43822-closed-tensor-lists/referees.md#04-referee-s44222]
 superseded_by:
 tags: [conditioning, reduction]
 lean:
