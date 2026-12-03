@@ -70,7 +70,7 @@ The same count for $v_*$ gives $|\langle P\rangle|=1/3$ for all $63$ non-identit
 
 *Proof.* Extent is submultiplicative: a product of decompositions is a decomposition, so $\xi(b)\le\prod_j\xi(b_j)$. By Theorem 1.3, each factor has $\|b_j\|^2=1$ and $\xi(b_j)=1$, or $\|b_j\|^2\ge3/2$ and $\xi(b_j)\le4\le\|b_j\|^{2C_2}$. Multiply. $\square$
 
-**Consequence for S45660.** Tensor powers of a single short vector (the method of [[S45661]]) applied to two-term vectors cannot show $C^*>3.4190$. To approach $C^*>4$ (which would close the Barnes–Wall route to EXT_3 and S43105) one needs vectors that are not products of two-term vectors.
+**Consequence for S45660.** Tensor powers of a single short vector (the method of [[S45661]]) applied to two-term vectors cannot show $C^*>3.4190$. Vectors that are not products of two-term vectors are needed to show $C^*>4$, which closes the S45103 route to EXT_3, or $C^*>4.2635$, which closes the S45103 route to S43105. S45102 still gives S41800 for any finite $C$. (Fixed after referee 04.)
 
 ## 03 Norms just above the minimum
 
