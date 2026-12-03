@@ -10,7 +10,7 @@ round: attacks/auto-S45660-second-shell
 uses: [S45740, S2301]
 related: [S45100, S45660, S45661]
 proofs: [attacks/auto-S45660-second-shell/README.md#02-the-vector-b0-and-the-cap-for-two-term-products]
-referees: [attacks/auto-S45660-second-shell/04-referee-S45741.md]
+referees: [attacks/auto-S45660-second-shell/referees.md#04-referee-s45741]
 superseded_by:
 tags: [extent, lattice]
 lean:

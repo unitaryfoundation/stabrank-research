@@ -64,6 +64,8 @@ Fidelity. For a stabilizer state $s$ with stabilizer group $G$ ($16$ signed Paul
 
 Extent. The dual bound gives $\xi(b_0)\ge(9/4)/(9/16)=4$, and $b_0$ is a sum of two stabilizer states, so $\xi(b_0)\le4$. $\square$
 
+*Prior work.* $\xi(\hat b_0)=8/3$ was already found in the round of [[S42214]] (its `02`, Prop. B10).
+
 The same count for $v_*$ gives $|\langle P\rangle|=1/3$ for all $63$ non-identity Paulis, hence $F=2^{-3}(1+7/3)=5/12$, the value of [[S42214]].
 
 **Theorem 2.2 (cap).** Let $b=b_1\otimes\dots\otimes b_m$ with each $b_j\in L_{n_j}$ a stabilizer vector or a two-term vector, $b\ne0$. Then $\xi(b)\le\|b\|^{2C_2}$ with $C_2=\log4/\log(3/2)=3.4190\ldots$.
