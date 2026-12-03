@@ -73,8 +73,13 @@ def climb(n, A, G, rng, steps):
     return best, sv
 
 
+NOCHECK = False
+
+
 def main():
+    global NOCHECK
     m, seed, restarts, steps = map(int, sys.argv[1:5])
+    NOCHECK = len(sys.argv) > 5 and sys.argv[5] == "nocheck"  # level lists, closed or not
     rng = np.random.default_rng(seed)
     L = [np.array([1.0 + 0j, 0, 0, 0])]  # |00>
     for d in range(3, m + 1):
@@ -88,7 +93,7 @@ def main():
             g = np.zeros(2 ** n, dtype=complex)
             g[pts] = val
             e = np.concatenate([g, g]) / np.sqrt(2)
-            if admissible(e, U, d):
+            if NOCHECK or admissible(e, U, d):
                 found, jg = e, int(np.log2(len(pts)))
                 break
         A = [np.concatenate([v, np.zeros(2 ** d - len(v))]) for v in A]

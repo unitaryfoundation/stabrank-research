@@ -21,6 +21,7 @@
 - Run 28: dropped orthogonality and chased the residual (section 04). The relative gain decays and $\delta\approx0.27$ at $m=11$. Still no exponential family. Next: either prove the residual obstruction as a barrier, or close with attempt lines.
 - Run 29: minimised the Gram floor directly over level lists (section 05). $\lambda_{\min}\approx0.094$ at $k=10$, so the exponent tends to about $1$. Level lists look well conditioned.
 - Run 30: product hyperplanes (section 06). Closedness against products alone is misleading. The fully closed optima have exponent $1.40$ ($n=3$) and $2.66$ ($n=4$, IN-FID $3.61$). At $n=5$, none of 13640 product-closed random hyperplanes was closed. No trend can be read yet.
+- Run 31: without closedness, level lists reach $\lambda\approx2^{-k}$ (explicit chain, section 05). So any barrier for level lists has to use closedness. Plan for run 32: one last method, otherwise close with attempt lines.
 
 ## 01 The normal of the $k=15$ witness
 
@@ -104,7 +105,9 @@ The floor behaves like $c/k$: the exponent peaks at $1.12$ and then falls. Earli
 $$\|v\|^2=\tfrac12|c_m|^2+\Big\|\sum_{d<m}c_ds_d+c_ma_m\Big\|^2 .$$
 The floor can halve at level $m$ only if $a_m$ nearly cancels a near-null vector of the earlier span. That needs $g_m$ to have fidelity bounded below with a worst vector of $W_{m-1}$. This is the same self-similarity that section 04 failed to find.
 
-**Question this suggests (not carded).** Do level lists satisfy $\lambda_{\min}\ge c/k$? A proof would close the level-list route to refuting IN-SPAN. Lemma 02.1 shows level lists are easy to certify closed, so they are the natural large-$n$ test bed.
+**Closedness is what keeps level lists conditioned (run 31).** `greedy3.py ... nocheck` runs the same greedy without lemma 02.1, so non-closed level lists are allowed. The first steps then halve $\lambda$: $0.293, 0.134, 0.065, 0.032, 0.016$, i.e. $1-\sqrt{1-2^{-j}}$. This is the orthonormal-plus-one chain of section 03 with weights $\frac12,\frac14,\dots$, as in $|0^m\rangle$ together with $|{-}\rangle^{\otimes(j-1)}|{+}\rangle|0\cdots0\rangle$, $j=1,\dots,m$. That explicit chain is a non-closed level list with $\lambda=1-\sqrt{1-2^{-m}}\approx2^{-k}$. So no Gram floor holds for level lists as such. The greedy loses the chain after 5 steps ($\lambda=0.0075$ at $k=10$), but the chain exists for every $m$. Its span holds many other stabilizer states: $|0\rangle,|{+}\rangle$ spans $\mathbb C^2$ ([[S43821]], $j=1$). Any level-list barrier must therefore use closedness, which is the substance of IN-SPAN itself.
+
+**Question this suggests (not carded).** Do *closed* level lists satisfy $\lambda_{\min}\ge c/k$? A proof would close the level-list route to refuting IN-SPAN. Lemma 02.1 shows level lists are easy to certify closed, so they are the natural large-$n$ test bed.
 
 ## 06 Hyperplane lists of product states: the trend in $n$ (run 30)
 
