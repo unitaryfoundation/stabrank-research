@@ -25,6 +25,7 @@ Agent D, run 34, opened 2026-12-03. Reserved ids S45820-S45859, above PR 175's b
 
 - Run 34: claim opened. README first.
 - Run 34: section 01, the column picture. 3-balanced sets become 3-isotropic separating codes. The one-column extension condition is linear. Disjoint unions of independent 4-flats answer the dimension question of PR 169 negatively. Counting along extension paths alone cannot beat exponent $1/2$, because of the pair term.
+- Run 34: claim closed as `[attempts]`. The team is being reduced, so this session stops by the coordinator's decision, not because the route is dead. One attempt line in `ledger/attempts/S45543-2026-12-03-auto-s45543-offset-pairings.md`. No cards. Reserved ids S45820-S45859 unused, released.
 
 # 01-column-picture
 
