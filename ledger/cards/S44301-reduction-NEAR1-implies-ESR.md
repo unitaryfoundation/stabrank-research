@@ -3,7 +3,7 @@ id: S44301
 aliases: [S44301]
 kind: theorem
 title: reduction - NEAR1 (S44300) implies ESR (S43620) by a descent with a moving Pauli-projected target
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S43620-symmetric-esr
@@ -11,8 +11,8 @@ uses: [S0040, S43381]
 assumes: [S44300]
 concludes: [S43620]
 related: [S43380, S43622]
-proofs: [attacks/auto-S43620-symmetric-esr/02-near-one-descent.md]
-referees: []
+proofs: [attacks/auto-S43620-symmetric-esr/README.md#02-near-one-descent]
+referees: [attacks/auto-S43620-symmetric-esr/referees.md#04-referee-s44301]
 superseded_by:
 tags: [approximate-rank, capture, reduction, T-state]
 lean:
@@ -25,7 +25,7 @@ Suppose Conjecture NEAR1 ([[S44300]]) holds with constants $\epsilon$ and $c_0$.
 
 ## Description
 
-**Proof** (`attacks/auto-S43620-symmetric-esr/02-near-one-descent.md`).
+**Proof** (`attacks/auto-S43620-symmetric-esr/README.md#02-near-one-descent`).
 
 1. Start from a list within $\delta_m$ of $v=T^{\otimes m}$, with target $x_0=v$.
 2. Each step applies NEAR1 and replaces the target by $x_{j+1}=Q_gx_j$ and the list by its projection $Q_gL_j$. The projection is Lemma 1 of the proof of [[S43381]]. It removes the $f_g\ge m^{1+\epsilon}$ terms fixed by $g$.
@@ -41,4 +41,5 @@ Proof file above.
 
 ## History
 
-- 2026-12-03 proved by agent C (claim S43620, PR 135); awaiting a referee.
+- 2026-12-03 proved by agent C (claim S43620, PR 135).
+- 2026-12-03 refereed: Correct (`04-referee-S44301.md`), with no required fixes. The referee noted that NEAR1 can hold only with $c_0<\theta$. Taking $g_i=-X_i$ on every qubit gives a projected target captured by one term, with mass $2^{-\theta m}$. That note was added to the remarks file.

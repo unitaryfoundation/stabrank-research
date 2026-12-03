@@ -33,7 +33,7 @@ Necessary condition: no list of fewer than $m^{1+\epsilon}$ terms captures $\fra
 - For single terms this holds when $c_0<\log_2(1/\cos^2\frac\pi8)$.
 - For $x=v$ it holds by the Sinha-Lovitz bound.
 
-The lists without a heavy Pauli that stopped earlier descents (the compressed chain [[S40641]]) capture too little of $v$ to meet the hypothesis at $x=v$. Notes: `attacks/auto-S43620-symmetric-esr/03-near-one-remarks.md`.
+The lists without a heavy Pauli that stopped earlier descents (the compressed chain [[S40641]]) capture too little of $v$ to meet the hypothesis at $x=v$. Notes: `attacks/auto-S43620-symmetric-esr/README.md#03-near-one-remarks`.
 
 ## Evidence
 
