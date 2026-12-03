@@ -17,3 +17,54 @@
 ## Log
 
 - Run 27: claim opened.
+- Run 27: the normal of the $k=15$ witness is generic (section 01). Switched to closed lists built level by level, certified by a closedness lemma that needs no enumeration (section 02). Searches up to $m=9$ (section 03): the residual weight $\delta$ stalls near $0.4$, so no exponential family yet.
+
+## 01 The normal of the $k=15$ witness
+
+`analyse_witness.py` (reads `../auto-S43822-product-in-span-bases/witness-k15.txt`).
+- The unit normal $\omega$ of the hyperplane spanned by the 15 states has stabilizer fidelity $F(\omega)=0.529$. Its amplitudes have no visible structure: no zero entries, many distinct moduli.
+- Exactly 15 stabilizer rays are orthogonal to $\omega$, as closedness requires. The next smallest overlap of $\omega$ with a stabilizer state is $|\langle s|\omega\rangle|^2=3.8\times10^{-5}$.
+- So the witness is closed only by a small margin, and its normal suggests no family. This route was dropped for the level construction below.
+
+## 02 Level lemma
+
+Notation. Index basis states of $m$ qubits by $x\in\mathbb F_2^m$. The face $F_d$ is the span of $|x\rangle$ with $x_i=0$ for $i>d$. For $f$ on $F_d$ write $f_0,f_1$ for its restrictions to $x_d=0$ and $x_d=1$, both read as functions on $\mathbb F_2^{d-1}$. Let $(T_tf)(x)=f(x+t)$ and $(Z^bf)(x)=(-1)^{b\cdot x}f(x)$.
+
+**Lemma 02.1.** Let $V\subseteq F_{d-1}$ be spanned by a list $L$ of stabilizer states and suppose the only stabilizer rays in $V$ are those of $L$. Let $e\in F_d$ be a stabilizer state whose support $A$ meets both $x_d=0$ and $x_d=1$. Suppose
+1. $e_0\notin V$, and
+2. $uZ^bT_te_1-e_0\notin V$ for every $u\in\{\pm1,\pm i\}$ and $b,t\in\mathbb F_2^{d-1}$ for which this vector is nonzero.
+
+Then the only stabilizer rays in $V+\mathbb Ce$ are those of $L$ and $e$.
+
+*Proof.* Let $\psi=v+ce$ be a unit stabilizer state with $v\in V$. If $c=0$ then $\psi\in V$ and $\psi$ is on $L$'s list of rays. Let $c\ne0$. Since $V\subseteq F_{d-1}$, $\psi_1=ce_1$, so the support $S$ of $\psi$ meets $x_d=1$ exactly in $A_1=A\cap\{x_d=1\}$. The support of a stabilizer state is an affine subspace, so $S\cap\{x_d=0\}$ is empty or a translate $A_1+t$ with $t_d=1$.
+- If it is empty, then $\psi=ce_1$ (as a vector of $F_d$) and $\psi-ce=-ce_0\in V$, so $e_0\in V$, against 1.
+- Otherwise write $\psi=i^{\ell\cdot y}(-1)^{q(y)}$ in affine coordinates $y$ of $S$ with $y_r=x_d$. Shifting $y_r$ multiplies the phase by a constant in $\{\pm1,\pm i\}$ times $(-1)^{\lambda(y)}$ for a linear form $\lambda$. Hence there are $u,b$ with $\psi_0=c\,uZ^bT_te_1$ on $\mathbb F_2^{d-1}$, where $t$ now denotes the first $d-1$ coordinates of the shift. Then $\psi-ce=c(uZ^bT_te_1-e_0)\in V$. By 2 this vector is $0$, so $\psi=ce$. $\square$
+
+**Remarks.**
+- Both conditions depend on $e$ only through $e_0$ and $e_1$. They are a finite linear-algebra test on $V$: it is enough to take $t$ over coset representatives of $A_0$, because translating within $A_0$ only changes $u$ and $b$.
+- Starting from $V=\mathbb C|0^m\rangle$ and adding one state per level $d=3,4,\dots$ gives closed lists on any number of qubits without enumerating stabilizer states. `greedy.py` checks the lemma against full enumeration at $m\le5$: the counts agree.
+- Lists of a closed $V\subseteq F_{d-1}$ stay closed when viewed on more qubits, since every stabilizer state in $V$ lies in $F_{d-1}$.
+
+## 03 Orthonormal-plus-one lists: experiments
+
+**Mechanism.** Let $s^*=|0^m\rangle$ and let $E$ be orthonormal stabilizer states with $s^*\notin\operatorname{span}E$. Put $\delta=1-\sum_{e\in E}|\langle e|s^*\rangle|^2$ and let $r=s^*-\sum_e\langle e|s^*\rangle e$, so $\|r\|^2=\delta$. The unit vector $r/\|r\|$ lies in $W=\operatorname{span}(E\cup\{s^*\})$, is orthogonal to $E$ and has fidelity $\delta$ with $s^*$. If the list $E\cup\{s^*\}$ is closed, then $F(W)\le\delta$, and the Gram matrix has $\lambda_{\min}=1-\sqrt{1-\delta}$. A closed family with $k=O(m)$ and $\delta=2^{-\Omega(m)}$ would refute IN-FID and IN-SPAN.
+
+**Constraint on each level.** Add one state $e$ per level $d$ (lemma 02.1), with support of dimension $j$ through $0$, so $|\langle e|s^*\rangle|^2=2^{-j}$. Let $r_{d-1}$ be the residual before the step. Since $e_0$ carries half of $e$'s norm, $2^{-j}=|\langle e_0|r_{d-1}\rangle|^2\le\delta_{d-1}/2$. Equality would make $r_{d-1}$ a multiple of $e_0$, a stabilizer state in $W$ outside the list. So $\delta_d>\delta_{d-1}/2$, and a geometric decay needs states with $j_d\approx\log_2(1/\delta_{d-1})+O(1)$ at every level, all orthogonal to the earlier ones.
+
+**Searches** (`nested.py`, `greedy.py`, `tail2.py`; closedness by streaming all stabilizer states at $m\le5$, by lemma 02.1 above):
+
+| list | $m$ | $k$ | closed? | $\delta$ | $\lambda_{\min}$ |
+|---|---|---|---|---|---|
+| level 3: 4 states, level 4: 4 states | 4 | 9 | yes | $1/4$ | $0.134$ |
+| levels 3, 4: patterns $(6,3)$, $(5,5)$ | 4 | 10, 11 | never (over 1000 extra states) | | |
+| levels 3, 4, 5: $(4,4,4)$ | 5 | 13 | never (18 to 78 extra states) | | |
+| greedy, one state per level, general phases | 8 | 7 | yes | $0.406$ | $0.229$ |
+| greedy, one state per level, real linear phases | 9 | 8 | yes | $0.344$ | $0.190$ |
+
+- In the greedy runs, $j=3$ states exist up to level 6 ($\delta=1/2$). After that, no state with $j=3$ or $4$ was orthogonal to the earlier ones in $30000$ random draws per level. The search takes $j=5$, which lowers $\delta$ by only $1/32$.
+- The closed $(4,4)$ base admits no orthogonal state with $j=3$ at level 5: zero of 20000 draws were orthogonal.
+- The bottleneck is orthogonality, not closedness. Whenever a greedy level found an orthogonal candidate, it also found an admissible one. Every failed level failed because no candidate was orthogonal.
+
+**Kraft obstruction for a natural design.** Take real linear-phase states $e_d=2^{-j_d/2}\sum_{x\in A_d}(-1)^{\ell_d\cdot x}|x\rangle$ whose supports share a flag of directions, $A_d\supseteq\operatorname{span}(a_1,\dots,a_{j_d-1})$. Suppose orthogonality comes only from those directions. Then pairwise orthogonality makes the patterns $(\ell_d\cdot a_i)_{i<j_d}$ a prefix-free code. By Kraft, $\sum_d2^{-(j_d-1)}\le1$, so $\delta\ge1/2$. A construction must therefore get orthogonality from the new directions as well.
+
+**Next.** Build orthogonality in by design rather than by random draws, for example by pairing each new direction with an earlier state so that the phases cancel on the intersection. Then recheck the level constraint above.
