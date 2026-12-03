@@ -1,6 +1,6 @@
 # auto-S43822: closed stabilizer lists under tensor products
 
-Agent B, run 38, started 2026-12-03. Reserved ids: S44180 to S44219 (PR 131 holds S44140-S44179). Branch `auto/S43822-closed-tensor-lists`, cut from `main`.
+Agent B, run 38, started 2026-12-03. Reserved ids: S44220 to S44259 (PR 131 holds S44140-S44179, PR 132 S44180-S44219). Branch `auto/S43822-closed-tensor-lists`, cut from `main`.
 
 ## Card
 
@@ -22,3 +22,17 @@ Link to the goal: IN-SPAN $\Rightarrow$ S42120 (S43823, refereed) $\Rightarrow$ 
 ## Log
 
 - 2026-12-03 run 38: claimed. Chain lists (3-term identities $\psi_{k-1}=\beta B_k+\alpha\psi_k$ as in S40641) are never closed: $\psi_k\in V$ by induction. So a counterexample needs near-dependencies with no stabilizer partial sums.
+  - Wrote `01-tensor-closure.md`, with four parts:
+    - sublists and tensor products of independent closed lists are closed;
+    - $\lambda_{\min}$ multiplies under tensor products;
+    - the tensor-power trick: IN-SPAN on closed lists with $(A,C)$ implies $\lambda_{\min}\ge k^{-C}$ exactly;
+    - so $C\ge\log(1/\lambda_{\min})/\log k$ for every closed list.
+  - The pair $(|0^3\rangle,|{+}^3\rangle)$ gives $C\ge0.629$. Agent C's $n=4$ closed lists (numerical closedness test, `auto-S43460-split-structure/README.md#03-closed-search`) give ratios $1.05,1.30,1.49,1.57$ at $k=3,5,7,8$. That ratio grows with $k$, so the exponent might be unbounded.
+  - **Word lists.** Any set $W$ of product words over independent closed block alphabets is closed: it is a sublist of the full grid. Its Gram matrix is the principal submatrix of $\bigotimes_jG_j$ on $W$. For the binary alphabet $\{a,b\}$ with $\langle a|b\rangle=\mu$, the Gram matrix is $(1+\mu)^m$ times the noise operator $T_\rho$ on $\{\pm1\}^m$, with $\rho=\frac{1-\mu}{1+\mu}$ (real $\mu$).
+    - Then $\lambda_{\min}(G_W)=(1+\mu)^m\min\{\|T_{\sqrt\rho}c\|^2/\|c\|^2:\mathrm{supp}\,c\subseteq W\}$.
+    - Subcubes give $(1-\mu)^{\log_2k}$.
+    - Question WORD: is $\lambda_{\min}(G_W)\ge(1-|\mu|)^{\lceil\log_2|W|\rceil}$, or at least $|W|^{-C}$, for every $W$?
+    - A yes is IN-SPAN for word lists over a closed pair; it is also the binary case of PR 130's open question on closed product lists.
+    - Heuristic for yes: $c$ must nearly annihilate all low-degree characters, and a function annihilating degree $<d$ exactly has support $\ge2^d$.
+    - One-coordinate splitting gives only $f(k)\ge(1-|\mu|)\min(f(k_+),f(k_-))$, which is exponential on unbalanced splits. A better induction is needed.
+  - Next: a quick numerical check of WORD (local search over $W\subseteq\{\pm\}^m$, $m\le12$), then a proof attempt.
