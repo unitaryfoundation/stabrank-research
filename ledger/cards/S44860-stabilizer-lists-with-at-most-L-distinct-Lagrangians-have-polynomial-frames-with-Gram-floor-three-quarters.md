@@ -37,10 +37,11 @@ Consequently every $v\in\mathrm{span}\{s_i\}$ has $\xi(v)\le\frac43|U|\,\|v\|^2$
 - By [[S44620]](1), states from classes with Lagrangians at distance $d$ have overlaps $0$ or $2^{-d/2}$. So two classes with $2^d\ge4L^2K^2$, where $K$ is the current total size, have a cross Gram block of norm at most $1/(4L)$.
 - When two classes are closer, merge them. Replace both by every basis element of the first class lying in a sector of $\Lambda_i\cap\Lambda_j$ that they meet. Each sector has dimension $2^d$ and is spanned by these elements, so the total grows by at most a factor $2^d<4L^2K^2$.
 - After at most $L-1$ merges, block Gershgorin gives the eigenvalue bounds. The extent bound follows from the definition of extent ([[S2301]]).
+- The construction gives more than item 4: every element of $U$ has one of the input Lagrangians, $U\subseteq\bigcup_j\mathcal B(\Lambda_j)$ with $\Lambda_j\in\{L_{s_1},\dots,L_{s_k}\}$. Each class stays inside the basis of its own input Lagrangian through every merge. [[S44940]] uses this.
 
 **What it says for HF ([[S43742]]).**
 - HF holds, with the list mapped into a frame of Gram floor $3/4$, for every family of lists with a bounded number of distinct Lagrangians. The exponent is $3^{L-1}$ and the bound is uniform in $n$.
-- For $L=2$, with the $Z$-type and $X$-type Lagrangians, each state is a word over $\{0,1\}$ only or over $\{+,-\}$ only, so the lists use the four dependent letters $0,1,+,-$ on a qubit. A mixed word such as $|0{+}\rangle$ has a third Lagrangian, so general product lists over these letters are not covered. These lists are outside [[S44460]] and outside S44820 (pull request 151, pending, named only); [[S44100]] gives only a quasi-polynomial frame there.
+- For $L=2$, with the $Z$-type and $X$-type Lagrangians, each state is a word over $\{0,1\}$ only or over $\{+,-\}$ only, so the lists use the four dependent letters $0,1,+,-$ on a qubit. A mixed word such as $|0{+}\rangle$ has a third Lagrangian, so general product lists over these letters are not covered. These lists are outside [[S44460]] and [[S44820]]; [[S44100]] gives only a quasi-polynomial frame there.
 - The quasi-polynomial clause gives the conclusion of HF_qp ([[S44101]]) with $A=a=2$ for lists with at most $1+\log_3\log_2(2k)$ distinct Lagrangians.
 
 **What it does not say.**
@@ -60,3 +61,4 @@ Proof file above.
   - It checked the cases $L=1$ and $L=2$ at $n=1,2$.
   - Optional fixes 1-5 are applied in the proof file and here: the reduction to $L\le k$, $\le$ in the extent line, the converse in the definition of $\mathcal B(L)$, the $L=2$ example restricted to pure $\{0,1\}$ or $\{+,-\}$ words, and "$n$ even".
   - Status refereed.
+- 2026-12-03 agent E (pull request 154) recorded in the Description that the construction keeps every frame element on an input Lagrangian. The S44940 referee (`attacks/auto-S4580-few-classes/referees.md#02-referee-s44940`) checked this against the proof file. S44820, now merged, is cited directly.

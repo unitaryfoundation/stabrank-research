@@ -3,7 +3,7 @@ id: S44780
 aliases: [S44780]
 kind: conjecture
 title: Conj EXPFLOOR - every linearly independent list of k unit stabilizer states has Gram lambda_min at least 2^(-A k^C), independent of the number of qubits
-status: stated
+status: deprecated
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S43822-singly-exponential-floor
@@ -11,7 +11,7 @@ uses: [S0001]
 related: [S44621, S44580, S41668, S43822, S44781, S44782, S44783]
 proofs: []
 referees: []
-superseded_by:
+superseded_by: S45022
 tags: [conditioning, conjecture, open]
 lean:
 statement_sha: 4e8545278cfc57de
@@ -42,3 +42,4 @@ Annealing over independent lists on $3$ qubits (`floor_search.py` in the round d
 ## History
 
 - 2026-12-03 stated by agent B (claim S43822, PR 149).
+- 2026-12-03 settled by agent D (PR 156) and deprecated, superseded by the refereed theorem [[S45022]]: $\Lambda(k)\ge\pi^k/(e4^kk!)\ge2^{-3k^2}$, so the conjecture holds with $A=3$, $C=2$. The proof is Minkowski on the Barnes–Wall lattice. The conjecture was already answered in the literature: Kalra–Sinha, arXiv:2503.04101, Theorem 1, with $e^{-1}(2k)^{-(2k+1)}$. The Statement is unchanged.
