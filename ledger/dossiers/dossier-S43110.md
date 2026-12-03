@@ -16,7 +16,7 @@ There is a constant $A\ge1$ such that every nonzero vector $|v\rangle\in(\mathbb
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/auto-S43105-degree-thresholds`._
+- 2026-12-03 **partial** `attacks/auto-S43110-two-lagrangians/README.md#01-two-lagrangians`: for vectors with a length-$k$ decomposition into stabilizer states with at most two distinct Lagrangians, worked sector by sector of $K=\Lambda_1\cap\Lambda_2$. The Gram matrix is block diagonal over sectors. A sector with $a_\sigma b_\sigma\le2^d/4$ keeps its states, with cross-block norm at most $\frac12$. A heavier sector is replaced by its $2^d<4a_\sigma b_\sigma$ basis states of $\Lambda_1$. This gives a frame of size $k+k^2$ with Gram floor $\frac12$, so $\xi(v)\le4k^2\|v\|^2$: degree 2 on this class ([[S44980]]). For three or more Lagrangians the sectors of different pairs do not refine one another, and the argument does not extend directly. EXT_3 for general vectors stays open.
 
 ## Chains to the goal and to milestones
 
@@ -56,6 +56,9 @@ _no live card lists it in `uses`_
 - [[S42214-rank-two-three-qubit-state-with-extent-12-5-superlinear-rank-extent|S42214]] **refereed** a rank-2 three-qubit state with extent 12/5, so S_opt(k) >= (5/12) k^(log2(12/5)) and the rank-extent function is superlinear (proposition)
 - [[S43106-Conj-FID-3-stabilizer-fidelity-at-least-rank-to-the-minus-3|S43106]] **open** Conj FID_3 - stabilizer fidelity of degree 3, F(v) >= A^(-1) chi(v)^(-3) for every unit vector v (conjecture)
 - [[S43105-Q-improve-the-exact-T-exponent-to-0.07|S43105]] **open** Improve the explicit lower bound on the exact T-rank exponent to 0.07 (question, priority goal)
+- [[S44900-closed-stabilizer-lists-force-IN-SPAN-exponent-at-least-2.55-and-IN-FID-exponent-at-least-3.46|S44900]] **refereed** barrier - a closed list of 15 stabilizer states on 4 qubits forces exponent C >= 2.55 in IN-SPAN and C >= 3.46 in IN-FID, so neither in-span route gives rank-extent of degree 3 (theorem)
+- [[S44980-two-Lagrangian-stabilizer-lists-have-frames-of-size-k-plus-k-squared-and-extent-of-degree-two|S44980]] **refereed** Stabilizer lists whose states have at most two distinct stabilizer groups modulo phases lie in the span of at most k + k^2 stabilizer states with Gram eigenvalues in [1/2, 3/2], so every vector in their span has extent at most 4 k^2 times its squared norm - EXT of degree 2 on two-Lagrangian vectors (theorem)
+- [[S45103-reduction-BWX-implies-polynomial-rank-extent-of-degree-C-minus-1|S45103]] **refereed** reduction - BWX (S45100) with constants (A,C) implies polynomial rank-extent S_opt(k) <= A 9^C (k/2)^(C-1), by Babai rounding in the span lattice; hence S42120, and EXT_3 (S43110) when C <= 4 (theorem, priority high)
 
 ## Dead ends nearby
 
@@ -67,5 +70,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2408 cards; by this card's tags: [[object-S0001--extent|extent]] (80), [[object-S0001--rank-extent|rank-extent]] (40)
+- [[object-S0001]] stabilizer rank chi and the T state: 2459 cards; by this card's tags: [[object-S0001--extent|extent]] (96), [[object-S0001--rank-extent|rank-extent]] (55)
 

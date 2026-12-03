@@ -1,0 +1,1 @@
+- 2026-12-03 `attacks/auto-S45580-bwx-quasi-polynomial/README.md` **reduced**: the transfer lemma [[S45582]] (S45103's rounding at fixed $n$ plus the qubit reduction of S41162(3a)) gives polynomial rank-extent from BWX_poly ([[S45581]]), an extent bound polynomial in both $n$ and $\|b\|^2$, by [[S45584]]. BWX_poly itself is open.

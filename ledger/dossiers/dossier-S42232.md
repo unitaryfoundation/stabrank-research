@@ -16,7 +16,7 @@ With $\chi^\Xi_t$ as in [[S42231]]: are there constants $C>0$ and $\epsilon>0$ s
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/auto-S42231-pauli-distribution-rank`._
+- 2026-12-03 **partial** `attacks/auto-S42232-pdr-equivalence/README.md#01-pdr-equivalence`: uniform Pauli-distribution stability (S43942, constant 152) with S42231(1) sandwiches the Pauli-distribution rank between approximate ranks, $\chi_{\sqrt{152t}}(T^{\otimes n})\le\chi^\Xi_t(T^{\otimes n})\le\chi_{t/\sqrt2}(T^{\otimes n})$ (Theorem A), so the goal S41800 implies PDR for every $C>0$ (Theorem B), and with S42233 PDR is equivalent to the goal, also at constant total variation. Proofs written but not refereed (the agent was stopped); the cards S44700 and S44701 were withdrawn before merge and can be re-carded from the proof file after a referee.
 
 ### On cards one reduction away
 
@@ -33,12 +33,13 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-12-02 **reduced** `attacks/auto-S42007-symmetric-rank-methods/03-directional-degree.md`: a pattern-refined certificate outside [[S42002]] and [[S42006]]: forms of degree at most $d$ along every stabilizer direction (fat points of order $k-d$ at the stabilizer points) vanish on all spans of fewer than $k/d$ stabilizer states, robustly at error below $k^{-1/2}$ ([[S42200]]), with no constant ceiling ([[S42204]]); the goal follows from Conjecture DD, a polynomial lower bound on the distance from $(T^{\otimes n})^{\otimes k}$ to the inverse system $J_{k,d}$ at $k=n^C$, $d=k/n^{2+\epsilon}$ ([[S42202]], via [[S42203]]). Broke at lower-bounding that distance; a spectral gap of the Clifford-twirled frame would suffice ([[S42205]], [[S42206]]).
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-12-02 **reduced** `attacks/auto-S42202-dd-witnesses/01-witnesses.md`: weakened the hypothesis of the directional-degree route; running [[S41581]] at depth growing like $\log m$, a distance $e^{-c(\ln m)^2}$ from $J_{k,d}$ at $k/d\ge m^\gamma$, $k\le e^{C'(\ln m)^2}$, $c+C'/2<(\gamma-2)(\gamma+2)/(8\ln15)$, suffices (Conjecture DD-qp [[S42207]], via [[S42208]]). Witness constructions broke: products certify at most 2 ([[S42209]]), forms built from vanishing forms at most $5/4$ ([[S42210]]).
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-12-02 **reduced** `attacks/auto-S42231-pauli-distribution-rank/README.md`: relaxed approximate rank to the Pauli distribution $\Xi_P=\langle P\rangle^2/2^n$ ([[S42231]]). The relaxed rank $\chi^\Xi_t$ is the least rank of a state whose $\Xi$ is within total variation $t$ of that of $T^{\otimes n}$, and $\chi^\Xi_{\sqrt2\delta}\le\chi_\delta$. Every TV-continuous Pauli-distribution argument bounds only $\chi^\Xi$. The relaxation is exact at $t=0$ ($\Xi_f=\Xi_{T^{\otimes n}}$ only for Pauli images of $T^{\otimes n}$) and per qubit at small $t$ (one-qubit purity $\ge1-2t$). A superquadratic $\chi^\Xi$ at polynomially small $t$ (question [[S42232]]) gives this goal ([[S42233]], via [[S41581]] and [[S41577]]). Whether $\chi^\Xi$ is stable (close Pauli distributions forcing close states, uniformly in $n$) is open, and no lower bound on $\chi^\Xi$ beyond the exact case was found.
+- [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-12-03 **partial** `attacks/auto-S41800-error-ladder/README.md#01-ladder`: the error ladder $\chi_{\eta(m)}(T^{\otimes m})\ge m^{2+\epsilon}$. It is a theorem for $\eta=2^{-m^B}$, $B>2$, by integrality and the exact exponential bound ([[S44740]]), and it is equivalent to the goal for every $\eta\to0$ down to $2^{-(\log_2m)^a}$, $a<2$, by error reduction with a growing number of levels ([[S44743]]). In between it is open: ESR ([[S43620]]) and the first unknown rung E$_2$ at $\eta=2^{-m^2}$ ([[S44741]], implied by ESR, [[S44744]]). No new bound at an error above $2^{-m^{2+o(1)}}$.
 
 ## Chains to the goal and to milestones
 
 - to the goal, 1 hop: [[S42233-reduction-PDR-implies-fixed-error-superquadratic-rank|S42233]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
 
-Proving it would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] [[S44741-Conj-E2-superquadratic-approximate-rank-of-T-powers-at-error-2-to-the-minus-m-squared|S44741]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (3 cards in the `uses` cone)
 
@@ -82,6 +83,6 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 240 cards; by this card's tags: [[object-S0040--approximate-rank|approximate-rank]] (74), [[object-S0040--t-state|t-state]] (75)
-- [[object-S0001]] stabilizer rank chi and the T state: 2408 cards; by this card's tags: [[object-S0001--approximate-rank|approximate-rank]] (84)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 254 cards; by this card's tags: [[object-S0040--approximate-rank|approximate-rank]] (83), [[object-S0040--t-state|t-state]] (89)
+- [[object-S0001]] stabilizer rank chi and the T state: 2459 cards; by this card's tags: [[object-S0001--approximate-rank|approximate-rank]] (89)
 

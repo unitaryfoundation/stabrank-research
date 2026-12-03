@@ -65,6 +65,7 @@ _no live reduction card names it_
 - [[S43740-connected-ill-conditioned-list-without-heavy-pauli-has-linear-span-extent|S43740]] **refereed** the compressed chain with one connector per step is a single close-graph cluster, linearly independent, with lambda_min < 2^(-L) and no Pauli fixing more than 8n+4 of its 2L+1 states, yet its span has extent at most 2(2L+1) - the open case of the S42216 induction exists and is benign (theorem)
 - [[S43900-heavy-paulis-and-orthonormal-frames-for-lists-of-bounded-block-entanglement|S43900]] **refereed** heavy Paulis and orthonormal frames for lists of bounded block entanglement - if every term has total entanglement at most W across the blocks of a partition into blocks of at most l qubits, some in-block Pauli fixes k/(2 4^l) of k terms when n >= 2W, and the span lies in the span of at most 2^(2W) (n+1)^(4^(l+1) ln k) orthonormal stabilizer states (theorem)
 - [[S43901-capture-of-T-powers-by-low-block-entanglement-terms-needs-superpolynomially-many|S43901]] **refereed** capture of T powers by terms of low block entanglement - Clifford images of k stabilizer states of block entanglement at most W (blocks of at most l qubits) capturing 1 - delta^2 of T^n have 2W + 4^(l+1) ln k log2(n+1) >= n log2(4 - 2 sqrt2) + log2(1 - delta^2), superpolynomial k at fixed error for W <= n/10 and 4^l << n/log^4 n, including log-depth 1D and sqrt-log-depth 2D local Clifford circuit outputs (theorem)
+- [[S44421-heavy-pauli-dichotomies-for-span-extent-collapse-under-padding|S44421]] **refereed** heavy-Pauli dichotomies for span extent collapse under padding - a bound on a monotone quantity for lists with no heavy Pauli holds for all lists after a polynomial change of length, so "a Pauli fixes a fraction alpha of the list or the span has polynomial extent" is equivalent to polynomial rank-extent (S42120), and EXT_lin may assume a list with no heavy Pauli (theorem)
 
 ## Dead ends nearby
 
@@ -76,6 +77,6 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 240 cards; by this card's tags: [[object-S0040--lower-bound|lower-bound]] (34)
-- [[object-S0001]] stabilizer rank chi and the T state: 2408 cards
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 254 cards; by this card's tags: [[object-S0040--lower-bound|lower-bound]] (38)
+- [[object-S0001]] stabilizer rank chi and the T state: 2459 cards
 

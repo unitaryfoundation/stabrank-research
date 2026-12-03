@@ -3318,6 +3318,69 @@ graph LR
   S43942["S43942 STAB holds with K = 152 - uniform Pauli-distribution stability of T powers, 1 - max_Q |‹f|Q T^n›|^2 ≤ 152 TV(Xi_f, Xi_(T^n)) for every n"]:::refereed
   S43980["S43980 gamma(4,5) = 6 - W_4 (x) W_5 has stabilizer rank six, so the product construction is optimal and gamma(a,b) ≥ 6 for a ≥ 4, b ≥ 5"]:::refereed
   S43981["S43981 g_2 (x) g_4 has exactly 3,892 and g_2 (x) g_5 exactly 40 optimal five-term decompositions - the complete lists at (3,5) and (3,6)"]:::refereed
+  S44020["S44020 Koszul floor for CONF - every witness of S43146 has |G| ≥ (2^(P+1) - 1) 2^Q, so P ≥ 7 and Q ≤ 3P - 1; no witness lives on blocks of at most 12 qubits"]:::refereed
+  S44021["S44021 The Pauli configuration of T powers is a Z_4^b orbit - Lambda_G(T^b) equals sum over k in S of (tensor_j (|0› + i^(k_j)|1›)) x |k› x |k› up to invertible local maps, S the letter image of G in Z_4^b"]:::deprecated
+  S44022["S44022 Window for CONF under S43101 - every witness of S43146 has 32Q ≥ 35P, so with S44020 ceil(35P/32) ≤ Q ≤ 3P - 1 and P ≥ 7"]:::proved
+  S44023["S44023 The Pauli configuration of T powers lies in one Z_4^b orbit - Lambda_G(T^b) equals (L_A x L_B x L_C) Theta_S with V_B = V_C = C^S, Theta_S = sum over k in S of (tensor_j (|0› + i^(k_j)|1›)) x |k› x |k›, S the letter image of G"]:::refereed
+  S44060["S44060 Conj SYN_16 - every large stabilizer span has a frame, hull or syndrome-split certificate of degree 16"]:::open
+  S44061["S44061 reduction - SYN_C gives f*(d) ≤ d^C, so SYN_16 (S44060) implies CAP_16; IN-SPAN of degree C' gives SYN_C for C › C'+1"]:::refereed
+  S44100["S44100 quasi-polynomial stabilizer frames for block-product lists, uniform in n - every span of k block-product stabilizer states (blocks of at most b qubits) lies in the span of at most 2^(4 c_b log2(2k) log2(b k c_b log2(2k))) unit block-product stabilizer states with Gram eigenvalues in (1/2, 3/2), c_b = 2^(b+1) + 2; for product states 2^(O(log^2 k)), independent of n"]:::refereed
+  S44101["S44101 Conj HF_qp - every span of t stabilizer states lies in the span of at most 2^(A log2^a(2t)) unit stabilizer states whose Gram matrix has smallest eigenvalue at least 2^(-A log2^a(2t)), constants independent of n"]:::open
+  S44102["S44102 reduction - Conjecture HF_qp (S44101, quasi-polynomial well-conditioned stabilizer frames) gives log2 S_opt(k) ≤ 2A log2^a(2k), hence EXT_gamma (S39565) for every gamma in (0, 1/2)"]:::refereed
+  S44140["S44140 Frame Renyi inequality - Psi_2(f) ≥ (sum_i |‹s_i|f›|^2)^4 / (k (sum_ij |‹s_i|s_j›|^2)^2) for any k stabilizer states, so near-orthogonal rank-k decompositions have Psi_2 ≥ k^(-3)/25"]:::refereed
+  S44141["S44141 Degree 3 is sharp on orthogonal spans - k^(-1/2) sum_i |i›|m_i› with m_i from k mutually unbiased stabilizer bases has rank ≤ k and Psi_2 ≤ k^(-3) + (k+1) 2^(-m)"]:::refereed
+  S44180["S44180 n-independent stabilizer frames for lists of bounded block entanglement - k stabilizer states with total entanglement at most W across the blocks of one partition into blocks of at most l qubits lie in the span of at most 2^(2W + 4XY) unit stabilizer states with Gram eigenvalues in (1/2, 3/2), X = 4^(l+1) log2(2k), Y = log2(l k (W+1) X); quasi-polynomial in k when W = O(log^2 k)"]:::refereed
+  S44220["S44220 closed stabilizer lists are closed under sublists and tensor products; IN-SPAN holds with A=1 if at all, and needs exponent C at least 1"]:::refereed
+  S44221["S44221 Conj WORD_poly - principal submatrices of the Hamming kernel (2^(-3/2))^d on N points of a cube have least eigenvalue at least A^(-1) N^(-C)"]:::deprecated
+  S44222["S44222 reduction - a positive answer to IN-SPAN (S43822) gives WORD_poly (S44221) with the same exponent and A=1"]:::refereed
+  S44260["S44260 Conj LOWCAP - lists of n^(2+eps) stabilizer states capture less than 2^(-eta n) of T^n"]:::open
+  S44261["S44261 reduction - MC (S43380) with constants eps, eta, C implies LOWCAP (S44260) with eps' ‹ eps and eta/2"]:::refereed
+  S44262["S44262 reduction - LOWCAP (S44260) with constants eps, eta implies MC (S43380) with eps, eta and every C, vacuously"]:::refereed
+  S44263["S44263 reduction - CAP_poly (S42940) implies LOWCAP (S44260) for every eps › 0 and every eta ‹ beta"]:::refereed
+  S44300["S44300 Conj NEAR1 - lists of m^(2+eps) stabilizer states capturing 3/4 of a Pauli-projected T^m have a Pauli fixing m^(1+eps) terms at mass cost 1/4"]:::open
+  S44301["S44301 reduction - NEAR1 (S44300) implies ESR (S43620) by a descent with a moving Pauli-projected target"]:::refereed
+  S44380["S44380 Two-letter product lists are their own polynomial stabilizer frames - k block-product stabilizer states that use at most two letters on each block have Gram least eigenvalue at least k^(-2), so their span has tau_stab at most k^3 and extent at most k^3 ||v||^2, for every n and every block size"]:::refereed
+  S44420["S44420 padding a list of stabilizer states removes every heavy Pauli - for M ≤ 2^(n/2) there are M stabilizer states with no Pauli fixing more than 4 of them, so every list of t states with ceil((t+4)/alpha) ≤ 2^(n/2) sits inside a list of t + ceil((t+4)/alpha) states in which no Pauli fixes a fraction alpha"]:::refereed
+  S44421["S44421 heavy-Pauli dichotomies for span extent collapse under padding - a bound on a monotone quantity for lists with no heavy Pauli holds for all lists after a polynomial change of length, so 'a Pauli fixes a fraction alpha of the list or the span has polynomial extent' is equivalent to polynomial rank-extent (S42120), and EXT_lin may assume a list with no heavy Pauli"]:::refereed
+  S44460["S44460 Block-product lists with linearly independent letters are their own polynomial frames - principal k x k submatrices of a tensor product of letter Gram matrices have least eigenvalue at least k^(-C), with C logarithmic in 1/lambda_min of the letters and exactly log2(1/(1-r)) for two letters of overlap r ≥ 1/2; so stabilizer lists that are block products with independent rays on each block have tau_stab at most k^(1+C) for every n"]:::refereed
+  S44500["S44500 Conj NEARF - lists of at most 2^(c1 m) stabilizer states capturing 3/4 of a Pauli-projected T^m have a Pauli fixing a constant fraction of the terms at mass cost 1/4"]:::open
+  S44501["S44501 reduction - NEARF (S44500) implies TE (S41583) by a fractional descent with a moving Pauli-projected target"]:::refereed
+  S44540["S44540 Q IN-FID - does every unit vector of a span of k stabilizer states have overlap at least A^(-1) k^(-C) with a stabilizer state lying in that span"]:::open
+  S44541["S44541 reduction - IN-FID (S44540) with constants A, C is equivalent to in-span extent at most A k^C, and gives S_opt(k) ≤ A k^C, a positive answer to S42120"]:::refereed
+  S44542["S44542 reduction - a positive answer to IN-SPAN (S43822) with constants A, C gives IN-FID (S44540) with constants A, C+1"]:::refereed
+  S44543["S44543 on a linearly independent closed list, in-span extent is the l1 conditioning of the list coefficients, between 1/lambda_min and k/lambda_min, so IN-FID and IN-SPAN agree there up to one degree"]:::refereed
+  S44580["S44580 Independent product stabilizer lists can be exponentially ill-conditioned - N linearly independent product stabilizer states on N qubits, with rays |+›, |+i›, |-i› on each qubit, have Gram least eigenvalue at most 1/(2^N - 1), while their span has a product stabilizer basis with Gram least eigenvalue at least 3 - 2 sqrt 2; so sublists are not frames for product lists"]:::refereed
+  S44620["S44620 stabilizer overlaps are 0 or 2^(-D/2) times an 8th root of unity, D obeys the triangle inequality, and independent lists of diameter Delta have Gram lambda_min ≥ 2^(-2 m Delta) m^(-5m/2)"]:::refereed
+  S44621["S44621 every linearly independent list of k stabilizer states has Gram lambda_min ≥ c(k) = 2^(-O(k log k (2k)^(k(k-1)))), independent of n; so IN-SPAN holds with an n-independent doubly exponential function"]:::refereed
+  S44660["S44660 Word lists over letter pairs of overlap at most 1/2 have least Gram eigenvalue at least 1/k - so WORD_poly (S44221) holds with A = C = 1, and C = 1 is optimal"]:::refereed
+  S44740["S44740 approximate rank of T powers at error 2^(-m^B) - a span of R ‹ chi(T^m) stabilizer states is at distance at least 2^(-m/2) (R+1)^(-2) R^(-R) from T^m, so chi at error 2^(-m^B) is at least m^B / (2B log2 m) for B › 1, superquadratic for B › 2"]:::refereed
+  S44741["S44741 Conj E_2 - superquadratic approximate rank of T powers at error 2^(-m^2), the first rung of the error ladder that is not known"]:::open
+  S44742["S44742 reduction - ESR (S43620) implies E_2 (S44741), superquadratic approximate rank of T powers at error 2^(-m^2)"]:::deprecated
+  S44743["S44743 quasi-polynomial error is goal strength - rank m^K of T^m at error 2^(-(log2 m)^a), a ‹ 2, gives chi_delta(T^n) ≥ n^gamma for every gamma ‹ K at constant delta; at error 2^(-A (log2 m)^2) the degree drops by the factor 1 + A log2 15; so S41800 is equivalent to superquadratic rank at any such error with a ‹ 2"]:::refereed
+  S44744["S44744 reduction - ESR (S43620) implies E_2 (S44741), superquadratic approximate rank of T powers at error 2^(-m^2)"]:::refereed
+  S44780["S44780 Conj EXPFLOOR - every linearly independent list of k unit stabilizer states has Gram lambda_min at least 2^(-A k^C), independent of the number of qubits"]:::deprecated
+  S44781["S44781 Conj CODE - every linearly independent list of k unit stabilizer states has a separating stabilizer code with at most A k^C logical qubits"]:::open
+  S44782["S44782 frame floor and code floor - independent stabilizer lists have lambda_min ≥ e^(-1) 2^(-sum_i D(L_0,L_i)) for every Lagrangian L_0, and ≥ e^(-1) 2^(-k s) when a stabilizer code with s logical qubits separates them"]:::refereed
+  S44783["S44783 reduction - the code conjecture CODE (S44781) with constants A, C gives the singly exponential floor EXPFLOOR (S44780) with constants A+2, C+1"]:::refereed
+  S44820["S44820 Block-product stabilizer lists with at most L independent letters per block are their own polynomial frames for any block sizes - Gram floor k^(-C_L) with C_L depending only on L, and the self-frame exponent must be at least log_L(2^L - 1)"]:::refereed
+  S44860["S44860 Stabilizer lists whose states have at most L distinct stabilizer groups modulo phases have frames of at most (2L)^(3^(L-1)-1) k^(3^(L-1)) stabilizer states with Gram eigenvalues in (3/4, 5/4), uniformly in n - HF for every fixed L, and HF_qp's conclusion when L ≤ 1 + log_3 log_2(2k)"]:::refereed
+  S44900["S44900 barrier - a closed list of 15 stabilizer states on 4 qubits forces exponent C ≥ 2.55 in IN-SPAN and C ≥ 3.46 in IN-FID, so neither in-span route gives rank-extent of degree 3"]:::refereed
+  S44940["S44940 Spans of s full-support phases whose quadratic classes take at most L values have tau(V) ≤ (4/3)(2L)^(3^(L-1)-1) s^(3^(L-1)), uniformly in n - S4580 holds for every c › 0 on spans with at most (c - o(1)) log_3 s classes"]:::refereed
+  S44980["S44980 Stabilizer lists whose states have at most two distinct stabilizer groups modulo phases lie in the span of at most k + k^2 stabilizer states with Gram eigenvalues in [1/2, 3/2], so every vector in their span has extent at most 4 k^2 times its squared norm - EXT of degree 2 on two-Lagrangian vectors"]:::refereed
+  S45020["S45020 Restriction lemma - k linearly independent product vectors, with arbitrary (possibly dependent) letters, stay linearly independent on some set of at most k-1 tensor factors"]:::refereed
+  S45021["S45021 EXPFLOOR for block-product lists - k linearly independent unit stabilizer states that are tensor products over a common partition into blocks of at most b qubits have Gram lambda_min ≥ e^(-1) 2^(-b (k-1)^2), uniformly in n"]:::refereed
+  S45022["S45022 EXPFLOOR holds - every linearly independent list of k unit stabilizer states, on any number of qubits, has Gram det ≥ pi^k/(4^k k!) and lambda_min ≥ pi^k/(e 4^k k!) ≥ e^(-1) (pi/(4k))^k, by Minkowski on the Barnes-Wall lattice"]:::refereed
+  S45060["S45060 Q TBF - does every unit vector of a span of computational and Hadamard basis states on d qubits have overlap at least A^(-1) 2^(-Cd) with a stabilizer state lying in that span"]:::open
+  S45061["S45061 Q IN-FID-2L - in-span fidelity A^(-1) k^(-C) for spans of k stabilizer states whose stabilizer groups modulo phases take at most two values"]:::open
+  S45062["S45062 reduction - a positive answer to TBF (S45060) with constants A, C gives IN-FID-2L (S45061) with constants max(A,2), max(2,2C+1)"]:::refereed
+  S45063["S45063 reduction - a positive answer to IN-FID-2L (S45061) with constants A, C gives TBF (S45060) with constants 2^C A, C"]:::refereed
+  S45100["S45100 Conj BWX - Barnes-Wall lattice vectors have stabilizer extent polynomial in their norm, xi(b) ≤ A ||b||^(2C), uniformly in the number of qubits"]:::open
+  S45101["S45101 the Barnes-Wall lattice L_n has minimum norm 1, satisfies QL in L and (Q-I)L in (1+i)L for every Pauli Q, and contains a unimodular multiple of every stabilizer state"]:::refereed
+  S45102["S45102 reduction - BWX (S45100) implies quasi-polynomial rank-extent S_opt(k) ≤ 2^(O(log^2 k)) via Seysen-reduced bases of stabilizer span lattices, hence EXT_gamma (S39565) for every gamma › 0"]:::refereed
+  S45103["S45103 reduction - BWX (S45100) with constants (A,C) implies polynomial rank-extent S_opt(k) ≤ A 9^C (k/2)^(C-1), by Babai rounding in the span lattice; hence S42120, and EXT_3 (S43110) when C ≤ 4"]:::refereed
+  S45140["S45140 Conj TBF_1 - every unit vector of a span of computational and Hadamard basis states has fidelity at least c / dim V with a stabilizer state lying in that span"]:::open
+  S45180["S45180 Stabilizer lists with at most L distinct Lagrangians have frames of at most k (16 L^2 k^2)^(L-1) stabilizer states with Gram eigenvalues in (7/8, 9/8), uniformly in n - exponent 2L-1 in place of 3^(L-1), and HF_qp's conclusion with exponent a for lists with at most log_2^(a-1)(2k) Lagrangians"]:::refereed
+  S45220["S45220 Stabilizer lists whose Lagrangians lie on one geodesic of the Lagrangian distance (more generally in one interval, with subspaces having a common adapted basis) are Clifford images of product lists, so they have frames of 2^(O(log^2 k)) stabilizer states with Gram eigenvalues in (1/2, 3/2), uniformly in n"]:::refereed
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -34732,6 +34795,462 @@ graph LR
   S0321 -.-> S43981
   S0325 -.-> S43981
   S0372 -.-> S43981
+  S41561 --> S44020
+  S43146 -.-> S44020
+  S43147 -.-> S44020
+  S43148 -.-> S44020
+  S43104 -.-> S44020
+  S0001 --> S44021
+  S41561 --> S44021
+  S43146 -.-> S44021
+  S43147 -.-> S44021
+  S43102 -.-> S44021
+  S41561 --> S44022
+  S43101 --> S44022
+  S43147 --> S44022
+  S44020 --> S44022
+  S43146 -.-> S44022
+  S43148 -.-> S44022
+  S0001 --> S44023
+  S41561 --> S44023
+  S43146 -.-> S44023
+  S43147 -.-> S44023
+  S43102 -.-> S44023
+  S44020 -.-> S44023
+  S0001 --> S44060
+  S42941 -.-> S44060
+  S42940 -.-> S44060
+  S43822 -.-> S44060
+  S43742 -.-> S44060
+  S4550 -.-> S44060
+  S4554 -.-> S44060
+  S0040 --> S44061
+  S42942 --> S44061
+  S4550 --> S44061
+  S4554 --> S44061
+  S42940 -.-> S44061
+  S43822 -.-> S44061
+  S43823 -.-> S44061
+  S42947 -.-> S44061
+  S42945 -.-> S44061
+  S42860 -.-> S44061
+  S44060 ==> S44061
+  S44061 ==> S42941
+  S0001 --> S44100
+  S2301 --> S44100
+  S40887 --> S44100
+  S43860 --> S44100
+  S43742 -.-> S44100
+  S43822 -.-> S44100
+  S42120 -.-> S44100
+  S39565 -.-> S44100
+  S43900 -.-> S44100
+  S43861 -.-> S44100
+  S44101 -.-> S44100
+  S44102 -.-> S44100
+  S0001 --> S44101
+  S43742 -.-> S44101
+  S44100 -.-> S44101
+  S44102 -.-> S44101
+  S39565 -.-> S44101
+  S43822 -.-> S44101
+  S43460 -.-> S44101
+  S0001 --> S44102
+  S2301 --> S44102
+  S43743 -.-> S44102
+  S43742 -.-> S44102
+  S41811 -.-> S44102
+  S44100 -.-> S44102
+  S44101 ==> S44102
+  S44102 ==> S39565
+  S41400 --> S44140
+  S43108 -.-> S44140
+  S42221 -.-> S44140
+  S42219 -.-> S44140
+  S41480 -.-> S44140
+  S41400 --> S44141
+  S0001 --> S44141
+  S44140 -.-> S44141
+  S43108 -.-> S44141
+  S41480 -.-> S44141
+  S0001 --> S44180
+  S2301 --> S44180
+  S40887 --> S44180
+  S43900 --> S44180
+  S43742 -.-> S44180
+  S43860 -.-> S44180
+  S43901 -.-> S44180
+  S39565 -.-> S44180
+  S42120 -.-> S44180
+  S43822 -.-> S44180
+  S0001 --> S44220
+  S43820 --> S44220
+  S43821 --> S44220
+  S43822 -.-> S44220
+  S43823 -.-> S44220
+  S43742 -.-> S44220
+  S43460 -.-> S44220
+  S44220 --> S44221
+  S43822 -.-> S44221
+  S43742 -.-> S44221
+  S44660 -.-> S44221
+  S44220 --> S44222
+  S43823 -.-> S44222
+  S43822 ==> S44222
+  S44222 ==> S44221
+  S0040 --> S44260
+  S43380 -.-> S44260
+  S43381 -.-> S44260
+  S42940 -.-> S44260
+  S4552 -.-> S44260
+  S41800 -.-> S44260
+  S41583 -.-> S44260
+  S0040 --> S44261
+  S43381 --> S44261
+  S44262 -.-> S44261
+  S4552 -.-> S44261
+  S43380 ==> S44261
+  S44261 ==> S44260
+  S0040 --> S44262
+  S44261 -.-> S44262
+  S44260 ==> S44262
+  S44262 ==> S43380
+  S0040 --> S44263
+  S42942 --> S44263
+  S42945 -.-> S44263
+  S42947 -.-> S44263
+  S43823 -.-> S44263
+  S43743 -.-> S44263
+  S43380 -.-> S44263
+  S42940 ==> S44263
+  S44263 ==> S44260
+  S0040 --> S44300
+  S43620 -.-> S44300
+  S43380 -.-> S44300
+  S43381 -.-> S44300
+  S42132 -.-> S44300
+  S40641 -.-> S44300
+  S0040 --> S44301
+  S43381 --> S44301
+  S43380 -.-> S44301
+  S43622 -.-> S44301
+  S44300 ==> S44301
+  S44301 ==> S43620
+  S0001 --> S44380
+  S2301 --> S44380
+  S40887 --> S44380
+  S43742 -.-> S44380
+  S43822 -.-> S44380
+  S43860 -.-> S44380
+  S43900 -.-> S44380
+  S42120 -.-> S44380
+  S39565 -.-> S44380
+  S0001 --> S44420
+  S4555 -.-> S44420
+  S43740 -.-> S44420
+  S40641 -.-> S44420
+  S43900 -.-> S44420
+  S42216 -.-> S44420
+  S42120 -.-> S44420
+  S0001 --> S44421
+  S2301 --> S44421
+  S44420 --> S44421
+  S42120 -.-> S44421
+  S42216 -.-> S44421
+  S42217 -.-> S44421
+  S39565 -.-> S44421
+  S43380 -.-> S44421
+  S4581 -.-> S44421
+  S4555 -.-> S44421
+  S43900 -.-> S44421
+  S43740 -.-> S44421
+  S42121 -.-> S44421
+  S0001 --> S44460
+  S2301 --> S44460
+  S40887 --> S44460
+  S43742 -.-> S44460
+  S43822 -.-> S44460
+  S43860 -.-> S44460
+  S42120 -.-> S44460
+  S0040 --> S44500
+  S41583 -.-> S44500
+  S43381 -.-> S44500
+  S43380 -.-> S44500
+  S40641 -.-> S44500
+  S0040 --> S44501
+  S43381 --> S44501
+  S41584 -.-> S44501
+  S43380 -.-> S44501
+  S44500 ==> S44501
+  S44501 ==> S41583
+  S0001 --> S44540
+  S42120 -.-> S44540
+  S43822 -.-> S44540
+  S43823 -.-> S44540
+  S43021 -.-> S44540
+  S43820 -.-> S44540
+  S43742 -.-> S44540
+  S0001 --> S44541
+  S2301 --> S44541
+  S43823 -.-> S44541
+  S43822 -.-> S44541
+  S42121 -.-> S44541
+  S44540 ==> S44541
+  S44541 ==> S42120
+  S0001 --> S44542
+  S43823 -.-> S44542
+  S44541 -.-> S44542
+  S43822 ==> S44542
+  S44542 ==> S44540
+  S43820 --> S44543
+  S44541 --> S44543
+  S44540 -.-> S44543
+  S43822 -.-> S44543
+  S43821 -.-> S44543
+  S0001 --> S44580
+  S2301 --> S44580
+  S40887 --> S44580
+  S43742 -.-> S44580
+  S43822 -.-> S44580
+  S40641 -.-> S44580
+  S43860 -.-> S44580
+  S42120 -.-> S44580
+  S0001 --> S44620
+  S42229 --> S44620
+  S43822 -.-> S44620
+  S43742 -.-> S44620
+  S1365 -.-> S44620
+  S44620 --> S44621
+  S43822 -.-> S44621
+  S43823 -.-> S44621
+  S40887 -.-> S44621
+  S43742 -.-> S44621
+  S2301 -.-> S44621
+  S0001 --> S44660
+  S2301 --> S44660
+  S40887 --> S44660
+  S44220 --> S44660
+  S44221 -.-> S44660
+  S44222 -.-> S44660
+  S43822 -.-> S44660
+  S43742 -.-> S44660
+  S4547 -.-> S44660
+  S44460 -.-> S44660
+  S0001 --> S44740
+  S0040 --> S44740
+  S41570 --> S44740
+  S41585 --> S44740
+  S41800 -.-> S44740
+  S43620 -.-> S44740
+  S41579 -.-> S44740
+  S41583 -.-> S44740
+  S4552 -.-> S44740
+  S44741 -.-> S44740
+  S44743 -.-> S44740
+  S0001 --> S44741
+  S0040 --> S44741
+  S41800 -.-> S44741
+  S43620 -.-> S44741
+  S44740 -.-> S44741
+  S44744 -.-> S44741
+  S44743 -.-> S44741
+  S4552 -.-> S44741
+  S41585 -.-> S44741
+  S41583 -.-> S44741
+  S42080 -.-> S44741
+  S0001 --> S44742
+  S0040 --> S44742
+  S41800 -.-> S44742
+  S43620 -.-> S44742
+  S43622 -.-> S44742
+  S44740 -.-> S44742
+  S44741 -.-> S44742
+  S44744 -.-> S44742
+  S0001 --> S44743
+  S0040 --> S44743
+  S41577 --> S44743
+  S41581 --> S44743
+  S41800 -.-> S44743
+  S41584 -.-> S44743
+  S42081 -.-> S44743
+  S42082 -.-> S44743
+  S43620 -.-> S44743
+  S44741 -.-> S44743
+  S44740 -.-> S44743
+  S41583 -.-> S44743
+  S42080 -.-> S44743
+  S0001 --> S44744
+  S0040 --> S44744
+  S41800 -.-> S44744
+  S43622 -.-> S44744
+  S44740 -.-> S44744
+  S44742 -.-> S44744
+  S43620 ==> S44744
+  S44744 ==> S44741
+  S0001 --> S44780
+  S44621 -.-> S44780
+  S44580 -.-> S44780
+  S41668 -.-> S44780
+  S43822 -.-> S44780
+  S44781 -.-> S44780
+  S44782 -.-> S44780
+  S44783 -.-> S44780
+  S0001 --> S44781
+  S44780 -.-> S44781
+  S44782 -.-> S44781
+  S44783 -.-> S44781
+  S44621 -.-> S44781
+  S0001 --> S44782
+  S42229 --> S44782
+  S44620 -.-> S44782
+  S44621 -.-> S44782
+  S44780 -.-> S44782
+  S44781 -.-> S44782
+  S44783 -.-> S44782
+  S44782 --> S44783
+  S44621 -.-> S44783
+  S41668 -.-> S44783
+  S44781 ==> S44783
+  S44783 ==> S44780
+  S0001 --> S44820
+  S2301 --> S44820
+  S40887 --> S44820
+  S44460 --> S44820
+  S44580 --> S44820
+  S44621 --> S44820
+  S43742 -.-> S44820
+  S43822 -.-> S44820
+  S44100 -.-> S44820
+  S44180 -.-> S44820
+  S0001 --> S44860
+  S2301 --> S44860
+  S44620 --> S44860
+  S43742 -.-> S44860
+  S44101 -.-> S44860
+  S44100 -.-> S44860
+  S44460 -.-> S44860
+  S43822 -.-> S44860
+  S0001 --> S44900
+  S44220 --> S44900
+  S43822 -.-> S44900
+  S44540 -.-> S44900
+  S43823 -.-> S44900
+  S44541 -.-> S44900
+  S43110 -.-> S44900
+  S42120 -.-> S44900
+  S43820 -.-> S44900
+  S0001 --> S44940
+  S4490 --> S44940
+  S4540 --> S44940
+  S4547 --> S44940
+  S44620 --> S44940
+  S44860 --> S44940
+  S4580 -.-> S44940
+  S4545 -.-> S44940
+  S40647 -.-> S44940
+  S43742 -.-> S44940
+  S0001 --> S44980
+  S2301 --> S44980
+  S44620 --> S44980
+  S44860 --> S44980
+  S43110 -.-> S44980
+  S43106 -.-> S44980
+  S43742 -.-> S44980
+  S42120 -.-> S44980
+  S4580 -.-> S44980
+  S4561 -.-> S45020
+  S4564 -.-> S45020
+  S44780 -.-> S45020
+  S44781 -.-> S45020
+  S45020 --> S45021
+  S44782 --> S45021
+  S0001 --> S45021
+  S44780 -.-> S45021
+  S44621 -.-> S45021
+  S44580 -.-> S45021
+  S41668 -.-> S45021
+  S4561 -.-> S45021
+  S44781 -.-> S45021
+  S44100 -.-> S45021
+  S0001 --> S45022
+  S44780 -.-> S45022
+  S44621 -.-> S45022
+  S44580 -.-> S45022
+  S44782 -.-> S45022
+  S44783 -.-> S45022
+  S44781 -.-> S45022
+  S45021 -.-> S45022
+  S43822 -.-> S45022
+  S0001 --> S45060
+  S44540 -.-> S45060
+  S45061 -.-> S45060
+  S45062 -.-> S45060
+  S45063 -.-> S45060
+  S43461 -.-> S45060
+  S44860 -.-> S45060
+  S0001 --> S45061
+  S44540 -.-> S45061
+  S45060 -.-> S45061
+  S45062 -.-> S45061
+  S45063 -.-> S45061
+  S44860 -.-> S45061
+  S44620 -.-> S45061
+  S0001 --> S45062
+  S44620 --> S45062
+  S44540 -.-> S45062
+  S45063 -.-> S45062
+  S44860 -.-> S45062
+  S43461 -.-> S45062
+  S45060 ==> S45062
+  S45062 ==> S45061
+  S0001 --> S45063
+  S45062 -.-> S45063
+  S44540 -.-> S45063
+  S45061 ==> S45063
+  S45063 ==> S45060
+  S0001 --> S45100
+  S2301 --> S45100
+  S45101 --> S45100
+  S39565 -.-> S45100
+  S42120 -.-> S45100
+  S45102 -.-> S45100
+  S0001 --> S45101
+  S45100 -.-> S45101
+  S45102 -.-> S45101
+  S0001 --> S45102
+  S2301 --> S45102
+  S45101 --> S45102
+  S42120 -.-> S45102
+  S41811 -.-> S45102
+  S45100 ==> S45102
+  S45102 ==> S39565
+  S0001 --> S45103
+  S2301 --> S45103
+  S45101 --> S45103
+  S42214 --> S45103
+  S45102 -.-> S45103
+  S43110 -.-> S45103
+  S39565 -.-> S45103
+  S45100 ==> S45103
+  S45103 ==> S42120
+  S0001 --> S45140
+  S44540 -.-> S45140
+  S43461 -.-> S45140
+  S44860 -.-> S45140
+  S0001 --> S45180
+  S2301 --> S45180
+  S44620 --> S45180
+  S44860 --> S45180
+  S44101 -.-> S45180
+  S43742 -.-> S45180
+  S44100 -.-> S45180
+  S44102 -.-> S45180
+  S0001 --> S45220
+  S44620 --> S45220
+  S44100 --> S45220
+  S44101 -.-> S45220
+  S43742 -.-> S45220
+  S44860 -.-> S45220
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000

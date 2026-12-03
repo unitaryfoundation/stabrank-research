@@ -16,7 +16,7 @@ There is a constant $A\ge1$ such that every unit vector $|f\rangle\in(\mathbb C^
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/auto-S43105-degree-thresholds`._
+- 2026-12-03 **stalled** `attacks/auto-S43108-low-rank-renyi-adversary/README.md`: adversary search for low-rank states with small $\Psi_2$ beyond rank 2, using exact type sums and an exact $O(k^8n)$ tensor for superpositions of product stabilizer states. - Best ratios $\log_2(1/\Psi_2)/\log_2k$: symmetric superpositions give $3.134$ at rank 3 and $2.135$ at rank 6; product superpositions give $3.3595$ at rank 3 ($n=12$) and about $3.08$ at rank 4 ($n=12$). - All of these are below the rank-2 floor $3.3997$ of [[S41480]]. No candidate against SRE_5. - Near-orthogonal decompositions are now ruled out as counterexamples: they have degree exactly 3 ([[S44140]], [[S44141]]).
 
 ### On cards one reduction away
 
@@ -95,6 +95,8 @@ _no live card lists it in `uses`_
 - [[S43106-Conj-FID-3-stabilizer-fidelity-at-least-rank-to-the-minus-3|S43106]] **open** Conj FID_3 - stabilizer fidelity of degree 3, F(v) >= A^(-1) chi(v)^(-3) for every unit vector v (conjecture)
 - [[S41480-Psi2-calibrations-refutation-of-xi-minus-3-and-massive-cancellation-dichotomy-corrected|S41480]] **refereed** Tight calibrations of Psi_2^min(s) (s^-3 Kerdock multiplexer and s^-3.400 destructive-interference tensor power), refutation of Psi_2 >= xi^-3, and massive-cancellation dichotomy for SRE_gamma (corrects S41403) (theorem, priority high)
 - [[S43020-polynomial-inverse-theorem-stabilizer-fidelity-at-least-a-power-of-Psi2|S43020]] **refereed** polynomial inverse theorem in Renyi form - the Weyl moment is Psi_3, and F_S(f) >= Psi_2(f)^(C_0) with an absolute constant C_0 (theorem, priority high)
+- [[S44140-frame-renyi-inequality-and-degree-3-on-near-orthogonal-spans|S44140]] **refereed** Frame Renyi inequality - Psi_2(f) >= (sum_i |<s_i|f>|^2)^4 / (k (sum_ij |<s_i|s_j>|^2)^2) for any k stabilizer states, so near-orthogonal rank-k decompositions have Psi_2 >= k^(-3)/25 (theorem)
+- [[S44141-degree-3-is-sharp-on-orthogonal-stabilizer-spans|S44141]] **refereed** Degree 3 is sharp on orthogonal spans - k^(-1/2) sum_i |i>|m_i> with m_i from k mutually unbiased stabilizer bases has rank <= k and Psi_2 <= k^(-3) + (k+1) 2^(-m) (proposition)
 
 ## Dead ends nearby
 
@@ -106,5 +108,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2408 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2459 cards
 
