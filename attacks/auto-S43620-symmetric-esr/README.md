@@ -28,3 +28,7 @@ Goal mechanism: ESR is a consequence of S41800, not a step towards it (S43622). 
 ## Log
 
 - 2026-12-03 run 30: claimed.
+- 2026-12-03 run 30: #01-symmetrization.
+  - Averaging the vector over $G$ loses the rank.
+  - The symmetric projection certifies only $m+1$.
+  - Next: the averaged projector $A=\frac1{|G|}\sum_gP_{gV}$ on the Dicke basis.
