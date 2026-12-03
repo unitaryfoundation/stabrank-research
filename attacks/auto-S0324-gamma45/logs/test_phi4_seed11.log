@@ -1,0 +1,16 @@
+start 2026-12-02T17:22:40Z
+try 0: phi4 with 16 nonzero entries, max 6
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/-Users-vincent-russo-Projects-genesis-stabrank-research/0f34af33-b60b-4c56-93eb-86965d09b070/scratchpad/test_phi4.py", line 235, in <module>
+    main()
+    ~~~~^^
+  File "/private/tmp/claude-501/-Users-vincent-russo-Projects-genesis-stabrank-research/0f34af33-b60b-4c56-93eb-86965d09b070/scratchpad/test_phi4.py", line 208, in main
+    decs, cand = all_opt4(phi3, D3)
+                 ~~~~~~~~^^^^^^^^^^
+  File "/private/tmp/claude-501/-Users-vincent-russo-Projects-genesis-stabrank-research/0f34af33-b60b-4c56-93eb-86965d09b070/scratchpad/test_phi4.py", line 99, in all_opt4
+    assert all(not sc.qi_zero(c) for c in sol)
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+[run_capped] done, peak RSS 0.04 GiB, exit 1
+rc=1
+end 2026-12-02T17:22:49Z

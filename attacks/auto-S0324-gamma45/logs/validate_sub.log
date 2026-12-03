@@ -1,0 +1,42 @@
+start 2026-12-02T19:20:58Z
+pivots done 20/300, candidates 2028, rows 15581297, 7s
+pivots done 40/300, candidates 2687, rows 24967798, 11s
+pivots done 60/300, candidates 5981, rows 32389981, 15s
+pivots done 80/300, candidates 1653, rows 40460667, 18s
+pivots done 100/300, candidates 3798, rows 44699106, 20s
+pivots done 120/300, candidates 3673, rows 47948659, 22s
+pivots done 140/300, candidates 3684, rows 50993346, 23s
+pivots done 160/300, candidates 3687, rows 52555196, 24s
+pivots done 180/300, candidates 1771, rows 53741437, 24s
+pivots done 200/300, candidates 2217, rows 54865231, 24s
+pivots done 220/300, candidates 6146, rows 54619103, 25s
+pivots done 240/300, candidates 3703, rows 54920244, 25s
+pivots done 260/300, candidates 6146, rows 54791716, 25s
+pivots done 280/300, candidates 1779, rows 55062133, 25s
+pivots done 300/300, candidates 6146, rows 54809464, 25s
+done: 21509 candidates, 330660413 residue rows, 25s
+dec5 random300: kernel 21509 (25s), numpy 21509 (801s), equal True, kernel-only 0, numpy-only 0
+pivots done 20/350, candidates 5982, rows 25414229, 8s
+pivots done 40/350, candidates 6518, rows 41248965, 13s
+pivots done 60/350, candidates 3889, rows 54689908, 17s
+pivots done 80/350, candidates 2799, rows 68712505, 20s
+pivots done 100/350, candidates 5449, rows 76219183, 23s
+pivots done 120/350, candidates 6860, rows 83129993, 25s
+pivots done 140/350, candidates 2707, rows 91067874, 27s
+pivots done 160/350, candidates 2758, rows 94843305, 28s
+pivots done 180/350, candidates 8379, rows 96980571, 28s
+pivots done 200/350, candidates 6434, rows 98677546, 29s
+pivots done 220/350, candidates 2808, rows 101498047, 29s
+pivots done 240/350, candidates 2829, rows 102329306, 30s
+pivots done 260/350, candidates 3600, rows 102290815, 30s
+pivots done 280/350, candidates 8483, rows 102363960, 30s
+pivots done 300/350, candidates 6556, rows 101678205, 30s
+pivots done 320/350, candidates 2840, rows 103279890, 30s
+pivots done 340/350, candidates 6556, rows 101711867, 30s
+pivots done 350/350, candidates 9541, rows 102249525, 30s
+done: 38419 candidates, 614356285 residue rows, 30s
+dec5 random350: kernel 38419 (30s), numpy 38419 (1596s), equal True, kernel-only 0, numpy-only 0
+sub-dictionary checks done
+[run_capped] done, peak RSS 0.22 GiB, exit 0
+rc=0
+end 2026-12-02T20:01:51Z

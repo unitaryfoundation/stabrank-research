@@ -1,0 +1,23 @@
+start 2026-12-02T21:22:04Z
+   verify phi4: 77807 decompositions, 0 failures, stabilizer test on 300
+level 4: 77807 optimal decompositions of phi4
+   kernel 4to5: done: 77807 decompositions, 4110 solutions, skipped 0 inconsistent, 0 zero-coefficient, 325s (325s)
+   4to5: 4110 raw lifts, 4110 distinct verified, 0 failures
+   w5 -> phi5: 4110 decompositions carried back, 0 failures
+   verify phi5: 4110 decompositions, 0 failures, stabilizer test on 300
+level 5: 4110 optimal decompositions of phi5 (417s)
+   kernel 5to6: done: 4110 decompositions, 3892 solutions, skipped 0 inconsistent, 0 zero-coefficient, 283s (283s)
+   5to6: 3892 raw lifts, 3892 distinct verified, 0 failures
+   w6 -> t6: 3892 decompositions carried back, 0 failures
+   verify t6: 3892 decompositions, 0 failures, stabilizer test on 300
+level 6: 3892 optimal decompositions of g_2 (x) g_4 (732s)
+   symmetry closure under 48 permutations: 0 decompositions whose image is missing
+wrote optdec_t6.json sha256 15a4f9a91b05369d
+   final lift over 392 orbit representatives of 3892 (S_2 x S_4 fixes t7 and the sliced qubit)
+   kernel 6to7: done: 392 decompositions, 0 solutions, skipped 0 inconsistent, 0 zero-coefficient, 558s (559s)
+   6to7: 0 raw lifts, 0 distinct verified, 0 failures
+level 7: 0 five-term decompositions of g_3 (x) g_4 (1318s)
+VERDICT: gamma(4,5) = 6, no five-term decomposition of g_3 (x) g_4
+[run_capped] done, peak RSS 0.75 GiB, exit 0
+rc=0
+end 2026-12-02T21:44:03Z

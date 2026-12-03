@@ -1,0 +1,20 @@
+start 2026-12-02T21:17:15Z
+A = [10, 4, -4, 2, 3, 3, -1, 1] + i [-2, 0, -4, 2, -1, 1, -3, -3]
+B = [1, 1, -3, 3, 6, 4, -4, -2] + i [-3, 3, -1, -1, 2, -8, -4, -2]
+optimal four-term decompositions of A: 1967
+five-term candidates: 15431962
+   case B1 kernel: reusing /private/tmp/claude-501/-Users-vincent-russo-Projects-genesis-stabrank-research/0f34af33-b60b-4c56-93eb-86965d09b070/scratchpad/k_real_B1.out
+   case B1 raw solutions: 70605
+   case A kernel: reusing /private/tmp/claude-501/-Users-vincent-russo-Projects-genesis-stabrank-research/0f34af33-b60b-4c56-93eb-86965d09b070/scratchpad/k_real_A.out
+   case A raw solutions: 4704
+   case B2 pairs (basis, ray in span): 16182
+   case B2 kernel: reusing /private/tmp/claude-501/-Users-vincent-russo-Projects-genesis-stabrank-research/0f34af33-b60b-4c56-93eb-86965d09b070/scratchpad/k_real_B2.out
+   case B2 raw solutions: 6013
+distinct candidate decompositions: 77807 from 81322 raw
+verified optimal decompositions of the rotated phi4: 77807, failures 0, cases {'A': 4704, 'B1': 70605, 'B2': 2498}
+   w4 -> phi4: 77807 decompositions carried back, 0 failures
+   verify phi4: 77807 decompositions, 0 failures, stabilizer test on 300
+wrote oneup_phi4_try2.json: 77807 optimal decompositions of phi4, sha256 1568a216423235dd (284s)
+[run_capped] done, peak RSS 6.98 GiB, exit 0
+rc=0
+end 2026-12-02T21:22:00Z

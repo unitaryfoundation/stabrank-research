@@ -44,3 +44,4 @@ Bearing:
 - 2026-11-22 created in round 52 (wave 4) by referee line 49; unrefereed.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/53-referee-S34160.md (fixes listed there).
 - 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.
+- 2026-12-02 the full stabilizer rank equals the product rank at $(4,5)$: $\gamma(4,5)=6=P_0(4,5)$ ([[S43980]]).
