@@ -1,0 +1,2 @@
+- 2026-12-03 `attacks/auto-S45660-bwx-exponent-floor/README.md#02-theorem` **partial**: short vectors of $L_n$ for $n\le3$, with extents by SOCP, raised to tensor powers through extent multiplicativity on three-qubit factors. The norm-$3/2$ vector $b_*$ (the rank-2 state of S42214) gives $C^*\ge\log(18/5)/\log(3/2)=3.159$ (S45661).
+  Nothing from $n\le3$ does better. Vectors on four or more qubits could raise the floor but lack extent multiplicativity. No upper bound on $C^*$ was attempted.
