@@ -69,6 +69,7 @@ _no live card lists it in `uses`_
 - [[S4581-Q-multi-cluster-generator|S4581]] **open** Q - does a list capturing T^n have a signed Pauli fixing n^(1+eps) terms at constant mass cost (question, priority high)
 - [[S4554-anatomy-of-pauli-recursions|S4554]] **refereed** Anatomy of Pauli recursions - any product of Pauli projections is a Clifford times one code projector, depth at most n, and for T the certificate barrier holds for all stabilizer states (theorem, priority high)
 - [[S4555-connected-list-without-popular-pauli|S4555]] **refereed** A chain of quadratic phases connected at overlap 1/2 in which no Pauli fixes more than 8/9 (n + 1 + log2 t) + 1 terms, for t up to 2^(n-4) (theorem)
+- [[S43900-heavy-paulis-and-orthonormal-frames-for-lists-of-bounded-block-entanglement|S43900]] **refereed** heavy Paulis and orthonormal frames for lists of bounded block entanglement - if every term has total entanglement at most W across the blocks of a partition into blocks of at most l qubits, some in-block Pauli fixes k/(2 4^l) of k terms when n >= 2W, and the span lies in the span of at most 2^(2W) (n+1)^(4^(l+1) ln k) orthonormal stabilizer states (theorem)
 
 ## Dead ends nearby
 
@@ -80,5 +81,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 238 cards; by this card's tags: [[object-S0040--capture|capture]] (47), [[object-S0040--lower-bound|lower-bound]] (33), [[object-S0040--t-state|t-state]] (73)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 240 cards; by this card's tags: [[object-S0040--capture|capture]] (48), [[object-S0040--lower-bound|lower-bound]] (34), [[object-S0040--t-state|t-state]] (75)
 
