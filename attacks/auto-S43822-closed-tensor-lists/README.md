@@ -70,3 +70,9 @@ Link to the goal: IN-SPAN $\Rightarrow$ S42120 (S43823, refereed) $\Rightarrow$ 
     - S44221 (stated): WORD_poly;
     - S44222 (proved reduction): S43822 $\Rightarrow$ S44221.
     Part 5 of `01-tensor-closure.md` was added for the stars. Referees for S44220 and S44222 started (fresh context).
+  - Both referees: Correct with minor fixes, applied as described in the cards' History. Both cards are now refereed.
+  - The scripts `word_kernel.py`, `ball_family.py` and `word_anneal.py` were removed to keep the repository lean, since no card points at them. They are in the history of branch `auto/S43822-closed-tensor-lists` (PR 133).
+  - Their content:
+    - the kernel $\mu^{d(u,v)}$ on chosen subsets;
+    - the exact ball formula above;
+    - single-bit annealing.

@@ -2,7 +2,9 @@
 
 Conventions. A list $L=(\phi_1,\dots,\phi_k)$ of unit stabilizer states on $n$ qubits, span $V_L$, Gram $G_L$. As in S43820, $L$ is *closed* if every stabilizer state lying in $V_L$ is a scalar multiple of some $\phi_i$. All lists below are linearly independent.
 
-## Statement (to be carded)
+## Statement (carded as S44220)
+
+Numbering: items 1 to 3 here are S44220(1)-(3). Item 4 here (the closed pair and the floor $0.629$) and item 5 (word lists and stars) together give S44220(4)-(5). Throughout, $d\ge1$, and lists may live on any number of qubits.
 
 Let $L_1=(a_1,\dots,a_p)$ on $n_1$ qubits and $L_2=(b_1,\dots,b_q)$ on $n_2$ qubits be linearly independent closed lists.
 1. **Sublists.** Every sublist of $L_1$ is linearly independent and closed.

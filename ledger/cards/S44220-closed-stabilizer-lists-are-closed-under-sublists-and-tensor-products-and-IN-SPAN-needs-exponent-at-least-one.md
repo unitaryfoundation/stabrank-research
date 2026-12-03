@@ -3,14 +3,14 @@ id: S44220
 aliases: [S44220]
 kind: theorem
 title: closed stabilizer lists are closed under sublists and tensor products; IN-SPAN holds with A=1 if at all, and needs exponent C at least 1
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S43822-closed-tensor-lists
 uses: [S0001, S43820, S43821]
 related: [S43822, S43823, S43742, S43460]
 proofs: [attacks/auto-S43822-closed-tensor-lists/01-tensor-closure.md]
-referees: []
+referees: [attacks/auto-S43822-closed-tensor-lists/03-referee-S44220.md]
 superseded_by:
 tags: [conditioning, superspace, rank-extent, barrier]
 lean:
@@ -41,6 +41,13 @@ Call a list of unit stabilizer states *closed* as in [[S43820]]: every stabilize
   - the star bound is the Rayleigh quotient of $c=(1,-\frac1{\mu d},\dots,-\frac1{\mu d})$, equal to $\frac{1-\mu^2}{1+\mu^2d}$.
 - (5): on an independent closed list the only in-span stabilizer basis is the list itself up to phases. Then (3) applies, and (4) gives $\frac7{8+d}\ge(d+1)^{-C}$ for all $d$.
 
+**Reading of the Statement** (referee fixes):
+- in (4), $d\ge1$;
+- in (3), the hypothesis is over lists on any number of qubits;
+- in (5), "on closed lists" means linearly independent closed lists.
+
+The proof file numbers the same facts differently: its (4) is the closed pair and the floor $0.629$, and its (5) is the word lists and the stars.
+
 **What it says.**
 - On closed lists, IN-SPAN is a statement with no constant.
 - Any one closed list with $\log(1/\lambda_{\min})/\log k>C$ refutes it at exponent $C$.
@@ -58,4 +65,10 @@ Call a list of unit stabilizer states *closed* as in [[S43820]]: every stabilize
 
 ## History
 
-- 2026-12-03 proved by agent B (claim S43822, PR 133); awaiting a referee. Searched before stating: the cards around [[S43820]], [[S43821]], [[S43822]] and [[S43742]], and the `conditioning` and `superspace` tags. The notes of round `auto-S43460-split-structure` mention the tensor grid of closed pairs ($\lambda_{\min}=(1-2^{-3/2})^{\log_2k}$) without a closedness proof; no card states (1)-(5).
+- 2026-12-03 proved by agent B (claim S43822, PR 133); awaiting a referee.
+- 2026-12-03 fresh-context referee `03-referee-S44220.md`: Correct with minor fixes. It checked all five parts: Steps 2 to 4 of (2), the tensor-power trick, the star quotient $\frac7{8+d}$ (also against the exact eigenvalue at $d=1$ and $d=8$), and the limit $C\ge1$.
+  - Its three fixes are readings of the Statement, whose wording stays as sealed:
+    - in (4), $d\ge1$, with the star in $\{0,1\}^m$ for any $m\ge d$;
+    - in (3), the lists range over every number of qubits;
+    - in (5), "on closed lists" means linearly independent closed lists, as in (3).
+  - Status set to refereed. Searched before stating: the cards around [[S43820]], [[S43821]], [[S43822]] and [[S43742]], and the `conditioning` and `superspace` tags. The notes of round `auto-S43460-split-structure` mention the tensor grid of closed pairs ($\lambda_{\min}=(1-2^{-3/2})^{\log_2k}$) without a closedness proof; no card states (1)-(5).

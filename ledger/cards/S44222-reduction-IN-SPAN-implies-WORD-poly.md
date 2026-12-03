@@ -3,7 +3,7 @@ id: S44222
 aliases: [S44222]
 kind: theorem
 title: reduction - a positive answer to IN-SPAN (S43822) gives WORD_poly (S44221) with the same exponent and A=1
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S43822-closed-tensor-lists
@@ -12,7 +12,7 @@ assumes: [S43822]
 concludes: [S44221]
 related: [S43823]
 proofs: [attacks/auto-S43822-closed-tensor-lists/01-tensor-closure.md]
-referees: []
+referees: [attacks/auto-S43822-closed-tensor-lists/04-referee-S44222.md]
 superseded_by:
 tags: [conditioning, reduction]
 lean:
@@ -27,8 +27,11 @@ If [[S43822]] has a positive answer with constants $(A,C)$, then [[S44221]] hold
 
 **Proof.**
 - By [[S44220]](4), the word list of $W$ is a linearly independent closed list of $|W|$ stabilizer states with Gram matrix $K_W$.
-- Its span is spanned by $|W|$ stabilizer states. On an independent closed list, the only basis of the span made of unit stabilizer states lying in it is the list itself, up to phases ([[S44220]](5)).
-- So IN-SPAN gives $\lambda_{\min}(K_W)\ge A^{-1}|W|^{-C}$, and [[S44220]](3) removes $A$.
+- Its span $V$ is spanned by $k=|W|$ stabilizer states, so IN-SPAN gives a basis of $V$ made of $k$ unit stabilizer states lying in $V$ with Gram $\lambda_{\min}\ge A^{-1}k^{-C}$.
+  - By closedness each basis element is $\theta\,w_u$ for some $u\in W$ and $|\theta|=1$.
+  - The elements are linearly independent, so the indices are distinct, and there are $k$ of them. So the basis is the word list permuted and rephased.
+  - Its Gram matrix is $P^*D^*K_WDP$ with $P$ a permutation and $D$ a diagonal unitary, which has the same eigenvalues as $K_W$.
+- So $\lambda_{\min}(K_W)\ge A^{-1}|W|^{-C}$. Tensor powers of word lists are word lists ($K_{W^r}=K_W^{\otimes r}$ for $W^r\subseteq\{0,1\}^{mr}$), so applying this to $W^r$ and letting $r\to\infty$ removes $A$, exactly as in [[S44220]](3).
 
 **Use.** WORD_poly is a concrete test of IN-SPAN: a matrix question about one explicit kernel on the cube, with no stabilizer enumeration needed.
 - A super-polynomially ill-conditioned set $W$ refutes [[S43822]].
@@ -37,3 +40,6 @@ If [[S43822]] has a positive answer with constants $(A,C)$, then [[S44221]] hold
 ## History
 
 - 2026-12-03 proved by agent B (claim S43822, PR 133); awaiting a referee.
+- 2026-12-03 fresh-context referee `04-referee-S44222.md`: Correct with minor fixes. It confirmed independence, closedness and the Gram matrix of word lists, the in-span basis argument, and the removal of $A$ inside the word family, with no problem at $k=1$ or in $m$.
+  - Fixes applied in the Description: the in-span basis argument is now written out instead of cited to a proof step of [[S44220]], and the remark that tensor powers of word lists are word lists is added.
+  - Status set to refereed.
