@@ -48,3 +48,16 @@ Computation through `scripts/run_capped.py`, one background job at a time.
     - Upper bound: the restricted value.
     - Lower bound: $\mathrm{tr}(P_VY)/\max_t\langle t|Y|t\rangle$ for the PSD-clipped $Y$, a dual witness feasible for every stabilizer state.
   - It reproduces $2.4$ and $4$ at $n=3$ in 0.11 GiB. Background job: $n=4$, $k=2..6$, 150 proposals.
+- 2026-12-03 run 36 (after the network outage of 2026-12-02 evening; the background job survived it).
+  Results at $n=4$ (certified lower bounds from dual witnesses; local search):
+  - $k=2$: $2.6667=\frac83$, the floor-state span $\{|0^4\rangle,|{+}^4\rangle\}$ (PR 107 found $\xi=\frac83$ there);
+  - $k=3$: $4.0145$;
+  - $k=4$: $5.4561$;
+  - $k=5$: $6.7213$;
+  - $k=6$: at least $7.66$ (still running).
+
+  Increments $1.35,\,1.44,\,1.27,\,\ge0.94$: roughly linear in $k$, with no sign yet of super-linear growth at $n=4$.
+
+  Rank-2 maxima grow with the overlap exponent: $2$ ($n=2$), $\frac{12}5$ ($n=3$), $\frac83$ ($n=4$). So far $\kappa=\xi_V$ on these spans.
+  - Main now has PR 113 merged, and another round answered part of SPLIT: "closed lists confine SPLIT case (b) to partitions; IN-SPAN implies S42120". This matches the remark in `01-split` of round auto-S42120.
+  - Next: the dual $Y$ and the SPLIT test on the maximisers.
