@@ -36,3 +36,11 @@ Link to the goal: IN-SPAN $\Rightarrow$ S42120 (S43823, refereed) $\Rightarrow$ 
     - Heuristic for yes: $c$ must nearly annihilate all low-degree characters, and a function annihilating degree $<d$ exactly has support $\ge2^d$.
     - One-coordinate splitting gives only $f(k)\ge(1-|\mu|)\min(f(k_+),f(k_-))$, which is exponential on unbalanced splits. A better induction is needed.
   - Next: a quick numerical check of WORD (local search over $W\subseteq\{\pm\}^m$, $m\le12$), then a proof attempt.
+- 2026-12-03 run 39: numerical check of WORD with `word_kernel.py` (kernel $K(u,v)=\mu^{d(u,v)}$, $\mu=2^{-3/2}$; a phase per block makes $\mu$ real).
+  - $m=4$, $k=2..8$, exhaustive: $\min\lambda/(1-\mu)^{\log_2k}=1,1.115,1,1.115,1.115,1.123,1$. Equality holds exactly at subcubes ($k=2,4,8$).
+  - $m=7$, $k=9..24$, local search (8 starts, 600 swaps): the ratio is between $1.069$ and $1.31$, and equal to $1.0000$ at $k=16$ (a subcube).
+  - So WORD holds numerically with its sharp form $\lambda_{\min}(K_W)\ge(1-\mu)^{\log_2|W|}$.
+  - **Proof attempts.**
+    - (i) Split one coordinate: $Q=\|c_0\|_M^2+\|c_1\|_M^2+2\mu\,\mathrm{Re}\langle c_0,c_1\rangle_M$. Using only $\lambda_{\min}$ of the halves, unbalanced splits (a singleton inside a big half) lose a constant factor, so the bound decays exponentially. The hypothesis "$K_W\succeq g(|W|)I$" does not induct.
+    - (ii) Diagonal hypothesis $K_W\succeq\mathrm{diag}((1-\mu)^{\mathrm{depth}(x)})$ along a coordinate decision tree: true trees on $\{0,e_1,\dots,e_{k-1}\}$ are paths of depth $k-1$, so this fails too.
+    - (iii) Candidate that tensorizes in form: $Q(c)\ge\|c\|_2^{2+2\gamma}\|c\|_1^{-2\gamma}$ with $\gamma=\log_2\frac1{1-\mu}$, which gives WORD by $\|c\|_1^2\le k\|c\|_2^2$. It is checked at $m=1$ at a few points with equality at $(1,0)$ and $(1,-1)$. Whether it holds for non-product $c$ is open; inequalities of this shape need not tensorize.
