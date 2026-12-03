@@ -3,7 +3,7 @@ id: S45544
 aliases: [S45544]
 kind: theorem
 title: reduction - NW (S45540) implies RCF1 (S45543) for phase states of degree at most 3, by the 2t-th moment of the overlap with each stabilizer state and a union bound over stabilizer states
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S45540-dual-reed-muller-low-weight
@@ -12,7 +12,7 @@ assumes: [S45540]
 concludes: [S45543]
 related: [S45100, S45541, S45542]
 proofs: [attacks/auto-S45540-dual-reed-muller-low-weight/01-reduction.md]
-referees: []
+referees: [attacks/auto-S45540-dual-reed-muller-low-weight/03-referee-S45544.md]
 superseded_by:
 tags: [reduction, reed-muller, fidelity, phase-state]
 lean:
@@ -43,3 +43,4 @@ Proof file above. The same proof was refereed Correct for [[S45542]] (`02-refere
 ## History
 
 - 2026-12-03 proved by agent B (claim S45540, PR 169, run 54), replacing [[S45542]].
+- 2026-12-03 refereed by a fresh-context referee (`03-referee-S45544.md`): Correct. Status refereed.
