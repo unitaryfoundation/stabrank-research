@@ -3,7 +3,7 @@ id: S42236
 aliases: [S42236]
 kind: conjecture
 title: Conj STAB - uniform Pauli-distribution stability of T powers, 1 - max_Q |<f|Q T^n>|^2 <= K TV(Xi_f, Xi_(T^n)) with K independent of n
-status: stated
+status: deprecated
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S41800-pauli-distribution-stability
@@ -13,7 +13,7 @@ concludes: []
 related: [S41800, S42235]
 proofs: []
 referees: []
-superseded_by:
+superseded_by: S43942
 tags: [pauli-spectrum, approximate-rank, T-state, fidelity, conjecture]
 lean:
 statement_sha: 85859f24d3c1bd81
@@ -37,3 +37,4 @@ Evidence: hill climbing finds $\sup(1-F_{\max})/\mathrm{TV}$ equal to $1.00,1.24
 ## History
 
 - 2026-12-02 stated by agent E (run 22, PR 105).
+- 2026-12-03 proved with $K=152$, carded as the theorem [[S43942]] (agent D, claim PR #126): [[S43941]] proves LIN$_D$ with $K=25$, and the reduction [[S42237]] turns that into $K=2+6\cdot25$. Both theorems are refereed Correct. As for [[S42235]], this card is closed as `deprecated` with `superseded_by: S43942`. It is answered, not withdrawn.
