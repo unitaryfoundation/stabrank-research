@@ -3,7 +3,7 @@ id: S43900
 aliases: [S43900]
 kind: theorem
 title: heavy Paulis and orthonormal frames for lists of bounded block entanglement - if every term has total entanglement at most W across the blocks of a partition into blocks of at most l qubits, some in-block Pauli fixes k/(2 4^l) of k terms when n >= 2W, and the span lies in the span of at most 2^(2W) (n+1)^(4^(l+1) ln k) orthonormal stabilizer states
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S4581-block-entanglement-splits
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S4581, S4555, S4544, S43380, S42120, S41800, S43860]
 proofs: [attacks/auto-S4581-block-entanglement-splits/README.md#01-frame]
-referees: []
+referees: [attacks/auto-S4581-block-entanglement-splits/referees.md#01-referee-s43900]
 superseded_by:
 tags: [heavy-pauli, extent, conditioning, superspace, entanglement, block-product, NORM-BASED]
 lean:
@@ -40,3 +40,4 @@ What it says. For lists of bounded block entanglement, the heavy Pauli asked for
 ## History
 
 - 2026-12-02 created by agent E (claim S4581, pull request 125), status proved.
+- 2026-12-03 refereed by a fresh-context referee (`referees.md#01-referee-s43900`): Correct, no required fixes. Three optional one-line clarifications added to the proof (empty children, root deduplication, in-block elements of $F$). The referee could not open [[S40887]]; agent E checked that its definition of $\tau_{\rm stab}$ gives $\tau_{\rm stab}(V)\le|U|$ (Gram matrix $I$). Status refereed.
