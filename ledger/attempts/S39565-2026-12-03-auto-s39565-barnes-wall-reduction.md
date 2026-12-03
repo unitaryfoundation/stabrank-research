@@ -1,0 +1,2 @@
+- 2026-12-03 `attacks/auto-S39565-barnes-wall-reduction/README.md#02-reduction` **reduced**: lattice reduction in the Barnes-Wall lattice. Stabilizer spans carry lattices of minimum and dual minimum at least 1 (S45101), and Seysen bases expand any $v$ with quasi-polynomial cost, so EXT_gamma follows from BWX (S45100) by S45102.
+  BWX itself is open. It needs $C\ge\log_2(32/9)$, from $((1+i){\rm CCZ})^{\otimes m}$. A first refutation attempt through cubic phase states failed, because $(1+i)(-1)^{\rm cubic}$ need not lie in $L_n$.
