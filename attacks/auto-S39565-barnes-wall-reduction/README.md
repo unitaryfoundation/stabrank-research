@@ -26,6 +26,11 @@ S39565 reaches the goal S41800 through S41811 (refereed). The best bound on rank
   - A first attempt to refute BWX with "$(1+i)(-1)^{\rm cubic}$ lies in $L_n$" failed. The naive Reed–Muller description $\sum_r(1+i)^r{\rm RM}(r,n)$ is not closed under addition, and $(1+i)({\rm CCZ}\otimes{\rm CCZ})\notin L_6$ (only $((1+i){\rm CCZ})^{\otimes2}=2i\,{\rm CCZ}^{\otimes2}$ is).
   - Referees: S45101 Correct (`referees.md#03-referee-s45101`), S45102 Correct (`referees.md#04-referee-s45102`). Both cards refereed; main merged; round folded; PR marked ready.
   - Not done: BWX itself (S45100) is open. A test would compare $(1+i)$-adic depth with extent for random cubic phase states at small $n$.
+- Run 49 (2026-12-03): PR 158 moved back to draft to add one card on the same line.
+  - Observation: Seysen is not needed. Babai's nearest-plane bound gives the span lattice $M$ covering radius $\le\sqrt{k/2}$, because its basis vectors have norm 1. Iterated rounding then writes $v=\sum_t2^{-t}b_t/R$ with $\|b_t\|\le3\sqrt{k/2}$.
+  - So BWX$(A,C)$ ⇒ $\mathcal S_{\rm opt}(k)\le A\,9^C(k/2)^{C-1}$: polynomial rank-extent (S42120) of degree $C-1$. With $C\le4.26$ this gives EXT_3 (S43110) and so S43105.
+  - Proof in `03-polynomial.md`, card S45103. The new card is in this PR, not a new claim, because it rests on S45100 and S45101, which are not on `main` yet.
+  - Consequence for BWX: the rank-extent degree is at least $\log_2(12/5)$ (S42214), so BWX needs $C\ge2.263$.
 
 # 01-lattice
 

@@ -35,6 +35,8 @@ Since $\sigma(d)\le\exp(c\log^2d)$ (Seysen 1993), this gives $\log_2\mathcal S_{
 
 **External input.** Seysen's theorem: M. Seysen, *Simultaneous reduction of a lattice basis and its reciprocal basis*, Combinatorica 13 (1993) 363–376. It gives $\max_i\|b_i\|\|\hat b_i\|\le\exp(O(\log^2d))$. The displayed inequality holds without it; only the corollary uses it.
 
+**Stronger form.** [[S45103]] replaces the Seysen basis by Babai rounding and gets a polynomial bound. This card stays as the first form of the reduction.
+
 **Reading.** BWX is needed only for lattice vectors of norm at most $\bar\sigma(2k)$. A quasi-polynomial form of BWX gives the same conclusion. Only polynomial rank-extent ([[S42120]]) would need more.
 
 ## Evidence

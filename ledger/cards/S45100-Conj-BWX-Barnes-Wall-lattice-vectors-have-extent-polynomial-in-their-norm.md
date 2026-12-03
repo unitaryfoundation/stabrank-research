@@ -23,7 +23,11 @@ Let $L_n\subset\mathbb C^{2^n}$ be the Barnes–Wall lattice of [[S45101]] ($L_0
 
 ## Description
 
-**Why.** By [[S45102]], BWX gives quasi-polynomial rank-extent, $\log_2\mathcal S_{\rm opt}(k)=O(\log^2k)$. That gives EXT_gamma [[S39565]] for every $\gamma>0$, and with it the goal S41800.
+**Why.**
+- By [[S45103]], BWX$(A,C)$ gives polynomial rank-extent, $\mathcal S_{\rm opt}(k)\le A\,9^C(k/2)^{C-1}$. That is [[S42120]], with degree $C-1$, and with it the goal S41800.
+- With $C\le4$, it also gives EXT_3 ([[S43110]]) and the goal S43105.
+- The earlier reduction [[S45102]] gives only the quasi-polynomial form, through [[S39565]].
+- By [[S45103]] and S42214, BWX can hold only with $C\ge2.263$.
 
 **What it says.** A vector of $L_n$ is a $\mathbb Z[i]$-combination of phase-corrected stabilizer states, which are the minimal vectors ([[S45101]]). BWX asks that a lattice vector of squared norm $N$ also have a complex $\ell^1$ stabilizer decomposition of cost $\mathrm{poly}(N)$, with no dependence on $n$.
 
