@@ -3,15 +3,15 @@ id: S44140
 aliases: [S44140]
 kind: theorem
 title: Frame Renyi inequality - Psi_2(f) >= (sum_i |<s_i|f>|^2)^4 / (k (sum_ij |<s_i|s_j>|^2)^2) for any k stabilizer states, so near-orthogonal rank-k decompositions have Psi_2 >= k^(-3)/25
-status: proved
+status: refereed
 date: 2026-12-03
 round: attacks/auto-S43108-low-rank-renyi-adversary
 uses: [S41400]
 assumes: []
 concludes: []
 related: [S43108, S42221, S42219, S41480]
-proofs: [attacks/auto-S43108-low-rank-renyi-adversary/01-frame-renyi.md]
-referees: []
+proofs: [attacks/auto-S43108-low-rank-renyi-adversary/README.md#01-frame-renyi]
+referees: [attacks/auto-S43108-low-rank-renyi-adversary/referees.md#02-referee-s44140]
 superseded_by:
 tags: [stabilizer-renyi, magic-monotone, rank-extent]
 lean:
@@ -35,8 +35,9 @@ So a counterexample to Renyi degree $D>3$, in particular a refutation of [[S4310
 
 ## Evidence
 
-`attacks/auto-S43108-low-rank-renyi-adversary/01-frame-renyi.md` (Theorem A, Corollary B).
+`attacks/auto-S43108-low-rank-renyi-adversary/README.md#01-frame-renyi` (Theorem A, Corollary B).
 
 ## History
 
 - 2026-12-03 proved by agent D (claim PR #131, ids S44140-S44179).
+- 2026-12-03 refereed: fresh-context referee, verdict Correct (all three parts, constants included).

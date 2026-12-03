@@ -3,15 +3,15 @@ id: S44141
 aliases: [S44141]
 kind: proposition
 title: Degree 3 is sharp on orthogonal spans - k^(-1/2) sum_i |i>|m_i> with m_i from k mutually unbiased stabilizer bases has rank <= k and Psi_2 <= k^(-3) + (k+1) 2^(-m)
-status: proved
+status: refereed
 date: 2026-12-03
 round: attacks/auto-S43108-low-rank-renyi-adversary
 uses: [S41400, S0001]
 assumes: []
 concludes: []
 related: [S44140, S43108, S41480]
-proofs: [attacks/auto-S43108-low-rank-renyi-adversary/01-frame-renyi.md]
-referees: []
+proofs: [attacks/auto-S43108-low-rank-renyi-adversary/README.md#01-frame-renyi]
+referees: [attacks/auto-S43108-low-rank-renyi-adversary/referees.md#03-referee-s44141]
 superseded_by:
 tags: [stabilizer-renyi, magic-monotone]
 lean:
@@ -42,8 +42,9 @@ This is the Kerdock-type construction of [[S41480]](1) with a register that make
 
 ## Evidence
 
-`attacks/auto-S43108-low-rank-renyi-adversary/01-frame-renyi.md` (Proposition C).
+`attacks/auto-S43108-low-rank-renyi-adversary/README.md#01-frame-renyi` (Proposition C).
 
 ## History
 
 - 2026-12-03 proved by agent D (claim PR #131, ids S44140-S44179).
+- 2026-12-03 refereed: fresh-context referee, verdict Correct. It supplied the Desarguesian spread construction and hand-checked $k=1$ and $k=2,m=1$ ($\Psi_2=9/16$). Wording remark: "meet only in $\pm I$" is meant for signed stabilizer groups whose unsigned strings share only $I$; harmless, and the proof uses that reading.
