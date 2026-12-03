@@ -19,3 +19,11 @@ What this could do for the goal: it would not prove CONF. It closes all finite c
 ## Log
 
 - 2026-12-03: claim opened. The Landsberg–Ottaviani statement was checked in arXiv:1112.6007v3: Theorem 1.1 and Corollary 1.2 (2). Their convention: $M_{\langle m,n,l\rangle}=\mathrm{Id}_M\otimes\mathrm{Id}_N\otimes\mathrm{Id}_L$, with $A=M\otimes N^*$, $B=N\otimes L^*$, $C=L\otimes M^*$.
+- 2026-12-03: proofs written in `01-floor.md` (S44020, S44021) and `02-window.md` (S44022), which is conditional on S43101. The cards are in the ledger and the build is clean. One fresh-context referee was started on all three cards.
+- **What did not work, or was not tried.**
+  - Rank counting cannot decide $P\ge7$. Excluding $P=7$ would need $\underline R\langle128,128,l\rangle\ge2.134\cdot128\,l$, and no rectangular lower bound reaches ratio 2.
+  - A barrier from the configuration would have to use the $\mathbb Z_4$-orbit structure of S44021. One way: test whether the A-points of known border-rank decompositions of $\langle n,n,l\rangle$ can be projectively equivalent to points of the harmonic Segre grid. This was not attempted.
+  - **A barrier of the form "CONF implies a new upper bound on rectangular matrix multiplication" was considered and dropped.**
+    - A witness gives $\omega(1,k,1)\le k+\frac{37}{32}$ at $k=Q/P<3$. With $\omega(1,\kappa,1)\le\omega(1,k,1)+\kappa-k$, this gives $\omega(1,3,1)\le\frac{133}{32}=4.156$.
+    - The claimed formula of arXiv:2610.10494 ("Rectangular matrix multiplication from polynomial products", unchecked) gives $\omega(1,3,1)\le\frac{49}{12}=4.083$. So, if that claim holds, CONF implies nothing new.
+    - A 2026 table credits $\omega(1,1,3)<4.1989$ to Vassilevska Williams, Xu, Xu and Zhou (2024), which would make $4.156$ new before 2610.10494. That value was not checked against the source, so the remark is not carded.
