@@ -33,7 +33,7 @@ A counterexample is a family of lists, with $t\to\infty$, in which for every $A,
 
 ## Evidence
 
-`attacks/auto-S43742-product-frames/02-hf-qp.md`.
+`attacks/auto-S43742-product-frames/README.md#02-hf-qp`.
 
 ## History
 

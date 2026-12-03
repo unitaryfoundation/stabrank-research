@@ -3,16 +3,16 @@ id: S44100
 aliases: [S44100]
 kind: theorem
 title: quasi-polynomial stabilizer frames for block-product lists, uniform in n - every span of k block-product stabilizer states (blocks of at most b qubits) lies in the span of at most 2^(4 c_b log2(2k) log2(b k c_b log2(2k))) unit block-product stabilizer states with Gram eigenvalues in (1/2, 3/2), c_b = 2^(b+1) + 2; for product states 2^(O(log^2 k)), independent of n
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S43742-product-frames
 uses: [S0001, S2301, S40887, S43860]
 assumes: []
 concludes: []
-related: [S43742, S43822, S42120, S39565, S43900, S43861]
-proofs: [attacks/auto-S43742-product-frames/01-qp-frames.md]
-referees: []
+related: [S43742, S43822, S42120, S39565, S43900, S43861, S44101, S44102]
+proofs: [attacks/auto-S43742-product-frames/README.md#01-qp-frames]
+referees: [attacks/auto-S43742-product-frames/referees.md#03-referee-s44100]
 superseded_by:
 tags: [extent, rank-extent, conditioning, superspace, gram, block-product, NORM-BASED]
 lean:
@@ -27,9 +27,9 @@ Consequently every $v\in V$ has $\xi(v)\le2|U|\,\|v\|^2$, and $\tau_{\rm stab}(V
 
 ## Description
 
-Proof (`01-qp-frames.md`).
+Proof (`README.md#01-qp-frames`).
 - **Clustering.** Merge clusters of the list while two of them differ, outside both of their active blocks, on fewer than $M$ blocks. Each merge adds fewer than $M$ active blocks, so a cluster of $c$ states has at most $(c-1)(M-1)$ active blocks.
-- **Inside a cluster.** All members agree outside the active blocks. [[S43860]] on those at most $bkM$ qubits gives an orthonormal block-product frame of size $(bkM+1)^{d_b(k)}$, with no dependence on $n$.
+- **Inside a cluster.** All members agree outside the active blocks. [[S43860]] on those at most $bkM$ qubits gives an orthonormal block-product frame of size at most $(bkM+1)^{d_b(k)}$, with no dependence on $n$.
 - **Across clusters.** Frame vectors of two final clusters differ on at least $M$ blocks outside both active sets, so their overlap is at most $2^{-M/2}$: distinct stabilizer rays on a block have overlap at most $2^{-1/2}$.
 - **Conclusion.** By Gershgorin, $\|G(U)-I\|<|U|2^{-M/2}\le\frac12$.
 
@@ -43,8 +43,9 @@ For capture of $T^{\otimes n}$ the $n$-dependent bound of [[S43861]] is stronger
 
 ## Evidence
 
-`attacks/auto-S43742-product-frames/01-qp-frames.md`.
+`attacks/auto-S43742-product-frames/README.md#01-qp-frames`.
 
 ## History
 
 - 2026-12-03 created by agent E (claim S43742, pull request 130), status proved.
+- 2026-12-03 refereed by a fresh-context referee (`referees.md#03-referee-s44100`): Correct, no required fixes, all constants recomputed. Optional fixes applied: unit letters, the wording of (F1), the deduplication step dropped (proportional states merge at once), "at most" in the Description, and S44101 and S44102 added to `related`. Status refereed.
