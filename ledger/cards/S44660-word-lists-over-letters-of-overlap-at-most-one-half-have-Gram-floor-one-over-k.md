@@ -10,7 +10,7 @@ round: attacks/auto-S44221-word-lists
 uses: [S0001, S2301, S40887, S44220]
 assumes: []
 concludes: []
-related: [S44221, S44222, S43822, S43742, S4547]
+related: [S44221, S44222, S43822, S43742, S4547, S44460]
 proofs: [attacks/auto-S44221-word-lists/README.md#01-word-lists]
 referees: [attacks/auto-S44221-word-lists/referees.md#02-referee-s44660]
 superseded_by:
@@ -42,7 +42,7 @@ NORM-BASED.
 **What it says.**
 - WORD_poly is settled in its sharp form. Product words over the closed pair $(|0^3\rangle,|{+}^3\rangle)$ are not a source of counterexamples to IN-SPAN [[S43822]]. On these lists IN-SPAN holds with $A=C=1$, and by [[S44220]](5) no smaller exponent is possible.
 - The determinant $1-2r$ shows that $\frac12$ is the threshold for exponent one. With all $r_j=r$ the full subcube has $\lambda_{\min}=(1-r)^m=|W|^{-\log_2(1/(1-r))}$. At $r=\frac12$ this equals $1/|W|$, so part 1 is attained there. For $r>\frac12$ the conclusion itself fails, not only the proof step.
-- Pull request 139 (S44460, pending, named here only) proves a general block-product theorem that contains part 1. This card gives a self-contained proof of the two-letter case at exponent one, so it does not rest on an unmerged card.
+- [[S44460]] (merged while this claim was open) proves a general block-product theorem that contains part 1, through its two-letter clause with $C=1$. This card gives a short self-contained proof of that case, with the exact threshold $\det=1-2r$ and the application to WORD_poly.
 
 **Not covered.** Word lists over three or more letters on a site, and lists in which the letters on a site are linearly dependent. For the latter, sublists of the list itself can be exponentially ill-conditioned (pull request 143, S44580, pending, named only).
 

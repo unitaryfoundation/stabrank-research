@@ -8,7 +8,7 @@
 
 **Method.** Induction on the number of coordinates. Split the letter Gram matrix, after rephasing $g=\begin{pmatrix}1&r\\ r&1\end{pmatrix}$, as $(1-r)I+r\,\mathbf 1\mathbf 1^{\mathsf T}$; the rank-one part merges the two slices into one smaller set, and the induction hypothesis applies to all three Gram matrices. The step reduces to a $2\times2$ positivity condition, which at exponent $C=1$ reads $(1-r)^2\ge r^2$, i.e. $r\le\frac12$.
 
-**Pending related work.** Pull request 139 (S44460, pending, named in text only) proves a general block-product theorem containing this case. This round gives a self-contained proof so that the result does not rest on an unmerged card.
+**Related work.** [[S44460]] (pull request 139, merged while this claim was open) proves a general block-product theorem containing this case. This round gives a short self-contained proof of the two-letter case at exponent one.
 
 ## 01-word-lists
 
