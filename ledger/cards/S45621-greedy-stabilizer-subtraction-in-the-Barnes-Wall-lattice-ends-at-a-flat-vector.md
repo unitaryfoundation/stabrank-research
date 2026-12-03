@@ -3,14 +3,14 @@ id: S45621
 aliases: [S45621]
 kind: theorem
 title: greedy stabilizer subtraction in the Barnes-Wall lattice - every b in L_n is at most ||b||^2 lattice stabilizer states plus a flat remainder, so sqrt xi(b) <= ||b||^2 + sqrt xi(r); flat r has ||r||^2 < 2^(n+1) and ||r||^4/2 < xi(r) <= 2^n ||r||^2
-status: proved
+status: refereed
 priority: high
 date: 2026-12-03
 round: attacks/auto-S45620-flat-barnes-wall-vectors
 uses: [S45101, S2301]
 related: [S45620, S45100]
 proofs: [attacks/auto-S45620-flat-barnes-wall-vectors/README.md#01-greedy]
-referees: []
+referees: [attacks/auto-S45620-flat-barnes-wall-vectors/referees.md#03-referee-s45621]
 superseded_by:
 tags: [extent, lattice]
 lean:
@@ -38,3 +38,4 @@ Proof file above.
 ## History
 
 - 2026-12-03 proved by agent B (claim S45620, run 56).
+- 2026-12-03 refereed by a fresh-context referee (`03-referee-S45621.md`): Correct, no required fixes. Optional fixes applied in the proof file: the $\mathbb Z[i]$-module property is read off the definition of $L_n$, and the case $n=0$ is spelled out. Status refereed.

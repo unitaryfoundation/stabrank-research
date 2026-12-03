@@ -3,14 +3,14 @@ id: S45624
 aliases: [S45624]
 kind: theorem
 title: flat Barnes-Wall vectors carry the BWX exponent - BWX_flat (S45620) fails for every C < 1 + log2(12/5)
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S45620-flat-barnes-wall-vectors
-uses: [S45622, S45103, S42214]
+uses: [S45622, S45103, S42214, S45101]
 related: [S45620, S45100, S45621]
 proofs: [attacks/auto-S45620-flat-barnes-wall-vectors/README.md#02-reduction]
-referees: []
+referees: [attacks/auto-S45620-flat-barnes-wall-vectors/referees.md#06-referee-s45624]
 superseded_by:
 tags: [extent, lattice]
 lean:
@@ -34,3 +34,4 @@ Proof file above.
 ## History
 
 - 2026-12-03 proved by agent B (claim S45620, run 56).
+- 2026-12-03 refereed by a fresh-context referee (`06-referee-S45624.md`): Correct, no required fixes. Optional fix applied: [[S45101]] added to `uses` (for $\|r\|\ge1$). Status refereed.

@@ -19,7 +19,7 @@ Expected side results: flat vectors have $\|r\|^2<2^{n+1}$ and $\xi(r)>\|r\|^4/2
 
 ## 01-greedy
 
-Conventions. $\langle u,v\rangle=u^\dagger v$. $\Lambda_S(v)=\inf\{\sum_j|c_j|:v=\sum_jc_js_j\}$ over unit stabilizer states $s_j$, and $\xi=\Lambda_S^2$ ([[S2301]]). $\Lambda_S$ is a norm, and $\Lambda_S(\omega s)\le1$ for a unit stabilizer state $s$ and $|\omega|=1$. $L_n$ is the lattice of [[S45101]]. It is a $\mathbb Z[i]$-module: $iL_0=L_0$, and $i(a,a+\varphi c)/\sqrt2=(ia,ia+\varphi(ic))/\sqrt2$. A nonzero $r\in L_n$ is *flat* if $|\langle s,r\rangle|<\sqrt2$ for every unit stabilizer state $s$.
+Conventions. $\langle u,v\rangle=u^\dagger v$. $\Lambda_S(v)=\inf\{\sum_j|c_j|:v=\sum_jc_js_j\}$ over unit stabilizer states $s_j$, and $\xi=\Lambda_S^2$ ([[S2301]]). $\Lambda_S$ is a norm, and $\Lambda_S(\omega s)\le1$ for a unit stabilizer state $s$ and $|\omega|=1$. $L_n$ is the lattice of [[S45101]]. It is a $\mathbb Z[i]$-module, by induction on the definition of $L_n$ in [[S45101]]: $iL_0=L_0$, and $i(a,a+\varphi c)/\sqrt2=(ia,ia+\varphi(ic))/\sqrt2$. For $n=0$ the only unit stabilizer states are unimodular scalars, $L_0=\mathbb Z[i]$, flat means $|r|<\sqrt2$, that is $r$ a unit, and $\xi(r)=|r|^2$; every statement below holds trivially there. A nonzero $r\in L_n$ is *flat* if $|\langle s,r\rangle|<\sqrt2$ for every unit stabilizer state $s$.
 
 **Theorem 1 (S45621).** Let $n\ge0$ and $b\in L_n$.
 1. There are $m\ge0$, vectors $t_1,\dots,t_m\in L_n$ and $r\in L_n$ such that each $t_j$ is a unit stabilizer state times a unimodular scalar, $b=t_1+\dots+t_m+r$, $m\le\|b\|^2-\|r\|^2$, and $r$ is $0$ or flat.
@@ -59,3 +59,5 @@ Squaring gives $\xi(b)\le(1+\sqrt A)^2\|b\|^{2C'}$. $\square$
 
 - Run 56: claim opened.
 - Run 56: Theorem 1 (S45621), Propositions 2-3 (S45622, S45623) and Theorem 4 (S45624) proved; cards written. Referee next.
+- Run 56: one fresh-context referee, reports 03-06: all four Correct, no required fixes. Optional fixes applied: Z[i]-module property and n = 0 case spelled out in 01-greedy; S45101 added to the uses of S45624. Status refereed.
+- Next (new claim): find an explicit flat vector with $\xi(r)>\|r\|^4$, or structure for flat vectors of subexponential norm.
