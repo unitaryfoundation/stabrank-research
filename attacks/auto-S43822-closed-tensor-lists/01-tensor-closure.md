@@ -10,6 +10,8 @@ Let $L_1=(a_1,\dots,a_p)$ on $n_1$ qubits and $L_2=(b_1,\dots,b_q)$ on $n_2$ qub
 3. **Tensor-power trick.** Suppose $A\ge1$, $C\ge0$ are such that every linearly independent closed list $L$ of $k$ states has $\lambda_{\min}(G_L)\ge A^{-1}k^{-C}$. Then every such list has $\lambda_{\min}(G_L)\ge k^{-C}$.
 4. **Exponent floor.** The pair $(|0^3\rangle,|{+}^3\rangle)$ is linearly independent and closed with $\lambda_{\min}=1-2^{-3/2}$. Hence a positive answer to S43822 needs $C\ge\log_2\frac1{1-2^{-3/2}}=0.6294\ldots$. More generally it needs $C\ge\log(1/\lambda_{\min}(G_L))/\log k$ for every linearly independent closed list $L$ of $k\ge2$ states.
 
+5. **Word lists and stars.** Let $a=|0^3\rangle$, $b=|{+}^3\rangle$, $\mu=\langle a|b\rangle=2^{-3/2}$. For $W\subseteq\{0,1\}^m$ the word list $(w_u)_{u\in W}$, $w_u=\bigotimes_{i=1}^m(a\text{ if }u_i=0\text{ else }b)$, on $3m$ qubits is linearly independent and closed, with Gram matrix $K_W(u,v)=\mu^{d(u,v)}$ ($d$ the Hamming distance). For the star $W=\{0,e_1,\dots,e_d\}\subseteq\{0,1\}^d$, $\lambda_{\min}(K_W)\le\frac{1-\mu^2}{1+\mu^2d}=\frac7{8+d}$. Consequently a positive answer to S43822 needs $C\ge1$.
+
 ## Proof
 
 **(1).** A sublist $L'$ is independent. A stabilizer state $\psi\in V_{L'}\subseteq V_{L_1}$ is $c\,a_i$ for some $i$ by closedness of $L_1$; since $\psi\in V_{L'}$ and $L_1$ is independent, $a_i\in L'$.
@@ -29,3 +31,13 @@ Let $L_1=(a_1,\dots,a_p)$ on $n_1$ qubits and $L_2=(b_1,\dots,b_q)$ on $n_2$ qub
 **(3).** Let $L$ be independent and closed with $k\ge2$ states and $\lambda=\lambda_{\min}(G_L)$. By (2), $L^{\otimes m}$ is independent and closed, with $k^m$ states and $\lambda_{\min}=\lambda^m$. The hypothesis gives $\lambda^m\ge A^{-1}k^{-Cm}$, that is $\lambda k^{C}\ge A^{-1/m}$ for every $m$. Letting $m\to\infty$ gives $\lambda\ge k^{-C}$. For $k=1$ the claim is $\lambda=1\ge1$.
 
 **(4).** $|\langle0^3|{+}^3\rangle|=2^{-3/2}$, so the Gram matrix has eigenvalues $1\pm2^{-3/2}$. By S43821(2) with $j=3$, the span holds no stabilizer ray besides the two, so the pair is closed. For an independent closed list $L$ there is exactly one basis of $V_L$ made of unit stabilizer states lying in $V_L$, up to order and phases: the list itself, by closedness and $\dim V_L=k$. Phases conjugate $G_L$ by a diagonal unitary and do not change its eigenvalues. So S43822 with $(A,C)$ requires $\lambda_{\min}(G_L)\ge A^{-1}k^{-C}$ on such lists, and (3) turns this into $\lambda_{\min}(G_L)\ge k^{-C}$. With the pair, $k=2$ gives $C\ge\log_2(1/(1-2^{-3/2}))$.
+
+**(5).** The list $(a,b)$ is independent and closed by (4). The full grid $(a,b)^{\otimes m}=(w_u)_{u\in\{0,1\}^m}$ is independent and closed by (2) applied $m-1$ times, and every word list is a sublist of it, hence independent and closed by (1). Its Gram entry is $\prod_i\langle x_i|y_i\rangle$, which is $1$ at agreeing letters and $\mu$ (real) at differing ones, so $K_W(u,v)=\mu^{d(u,v)}$.
+
+For the star, put $c_0=1$ and $c_{e_i}=-1/(\mu d)$. Then:
+- $\|c\|^2=1+\frac1{\mu^2d}$;
+- $c^*K_Wc=1+d\cdot\frac1{\mu^2d^2}+2\sum_ic_0c_{e_i}\mu+\sum_{i\ne j}c_{e_i}c_{e_j}\mu^2=1+\frac1{\mu^2d}-2+\frac{d-1}d=\frac{1-\mu^2}{\mu^2d}$, using $d(0,e_i)=1$ and $d(e_i,e_j)=2$.
+
+The Rayleigh quotient is $\frac{1-\mu^2}{1+\mu^2d}$. With $\mu^2=\frac18$ this is $\frac7{8+d}$.
+
+By (3)-(4), a positive answer with $(A,C)$ forces $\frac7{8+d}\ge(d+1)^{-C}$ for every $d\ge1$, i.e. $C\ge\log\frac{8+d}7/\log(d+1)$. The right side tends to $1$ as $d\to\infty$, so $C\ge1$.

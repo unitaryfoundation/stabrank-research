@@ -58,3 +58,15 @@ Link to the goal: IN-SPAN $\Rightarrow$ S42120 (S43823, refereed) $\Rightarrow$ 
     - **Tree metrics.** If the words in $W$ form a tree in which every edge flips one fresh coordinate, then $K_W=\mu^{d_{\rm tree}}$, and $K_W^{-1}=\frac1{1-\mu^2}(I-\mu A+\mu^2(D-I))$ with $A,D$ the adjacency and degree matrices. Hence $\lambda_{\min}(K_W)\ge(1-\mu^2)/(1+\mu\Delta+\mu^2\Delta)$, with $\Delta$ the largest degree. Trees cannot beat $1/|W|$. (This is a standard identity for exponential kernels on trees; I have not checked it here.)
   - **Reformulation.** Write $b=\mu a+\nu a^\perp$ with $\nu^2=1-\mu^2$. Then $c^*K_Wc=\sum_{S}\nu^{2|S|}\,|\sum_{u\in W,\,u\supseteq S}\mu^{|u|-|S|}c_u|^2$. A super-polynomially small $\lambda_{\min}$ needs these Möbius-type sums to nearly vanish, with weight $(1-\mu^2)^{|S|}$. Maximal words $u$ pay $\nu^{2|u|}|c_u|^2$, so heavy words are cheap.
   - Next: compute $\lambda_{\min}$ on structured families at large $|W|$: Hamming balls and layers, codes, and products of stars. Is there a family below $|W|^{-C}$ for every $C$? Words over the closed pair are closed lists, so such a family refutes IN-SPAN.
+- 2026-12-03 run 40: structured families (`ball_family.py`, `word_anneal.py`).
+  - **Balls $B(m,r)$.** The test vector puts $c=1$ on the top layer and makes every lower Möbius sum vanish. Its exact form is $c_u=(-\mu)^{r-|u|}\binom{m-|u|}{r-|u|}$, which gives $\lambda_{\min}\le(1-\mu^2)^r/\sum_{s=0}^r\binom rs\binom{m-r+s}s\mu^{2s}$. This matches the direct eigen-computation at $m\le12$.
+    - The exponent $\log(1/\lambda)/\log N$ is at most about $0.73$ for $m\le1280$ and every $r$.
+    - At fixed $r$ and $m\to\infty$, $\lambda\approx7^r/N$, so the exponent tends to $1$.
+    - A first float version reported $1.39$ at $m=320$, $r=160$. That was round-off, and the exact form replaces it.
+  - **Annealing.** 32 words in 40 bits, with single-bit moves starting from a star: $\lambda$ went from $0.18$ to $0.156$, exponent $0.54$. Random starts stay near-orthogonal.
+  - No family beats exponent $1$. The evidence is for WORD_poly with $C\approx1$, so this class will not refute IN-SPAN.
+  - **Carded:**
+    - S44220 (proved): tensor and sublist closure, the tensor-power trick, word lists, stars, and $C\ge1$;
+    - S44221 (stated): WORD_poly;
+    - S44222 (proved reduction): S43822 $\Rightarrow$ S44221.
+    Part 5 of `01-tensor-closure.md` was added for the stars. Referees for S44220 and S44222 started (fresh context).
