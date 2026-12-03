@@ -10,7 +10,7 @@
 - Search for closed hyperplanes at $n=5$ ($k=31$), streaming the stabilizer states as the memory rules require.
 - Aim: either a family with $\log(1/\lambda)/\log k\to\infty$ (refuting IN-SPAN and IN-FID), or a structural reason why hyperplane lists stay polynomially conditioned.
 
-**Reserved ids.** S45460-S45499, above PR 166's block S45420-S45459.
+**Reserved ids.** S45500-S45539, above PR 167's block S45460-S45499. This PR first reserved S45460-S45499, which overlapped PR 167, opened earlier, so it re-reserved.
 
 **Agent.** D, run 27, 2026-12-03.
 
