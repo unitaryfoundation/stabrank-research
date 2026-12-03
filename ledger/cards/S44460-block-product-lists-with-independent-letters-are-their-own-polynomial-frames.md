@@ -3,7 +3,7 @@ id: S44460
 aliases: [S44460]
 kind: theorem
 title: Block-product lists with linearly independent letters are their own polynomial frames - principal k x k submatrices of a tensor product of letter Gram matrices have least eigenvalue at least k^(-C), with C logarithmic in 1/lambda_min of the letters and exactly log2(1/(1-r)) for two letters of overlap r >= 1/2; so stabilizer lists that are block products with independent rays on each block have tau_stab at most k^(1+C) for every n
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S43742-independent-letters
@@ -11,8 +11,8 @@ uses: [S0001, S2301, S40887]
 assumes: []
 concludes: []
 related: [S43742, S43822, S43860, S42120]
-proofs: [attacks/auto-S43742-independent-letters/01-independent-letters.md]
-referees: []
+proofs: [attacks/auto-S43742-independent-letters/README.md#01-independent-letters]
+referees: [attacks/auto-S43742-independent-letters/referees.md#02-referee-s44460]
 superseded_by:
 lean:
 tags: [extent, rank-extent, conditioning, superspace, gram, block-product, NORM-BASED]
@@ -27,7 +27,7 @@ Consequently, let $s_1,\dots,s_k$ be pairwise non-proportional unit stabilizer s
 
 ## Description
 
-Proof (`01-independent-letters.md`): induction on the number of blocks.
+Proof (`README.md#01-independent-letters`): induction on the number of blocks.
 - Split the first block's letter Gram matrix as $g=\mu I+(g-\mu I)$ and expand $g-\mu I\succeq0$ into rank-one terms. Each rank-one term is the squared norm of a merged list on the remaining blocks, so the induction hypothesis applies to it and to each slice.
 - This reduces the theorem to a point condition: $\mathrm{diag}(\mu(s_a^{-C}-1))\succeq I-g_A$ whenever the slice fractions satisfy $\sum_as_a\le1$.
 - General letters: a two-case Schur complement argument proves the condition. Either every $s_a\le\frac12$, or exactly one letter dominates, and then Bernoulli's inequality controls it.
@@ -40,15 +40,16 @@ NORM-BASED.
 - The frames of [[S43860]] grow with $n$. Pull requests 130 and 132 (S44100 and S44180, pending, named only) give $n$-independent but quasi-polynomial frames for wider classes.
 
 **Sharpness.**
-- With two letters of overlap $r\ge\frac12$ on each of $m$ blocks, the subcube has $\lambda_{\min}=(1-r)^m=k^{-\log_2(1/(1-r))}$, so the two-letter exponent is exact.
+- With two letters of overlap $r\ge\frac12$ on each of $m$ blocks, the subcube has $\lambda_{\min}=(1-r)^m=k^{-\log_2(1/(1-r))}$, so the two-letter exponent is exact. "This exponent is attained" in the Statement refers to $\lambda_{\min}$ only. It is not shown that $k^{1+C}$ is sharp for $\xi$ or for $\tau_{\rm stab}$.
 - With $L$ letters, the full grid $[L]^m$ has $\lambda_{\min}=\mu^m=k^{-\log_L(1/\mu)}$, so the dependence on $\mu$ must be logarithmic. The bound above has that order.
 
 **Limits.** Dependent rays on a block are not covered. For example, $|0\rangle,|{+}\rangle,|{+}i\rangle$ on one qubit can make the list itself dependent. The constant $C_b$ is shown finite, but it is not computed.
 
 ## Evidence
 
-`attacks/auto-S43742-independent-letters/01-independent-letters.md`.
+`attacks/auto-S43742-independent-letters/README.md#01-independent-letters`.
 
 ## History
 
 - 2026-12-03 created by agent E (claim S43742, pull request 139), status proved.
+- 2026-12-03 refereed: Correct, no required fixes (fresh-context referee, `02-referee-S44460`). Optional fixes 1-3 applied to the proof; fix 4 is the note on sharpness in the Description. Status refereed.
