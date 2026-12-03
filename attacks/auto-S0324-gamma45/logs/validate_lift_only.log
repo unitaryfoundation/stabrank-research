@@ -1,0 +1,12 @@
+start 2026-12-02T19:19:58Z
+control 2 B1 base list: 144660 (expected 144660)
+dec 0/144660, solutions 0, 0s
+dec 100000/144660, solutions 1335, 10s
+done: 144660 decompositions, 11112 solutions, skipped 0 inconsistent, 0 zero-coefficient, 14s
+liftkernel on control 2 B1: 11112 raw solutions (expected 11112) in 14s
+exact check of 300 sampled lifts: 0 failures
+full list: 15431962 candidates
+sample of 2000 candidates: 1851 genuine, 149 zero coefficient, 0 not spanning
+[run_capped] done, peak RSS 3.15 GiB, exit 0
+rc=0
+end 2026-12-02T19:22:54Z

@@ -1,0 +1,49 @@
+start 2026-12-02T18:10:48Z
+0/1080, candidates 2023032, rows 5179449888, 1843s
+pivots done 520/1080, candidates 1129616, rows 5229011914, 1860s
+pivots done 540/1080, candidates 1105881, rows 5291737376, 1875s
+pivots done 560/1080, candidates 2040646, rows 5344349401, 1888s
+pivots done 580/1080, candidates 1307712, rows 5374149568, 1900s
+pivots done 600/1080, candidates 1308970, rows 5412999206, 1910s
+pivots done 620/1080, candidates 2026718, rows 5451238744, 1919s
+pivots done 640/1080, candidates 1704077, rows 5481968072, 1926s
+pivots done 660/1080, candidates 1155560, rows 5506646364, 1934s
+pivots done 680/1080, candidates 1320122, rows 5526668342, 1939s
+pivots done 700/1080, candidates 1321293, rows 5546212256, 1943s
+pivots done 720/1080, candidates 1715515, rows 5567185588, 1947s
+pivots done 740/1080, candidates 1612439, rows 5572673652, 1951s
+pivots done 760/1080, candidates 1715874, rows 5593045917, 1953s
+pivots done 780/1080, candidates 1328924, rows 5598579434, 1955s
+pivots done 800/1080, candidates 1523801, rows 5597709438, 1957s
+pivots done 820/1080, candidates 1329202, rows 5613037825, 1959s
+pivots done 840/1080, candidates 1412778, rows 5632172619, 1960s
+pivots done 860/1080, candidates 1412786, rows 5636147655, 1961s
+pivots done 880/1080, candidates 1523893, rows 5616133232, 1961s
+pivots done 900/1080, candidates 1523894, rows 5618364817, 1962s
+pivots done 920/1080, candidates 2054162, rows 5632070619, 1962s
+pivots done 940/1080, candidates 2054162, rows 5633161926, 1962s
+pivots done 960/1080, candidates 2144302, rows 5644474317, 1963s
+pivots done 980/1080, candidates 2144302, rows 5644888280, 1963s
+pivots done 1000/1080, candidates 1329420, rows 5631409443, 1963s
+pivots done 1020/1080, candidates 2144302, rows 5645224515, 1963s
+pivots done 1040/1080, candidates 1613715, rows 5627323008, 1963s
+pivots done 1060/1080, candidates 2144302, rows 5645274058, 1963s
+pivots done 1080/1080, candidates 1523901, rows 5622622310, 1963s
+done: 15431962 candidates, 56350747206 residue rows, 1963s
+kernel: 15431962 candidates in 1971s
+   s1 1000: numpy 0 vs kernel 0, equal sets: True (0s)
+   s1 1050: numpy 0 vs kernel 0, equal sets: True (0s)
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/-Users-vincent-russo-Projects-genesis-stabrank-research/0f34af33-b60b-4c56-93eb-86965d09b070/scratchpad/dec5_cpp.py", line 55, in <module>
+    c, w = ad._worker5(s1)
+           ~~~~~~~~~~~^^^^
+  File "/private/tmp/claude-501/-Users-vincent-russo-Projects-genesis-stabrank-research/0f34af33-b60b-4c56-93eb-86965d09b070/scratchpad/alldec5.py", line 116, in _worker5
+    h4, has4, cre4, cim4 = fcanon(R4.reshape(m * L, 8))
+                           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/claude-501/-Users-vincent-russo-Projects-genesis-stabrank-research/0f34af33-b60b-4c56-93eb-86965d09b070/scratchpad/alldec5.py", line 50, in fcanon
+    assert np.abs(re).max(initial=0) < (1 << 21) and np.abs(im).max(initial=0) < (1 << 21)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+[run_capped] done, peak RSS 3.66 GiB, exit 1
+rc=1
+end 2026-12-02T18:43:46Z

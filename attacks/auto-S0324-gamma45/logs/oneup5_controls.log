@@ -1,0 +1,116 @@
+start 2026-12-02T17:48:09Z
+control 1: g_2 (x) g_2 from a rank-2 slice (expected 2 decompositions)
+   one-up r=3, m=3: 3 optimal base decompositions, 884 independent 3-term base decompositions
+      case A: 1/3 chunks, 0 found (0s)
+      case A: 3/3 chunks, 2 found (0s)
+   case A: 2
+      case B1: 0/884 base decompositions, 0 found (0s)
+   case B1: 0
+      case B2: 1/3 chunks, 0 found (0s)
+      case B2: 3/3 chunks, 0 found (0s)
+   case B2: 0
+   distinct decompositions: 2
+   verification failures: 0
+control 1 result: 2 decompositions, cases ['A', 'A']
+control 2: phi_1 of the (3,4) chain (expected 11520)
+   qubit 0 bit 0: slice rank2
+   qubit 0 bit 1: slice rank2
+   qubit 1 bit 0: slice rank4
+   qubit 1 bit 1: slice rank2
+   qubit 2 bit 0: slice rank4
+   qubit 2 bit 1: slice rank2
+   qubit 3 bit 0: slice rank4
+   qubit 3 bit 1: slice rank2
+   rotation 0 [('S', 0), ('S', 0), ('H', 1), ('H', 1), ('H', 1), ('H', 2), ('H', 2), ('S', 3)]: slice rank2
+   rotation 2 [('H', 0), ('S', 0), ('H', 1), ('S', 1)]: slice rank4
+   rotation 3 [('S', 0), ('H', 1), ('S', 1), ('H', 2), ('S', 2), ('H', 2), ('S', 3), ('H', 3), ('H', 3)]: slice rank2
+   rotation 4 [('S', 0), ('H', 0), ('H', 1), ('H', 2), ('S', 3), ('H', 3)]: slice rank4
+   rotation 6 [('S', 0), ('H', 0), ('S', 0), ('S', 2), ('S', 2), ('H', 3)]: slice rank3
+   one-up r=4, m=3: 11 optimal base decompositions, 144660 independent 4-term base decompositions
+      case A: 1/11 chunks, 28 found (0s)
+      case A: 11/11 chunks, 316 found (0s)
+   case A: 316
+      case B1: 0/144660 base decompositions, 0 found (0s)
+      case B1: 2000/144660 base decompositions, 265 found (10s)
+      case B1: 4000/144660 base decompositions, 507 found (20s)
+      case B1: 6000/144660 base decompositions, 649 found (30s)
+      case B1: 8000/144660 base decompositions, 690 found (41s)
+      case B1: 10000/144660 base decompositions, 987 found (51s)
+      case B1: 12000/144660 base decompositions, 1230 found (61s)
+      case B1: 14000/144660 base decompositions, 1538 found (71s)
+      case B1: 16000/144660 base decompositions, 1842 found (80s)
+      case B1: 18000/144660 base decompositions, 1993 found (90s)
+      case B1: 20000/144660 base decompositions, 2072 found (100s)
+      case B1: 22000/144660 base decompositions, 2148 found (110s)
+      case B1: 24000/144660 base decompositions, 2218 found (121s)
+      case B1: 26000/144660 base decompositions, 2270 found (130s)
+      case B1: 28000/144660 base decompositions, 2339 found (140s)
+      case B1: 30000/144660 base decompositions, 2418 found (150s)
+      case B1: 32000/144660 base decompositions, 2501 found (160s)
+      case B1: 34000/144660 base decompositions, 2545 found (170s)
+      case B1: 36000/144660 base decompositions, 2700 found (180s)
+      case B1: 38000/144660 base decompositions, 2984 found (190s)
+      case B1: 40000/144660 base decompositions, 3290 found (200s)
+      case B1: 42000/144660 base decompositions, 3472 found (209s)
+      case B1: 44000/144660 base decompositions, 3527 found (219s)
+      case B1: 46000/144660 base decompositions, 3695 found (229s)
+      case B1: 48000/144660 base decompositions, 4009 found (239s)
+      case B1: 50000/144660 base decompositions, 4317 found (249s)
+      case B1: 52000/144660 base decompositions, 4392 found (259s)
+      case B1: 54000/144660 base decompositions, 4465 found (269s)
+      case B1: 56000/144660 base decompositions, 4717 found (279s)
+      case B1: 58000/144660 base decompositions, 5018 found (288s)
+      case B1: 60000/144660 base decompositions, 5242 found (298s)
+      case B1: 62000/144660 base decompositions, 5277 found (308s)
+      case B1: 64000/144660 base decompositions, 5414 found (318s)
+      case B1: 66000/144660 base decompositions, 5690 found (328s)
+      case B1: 68000/144660 base decompositions, 5888 found (338s)
+      case B1: 70000/144660 base decompositions, 6048 found (348s)
+      case B1: 72000/144660 base decompositions, 6273 found (358s)
+      case B1: 74000/144660 base decompositions, 6457 found (368s)
+      case B1: 76000/144660 base decompositions, 6630 found (378s)
+      case B1: 78000/144660 base decompositions, 6795 found (388s)
+      case B1: 80000/144660 base decompositions, 6846 found (398s)
+      case B1: 82000/144660 base decompositions, 6908 found (408s)
+      case B1: 84000/144660 base decompositions, 6910 found (419s)
+      case B1: 86000/144660 base decompositions, 6977 found (430s)
+      case B1: 88000/144660 base decompositions, 7049 found (440s)
+      case B1: 90000/144660 base decompositions, 7148 found (450s)
+      case B1: 92000/144660 base decompositions, 7230 found (460s)
+      case B1: 94000/144660 base decompositions, 7288 found (470s)
+      case B1: 96000/144660 base decompositions, 7389 found (480s)
+      case B1: 98000/144660 base decompositions, 7651 found (490s)
+      case B1: 100000/144660 base decompositions, 7826 found (500s)
+      case B1: 102000/144660 base decompositions, 8071 found (509s)
+      case B1: 104000/144660 base decompositions, 8297 found (519s)
+      case B1: 106000/144660 base decompositions, 8453 found (529s)
+      case B1: 108000/144660 base decompositions, 8505 found (539s)
+      case B1: 110000/144660 base decompositions, 8542 found (548s)
+      case B1: 112000/144660 base decompositions, 8592 found (558s)
+      case B1: 114000/144660 base decompositions, 8675 found (568s)
+      case B1: 116000/144660 base decompositions, 8787 found (577s)
+      case B1: 118000/144660 base decompositions, 8846 found (587s)
+      case B1: 120000/144660 base decompositions, 9060 found (597s)
+      case B1: 122000/144660 base decompositions, 9302 found (606s)
+      case B1: 124000/144660 base decompositions, 9483 found (616s)
+      case B1: 126000/144660 base decompositions, 9631 found (626s)
+      case B1: 128000/144660 base decompositions, 9726 found (636s)
+      case B1: 130000/144660 base decompositions, 9774 found (645s)
+      case B1: 132000/144660 base decompositions, 9882 found (655s)
+      case B1: 134000/144660 base decompositions, 9951 found (665s)
+      case B1: 136000/144660 base decompositions, 10348 found (675s)
+      case B1: 138000/144660 base decompositions, 10692 found (684s)
+      case B1: 140000/144660 base decompositions, 10770 found (694s)
+      case B1: 142000/144660 base decompositions, 10940 found (704s)
+      case B1: 144000/144660 base decompositions, 11090 found (714s)
+   case B1: 11112
+      case B2: 1/11 chunks, 12 found (1s)
+      case B2: 11/11 chunks, 118 found (2s)
+   case B2: 118
+   distinct decompositions: 11487
+   verification failures: 0
+control 2 result: 11487 decompositions (expected 11520), cases {'A': 316, 'B1': 11112, 'B2': 59}
+controls: g22 -> 2 (expect 2), phi1 -> 11487 (expect 11520)
+[run_capped] done, peak RSS 0.25 GiB, exit 0
+rc=0
+end 2026-12-02T18:03:00Z

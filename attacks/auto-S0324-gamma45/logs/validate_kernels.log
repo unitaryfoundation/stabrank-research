@@ -1,0 +1,50 @@
+start 2026-12-02T18:45:46Z
+pivots done 20/300, candidates 6718, rows 15813706, 4s
+pivots done 40/300, candidates 1631, rows 24645544, 6s
+pivots done 60/300, candidates 9543, rows 32358464, 8s
+pivots done 80/300, candidates 17773, rows 41123276, 10s
+pivots done 100/300, candidates 9963, rows 44393481, 11s
+pivots done 120/300, candidates 6084, rows 47332592, 11s
+pivots done 140/300, candidates 21404, rows 52180534, 12s
+pivots done 160/300, candidates 7594, rows 51884539, 12s
+pivots done 180/300, candidates 12458, rows 52951310, 12s
+pivots done 200/300, candidates 7610, rows 53747141, 13s
+pivots done 220/300, candidates 7611, rows 54067765, 13s
+pivots done 240/300, candidates 7611, rows 54221468, 13s
+pivots done 260/300, candidates 7611, rows 54296330, 13s
+pivots done 280/300, candidates 12461, rows 54274785, 13s
+pivots done 300/300, candidates 22215, rows 56184342, 13s
+done: 85910 candidates, 330128804 residue rows, 13s
+dec5 first300: kernel 85910 (13s), numpy 85910 (1492s), equal True, kernel-only 0, numpy-only 0
+pivots done 20/300, candidates 1217, rows 15751468, 4s
+pivots done 40/300, candidates 984, rows 25144781, 7s
+pivots done 60/300, candidates 4288, rows 32712326, 9s
+pivots done 80/300, candidates 2315, rows 40659379, 11s
+pivots done 100/300, candidates 4342, rows 44666316, 12s
+pivots done 120/300, candidates 2386, rows 48272514, 13s
+pivots done 140/300, candidates 3653, rows 51136418, 14s
+pivots done 160/300, candidates 4420, rows 52580457, 14s
+pivots done 180/300, candidates 5323, rows 53506139, 14s
+pivots done 200/300, candidates 3393, rows 54742622, 14s
+pivots done 220/300, candidates 4436, rows 54761988, 14s
+pivots done 240/300, candidates 2480, rows 55175898, 14s
+pivots done 260/300, candidates 4436, rows 54999012, 15s
+pivots done 280/300, candidates 3685, rows 55138317, 15s
+pivots done 300/300, candidates 2480, rows 55251431, 15s
+done: 21509 candidates, 330660413 residue rows, 15s
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/-Users-vincent-russo-Projects-genesis-stabrank-research/0f34af33-b60b-4c56-93eb-86965d09b070/scratchpad/validate_kernels.py", line 58, in <module>
+    ns = numpy_dec5(A, Dsub)
+  File "/private/tmp/claude-501/-Users-vincent-russo-Projects-genesis-stabrank-research/0f34af33-b60b-4c56-93eb-86965d09b070/scratchpad/validate_kernels.py", line 20, in numpy_dec5
+    c, _ = ad._worker5(s1)
+           ~~~~~~~~~~~^^^^
+  File "/private/tmp/claude-501/-Users-vincent-russo-Projects-genesis-stabrank-research/0f34af33-b60b-4c56-93eb-86965d09b070/scratchpad/alldec5.py", line 116, in _worker5
+    h4, has4, cre4, cim4 = fcanon(sc.content_rows(R4.reshape(m * L, 8)))
+                           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/claude-501/-Users-vincent-russo-Projects-genesis-stabrank-research/0f34af33-b60b-4c56-93eb-86965d09b070/scratchpad/alldec5.py", line 50, in fcanon
+    assert np.abs(re).max(initial=0) < (1 << 21) and np.abs(im).max(initial=0) < (1 << 21)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+[run_capped] done, peak RSS 0.21 GiB, exit 1
+rc=1
+end 2026-12-02T19:20:28Z
