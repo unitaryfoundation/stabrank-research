@@ -15,8 +15,14 @@ S39565 reaches the goal S41800 through S41811 (refereed). The best bound on rank
 - **Extent.** For $v\in W$, $v=\sum_i\mathrm{Re}\langle\hat b_i,v\rangle\,b_i$, so $\xi(v)^{1/2}\le\|v\|\sum_i\|\hat b_i\|\,\xi(b_i)^{1/2}$.
 - **Conj BWX.** There are $A,C$ with $\xi(b)\le A\|b\|^{2C}$ for every $n$ and every nonzero $b\in L_n$.
 - **Reduction.** BWX gives $\xi(v)\le4k^2AS^{C+1}\|v\|^2$, quasi-polynomial in $k$. So BWX implies EXT_gamma for every $\gamma>0$, and hence the goal.
-- **Test of BWX.** Extent is multiplicative on products of states of at most 3 qubits (Bravyi et al. 2019). So a 3-qubit lattice vector with $\xi(b)>\|b\|^{2C}$ refutes BWX$_C$ via tensor powers. Examples so far: integer vectors $\mathbb Z[i]^{2^n}\subset L_n$ have $\xi\le\|b\|_1^2\le\|b\|^4$, and $(2\,{\rm CCZ})^{\otimes m}$ gives exponent $1.415$.
+- **Test of BWX.** Extent is multiplicative on products of states of at most 3 qubits (Bravyi et al. 2019). So a 3-qubit lattice vector with $\xi(b)>\|b\|^{2C}$ refutes BWX$_C$ via tensor powers. Examples so far: integer vectors $e^{in\pi/4}\mathbb Z[i]^{2^n}\subset L_n$ have $\xi\le\|b\|_1^2\le\|b\|^4$. Since $L_n=L_1^{\otimes n}$, the vectors $((1+i){\rm CCZ})^{\otimes m}$ lie in $L_{3m}$ and force $C\ge\log_2(32/9)\approx1.83$.
 
 ## Log
 
-- Run 48: claim opened. README first.
+- Run 48: claim opened (PR 158); overlap check clean.
+  - `01-lattice.md`: self-contained proofs that $L_n$ has minimum 1, satisfies the Pauli congruence, and contains a phase of every stabilizer state (card S45101).
+  - `02-reduction.md`: BWX ⇒ $\xi(v)\le4k^2A\bar\sigma(2k)^{2C+2}\|v\|^2$, quasi-polynomial by Seysen (card S45102, concluding S39565). BWX is card S45100 (stated).
+  - BWX needs $C\ge\log_2(32/9)$, from $((1+i){\rm CCZ})^{\otimes m}$.
+  - A first attempt to refute BWX with "$(1+i)(-1)^{\rm cubic}$ lies in $L_n$" failed. The naive Reed–Muller description $\sum_r(1+i)^r{\rm RM}(r,n)$ is not closed under addition, and $(1+i)({\rm CCZ}\otimes{\rm CCZ})\notin L_6$ (only $((1+i){\rm CCZ})^{\otimes2}=2i\,{\rm CCZ}^{\otimes2}$ is).
+  - Referees launched for S45101 and S45102.
+  - Next: test BWX by computing $(1+i)$-adic depth against extent for random cubic phase states at small $n$.
