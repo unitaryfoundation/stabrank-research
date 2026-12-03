@@ -26,4 +26,11 @@ Hypothesis for the goal: this is the product case of IN-SPAN. Through the chains
 
 ## Log
 
-- Run 47: claim opened. README first.
+- Run 47: claim opened (PR 153); overlap check clean.
+  - `inspan_search.py` (annealing over lists, greedy in-span product basis).
+  - Sanity run at $n=3$: for $k=3,4$ the worst spans found contain **no** product stabilizer state outside the list. So on these spans the in-span product basis is the list, with $\log_2(1/\lambda)=1.77, 2.47$.
+  - Caveat: IN-SPAN allows entangled stabilizer states in the span too. The search sees only product ones, so it can only suggest a counterexample, and any candidate must be rechecked against all stabilizer states.
+  - $n=4$, product states only. For $k=3..10$, the worst list $\log_2(1/\lambda)$ is $1.77, 2.63, 3.16, 4.19, 4.13, 4.67, 5.74, 7.15$, and the spans contain at most one extra product state.
+  - **But** `check_closed.py` on the $k=10$ span finds **36** stabilizer states once entangled ones count. A greedy basis among them has $\log_2(1/\lambda)=2.94$. So entangled in-span states rescue it, and the product-only search misleads. The greedy score is now also floored by the list's own $\lambda$.
+  - Reframe: the hard core is **closed** lists (S43820/S44220: every stabilizer state in the span is a list element). IN-SPAN implies that closed lists have $\lambda\ge A^{-1}k^{-C}$, and an ill-conditioned closed list would refute IN-SPAN. By S43821, closed lists have every pair at $D\ge3$, so overlaps are at most $2^{-3/2}$.
+  - Running: lists over all stabilizer states at $n=3$, $k=3..9$, with in-span bases over all stabilizer states.
