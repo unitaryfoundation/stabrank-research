@@ -1,0 +1,16 @@
+# Closed list of 15 stabilizer states on 4 qubits (amplitudes 0 + - i j, qubit 1 most significant; divide by sqrt(support)).
++i00-j0000j+00i-
++i-i+i-ij-i-j-i-
+0000+ij-+ij-0000
++i+j0000+j-j0000
++0+00-0+0+0--0-0
+++ij-+iiji--jj+-
+00+j00i+00+j00i+
++j0000+j00i+j-00
++j+i+i+jj-j+j+j-
++j+j-j+ii-i-i+j-
++j00-j00j-00i-00
++0j00j0-+0j00i0+
++00j0+j0-00j0+i0
+00+-jj00+-0000jj
+000+0+0000i0i000
