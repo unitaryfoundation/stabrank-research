@@ -21,3 +21,9 @@
 ## Log
 
 - Claim opened. Next: a numerical search for independent product lists with small $\lambda_{\min}$, by growth in $k$.
+- The search was not needed. A construction answers PIL in the negative (S44580, proof in `01-sublist-barrier.md`):
+  - Short bidiagonal chains give only constant conditioning when the free end carries the large coefficients.
+  - A square triangular chain $e_j=if_j+(1-i)f_{j+1}$, closed by $e_{N-1}=f_{N-1}$, puts the free end at $f_0$. That gives $\lambda_{\min}\le1/(2^N-1)$, the non-normal Toeplitz effect.
+- The span in the construction is well conditioned: it has the basis $(f_j)$, a KMS Toeplitz list with $\lambda_{\min}\ge3-2\sqrt2$. So this is a barrier for sublist frames only, not a counterexample to HF or IN-SPAN.
+- Open: is there a polynomial in-span frame for every product list, with arbitrary rays? The construction suggests choosing two "basis" rays per qubit and re-expanding. Pull request 130's analysis shows that a global choice of basis per qubit can blow up exponentially, so the choice must depend on the list.
+- Novelty: the phase analogue is the compressed chain S40641. The product version is elementary and was not searched for in the literature.
