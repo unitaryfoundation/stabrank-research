@@ -23,7 +23,7 @@ Agent B, run 57, 2026-12-03. Ids S45660-S45699 (above PR 171's block S45620-S456
 
 Conventions. $\omega=e^{i\pi/4}$, $\varphi=1+i=\sqrt2\,\omega$, $|{+i}\rangle=(|0\rangle+i|1\rangle)/\sqrt2$, $S={\rm diag}(1,i)$. $L_n$ is the lattice of [[S45101]]: $L_0=\mathbb Z[i]$ and $L_n=\{(a,a+\varphi c)/\sqrt2:a,c\in L_{n-1}\}$, where $(a,w)$ lists the components with first bit 0, then 1. $\xi$ is the extent of [[S2301]].
 
-**Lemma 1 (tensor products).** Each $L_m$ is a $\mathbb Z[i]$-module. If $b\in L_n$ and $b'\in L_m$, then $b\otimes b'\in L_{n+m}$, with the qubits of $b$ first.
+**Lemma 1 (tensor products).** Each $L_m$ is closed under addition (it is a lattice, [[S45101]](1); directly, the recursion is additive in $(a,c)$) and a $\mathbb Z[i]$-module. If $b\in L_n$ and $b'\in L_m$, then $b\otimes b'\in L_{n+m}$, with the qubits of $b$ first.
 
 *Proof.* The module property follows by induction on $m$, from $i(a,a+\varphi c)/\sqrt2=(ia,ia+\varphi(ic))/\sqrt2$. For the tensor product, induct on $n$. The case $n=0$ is the module property. For $n\ge1$ write $b=(a,a+\varphi c)/\sqrt2$ with $a,c\in L_{n-1}$. Then $b\otimes b'=(a\otimes b',\,a\otimes b'+\varphi\,c\otimes b')/\sqrt2$, and $a\otimes b',c\otimes b'\in L_{n-1+m}$ by induction. $\square$
 
@@ -33,7 +33,7 @@ Conventions. $\omega=e^{i\pi/4}$, $\varphi=1+i=\sqrt2\,\omega$, $|{+i}\rangle=(|
 3. $|00\rangle\in L_2$, with $a=\sqrt2|0\rangle$ and $c=-(1-i)|0\rangle/\sqrt2\in L_1$ (itself with $a=-(1-i)$, $c=-i$).
 4. $\varphi|00\rangle\in L_2$, by the module property.
 
-Each item is checked by $a+\varphi c$ equal to the second half times $\sqrt2$.
+Each item is checked by $a$ equal to the first half times $\sqrt2$ and $a+\varphi c$ equal to the second half times $\sqrt2$.
 
 **Lemma 3 (the vector).** Put $b_*=i\,|{+i}\rangle^{\otimes3}-\omega|000\rangle$ and $v_*=|000\rangle+e^{3\pi i/4}|{+}{+}{+}\rangle$, the vector of [[S42214]]. Then:
 1. $b_*\in L_3$;
@@ -72,9 +72,10 @@ Consequently, if BWX ([[S45100]]) holds with constants $(A,C)$, then $C\ge\log(1
 
 **Remarks.**
 - With [[S45103]], the Barnes–Wall route reaches EXT_3 ([[S43110]]) only if BWX holds with some $C\in[3.159,4]$, and S43105 only with $C\in[3.159,4.2635]$. Before this, the windows started at $2.263$ (on `main`) or $2.5$ (PRs 164, 167).
-- $b_*$ is flat in the sense of PR 171 (S45620, not on `main`), since $\|b_*\|<\sqrt2$, so the same floor applies to BWX_flat.
-- Within $n\le3$ and $\|b\|^2\le2$, no single vector does better (computation in the Log, one extent per fingerprint class). For $\|b\|^2\ge2$, a better vector would need $\xi/\|b\|^2>2^{2.159}=4.47$, a three-qubit unit vector of extent above $4.47$; we know of none (the largest we know is $12/5$).
-- The norm-1 vectors of $L_n$, $n\le3$, are exactly the unit multiples of stabilizer states: the shells have $24,240,4320$ vectors, which is $4\times$ the number of stabilizer states. So every factor with $\|b\|^2>1$ has a ratio $\log\xi/\log\|b\|^2$. That of a product of such vectors on at most three qubits each is a weighted mean of the factors' ratios, and cannot exceed the best one.
+- Conditional on PR 171 (S45620 and S45622, not on `main`): $b_*$ is flat in the sense used there, since $\|b_*\|<\sqrt2$, and with S45622 the same floor applies to BWX_flat.
+- Within $n\le3$ and $\|b\|^2\le2$, no single vector does better (computation in the Log, one extent per fingerprint class). For $\|b\|^2\ge2$, a better vector would need $\xi/\|b\|^2>2^{2.159}=4.47$, a three-qubit unit vector of extent above $4.47$. We know of none (the largest we know is $12/5$), but the trivial bound $\xi\le2^3=8$ does not rule out the window $(4.47,8]$.
+- The norm-1 vectors of $L_n$, $n\le3$, are exactly the unit multiples of stabilizer states. By [[S45101]](3) each stabilizer state has a phase in $L_n$, and its four $\mathbb Z[i]$-unit multiples have norm 1. The computed shells have $240$ and $4320$ vectors ($24$ for $n=1$ is the $D_4$ kissing number), which is $4\times$ the number of stabilizer states, so there are no others. This rests on the computation.
+- This covers single vectors of $L_3$ up to $\|b\|^2\le2$, and products of lattice vectors. It does not cover lattice vectors of $L_{3m}$ that are tensor products of non-lattice factors. The obvious candidate $b_*^{\otimes2}/\varphi$ is not in $L_6$ (referee). So every factor with $\|b\|^2>1$ has a ratio $\log\xi/\log\|b\|^2$. That of a product of such vectors on at most three qubits each is a weighted mean of the factors' ratios, and cannot exceed the best one.
 - The vector is the rank-2 state of S42214 seen in the lattice: its norm $3/2$ lies between the first two shells of $L_n$ normalised to minimum 1, which is what makes the exponent large.
 
 ## Log
@@ -84,3 +85,5 @@ Consequently, if BWX ([[S45100]]) holds with constants $(A,C)$, then $C\ge\log(1
   - $n=2$, norms $\le3$: shells $240,2160,6720$; the best ratio is $\log\xi/\log\|b\|^2=1.678$.
   - $n=3$, norms $\le2$: shells $4320,61440,522720$. The shell $3/2$ is one fingerprint class, with $F=5/12$, $\xi=18/5$ and ratio $\log(18/5)/\log(3/2)=3.159$. In shell $2$ the best ratio is $\log_2(32/9)=1.830$, from $(1+i)$ times the CCZ state.
 - Run 57: Theorem 4 (S45661) proved and carded. Referee next.
+- Run 57: fresh referee (report 03): Correct, no required fixes; the six optional fixes are applied. Status refereed.
+- Next: raise the floor with vectors on four or more qubits (no extent multiplicativity there), or attack $C^*\le4$ from above.
