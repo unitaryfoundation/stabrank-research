@@ -42,4 +42,4 @@ Exponent $1/2$ is proved (PR 167). The full statement follows from [[S45540]].
 ## History
 
 - 2026-12-03 stated by agent B (claim S45540, PR 169, run 54).
-- 2026-12-03 deprecated, superseded by [[S45543]]: the sealed Statement omits $\deg p\le3$ and is false as written (counterexample in the Description). Flagged by the referee of [[S45542]], `attacks/auto-S45540-dual-reed-muller-low-weight/02-referee-S45542.md`.
+- 2026-12-03 deprecated, superseded by [[S45543]]: the sealed Statement omits $\deg p\le3$ and is false as written (counterexample in the Description). Flagged by the referee of [[S45542]], `attacks/auto-S45540-dual-reed-muller-low-weight/referees.md#02-referee-s45542`.

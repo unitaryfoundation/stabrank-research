@@ -11,8 +11,8 @@ uses: []
 assumes: [S45540]
 concludes: [S45543]
 related: [S45100, S45541, S45542]
-proofs: [attacks/auto-S45540-dual-reed-muller-low-weight/01-reduction.md]
-referees: [attacks/auto-S45540-dual-reed-muller-low-weight/03-referee-S45544.md]
+proofs: [attacks/auto-S45540-dual-reed-muller-low-weight/README.md#01-reduction]
+referees: [attacks/auto-S45540-dual-reed-muller-low-weight/referees.md#03-referee-s45544]
 superseded_by:
 tags: [reduction, reed-muller, fidelity, phase-state]
 lean:
