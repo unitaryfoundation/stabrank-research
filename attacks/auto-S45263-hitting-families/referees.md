@@ -1,11 +1,17 @@
-# Referee report on S46100
+# Referee reports
+
+Each section below is one referee's report, moved here unchanged by `scripts/consolidate_round.py` (only the heading levels were shifted).
+
+# 06-referee-s46100
+
+## Referee report on S46100
 
 Card: `ledger/cards/S46100-hitting-families-reduce-to-prime-families-and-substitution-closures-have-linear-extent.md`
 Proof: `attacks/auto-S45263-hitting-families/README.md`, section 04, with Facts 1.1 and 1.2 of section 01. Sections 02, 03 and the agent files 04, 05 were not used. Definition of $\xi$: [[S2301]], $\xi(v)=\Lambda_S(v)^2$, $\Lambda_S(v)=\min\sum_j|c_j|$ over $v=\sum_jc_j|\phi_j\rangle$ with stabilizer states $|\phi_j\rangle$.
 
 **Summary.** Part 1 (reduction, Theorem D, Corollary D1) is proved, up to two wording fixes. Part 2 is proved only for a corrected class: as the card (and README) define substitution, the inserted family $\mathcal G$ is arbitrary, and then the class contains a lifted copy of every hitting family, so the claim of Part 2 would answer [[S45263]] with exponent $C=1$. The induction step applies the hypothesis to $(Q,\mathcal G)$, which is a member of the class only if substitution inserts members of the class. Since the Statement is immutable, the card has to be superseded.
 
-## Steps checked
+### Steps checked
 
 1. **$\xi(|Z|^{-1/2}1_Z)\le\xi_{\rm sub}(Z)$. Correct.** A subcube $Q=\{y:y_R=a\}$ gives $|Q|^{-1/2}1_Q=\bigotimes_{j\in R}|a_j\rangle\otimes|+\rangle^{\otimes([n]\setminus R)}$, a product stabilizer state. From $1_Z=\sum_k\alpha_k1_{Q_k}=\sum_k\alpha_k\sqrt{|Q_k|}\,\big(|Q_k|^{-1/2}1_{Q_k}\big)$ we get $\Lambda_S(1_Z)\le\Lambda_{\rm sub}(1_Z)$, and homogeneity of $\Lambda_S$ gives $\xi(|Z|^{-1/2}1_Z)=\Lambda_S(1_Z)^2/|Z|\le\xi_{\rm sub}(Z)$. The minimum in $\Lambda_{\rm sub}$ exists: it is a feasible LP over the finitely many subcubes, bounded below by $0$.
 
@@ -44,14 +50,14 @@ Proof: `attacks/auto-S45263-hitting-families/README.md`, section 04, with Facts 
 
 17. **Statement versus proof.** Part 1 and its "Hence" match Theorem D and D1, constants included ($6(2c-3)$, $12c+2Ac^C$). The first claim $\xi\le\xi_{\rm sub}$ matches step 1. Part 2 matches only after the class is corrected (step 15). The Description's own words ("every family obtained from bounded ones by substitution", "M2 at it returns the two building blocks") describe the intended class, so this is a definitional slip, but it changes the content of the claim from proved to open.
 
-## Required fixes
+### Required fixes
 
 - **R0 (Part 2, the class).** Deprecate S46100 with `superseded_by` and write a new card whose class requires the inserted family to be a member: "*Substitution* replaces a tile $Q$ of a member $\mathcal F$ with $|\mathcal F|\ge2$ by a member $\mathcal G$ of the class, regarded as a family in the cube $Q$, with $|\mathcal G|\ge2$", and the base "every family with at most $c_0$ tiles, in any subcube". Make the same change in README section 04, Corollary D2. With this class, step 16 proves Part 2 as stated, with the same $\beta(c_0)$. Part 1 can be kept verbatim in the new card (or split into its own card, which would then be proved as is). The README remark that substitutions into the pinwheel stay in the class remains true for the corrected class if the inserted families are members (e.g. have at most $c_0$ tiles).
 - **R1 (Theorem D, wording).** Replace "never applying M1 to a node produced by M1" by "the one-tile M1 pieces $(B,\{S\})$ are final leaves and are never moved", and replace the sentence on stopped nodes produced by M1 by: a stopped node that is not an M1 piece has span equal to its cube, since M1 is still available to it.
 - **R2 (Theorem D, potential).** "M1 changes neither $P$ nor $F$" is false when $Z\cap S=\emptyset$ and the node $(S,\mathcal F)$ is dropped; say instead that M1 never increases $P$ or $P-F$. Also say that M1 is regarded as shrinking a node in place, so that each of the at most $2c-3$ nodes receives M1 at most once.
 - **R3 (D2 base).** "$(1+\sqrt c)^22^c/(c-1)$ is increasing for $c\ge2$" holds on integers only; state it for integers with the ratio $g(c+1)/g(c)=2\frac{c-1}c\frac{(1+\sqrt{c+1})^2}{(1+\sqrt c)^2}>1$.
 
-## Optional fixes
+### Optional fixes
 
 - O1. In the card's Part 1, say that the $Z_\ell$ are nonempty (so $\xi_{\rm sub}(Z_\ell)$ is defined), and in the "Hence" sentence say "for some $A>0$, $C\ge1$, every $c\ge2$, every $n$, and every prime node with $Z\ne\emptyset$".
 - O2. State in the card or README that $\xi_{\rm sub}$ does not depend on the ambient cube (step 2); every child $(Q,\cdot)$ uses it, and so does uniformity in $n$.
@@ -59,3 +65,49 @@ Proof: `attacks/auto-S45263-hitting-families/README.md`, section 04, with Facts 
 - O4. Write $<6(2c-3)$ or keep $\le$; either is fine.
 
 Verdict: Gap
+
+# 07-referee-s46101
+
+## Referee report on S46101
+
+Card: `ledger/cards/S46101-hitting-families-reduce-to-prime-families-and-families-of-bounded-modular-width-have-linear-extent.md`
+Proof: `attacks/auto-S45263-hitting-families/README.md`, section 04, with Facts 1.1 and 1.2 of section 01. Sections 02, 03 not used. Context: S2301 (extent $\xi=\Lambda_S^2$), S45263 (Q HIT).
+
+### Steps checked
+
+1. **$\xi(|Z|^{-1/2}1_Z)\le\xi_{\rm sub}(Z)$.** For a subcube $Q$, $|Q|^{-1/2}1_Q$ is a product of computational basis states and $|+\rangle$, a stabilizer state. So $1_Z=\sum_k\alpha_k1_{Q_k}=\sum_k\alpha_k\sqrt{|Q_k|}\,\phi_{Q_k}$ gives $\Lambda_S(1_Z)\le\sum_k|\alpha_k|\sqrt{|Q_k|}$; real coefficients are a special case of complex ones. Divide by $\sqrt{|Z|}$ and square. The minimum exists (finite LP, feasible). Subcubes of $B$ are subcubes of $\mathbb F_2^n$, and conversely multiplying a decomposition by $1_B$ maps $Q_k$ to $Q_k\cap B$ (a subcube or empty, not larger), so $\Lambda_{\rm sub}$ is the same whether the $Q_k$ range over subcubes of $B$ or of $\mathbb F_2^n$. **Correct.**
+2. **Gluing.** $\Lambda_{\rm sub}$ is subadditive (concatenate decompositions). For $Z=Z_1\sqcup Z_2$ with both parts nonempty, $(\Lambda_1+\Lambda_2)^2/(|Z_1|+|Z_2|)\le\Lambda_1^2/|Z_1|+\Lambda_2^2/|Z_2|$ (Cauchy–Schwarz in Engel form). An empty part is trivial. By induction it extends to finite partitions. **Correct.**
+3. **One tile, $\xi_{\rm sub}<6$ for every $w\ge1$.** With $x=2^{-w/2}\in(0,2^{-1/2}]$, $1_Z=1_B-1_T$ gives $\xi_{\rm sub}\le(1+x)^2/(1-x^2)=(1+x)/(1-x)$, increasing in $x$, so at most $(1+2^{-1/2})/(1-2^{-1/2})=3+2\sqrt2\approx5.83<6$. This equals the README's $(1+2^{-1/2})^2\cdot2$. **Correct.**
+4. **Fact 1.1.** For $z\in Z\subseteq B$ and each tile $T_i$, $z\in B\setminus T_i$ forces a coordinate $j_i$ fixed by $T_i$ but not by $B$ with $z_{j_i}\ne(a_i)_{j_i}$. The subcube $\{y\in B:y_J=z_J\}$ has codimension at most $c$ in $B$ and misses every tile. So $|Z|/|B|\ge2^{-c}$. **Correct** (also relative to a cube $B$).
+5. **Fact 1.2.** $1_{Z\cap Q}=1_Q-\sum_i1_{T_i\cap Q}$ uses disjointness of the tiles; each $T_i\cap Q$ is a subcube or empty; $\sum_i\sqrt{|T_i\cap Q|}\le\sqrt{c_Q}\sqrt{\sum_i|T_i\cap Q|}\le\sqrt{c_Q|Q|}$. With $Q=B$ and step 4, $\xi_{\rm sub}(Z)\le(1+\sqrt c)^2|B|/|Z|\le(1+\sqrt c)^22^c$. **Correct.**
+6. **Span.** Subcubes are closed under nonempty intersection, so the least subcube $S$ containing the (nonempty) tiles exists and is $\{y\in B:y_J=v_J\}$ as stated. **Correct.**
+7. **M1.** $S\subsetneq B$, so $B\setminus S$ is the zero set of the one-tile node $(B,\{S\})$ with codimension $w\ge1$ (step 3 applies, and the piece is nonempty). $Z\cap S$ is the zero set of $(S,\mathcal F)$, with the same $c$ tiles. Partition of $Z$. The child $(S,\mathcal F)$ has span $S$, so M1 never applies to it again. **Correct.**
+8. **M2.** Outer tiles miss $Q$, so $Z\cap Q=Q\setminus\bigcup\mathcal F_{\rm in}$ and $Z\setminus Q=B\setminus(Q\cup\bigcup\mathcal F_{\rm out})$; $\mathcal F_{\rm out}\cup\{Q\}$ is pairwise disjoint. Children have $|\mathcal F_{\rm in}|\ge2$ and $c-|\mathcal F_{\rm in}|+1\ge2$ tiles, and $(|\mathcal F_{\rm in}|-1)+(c-|\mathcal F_{\rm in}|)=c-1$. **Correct.**
+9. **Theorem D, potential.** Every live non-M1-piece node has $c_v\ge2$ (step 7, step 8), so $P-F=\sum_v(c_v-2)\ge0$, initially $c-2$. M1 with $Z\cap S\ne\emptyset$: $P,F$ unchanged. M1 with $Z\cap S=\emptyset$: $P$ drops by $c_v-1$, $F$ by $1$, so $P-F$ drops by $c_v-2\ge0$. M2, both children nonempty: $P$ same, $F+1$. M2, one child empty: $F$ same, $P$ drops by $\ge1$. Both children empty is impossible because live nodes have $Z_v\ne\emptyset$. So every M2 lowers $P-F$ by at least $1$: at most $c-2$ M2 moves. **Correct.**
+10. **Theorem D, M1 count.** M1 applies only to the initial node and to M2 children (an M1 child has span equal to its cube). There are at most $1+2(c-2)=2c-3$ such nodes, each receives M1 at most once, so at most $2c-3$ M1 pieces. The conclusion is right; the wording "at most $2c-3$ non-M1 nodes" is loose (see required fix R2). **Correct, wording fix.**
+11. **Theorem D, termination and $\sum_\ell(c_\ell-1)\le c-1$.** Moves are finitely many by steps 9, 10. $P$ starts at $c-1$ and never increases; at the end $P=\sum_\ell(c_\ell-1)$. **Correct.**
+12. **Theorem D, primality.** A stopped leaf has $c_\ell\ge2$ and $Z_\ell\ne\emptyset$ (empties are dropped). If it was produced by M1 its span is its cube; otherwise M1 does not apply, so again $S=B$. M2 does not apply, which is exactly the card's condition "no compatible $Q\subsetneq B$ with $2\le|\mathcal F_{\rm in}|\le c-1$". Prime. The zero sets of the leaves and the M1 pieces partition $Z$ (dropped nodes are empty), so step 2 gives $\xi_{\rm sub}(Z)\le6(2c-3)+\sum_\ell\xi_{\rm sub}(Z_\ell)$. If every leaf is dropped the family of prime nodes is empty, which the Statement allows. **Correct.**
+13. **Corollary D1.** $c_\ell\le c$ from $\sum(c_\ell-1)\le c-1$. For $c_\ell\ge2$ and $C\ge1$: $c_\ell^C/(c_\ell-1)=c_\ell^{C-1}\cdot c_\ell/(c_\ell-1)\le2c^{C-1}$. Hence $\sum_\ell Ac_\ell^C\le2Ac^{C-1}(c-1)\le2Ac^C$, and $6(2c-3)\le12c$. **Correct.**
+14. **Class $\mathcal C_{c_0}$ as defined in the card.** The rule requires $(Q,\mathcal G)$ itself to be a member, with $\mathcal G$ a family of disjoint subcubes of $Q$; the result $(B,(\mathcal F\setminus\{Q\})\cup\mathcal G)$ is a node since the other tiles of $\mathcal F$ miss $Q$. The S46100 counterexample (substitute an arbitrary $\mathcal H\times\{0\}$) is excluded, since $(Q,\mathcal H\times\{0\})$ would have to be a member already. The class is proper: every member with more than $c_0$ tiles arises from the rule, hence admits an M2 (step 15), hence is not prime. For instance the pinwheel $\{01{*},{*}01,1{*}0\}$ in $\mathbb F_2^3$ is prime (no coordinate is fixed by all three tiles, and any two tiles share no fixed coordinate with equal value, so every pair spans $B$) and has $3>2$ tiles, so it is not in $\mathcal C_2$. **Correct.**
+15. **Substituted cube is compatible.** Tiles of $\mathcal G$ lie in $Q$; the other tiles of $\mathcal F$ are disjoint from $Q$ and nonempty, so $\mathcal F_{\rm in}=\mathcal G$ exactly. $|\mathcal G|\ge2$, and $c-|\mathcal G|=|\mathcal F|-1\ge1$ gives $|\mathcal G|\le c-1$. $Q\ne B$ because $\mathcal F$ has another nonempty tile disjoint from $Q$. M2 at $Q$ returns $(Q,\mathcal G)$ and $(B,(\mathcal F\setminus\{Q\})\cup\{Q\})=(B,\mathcal F)$, both members with at least $2$ tiles, and $(|\mathcal G|-1)+(|\mathcal F|-1)=c-1$. **Correct.**
+16. **Base case.** For $2\le c\le c_0$, step 5 gives $\xi_{\rm sub}\le(1+\sqrt c)^22^c=h(c)(c-1)$ with $h(c)=(1+\sqrt c)^22^c/(c-1)$. For integers $c\ge2$, $h(c+1)/h(c)=2\frac{(1+\sqrt{c+1})^2}{(1+\sqrt c)^2}\cdot\frac{c-1}{c}\ge2\cdot1\cdot\frac12=1$, so $h(c)\le h(c_0)=\beta(c_0)$. Values $h(2)=4(1+\sqrt2)^2\approx23.3$, $h(3)=4(1+\sqrt3)^2\approx29.9$ check out, and the remark $h'(2)<0$ is right ($\frac{d}{dx}\log h=\frac1{\sqrt x(1+\sqrt x)}+\ln2-\frac1{x-1}\approx-0.014$ at $x=2$) but not needed. **Correct.**
+17. **Structural induction.** Let $\mathcal P$ be the set of members that have fewer than $2$ tiles, or empty zero set, or satisfy the bound. $\mathcal P$ contains every node with at most $c_0$ tiles (step 16) and is closed under the rule: given $(B,\mathcal F),(Q,\mathcal G)\in\mathcal P$ with $|\mathcal F|,|\mathcal G|\ge2$, the two pieces $Z\cap Q$, $Z\setminus Q$ are the zero sets of these two nodes (step 15); a nonempty piece has $\xi_{\rm sub}\le\beta(c_0)(|\cdot|-1)$, an empty one contributes $0$, at least one is nonempty, and step 2 gives $\xi_{\rm sub}(Z)\le\beta(c_0)(c-1)$. Since $\mathcal C_{c_0}$ is the least such class, $\mathcal C_{c_0}\subseteq\mathcal P$. The induction only ever uses the members $(Q,\mathcal G)$ and $(B,\mathcal F)$, never an arbitrary family. **Correct.**
+18. **Statement versus proof.** Constants: $6(2c-3)$, $12c+2Ac^C$ with $C\ge1$, and $\beta(c_0)$ all match. Quantifiers: part 1 for every node with $c\ge2$, $Z\ne\emptyset$; part 2 for every member with $c\ge2$, $Z\ne\emptyset$. Nothing depends on $n$ (steps 1, 4, 5 are dimension-free), so "uniformly in $n$" holds. The first sentence ($\xi\le\xi_{\rm sub}$) is step 1. **Matches**, up to R3 below.
+
+### Errors and gaps
+
+No mathematical error or gap in the proof of the Statement.
+
+### Required fixes (wording only)
+
+- **R1 (card, Evidence).** "found $\xi_{\rm sub}\le c+2$ on every family tested" is false for the `hit_lp.py` data in README section 02: e.g. $5.57>5$ at $c=3$, $7.79>6$ at $c=4$ ($n=7$), $8.86>7$ at $c=5$. The bound $c+2$ holds only for the `hit_part.py` near-tilings; the LP hill-climbing data satisfy $\le2c+1$. Fix: "found $\xi_{\rm sub}\le2c+1$ on every family tested ($\le c+2$ on the near-tilings of `hit_part.py`)".
+- **R2 (README, Theorem D, Counting).** Replace "hence at most $2c-3$ non-M1 nodes, hence at most $2c-3$ M1 pieces" by: "M1 applies only to the initial node and to M2 children, at most $1+2(c-2)=2c-3$ nodes, each at most once; hence at most $2c-3$ M1 pieces." As written, "non-M1 nodes" could include the nodes $(S,\mathcal F)$ produced by M1, which are not counted.
+- **R3 (card, Statement part 1, "Hence").** Add "and $Z\ne\emptyset$" to "every node with $c\ge2$ tiles", since $\xi_{\rm sub}$ is defined only for $Z\ne\emptyset$ (the hypothesis on prime nodes is likewise meant for nonempty zero sets).
+
+### Optional fixes
+
+- README section 04: justify "does not depend on the ambient cube" in one line (multiply a decomposition by $1_B$; step 1). Only the easy direction (subcubes of $Q$ are subcubes of the ambient cube) is used in the proof.
+- README Corollary D2: add the remark of step 14 (members with more than $c_0$ tiles admit an M2, so prime nodes with more than $c_0$ tiles are not members; the pinwheel is prime and not in $\mathcal C_2$), so a reader sees the class is not all hitting families.
+- Card Description: "Products are reducible" is asserted, not proved here; mark it as a remark or give the compatible subcube ($Z_1^c\times\mathbb F_2^{n_2}$ pieces versus $Z_1\times\cdot$ pieces depend on the chosen tiling of the complement).
+
+Verdict: Correct

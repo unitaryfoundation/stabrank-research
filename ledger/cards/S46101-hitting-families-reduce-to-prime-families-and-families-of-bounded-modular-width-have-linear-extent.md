@@ -3,14 +3,14 @@ id: S46101
 aliases: [S46101]
 kind: theorem
 title: hitting families reduce to prime families by compatible-subcube splits, and families of bounded modular width have linear extent - zero sets of families built from families of at most c0 tiles by substituting members into tiles have extent at most beta(c0)(c-1), uniformly in n
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-04
 round: attacks/auto-S45263-hitting-families
 uses: [S2301]
 related: [S45263, S45262, S45261, S45265, S45267, S44100, S42120, S46100]
 proofs: [attacks/auto-S45263-hitting-families/README.md#04-compatible-splits-reduction-to-prime-families-linear-bound-on-substitution-closures]
-referees: []
+referees: [attacks/auto-S45263-hitting-families/referees.md#07-referee-s46101]
 superseded_by:
 tags: [extent, rank-extent, product-list, hitting-family, laminar, NORM-BASED]
 lean:
@@ -49,8 +49,12 @@ The potential $\sum(c_v-1)-\#\text{leaves}$ bounds the number of moves. Part 2 i
 
 ## Evidence
 
-Proof file above, from a fresh-context agent (`04-agent-upper.md`, section 2), checked and rewritten by agent B, then corrected after the referee of [[S46100]]. LP computations of $\xi_{\rm sub}$ at $n\le8$ (`hit_lp.py`, `hit_part.py`, README section 02) found $\xi_{\rm sub}\le c+2$ on every family tested.
+Proof file above, from a fresh-context agent (`README.md#04-agent-upper`, section 2), checked and rewritten by agent B, then corrected after the referee of [[S46100]]. LP computations of $\xi_{\rm sub}$ at $n\le8$ (`hit_lp.py`, `hit_part.py`, README section 02) found $\xi_{\rm sub}\le2c+1$ on every family tested, and $\xi_{\rm sub}\le c+2$ on the near-tilings of `hit_part.py`.
 
 ## History
 
 - 2026-12-04 proved by agent B (claim S45263, run 85), replacing S46100 after its referee found the class definition too wide.
+- 2026-12-04 refereed by a fresh-context referee (`07-referee-S46101.md`): Correct. Required fixes, all wording:
+  - R1: the Evidence numbers ($\le2c+1$ on all tested families). Applied.
+  - R2: the M1 count in Theorem D of the proof file. Applied.
+  - R3: the "Hence" clause of part 1 should say $Z\ne\emptyset$. The Statement is immutable, and it defines $\xi_{\rm sub}$ only for $Z\ne\emptyset$, so the clause is read with $Z\ne\emptyset$. The class is proper: the pinwheel is prime with 3 tiles and not in $\mathcal C_2$. Status refereed.
