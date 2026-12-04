@@ -1,10 +1,16 @@
-# Referee report: S46260
+# Referee reports
+
+Each section below is one referee's report, moved here unchanged by `scripts/consolidate_round.py` (only the heading levels were shifted).
+
+# 04-referee-s46260
+
+## Referee report: S46260
 
 Card: `ledger/cards/S46260-LOWCAP-holds-for-near-symmetric-stabilizer-lists-of-any-length-and-CAP-poly-for-permutation-invariant-spans.md`
-Proof: `attacks/auto-S44260-lowcap/03-agent-enumerators.md`, section 3.4.
+Proof: `attacks/auto-S44260-lowcap/README.md#03-agent-enumerators`, section 3.4.
 Uses: S43700, S43701, Lemmas 2 and 3 of `attacks/auto-S42940-symmetric-capture/README.md`.
 
-## 1. Statement as written
+### 1. Statement as written
 
 $F=\cos^2(\pi/8)=(2+\sqrt2)/4$, $\beta=\log_2(1/F)$, $t_n=|T\rangle^{\otimes n}$, $\mathrm{cap}_V=\|P_Vt_n\|^2$.
 1. $n\ge300$, $0\le J\le n/80$, $r=8J$, stabilizer states $s_1,\dots,s_d$ in $\bigoplus_{j\le J}E_j$, $d$ arbitrary:
@@ -17,11 +23,11 @@ and Corollary 3.6 with the constant $15$; the card's constants are $9$ in both p
 constants follow (they do, see 2.5 and 2.7).
 
 Sources read: the card; S43700; S43701; Lemmas 2, 3 (and 6, Theorem 7) of
-`attacks/auto-S42940-symmetric-capture/README.md`; section 3.4 of `03-agent-enumerators.md`.
+`attacks/auto-S42940-symmetric-capture/README.md`; section 3.4 of `README.md#03-agent-enumerators`.
 
-## 2. Step-by-step check
+### 2. Step-by-step check
 
-### 2.1 Lemma 3.4 (symmetrisation). Correct.
+#### 2.1 Lemma 3.4 (symmetrisation). Correct.
 $\mathrm{cap}_V=\sup_{0\ne w\in V}|\langle w|t_n\rangle|^2/\|w\|^2$. Since $\Pi t_n=t_n$ and $\Pi$ is self-adjoint,
 $\langle w|t_n\rangle=\langle\Pi w|t_n\rangle$. If $\Pi w=0$ the ratio is $0$; otherwise $\|\Pi w\|\le\|w\|$ gives
 ratio $\le|\langle\Pi w|t_n\rangle|^2/\|\Pi w\|^2\le\mathrm{cap}_{\Pi V}$. Only this inequality and monotonicity
@@ -30,7 +36,7 @@ $\mathrm{cap}_{\Pi V}=\mathrm{cap}_{\bar V}$ is also right: $\bar V$ is invarian
 $\mathrm{cap}_{\bar V}=\mathrm{cap}_{\bar V\cap\mathrm{Sym}}$; $\Pi\in\mathbb C[S_n]$ maps $\bar V$ into $\bar V\cap\mathrm{Sym}$
 and fixes $\bar V\cap\mathrm{Sym}$, so $\bar V\cap\mathrm{Sym}=\Pi\bar V=\mathrm{span}\{\Pi\pi w\}=\Pi V$. Not needed for the card.
 
-### 2.2 S43700(3) applies and gives $|R|\le8J$. Correct.
+#### 2.2 S43700(3) applies and gives $|R|\le8J$. Correct.
 S43700(3) needs $n\ge6$ and $16J(n+1)/n\le n/2$, and its last sentence gives $|R|\le8J$ when $J\le n/64$, $n\ge6$.
 With $n\ge300$, $J\le n/80$: $16J(n+1)/n\le(n+1)/5\le n/2$ and $n/80\le n/64$. Each $s_i\in\bigoplus_{j\le J}E_j$
 is exactly the hypothesis of S43700 with this $J$. So each $s_i=|0_\sigma\rangle^{\otimes B}\phi_0+|1_\sigma\rangle^{\otimes B}\phi_1$
@@ -38,7 +44,7 @@ with $\sigma=\sigma_i$ and $|R_i|\le8J=r$. (Independent check of the $8J$: from 
 $|B|\ge n-(n+1)/5$ here and $|R||B|\le2N\le4J(n+1)$, so $|R|\le20J(n+1)/(4n-1)\le8J$ for $n\ge2$.)
 For $J=0$, $R=\emptyset$. $B\ne\emptyset$ since $|B|\ge n-(n+1)/5>0$.
 
-### 2.3 Symmetrised states lie in the stated Dicke spans. Correct.
+#### 2.3 Symmetrised states lie in the stated Dicke spans. Correct.
 In the $\sigma$-basis every support string of $s_i$ is constant on $B$, so its weight lies in
 $[0,|R_i|]\cup[|B|,n]\subseteq K=[0,r]\cup[n-r,n]$. A qubit permutation maps $\sigma$-basis strings to
 $\sigma$-basis strings of the same weight, and $\Pi|x_\sigma\rangle=\binom n{|x|}^{-1/2}D^\sigma_{|x|}$. Hence
@@ -46,7 +52,7 @@ $\Pi s_i\in U_{\sigma_i}=\mathrm{span}\{D^\sigma_k:k\in K\}$ and $\Pi V\subseteq
 $\Pi$ commutes with $U^{\otimes n}$ is true but unnecessary.) Since $r\le n/10<n/2$, the two intervals of $K$ are
 disjoint and $|K|=2(r+1)$, so $U$ has a spanning set of $m=6(r+1)$ unit vectors.
 
-### 2.4 Cross-basis overlaps and Gershgorin. Correct.
+#### 2.4 Cross-basis overlaps and Gershgorin. Correct.
 The $\pm1$ eigenbases of $X,Y,Z$ on one qubit are mutually unbiased, so for $\sigma\ne\tau$ every pair of
 $n$-qubit basis strings has $|\langle x_\sigma|y_\tau\rangle|=2^{-n/2}$. Expanding
 $D^\sigma_k=\binom nk^{-1/2}\sum_{|x|=k}|x_\sigma\rangle$ gives
@@ -59,13 +65,13 @@ $\lambda_{\min}(\Gamma)\ge1-4(r+1)\binom nr2^{-n/2}\ge1-\epsilon$ with the proof
 $|\langle u|t_n\rangle|^2\le\|c\|^2\sum_\alpha|\langle e_\alpha|t_n\rangle|^2$ and $\|u\|^2=c^*\Gamma c\ge(1-\epsilon)\|c\|^2$,
 so $\mathrm{cap}_U\le(1-\epsilon)^{-1}\sum_\alpha|\langle e_\alpha|t_n\rangle|^2$.
 
-### 2.5 Numerics for $\epsilon$. Correct.
+#### 2.5 Numerics for $\epsilon$. Correct.
 $r=8J\le n/10$, so $\binom nr\le2^{H(r/n)n}\le2^{H(0.1)n}$ with $H(0.1)=0.46900$ ($\le0.469$). Hence
 $\epsilon\le g(n):=6(\frac n{10}+1)2^{-0.031n}$. $\frac d{dn}\ln g=\frac1{n+10}-0.031\ln2=\frac1{n+10}-0.02149<0$
 for $n>37$, so $g$ is decreasing on $n\ge300$. $g(300)=186\cdot2^{-9.3}=186/630.3=0.2951\le0.3$.
 Thus $6/(1-\epsilon)\le6/0.7=8.571\le9$, and with 2.6 the constant $9(r+1)$ of the card follows.
 
-### 2.6 Overlaps with $t_n$, including $k\in[n-r,n]$. Correct.
+#### 2.6 Overlaps with $t_n$, including $k\in[n-r,n]$. Correct.
 With $a_0=\langle0_\sigma|T\rangle$, $a_1=\langle1_\sigma|T\rangle$:
 $\langle D^\sigma_k|t_n\rangle=\binom nk^{-1/2}\sum_{|x|=k}a_0^{n-k}a_1^k=\binom nk^{1/2}a_0^{n-k}a_1^k$, so
 $|\langle D^\sigma_k|t_n\rangle|^2=\binom nkp^{n-k}(1-p)^k$, $p=|a_0|^2$. Direct computation: $Z$: $p=\frac12$;
@@ -76,7 +82,7 @@ With $m=6(r+1)$ terms: $\sum_\alpha|\langle e_\alpha|t_n\rangle|^2\le6(r+1)\bino
 $\mathrm{cap}_V\le\mathrm{cap}_{\Pi V}\le\mathrm{cap}_U\le\frac{6}{1-\epsilon}(r+1)\binom nrF^n\le9(r+1)\binom nrF^n$.
 Part 1, first claim: proved.
 
-### 2.7 The $J\le n/240$ consequence and entropy numerics. Correct.
+#### 2.7 The $J\le n/240$ consequence and entropy numerics. Correct.
 $J\le n/240\le n/80$, so part 1 applies; $r=8J\le n/30\le n/2$, so $r+1\le\frac n{30}+1$ and
 $\binom nr\le2^{H(r/n)n}\le2^{H(1/30)n}$ ($H$ increasing on $[0,\frac12]$). Hence
 $\mathrm{cap}_V\le9(\frac n{30}+1)2^{H(1/30)n}F^n=9(\frac n{30}+1)2^{-(\beta-H(1/30))n}$.
@@ -86,7 +92,7 @@ $\beta=0.1583472/0.6931472=0.2284467$. $H(1/30)=\frac{\log_230}{30}+\frac{29}{30
 enough). The proof file's Corollary 3.6 writes the constant $15$; the card's $9$ is the sharper one and is
 what Theorem 3.5 (with 2.5) gives. Part 1, second claim: proved.
 
-### 2.8 Schur-Weyl dimension bound (README Lemma 3). Correct.
+#### 2.8 Schur-Weyl dimension bound (README Lemma 3). Correct.
 $(\mathbb C^2)^{\otimes n}=\bigoplus_jS_j\otimes V_j$ with $f_j=\binom nj-\binom n{j-1}$. Using
 $\binom n{j-1}=\binom nj\frac j{n-j+1}$, $f_j=\binom nj\frac{n-2j+1}{n-j+1}$. For $j\le n/2$: $n-2j+1\ge1$ and
 $n-j+1\le n+1$, so $f_j\ge\binom nj/(n+1)$; and $\frac{n-2j+1}{n-j+1}\ge\frac12\iff n+1\ge3j$, true for $j\le n/80$,
@@ -95,7 +101,7 @@ $\mathbb C[S_n]$, so $0\ne P_{E_J}s_1\in W\cap E_J$; this is a nonzero invariant
 of the form $S_J\otimes M$ with $M\ne0$, so $D\ge f_J$. Here $J$ is the largest $j$ with $P_{E_j}s_i\ne0$ over the
 list, so every $s_i\in\bigoplus_{j\le J}E_j$, which is the hypothesis of part 1.
 
-### 2.9 Part 2, all cases. Correct.
+#### 2.9 Part 2, all cases. Correct.
 *$W=0$:* trivial ($0\le0$). Otherwise $D\ge1$. A spanning list of stabilizer states exists and lies in $W$.
 *$n<300$:* $\mathrm{cap}\le1$ and $F^{-n}\le F^{-299}=2^{68.31}<2^{70}$, so $1\le2^{70}F^n\le2^{70}D^9F^n$.
 (The proof file writes $F^{-300}=2^{68.6}$; the true value is $2^{68.53}$. Harmless.)
@@ -109,7 +115,7 @@ $144.6-9\log_2301=144.6-74.1>0$, and $0.482n-9\log_2(n+1)$ is increasing for $n\
 $\binom nJ\ge(n/J)^J$); $\binom nJ\le2f_J\le2D$ by 2.8; and $D\ge\frac12\binom nJ\ge\frac n2\ge\frac n{10}+1\ge r+1$
 for $n\ge3$. So $\mathrm{cap}\le9\cdot2^8D^9F^n=2304\,D^9F^n\le2^{70}D^9F^n$. Part 2: proved.
 
-## 3. Required fixes
+### 3. Required fixes
 
 All are wording only; none affects the Statement.
 
@@ -131,6 +137,6 @@ All are wording only; none affects the Statement.
 No gaps. Every constant in the Statement ($n\ge300$, $J\le n/80$, $9(r+1)$, $J\le n/240$ with $9(\frac n{30}+1)$,
 $\beta-H(1/30)=0.01760>0.0175$, $2^{70}D^9F^n$ for all $n\ge1$ including $J=0$ and $n<300$) is justified.
 
-## 4. Verdict
+### 4. Verdict
 
 Verdict: Correct

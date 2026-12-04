@@ -9,8 +9,8 @@ date: 2026-12-04
 round: attacks/auto-S44260-lowcap
 uses: [S0040, S43700, S43701]
 related: [S44260, S42940, S43703, S41673]
-proofs: [attacks/auto-S44260-lowcap/03-agent-enumerators.md#34-symmetrization-a-proof-for-near-symmetric-lists-of-any-length]
-referees: [attacks/auto-S44260-lowcap/04-referee-S46260.md]
+proofs: [attacks/auto-S44260-lowcap/README.md#34-symmetrization-a-proof-for-near-symmetric-lists-of-any-length]
+referees: [attacks/auto-S44260-lowcap/referees.md#04-referee-s46260]
 superseded_by:
 tags: [T-state, capture, approximate-rank, symmetric-subspace, lower-bound]
 lean:
