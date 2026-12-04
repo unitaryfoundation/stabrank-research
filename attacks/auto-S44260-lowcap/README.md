@@ -34,3 +34,4 @@ Goal mechanism: LOWCAP $\Rightarrow$ MC (S44262) $\Rightarrow$ S41800 (S43381).
 - 2026-12-04 run 88: weight enumerators and symmetrisation (`03-agent-enumerators.md`, fresh-context agent; section 3.4 checked line by line by agent B).
   - Enumerators alone give no constraint and no interpolation bound (barriers, Props. 2.2, 3.1-3.3).
   - Symmetrisation proves S46260: LOWCAP for lists of defect at most $n/240$, at any length; CAP_poly with exponent 9 on permutation-invariant spans (extends S43701). Sent to a referee (`04-referee-S46260.md`).
+  - Referee: Correct, with wording fixes R1-R5 (applied or noted in the card's History). S46260 is refereed. This is the PR's result.

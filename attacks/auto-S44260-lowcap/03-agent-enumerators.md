@@ -133,9 +133,10 @@ $\ \mathrm{cap}_V(v)\le\mathrm{cap}_{\Pi V}(v)=\mathrm{cap}_{\bar V}(v)$.
 `attacks/auto-S42940-symmetric-capture/README.md` $\mathrm{cap}_{\bar V}(v)=\mathrm{cap}_{\bar V\cap\mathrm{Sym}}(v)$; and $\bar V\cap\mathrm{Sym}=\Pi\bar V$ ($\Pi$ maps the
 invariant $\bar V$ into $\bar V\cap\mathrm{Sym}$ and fixes it), while $\Pi\bar V=\mathrm{span}\{\Pi\pi w\}=\Pi V$. $\square$
 
-**Theorem 3.5 (near-symmetric lists; complete).** Let $n\ge300$, $0\le J\le n/80$, $r=8J$, and let $s_1,\dots,s_d$ ($d$ arbitrary)
+**Theorem 3.5 (near-symmetric lists; complete).** Let $n\ge300$, let $J$ be an integer with $0\le J\le n/80$ (the defects are integers, so a real bound may be replaced by its floor), $r=8J$, and let $s_1,\dots,s_d$ ($d$ arbitrary)
 be stabilizer states with defect $J(s_i)\le J$, i.e. $s_i\in\bigoplus_{j\le J}E_j$. Then for $V=\mathrm{span}\{s_i\}$
-$$\mathrm{cap}_V(v)\le\frac{6(r+1)\binom nr F^n}{1-\epsilon},\qquad \epsilon=6(r+1)\tbinom nr2^{-n/2}\le0.3 .$$
+$$\mathrm{cap}_V(v)\le\frac{6(r+1)\binom nr F^n}{1-\epsilon}\le9(r+1)\tbinom nrF^n,\qquad \epsilon=6(r+1)\tbinom nr2^{-n/2}\le0.3 .$$
+(Referee note R4: each Gram row has at most $4(r+1)$ off-diagonal entries, so $6(r+1)$ in $\epsilon$ is a loose but valid count.)
 *Proof.* (1) By S43700(3) (hypotheses: $n\ge6$, $16J(n+1)/n\le n/2$, $J\le n/64$), $s_i=|0_\sigma\rangle^{\otimes B}\phi_0+|1_\sigma\rangle^{\otimes B}\phi_1$
 with $\sigma=\sigma_i\in\{X,Y,Z\}$ and $|[n]\setminus B|\le r$. In the $\sigma$-basis every string in its support has weight in
 $K=[0,r]\cup[n-r,n]$. $\Pi$ commutes with $U^{\otimes n}$ and preserves $\sigma$-weight, so $\Pi s_i\in U_\sigma:=\mathrm{span}\{D^\sigma_k:k\in K\}$.
@@ -150,12 +151,12 @@ term is $\le\binom nrF^n$, and there are $\le6(r+1)$ terms.
 equals $0.295$ at $n=300$. $\square$
 
 **Corollary 3.6 (LOWCAP for near-symmetric lists; complete).** If every $s_i$ has defect $\le n/240$, then for $n\ge300$
-$\mathrm{cap}_V(v)\le15(\frac n{30}+1)2^{H(1/30)n}F^n\le2^{-(0.0176-o(1))n}$, *with no bound on the list length*.
+$\mathrm{cap}_V(v)\le9(\frac n{30}+1)2^{H(1/30)n}F^n\le2^{-(0.0176-o(1))n}$, *with no bound on the list length*.
 ($H(1/30)=0.2109<\beta=0.22845$.)
 
 **Corollary 3.7 (CAP_poly on all permutation-invariant stabilizer spans; complete).** Let $W$ be an $S_n$-invariant
 subspace spanned by stabilizer states, $D=\dim W$. Then $\mathrm{cap}_W(v)\le2^{70}D^9F^n$.
-*Proof.* $n<300$: $\mathrm{cap}\le1\le F^{-300}F^n$ and $F^{-300}=2^{68.6}$. $n\ge300$: pick a spanning list of stabilizer states in $W$
+*Proof.* $n<300$: $\mathrm{cap}\le1\le F^{-299}F^n$ and $F^{-299}=2^{68.31}$. $n\ge300$: pick a spanning list of stabilizer states in $W$
 and let $J$ be the largest defect among them, attained by $s_1$. $P_{E_J}$ lies in the group algebra, so $0\ne P_{E_J}s_1\in W$
 and $W\supseteq$ a copy of the Specht module $S_J$: $D\ge f_J\ge\binom nJ/(n+1)$, and $D\ge\frac12\binom nJ$ when $J\le n/64$
 (Lemma 3 of the README). *Case $J>n/80$:* with $j_0=\lceil n/80\rceil$, $\binom nJ\ge\binom n{j_0}\ge(n/j_0)^{j_0}\ge80^{n/80}\ge2^{0.079n}$
