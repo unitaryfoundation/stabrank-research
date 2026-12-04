@@ -61,6 +61,7 @@ _no live reduction card names it_
 - [[S45740-two-term-Barnes-Wall-vectors-have-norm-0-1-or-at-least-3-2-and-extent-at-most-4|S45740]] **refereed** two-term Barnes-Wall vectors - a sum of two stabilizer vectors of L_n has squared norm 0, 1 or at least 3/2, extent at most 4, and at norm 3/2 is v_*, its conjugate or |0000>-|++++> up to Cliffords (extent 18/5 or 4) (theorem, priority high)
 - [[S45741-BWX-holds-with-A-1-and-C-log4-over-log1.5-on-tensor-products-of-two-term-Barnes-Wall-vectors|S45741]] **refereed** BWX holds with A = 1 and C = log 4 / log(3/2) = 3.419 on tensor products of stabilizer and two-term Barnes-Wall vectors, so tensor powers of such vectors cannot show C* > 3.419 (theorem, priority high)
 - [[S45743-tensor-powers-of-0000-minus-plus-plus-plus-plus-force-BWX-exponent-at-least-log4-over-log1.5|S45743]] **refereed** tensor powers of b_0 = |0000> - |++++> lie in L_4m with squared norm (3/2)^m and extent 4^m, so the BWX exponent satisfies C >= log 4 / log(3/2) = 3.419, sharp for products of two-term vectors (theorem, priority high)
+- [[S45901-Barnes-Wall-vectors-of-norm-at-most-3-2-are-stabilizer-or-two-term-and-satisfy-BWX-with-A-1|S45901]] **refereed** every Barnes-Wall vector of squared norm 1 is a stabilizer vector and every one of squared norm 3/2 is two-term, for every n; so the 3/2 shell is v_*, its conjugate or |0000>-|++++> up to Cliffords, and BWX holds with A = 1 and C = log4/log(3/2) on products of lattice vectors of norm at most 3/2 (theorem, priority high)
 
 ## Dead ends nearby
 
@@ -72,5 +73,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2496 cards; by this card's tags: [[object-S0001--extent|extent]] (121)
+- [[object-S0001]] stabilizer rank chi and the T state: 2500 cards; by this card's tags: [[object-S0001--extent|extent]] (123)
 

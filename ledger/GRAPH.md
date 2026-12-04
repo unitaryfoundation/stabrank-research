@@ -3429,6 +3429,10 @@ graph LR
   S45781["S45781 NW is false - for every gamma ‹ 1/2 and every K ≥ 12 with K › 1/(1-2 gamma), RM(3,n)-perp has more than C^W 2^(gamma W n) codewords of some weight W ≤ K n, for every C and all large n"]:::refereed
   S45782["S45782 Conj NW_K - for every K there is gamma_K ‹ 1/2 with at most C_K^w 2^(gamma_K w n) codewords of weight w ≤ K n in RM(3,n)-perp"]:::open
   S45783["S45783 reduction - NW_K (S45782) implies RCF1 (S45543), by the moment method of S45544 run at the single value K = 3/epsilon^2 for each epsilon"]:::refereed
+  S45860["S45860 Every list of k unit stabilizer states has a frame of at most 2^(50 sqrt(k) log2(2k)) unit stabilizer states with Gram eigenvalues in [1/2, 3/2], uniformly in n - heavy Pauli splits are lossless and far classes glue"]:::refereed
+  S45900["S45900 Pauli descent on the Barnes-Wall lattice - for a Pauli Q, (I + eta R) P_- b lies in L_n with squared norm 2||P_- b||^2 and, for suitable R and eta, is strictly closer to b than ||b||; Paulis with |‹b,Qb›| = ||b||^2 for 2^n - 1 values of Q force b to be a Gaussian-integer multiple of a lattice stabilizer vector"]:::refereed
+  S45901["S45901 every Barnes-Wall vector of squared norm 1 is a stabilizer vector and every one of squared norm 3/2 is two-term, for every n; so the 3/2 shell is v_*, its conjugate or |0000›-|++++› up to Cliffords, and BWX holds with A = 1 and C = log4/log(3/2) on products of lattice vectors of norm at most 3/2"]:::refereed
+  S45940["S45940 Barrier - for m ≥ 3 and ceil(2 log2 k) ≤ m/2 there are k distinct single-class CSS states on m qubits, all within distance ceil(2 log2 k) of one Lagrangian, with no Pauli fixing (m+2)/log2 k of them; the heavy-vector count of S45860 is sharp up to a constant factor, and the eigenstate count of a Pauli split cannot be a fraction of every list"]:::refereed
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -35612,6 +35616,41 @@ graph LR
   S45781 -.-> S45783
   S45782 ==> S45783
   S45783 ==> S45543
+  S0001 --> S45860
+  S44620 --> S45860
+  S45180 --> S45860
+  S45300 --> S45860
+  S44101 -.-> S45860
+  S43742 -.-> S45860
+  S45301 -.-> S45860
+  S45700 -.-> S45860
+  S2301 -.-> S45860
+  S39565 -.-> S45860
+  S44102 -.-> S45860
+  S45420 -.-> S45860
+  S43860 -.-> S45860
+  S45101 --> S45900
+  S45100 -.-> S45900
+  S45740 -.-> S45900
+  S45901 -.-> S45900
+  S45900 --> S45901
+  S45101 --> S45901
+  S45740 --> S45901
+  S45741 --> S45901
+  S2301 --> S45901
+  S45100 -.-> S45901
+  S45743 -.-> S45901
+  S45660 -.-> S45901
+  S0001 --> S45940
+  S44620 --> S45940
+  S45860 --> S45940
+  S44101 -.-> S45940
+  S45860 -.-> S45940
+  S45420 -.-> S45940
+  S45180 -.-> S45940
+  S45301 -.-> S45940
+  S45700 -.-> S45940
+  S44060 -.-> S45940
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000
