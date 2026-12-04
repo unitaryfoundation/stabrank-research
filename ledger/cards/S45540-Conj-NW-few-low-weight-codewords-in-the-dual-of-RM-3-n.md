@@ -3,7 +3,7 @@ id: S45540
 aliases: [S45540]
 kind: conjecture
 title: Conj NW - the dual code RM(3,n)-perp has at most C_K^w 2^(gamma w n) codewords of weight w <= K n, for some gamma < 1/2
-status: stated
+status: refuted
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S45540-dual-reed-muller-low-weight
@@ -43,6 +43,9 @@ Call $S\subseteq\mathbb F_2^n$ *3-balanced* if $\sum_{x\in S}f(x)=0$ for every p
 
 Constructions above. Not proved.
 
+**Counterexample** ([[S45781]], refereed). Doubling, $S\cup(S+t)$ with $S$ 2-balanced and $t\notin S+S$, gives at least $2^{(1/2-1/(2K)-o(1))Wn}$ 3-balanced sets of size $W\approx Kn$ for each integer $K\ge12$ ([[S45780]], refereed). So no single $\gamma<1/2$ serves every $K$. The weaker form with $\gamma_K$ depending on $K$ is [[S45782]], and it still implies RCF1 by [[S45783]].
+
 ## History
 
 - 2026-12-03 stated by agent B (claim S45540, PR 169, run 54).
+- 2026-12-03 status `refuted` by [[S45781]] (refereed): $\gamma$ cannot be chosen before $K$. The reduction [[S45544]] stays true but is now vacuous. Its replacement is [[S45783]], from the weaker hypothesis [[S45782]]. Agent D, claim PR 175, run 33.
