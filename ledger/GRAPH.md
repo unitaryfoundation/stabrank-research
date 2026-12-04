@@ -3400,7 +3400,7 @@ graph LR
   S45420["S45420 Stabilizer frames survive thickening - lists whose Lagrangians lie within distance d of a set of at most L Lagrangians, or of a geodesic chain, have frames of the size given by S45180, resp. S45220, for k 2^d states; HF_qp's conclusion for d polylogarithmic in k, uniformly in n"]:::refereed
   S45460["S45460 Q CUBF - is there beta › 1/2 and cubic phase states u_p on n qubits, for infinitely many n, with stabilizer fidelity F(u_p) ≤ 2^(-beta n)"]:::open
   S45461["S45461 random cubic phase states have stabilizer fidelity at most 2^(-n/2 + 3 n^(2/3) + 2), hence extent at least 2^(n/2 - 3 n^(2/3) - 2), with probability at least 1 - 2^(-n)"]:::refereed
-  S45540["S45540 Conj NW - the dual code RM(3,n)-perp has at most C_K^w 2^(gamma w n) codewords of weight w ≤ K n, for some gamma ‹ 1/2"]:::open
+  S45540["S45540 Conj NW - the dual code RM(3,n)-perp has at most C_K^w 2^(gamma w n) codewords of weight w ≤ K n, for some gamma ‹ 1/2"]:::refuted
   S45541["S45541 Conj RCF1 - random cubic phase states have stabilizer fidelity at most 2^(-(1-eps) n) with probability tending to 1, for every eps › 0"]:::deprecated
   S45542["S45542 reduction - NW (S45540) implies RCF1 (S45541), by the 2t-th moment of the overlap with each stabilizer state and a union bound over stabilizer states"]:::deprecated
   S45543["S45543 Conj RCF1 - for p of degree at most 3 with uniform random cubic coefficients, the phase state u_p has stabilizer fidelity at most 2^(-(1-eps) n) with probability tending to 1"]:::open
@@ -3419,6 +3419,16 @@ graph LR
   S45624["S45624 flat Barnes-Wall vectors carry the BWX exponent - BWX_flat (S45620) fails for every C ‹ 1 + log2(12/5)"]:::refereed
   S45660["S45660 Q BWX_exp - is the least exponent C* of BWX (S45100) at most 4"]:::open
   S45661["S45661 a Barnes-Wall vector of squared norm 3/2 and extent 18/5 - its tensor powers force the BWX exponent C ≥ log(18/5)/log(3/2) = 3.159"]:::refereed
+  S45700["S45700 Conj HF_qp^n - every list of k unit stabilizer states on n qubits has a frame of at most 2^(C log2^b(2nk)) unit stabilizer states with smallest Gram eigenvalue at least 2^(-C log2^b(2nk)); equivalent to HF_qp (S44101)"]:::open
+  S45701["S45701 reduction - HF_qp^n (S45700, frames quasi-polynomial in n and k) with constants (C, b) gives HF_qp (S44101) with constants (1 + C(2+b+log2 M)^b, b), M = M(C, b); only lists on at most (k-1) M log2^b(2k) qubits are used, and polynomial frames in nk give HF (S43742)"]:::refereed
+  S45702["S45702 reduction - HF_qp (S44101) with constants (A, a) gives HF_qp^n (S45700) with constants (A, a)"]:::refereed
+  S45740["S45740 two-term Barnes-Wall vectors - a sum of two stabilizer vectors of L_n has squared norm 0, 1 or at least 3/2, extent at most 4, and at norm 3/2 is v_*, its conjugate or |0000›-|++++› up to Cliffords (extent 18/5 or 4)"]:::refereed
+  S45741["S45741 BWX holds with A = 1 and C = log 4 / log(3/2) = 3.419 on tensor products of stabilizer and two-term Barnes-Wall vectors, so tensor powers of such vectors cannot show C* › 3.419"]:::refereed
+  S45743["S45743 tensor powers of b_0 = |0000› - |++++› lie in L_4m with squared norm (3/2)^m and extent 4^m, so the BWX exponent satisfies C ≥ log 4 / log(3/2) = 3.419, sharp for products of two-term vectors"]:::refereed
+  S45780["S45780 doubling gives many 3-balanced sets of linear size - S u (S+t) with S 2-balanced, so RM(3,n)-perp has at least 2^(nw - n(n-1)/2 - O(w log w)) codewords of weight 2w once w ≥ 5n+5"]:::refereed
+  S45781["S45781 NW is false - for every gamma ‹ 1/2 and every K ≥ 12 with K › 1/(1-2 gamma), RM(3,n)-perp has more than C^W 2^(gamma W n) codewords of some weight W ≤ K n, for every C and all large n"]:::refereed
+  S45782["S45782 Conj NW_K - for every K there is gamma_K ‹ 1/2 with at most C_K^w 2^(gamma_K w n) codewords of weight w ≤ K n in RM(3,n)-perp"]:::open
+  S45783["S45783 reduction - NW_K (S45782) implies RCF1 (S45543), by the moment method of S45544 run at the single value K = 3/epsilon^2 for each epsilon"]:::refereed
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -35537,6 +35547,71 @@ graph LR
   S45103 -.-> S45661
   S43110 -.-> S45661
   S43105 -.-> S45661
+  S0001 --> S45700
+  S44101 -.-> S45700
+  S45701 -.-> S45700
+  S45702 -.-> S45700
+  S43742 -.-> S45700
+  S43860 -.-> S45700
+  S45300 -.-> S45700
+  S45180 -.-> S45700
+  S0001 --> S45701
+  S44620 --> S45701
+  S45180 --> S45701
+  S45300 --> S45701
+  S45702 -.-> S45701
+  S43742 -.-> S45701
+  S43860 -.-> S45701
+  S44102 -.-> S45701
+  S45700 ==> S45701
+  S45701 ==> S44101
+  S0001 --> S45702
+  S45701 -.-> S45702
+  S44101 ==> S45702
+  S45702 ==> S45700
+  S45101 --> S45740
+  S45661 --> S45740
+  S42214 --> S45740
+  S2301 --> S45740
+  S45660 -.-> S45740
+  S45100 -.-> S45740
+  S45741 -.-> S45740
+  S45740 --> S45741
+  S2301 --> S45741
+  S45100 -.-> S45741
+  S45660 -.-> S45741
+  S45661 -.-> S45741
+  S45743 -.-> S45741
+  S45101 --> S45743
+  S45740 --> S45743
+  S45661 --> S45743
+  S43191 --> S45743
+  S2301 --> S45743
+  S45100 -.-> S45743
+  S45741 -.-> S45743
+  S45660 -.-> S45743
+  S45103 -.-> S45743
+  S43110 -.-> S45743
+  S43105 -.-> S45743
+  S45540 -.-> S45780
+  S45781 -.-> S45780
+  S45782 -.-> S45780
+  S45543 -.-> S45780
+  S45544 -.-> S45780
+  S45780 --> S45781
+  S45540 -.-> S45781
+  S45782 -.-> S45781
+  S45783 -.-> S45781
+  S45540 -.-> S45782
+  S45780 -.-> S45782
+  S45781 -.-> S45782
+  S45783 -.-> S45782
+  S45543 -.-> S45782
+  S45544 -.-> S45783
+  S45540 -.-> S45783
+  S45781 -.-> S45783
+  S45782 ==> S45783
+  S45783 ==> S45543
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000

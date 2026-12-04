@@ -62,6 +62,7 @@ _no live card lists it in `uses`_
 - [[S45342-BWX-bounds-the-extent-of-low-degree-phase-states-and-forces-C-at-least-1-plus-3-alpha|S45342]] **refereed** reduction - BWX (S45100) with constants (A,C) implies xi(u_p) <= A 2^((C-1) j_r(n)) for degree-r phase states; a cubic family with xi >= 2^(alpha n - o(n)) forces C >= 1 + 3 alpha (theorem)
 - [[S45660-Q-BWX-exp-least-exponent-of-the-Barnes-Wall-extent-conjecture|S45660]] **open** Q BWX_exp - is the least exponent C* of BWX (S45100) at most 4 (question, priority high)
 - [[S45661-a-Barnes-Wall-vector-of-norm-3-2-and-extent-18-5-forces-BWX-exponent-at-least-3.159|S45661]] **refereed** a Barnes-Wall vector of squared norm 3/2 and extent 18/5 - its tensor powers force the BWX exponent C >= log(18/5)/log(3/2) = 3.159 (theorem, priority high)
+- [[S45743-tensor-powers-of-0000-minus-plus-plus-plus-plus-force-BWX-exponent-at-least-log4-over-log1.5|S45743]] **refereed** tensor powers of b_0 = |0000> - |++++> lie in L_4m with squared norm (3/2)^m and extent 4^m, so the BWX exponent satisfies C >= log 4 / log(3/2) = 3.419, sharp for products of two-term vectors (theorem, priority high)
 
 ## Dead ends nearby
 
@@ -73,5 +74,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2490 cards; by this card's tags: [[object-S0001--extent|extent]] (117), [[object-S0001--rank-extent|rank-extent]] (66)
+- [[object-S0001]] stabilizer rank chi and the T state: 2496 cards; by this card's tags: [[object-S0001--extent|extent]] (121), [[object-S0001--rank-extent|rank-extent]] (67)
 

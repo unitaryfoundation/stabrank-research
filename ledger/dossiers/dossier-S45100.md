@@ -19,6 +19,9 @@ Methods already tried on this card that did not settle it. Read the notes before
 - 2026-12-03 **stalled** `attacks/auto-S45100-cubic-phase-depth/README.md#02-consequence`: refuting BWX with phase states of low degree. These states lie in $L_n$ after multiplication by $\varphi^{\lfloor n/3\rfloor}$ (S45340). So BWX gives $\xi(u_p)\le A2^{(C-1)\lfloor n/3\rfloor}$ for cubic phase states (S45342), and a cubic family with $\xi\ge2^{\alpha n}$ forces $C\ge1+3\alpha$. It broke for lack of extent lower bounds. No cubic family is known with $\alpha>0.277$ (the CCZ value), and $\alpha>0.421$ is needed to beat $C\ge2.263$ from S42214. If some cubic family has $\alpha=1$ (question CUBX, S45341 answered no), then $C\ge4$ follows.
 - 2026-12-03 **reduced** `attacks/auto-S45620-flat-barnes-wall-vectors/README.md#02-reduction`: greedy subtraction of lattice stabilizer states. While some unit stabilizer state has overlap at least $\sqrt2$, a unit multiple of it in $L_n$ lowers $\|b\|^2$ by at least 1 at extent cost 1 (S45621). So BWX is equivalent to BWX_flat (S45620) on flat vectors, up to $C\mapsto\max(C,2)$ (S45622, S45623). Flat vectors have fidelity below $2/\|r\|^2$, and those with $\|r\|^2\ge2^{n/K}$ satisfy BWX with $C=K+1$. The window $C\ge1+\log_2(12/5)$ already lives on flat vectors (S45624), but no explicit flat vector with $\xi(r)>\|r\|^4$ is known.
 - 2026-12-03 **barrier** `attacks/auto-S45660-bwx-exponent-floor/README.md#02-theorem`: test against tensor powers of short lattice vectors. $b_*=i|{+i}\rangle^{\otimes3}-e^{i\pi/4}|000\rangle\in L_3$ has $\|b_*\|^2=3/2$ and $\xi=18/5$, so BWX needs $C\ge3.159$ (S45661). This does not refute BWX, but it confines the routes to EXT_3 and S43105 to $C\in[3.159,4]$ and $[3.159,4.2635]$.
+- 2026-12-03 **partial** `attacks/auto-S45660-second-shell/README.md#02-the-vector-b0-and-the-cap-for-two-term-products`: BWX proved with $A=1$, $C=\log4/\log(3/2)$ on tensor products of stabilizer and two-term vectors (S45740, S45741). Refuting BWX, or pushing its exponent past $4$, needs vectors that are not tensor products of two-term vectors.
+- 2026-12-03 **barrier** `attacks/auto-S45660-second-shell/README.md#03-norms-just-above-the-minimum`: refuting BWX with near-minimal non-stabilizer vectors (fidelity at most $\|b\|^2/2$) raised to tensor powers. Nebe's gap (arXiv:2603.23133) leaves no norm in $(1,3/2)$, and exhaustive checks of $L_4$, $L_5$ agree, so this gives nothing. For two-term vectors the gap is proved directly in S45740.
+- 2026-12-03 **partial** `attacks/auto-S45660-second-shell/README.md#04-the-32-shell-of-l4-and-the-open-step`: sampled the $3/2$ shell of $L_4$ (6771 vectors). All are two-term, in the two fidelity classes of S45740, $5/12$ and $3/8$. The new vector $b_0=|0000\rangle-|{+}{+}{+}{+}\rangle$ (extent $4$) raises the exponent floor to $3.419$, by the fidelity multiplicativity of S43191 (S45743, run 59).
 
 ### On cards one reduction away
 
@@ -131,6 +134,9 @@ _no live card lists it in `uses`_
 - [[S45624-flat-Barnes-Wall-vectors-carry-the-BWX-exponent-C-at-least-1-plus-log2-12-5|S45624]] **refereed** flat Barnes-Wall vectors carry the BWX exponent - BWX_flat (S45620) fails for every C < 1 + log2(12/5) (theorem)
 - [[S45660-Q-BWX-exp-least-exponent-of-the-Barnes-Wall-extent-conjecture|S45660]] **open** Q BWX_exp - is the least exponent C* of BWX (S45100) at most 4 (question, priority high)
 - [[S45661-a-Barnes-Wall-vector-of-norm-3-2-and-extent-18-5-forces-BWX-exponent-at-least-3.159|S45661]] **refereed** a Barnes-Wall vector of squared norm 3/2 and extent 18/5 - its tensor powers force the BWX exponent C >= log(18/5)/log(3/2) = 3.159 (theorem, priority high)
+- [[S45740-two-term-Barnes-Wall-vectors-have-norm-0-1-or-at-least-3-2-and-extent-at-most-4|S45740]] **refereed** two-term Barnes-Wall vectors - a sum of two stabilizer vectors of L_n has squared norm 0, 1 or at least 3/2, extent at most 4, and at norm 3/2 is v_*, its conjugate or |0000>-|++++> up to Cliffords (extent 18/5 or 4) (theorem, priority high)
+- [[S45741-BWX-holds-with-A-1-and-C-log4-over-log1.5-on-tensor-products-of-two-term-Barnes-Wall-vectors|S45741]] **refereed** BWX holds with A = 1 and C = log 4 / log(3/2) = 3.419 on tensor products of stabilizer and two-term Barnes-Wall vectors, so tensor powers of such vectors cannot show C* > 3.419 (theorem, priority high)
+- [[S45743-tensor-powers-of-0000-minus-plus-plus-plus-plus-force-BWX-exponent-at-least-log4-over-log1.5|S45743]] **refereed** tensor powers of b_0 = |0000> - |++++> lie in L_4m with squared norm (3/2)^m and extent 4^m, so the BWX exponent satisfies C >= log 4 / log(3/2) = 3.419, sharp for products of two-term vectors (theorem, priority high)
 
 ## Dead ends nearby
 
@@ -143,5 +149,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2490 cards; by this card's tags: [[object-S0001--extent|extent]] (117), [[object-S0001--rank-extent|rank-extent]] (66)
+- [[object-S0001]] stabilizer rank chi and the T state: 2496 cards; by this card's tags: [[object-S0001--extent|extent]] (121), [[object-S0001--rank-extent|rank-extent]] (67)
 

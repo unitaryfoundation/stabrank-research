@@ -16,7 +16,7 @@ For $p:\mathbb F_2^n\to\mathbb F_2$ let $u_p=2^{-n/2}\sum_x(-1)^{p(x)}|x\rangle$
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/auto-S45540-dual-reed-muller-low-weight`._
+- 2026-12-03 **stalled** `attacks/auto-S45543-offset-pairings/README.md#01-column-picture`: RCF1 through the corrected counting conjecture NW_K (S45782, pending in PR 175), by a column picture. A 3-balanced $w$-set is the same as an $n$-tuple of columns whose span $U\ni\mathbf 1$ is 3-isotropic (every product of $\le3$ words even) and separating ($d(U^\perp)\ge3$). Adding a column keeps 3-isotropy iff the column lies in $(U^{\circ2})^\perp$, a linear condition, so the unseparated count is an exact extension tree with $2^{w-\dim U^{\circ2}}$ children per node (not refereed). Disjoint independent 4-flats ($U=\mathbb F_2^{w/16}\otimes\mathrm{RM}(1,4)$) reach affine dimension $\frac{5w}{16}-1$, so the dimension guess $w/4+O(1)$ of PR 169's notes is false. Obstacle: without separation the tree count contains the paired multisets, about $2^{nw/2}$, so it cannot prove $\gamma_K<1/2$. Separation is a property of the final code only. Open core: do 3-isotropic separating codes of dimension $n+1$ and length $Kn$ number at most $2^{(\gamma_KK-1)n^2}$, against $2^{(K-3/2)n^2}$ self-orthogonal codes and the doubling floor $2^{(K/2-3/2)n^2}$?
 
 ### On cards one reduction away
 
@@ -27,7 +27,7 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 No chain of reduction cards leads from this card to a goal or a milestone.
 
-Open cards that would settle it: [[S45540-Conj-NW-few-low-weight-codewords-in-the-dual-of-RM-3-n|S45540]].
+Open cards that would settle it: [[S45782-Conj-NW-K-few-low-weight-codewords-in-the-dual-of-RM-3-n-with-gamma-depending-on-K|S45782]].
 
 ## What it rests on (3 cards in the `uses` cone)
 
@@ -49,18 +49,21 @@ _no live card lists it in `uses`_
 ## Reductions
 
 - into it: [[S45544-reduction-NW-implies-RCF1-for-degree-3-phase-states-by-moments-and-a-union-bound|S45544]] **refereed** reduction - NW (S45540) implies RCF1 (S45543) for phase states of degree at most 3, by the 2t-th moment of the overlap with each stabilizer state and a union bound over stabilizer states (theorem); assumes [[S45540-Conj-NW-few-low-weight-codewords-in-the-dual-of-RM-3-n|S45540]]
+- into it: [[S45783-reduction-NW-K-implies-RCF1-by-the-moment-method-at-one-K-per-epsilon|S45783]] **refereed** reduction - NW_K (S45782) implies RCF1 (S45543), by the moment method of S45544 run at the single value K = 3/epsilon^2 for each epsilon (theorem); assumes [[S45782-Conj-NW-K-few-low-weight-codewords-in-the-dual-of-RM-3-n-with-gamma-depending-on-K|S45782]]
 
 ## Related
 
-- [[S45540-Conj-NW-few-low-weight-codewords-in-the-dual-of-RM-3-n|S45540]] **open** Conj NW - the dual code RM(3,n)-perp has at most C_K^w 2^(gamma w n) codewords of weight w <= K n, for some gamma < 1/2 (conjecture)
 - [[S45544-reduction-NW-implies-RCF1-for-degree-3-phase-states-by-moments-and-a-union-bound|S45544]] **refereed** reduction - NW (S45540) implies RCF1 (S45543) for phase states of degree at most 3, by the 2t-th moment of the overlap with each stabilizer state and a union bound over stabilizer states (theorem)
 - [[S45100-Conj-BWX-Barnes-Wall-lattice-vectors-have-extent-polynomial-in-their-norm|S45100]] **open** Conj BWX - Barnes-Wall lattice vectors have stabilizer extent polynomial in their norm, xi(b) <= A ||b||^(2C), uniformly in the number of qubits (conjecture, priority high)
 - [[S45103-reduction-BWX-implies-polynomial-rank-extent-of-degree-C-minus-1|S45103]] **refereed** reduction - BWX (S45100) with constants (A,C) implies polynomial rank-extent S_opt(k) <= A 9^C (k/2)^(C-1), by Babai rounding in the span lattice; hence S42120, and EXT_3 (S43110) when C <= 4 (theorem, priority high)
+- [[S45780-doubling-gives-many-3-balanced-sets-of-linear-size|S45780]] **refereed** doubling gives many 3-balanced sets of linear size - S u (S+t) with S 2-balanced, so RM(3,n)-perp has at least 2^(nw - n(n-1)/2 - O(w log w)) codewords of weight 2w once w >= 5n+5 (theorem)
+- [[S45782-Conj-NW-K-few-low-weight-codewords-in-the-dual-of-RM-3-n-with-gamma-depending-on-K|S45782]] **open** Conj NW_K - for every K there is gamma_K < 1/2 with at most C_K^w 2^(gamma_K w n) codewords of weight w <= K n in RM(3,n)-perp (conjecture)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
+- [[S45540-Conj-NW-few-low-weight-codewords-in-the-dual-of-RM-3-n|S45540]] **refuted** Conj NW - the dual code RM(3,n)-perp has at most C_K^w 2^(gamma w n) codewords of weight w <= K n, for some gamma < 1/2 (conjecture)
 - [[S45541-Conj-RCF1-random-cubic-phase-states-have-stabilizer-fidelity-2-to-the-minus-n-plus-o-n|S45541]] **deprecated** Conj RCF1 - random cubic phase states have stabilizer fidelity at most 2^(-(1-eps) n) with probability tending to 1, for every eps > 0 (conjecture), superseded by [[S45543-Conj-RCF1-random-cubic-phase-states-of-degree-at-most-3-have-stabilizer-fidelity-2-to-the-minus-n-plus-o-n|S45543]]
 - [[S45542-reduction-NW-implies-RCF1-by-moments-and-a-union-bound-over-stabilizer-states|S45542]] **deprecated** reduction - NW (S45540) implies RCF1 (S45541), by the 2t-th moment of the overlap with each stabilizer state and a union bound over stabilizer states (theorem), superseded by [[S45544-reduction-NW-implies-RCF1-for-degree-3-phase-states-by-moments-and-a-union-bound|S45544]]
 
@@ -68,5 +71,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2490 cards; by this card's tags: [[object-S0001--fidelity|fidelity]] (54), [[object-S0001--extent|extent]] (117)
+- [[object-S0001]] stabilizer rank chi and the T state: 2496 cards; by this card's tags: [[object-S0001--fidelity|fidelity]] (54), [[object-S0001--extent|extent]] (121)
 

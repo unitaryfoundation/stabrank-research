@@ -66,5 +66,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2490 cards; by this card's tags: [[object-S0001--capture|capture]] (42), [[object-S0001--conditioning|conditioning]] (86)
+- [[object-S0001]] stabilizer rank chi and the T state: 2496 cards; by this card's tags: [[object-S0001--capture|capture]] (42), [[object-S0001--conditioning|conditioning]] (89)
 

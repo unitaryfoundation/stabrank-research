@@ -58,6 +58,9 @@ _no live reduction card names it_
 - [[S43110-Conj-EXT-3-rank-extent-of-degree-3|S43110]] **open** Conj EXT_3 - rank-extent of degree 3, xi(v) <= A k^3 ||v||^2 whenever chi(v) <= k (conjecture)
 - [[S43105-Q-improve-the-exact-T-exponent-to-0.07|S43105]] **open** Improve the explicit lower bound on the exact T-rank exponent to 0.07 (question, priority goal)
 - [[S45661-a-Barnes-Wall-vector-of-norm-3-2-and-extent-18-5-forces-BWX-exponent-at-least-3.159|S45661]] **refereed** a Barnes-Wall vector of squared norm 3/2 and extent 18/5 - its tensor powers force the BWX exponent C >= log(18/5)/log(3/2) = 3.159 (theorem, priority high)
+- [[S45740-two-term-Barnes-Wall-vectors-have-norm-0-1-or-at-least-3-2-and-extent-at-most-4|S45740]] **refereed** two-term Barnes-Wall vectors - a sum of two stabilizer vectors of L_n has squared norm 0, 1 or at least 3/2, extent at most 4, and at norm 3/2 is v_*, its conjugate or |0000>-|++++> up to Cliffords (extent 18/5 or 4) (theorem, priority high)
+- [[S45741-BWX-holds-with-A-1-and-C-log4-over-log1.5-on-tensor-products-of-two-term-Barnes-Wall-vectors|S45741]] **refereed** BWX holds with A = 1 and C = log 4 / log(3/2) = 3.419 on tensor products of stabilizer and two-term Barnes-Wall vectors, so tensor powers of such vectors cannot show C* > 3.419 (theorem, priority high)
+- [[S45743-tensor-powers-of-0000-minus-plus-plus-plus-plus-force-BWX-exponent-at-least-log4-over-log1.5|S45743]] **refereed** tensor powers of b_0 = |0000> - |++++> lie in L_4m with squared norm (3/2)^m and extent 4^m, so the BWX exponent satisfies C >= log 4 / log(3/2) = 3.419, sharp for products of two-term vectors (theorem, priority high)
 
 ## Dead ends nearby
 
@@ -69,5 +72,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2490 cards; by this card's tags: [[object-S0001--extent|extent]] (117)
+- [[object-S0001]] stabilizer rank chi and the T state: 2496 cards; by this card's tags: [[object-S0001--extent|extent]] (121)
 
