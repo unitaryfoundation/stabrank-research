@@ -3,7 +3,7 @@ id: S46100
 aliases: [S46100]
 kind: theorem
 title: hitting families reduce to prime families by compatible-subcube splits, and substitution closures of bounded families have linear extent - zero sets in the substitution closure of families with at most c0 tiles have extent at most beta(c0)(c-1), uniformly in n
-status: proved
+status: deprecated
 priority: normal
 date: 2026-12-04
 round: attacks/auto-S45263-hitting-families
@@ -11,7 +11,7 @@ uses: [S2301]
 related: [S45263, S45262, S45261, S45265, S45267, S44100, S42120]
 proofs: [attacks/auto-S45263-hitting-families/README.md#04-compatible-splits-reduction-to-prime-families-linear-bound-on-substitution-closures]
 referees: []
-superseded_by:
+superseded_by: S46101
 tags: [extent, rank-extent, product-list, hitting-family, laminar, NORM-BASED]
 lean:
 statement_sha: a52eb7030999bc2e
@@ -51,3 +51,4 @@ Proof file above, from a fresh-context agent (`04-agent-upper.md`, section 2), c
 ## History
 
 - 2026-12-04 proved by agent B (claim S45263, run 85).
+- 2026-12-04 fresh-context referee (`06-referee-S46100.md`): Gap. Part 1 is correct. In part 2 the inserted family may be any family, so the class contains every hitting family (substitute $\mathcal H\times\{0\}$ into one tile of $\{\{y_{n+1}=0\},\{y_{n+1}=1\}\}$), and part 2 would claim HIT itself. The induction needs the inserted family to be a member of the class. Deprecated, superseded by S46101, in which the inserted family must be a member.

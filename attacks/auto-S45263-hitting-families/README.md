@@ -67,25 +67,25 @@ From agent 04 (`04-agent-upper.md`, section 2), checked and rewritten here. A *n
 
 A node is *prime* if $c\ge2$, $S=B$, and no move M2 applies.
 
-**Theorem D.** Let $(B,\mathcal F)$ have $c\ge2$ tiles. Apply M1 and M2 until neither applies, never applying M1 to a node produced by M1, and drop nodes with empty zero set. The stopped nodes $\ell$ that are not M1 pieces are prime, their zero sets are disjoint pieces of $Z$, and
+**Theorem D.** Let $(B,\mathcal F)$ have $c\ge2$ tiles. Apply M1 and M2 until neither applies, never applying M1 to a node produced by M1, and drop nodes with empty zero set. The one-tile pieces $B\setminus S$ produced by M1 are set aside and never moved again. The stopped nodes $\ell$ that are not M1 pieces are prime, their zero sets are disjoint pieces of $Z$, and
 $$\sum_\ell(c_\ell-1)\le c-1,\qquad\xi_{\rm sub}(Z)\le6(2c-3)+\sum_\ell\xi_{\rm sub}(Z_\ell).$$
 *Proof.*
 - *Potential.* Let $F$ be the number of current non-M1 leaves and $P=\sum(c_v-1)$ over them. Initially $P-F=c-2$, and $P-F\ge0$ always, since each $c_v\ge2$: M2 children have at least 2 tiles, and M1 keeps $c$.
-- *Effect of the moves.* M1 changes neither $P$ nor $F$. An M2 with two nonempty children keeps $P$ and raises $F$ by one. An M2 with one empty child keeps $F$ and lowers $P$ by at least one. Both children empty is impossible, since $Z\ne\emptyset$.
+- *Effect of the moves.* M1 changes neither $P$ nor $F$, except when $Z\cap S=\emptyset$. Then the node $(S,\mathcal F)$ is dropped, which lowers $P$ by $c-1\ge1$ and $F$ by $1$, so $P-F$ does not increase; hence $P$ and $P-F$ are still nonincreasing. An M2 with two nonempty children keeps $P$ and raises $F$ by one. An M2 with one empty child keeps $F$ and lowers $P$ by at least one. Both children empty is impossible, since $Z\ne\emptyset$.
 - *Counting.* So there are at most $c-2$ M2 moves, hence at most $2c-3$ non-M1 nodes, hence at most $2c-3$ M1 pieces, each of $\xi_{\rm sub}<6$. $P$ never increases, so $P\le c-1$ at the end.
 - *Termination and the bound.* The process ends because both counts are bounded. A stopped node produced by M1 already has span equal to its cube, so every stopped node is prime. The inequality is the gluing step along the tree. $\square$
 
 **Corollary D1 (prime families carry HIT for $\xi_{\rm sub}$).** If every prime node with $c$ tiles has $\xi_{\rm sub}\le Ac^C$ with $C\ge1$, then every node with $c\ge2$ tiles has $\xi_{\rm sub}\le12c+2Ac^C$.
 *Proof.* $\sum_\ell Ac_\ell^C\le A\max_\ell\frac{c_\ell^{C}}{c_\ell-1}\sum_\ell(c_\ell-1)\le2Ac^{C-1}(c-1)$. $\square$
 
-**Corollary D2 (substitution closures).**
+**Corollary D2 (substitution closures).** (Corrected after the referee of 06. The first version let $\mathcal G$ be any family, and then the class contains every hitting family: substitute $\mathcal H\times\{0\}$ into the tile $\{y_{n+1}=0\}$ of $\{\{y_{n+1}=0\},\{y_{n+1}=1\}\}$.)
 - *Substitution.* Replace a tile $Q\in\mathcal F$ ($|\mathcal F|\ge2$) by a family $\mathcal G$ of $|\mathcal G|\ge2$ disjoint subcubes of $Q$.
-- *The class.* $\mathcal C_{c_0}$ is the least class containing all families with at most $c_0$ tiles and closed under substitution.
+- *The class.* $\mathcal C_{c_0}$ is the least class of (cube, family) pairs that contains every family with at most $c_0$ tiles and is closed under this rule: if $(B,\mathcal F)$ and $(Q,\mathcal G)$ are in the class, $Q\in\mathcal F$, $|\mathcal F|,|\mathcal G|\ge2$, then $(B,\mathcal F[Q\leftarrow\mathcal G])$ is in the class. So the inserted family must itself be a member, as a family in the cube $Q$.
 - *Claim.* For $c_0\ge2$ and every family in $\mathcal C_{c_0}$ with $c\ge2$ tiles and $Z\ne\emptyset$,
 $$\xi_{\rm sub}(Z)\le\beta(c_0)(c-1),\qquad\beta(c_0)=\frac{(1+\sqrt{c_0})^2\,2^{c_0}}{c_0-1}.$$
 *Proof.*
-- *Base.* For $2\le c\le c_0$: Facts 1.1 and 1.2 give $\xi_{\rm sub}\le(1+\sqrt c)^22^c$. Also $(1+\sqrt c)^22^c/(c-1)$ is increasing for $c\ge2$, with values $23.3$ at $c=2$ and $29.9$ at $c=3$.
-- *Step.* In $\mathcal F[Q\leftarrow\mathcal G]$ the cube $Q$ is compatible with $\mathcal F_{\rm in}=\mathcal G$, and $2\le|\mathcal G|\le c-1$. M2 at $Q$ gives exactly the nodes $(Q,\mathcal G)$ and $(B,\mathcal F)$, with $(|\mathcal G|-1)+(|\mathcal F|-1)=c-1$. Apply induction and gluing; a child with empty zero set contributes $0$. $\square$
+- *Base.* For $2\le c\le c_0$: Facts 1.1 and 1.2 give $\xi_{\rm sub}\le(1+\sqrt c)^22^c$. Also $h(c)=(1+\sqrt c)^22^c/(c-1)$ is increasing on the integers $c\ge2$ (not on the reals: $h'(2)<0$), with values $23.3$ at $c=2$ and $29.9$ at $c=3$. Indeed $h(c+1)/h(c)=2\frac{(1+\sqrt{c+1})^2}{(1+\sqrt c)^2}\cdot\frac{c-1}{c}\ge2\cdot\frac12=1$ for $c\ge2$.
+- *Step.* In $\mathcal F[Q\leftarrow\mathcal G]$ the cube $Q$ is compatible with $\mathcal F_{\rm in}=\mathcal G$, and $2\le|\mathcal G|\le c-1$. M2 at $Q$ gives exactly the nodes $(Q,\mathcal G)$ and $(B,\mathcal F)$, both members of the class with at least 2 tiles, with $(|\mathcal G|-1)+(|\mathcal F|-1)=c-1$. Apply induction and gluing; a child with empty zero set contributes $0$. $\square$
 
 **Remarks.**
 - $\mathcal C_3$ already contains non-tree families. For example, the pinwheel $\{01{*},{*}01,1{*}0\}$ in $\mathbb F_2^3$ has zero set $\{000,111\}$, and substitutions into any of its tiles stay in the class.
