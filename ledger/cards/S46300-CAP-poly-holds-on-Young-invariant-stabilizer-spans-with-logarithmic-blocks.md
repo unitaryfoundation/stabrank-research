@@ -9,8 +9,8 @@ date: 2026-12-04
 round: attacks/auto-S42940-young-blocks
 uses: [S0040, S43700, S43701]
 related: [S42940, S44260, S43861, S43901, S41673]
-proofs: [attacks/auto-S42940-young-blocks/01-agent-young.md#3-capture-bounds-lists-and-cap_poly-for-h-invariant-spans]
-referees: [attacks/auto-S42940-young-blocks/02-referee-S46300.md]
+proofs: [attacks/auto-S42940-young-blocks/README.md#3-capture-bounds-lists-and-cap_poly-for-h-invariant-spans]
+referees: [attacks/auto-S42940-young-blocks/referees.md#02-referee-s46300]
 superseded_by:
 tags: [T-state, capture, approximate-rank, symmetric-subspace, lower-bound]
 lean:

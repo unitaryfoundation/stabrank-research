@@ -1,11 +1,17 @@
-# Referee report on S46300 (CAP_poly on Young-invariant spans with logarithmic blocks)
+# Referee reports
+
+Each section below is one referee's report, moved here unchanged by `scripts/consolidate_round.py` (only the heading levels were shifted).
+
+# 02-referee-s46300
+
+## Referee report on S46300 (CAP_poly on Young-invariant spans with logarithmic blocks)
 
 Referee: fresh-context agent, 2026-12-04. Proof checked: sections 0-3 of
-`attacks/auto-S42940-young-blocks/01-agent-young.md`, against the Statement of
+`attacks/auto-S42940-young-blocks/README.md#01-agent-young`, against the Statement of
 `ledger/cards/S46300-...md` and the refereed cards S43700, S43701
 (`attacks/auto-S42940-symmetric-capture/README.md`).
 
-## 1. Statement as written
+### 1. Statement as written
 
 Blocks $L_b\ge\max(300,6\log_2n)$, $H=\prod_bS_{B_b}$, $J_b(s)$ = largest $j$ with a nonzero
 spin-$(L_b/2-j)$ component on $B_b$ (= $\max\{j:P^{B_b}_js\ne0\}$ in the proof's notation).
@@ -14,7 +20,7 @@ Part 2: $H$-invariant stabilizer span $W$, $D=\dim W$: $\mathrm{cap}_W(t_n)\le6D
 Theorem 3.1 of the proof file adds the hypothesis $n\ge300$; it is implied by the Statement
 (every block has at least 300 qubits, so $n\ge L_1\ge300$). So the proof matches the Statement.
 
-## 2. Step-by-step check
+### 2. Step-by-step check
 
 **Lemma 0.1 (contraction).** $\Pi_H$ is the orthogonal projector onto $H$-invariant vectors,
 $\Pi_Ht_n=t_n$, and $\Pi_HP_Vt_n\in\Pi_HV$ with norm $\le\|P_Vt_n\|$. Cauchy-Schwarz against
@@ -151,7 +157,7 @@ $2eD\cdot D^{352}F^n=2eD^{353}F^n\le6D^{353}F^n$ ($2e\approx5.44$). Correct.
 $4\le\binom LJ^6F^L$" is the overlap sum before dividing by $F^L$; fine). Proposition 4.1 (Limits)
 is not part of the Statement and was only skimmed; nothing in it is used by the proof.
 
-## 3. Required fixes
+### 3. Required fixes
 
 - **R1 (wording).** Lemma 1.1(a): "$\Sigma=1$ forces exactly one $\langle\sigma\sigma\rangle=+1$" is false
   (Bell state: $XX=ZZ=+1$, $YY=-1$). Replace "exactly one" by "at least one", as in S43700's
@@ -170,7 +176,7 @@ is not part of the Statement and was only skimmed; nothing in it is used by the 
 No mathematical gap. Every constant in the Statement ($\max(300,6\log_2n)$, $2e$, $9$, $352$,
 $6$, $353$) is justified.
 
-## 4. Summary
+### 4. Summary
 
 The localisation of S43700 to one block of a globally entangled stabilizer state is valid
 (all inputs are global correlators and two-qubit elements of the global group supported in the
