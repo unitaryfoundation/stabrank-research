@@ -29,7 +29,9 @@ $$(t_+,t_-)\in\{(0,\tfrac72),(1,\tfrac52),(\tfrac32,2),(\tfrac74,\tfrac74)\}\tex
 **Lemma 1.2.** Write $a=\theta|0^m\rangle+\varphi c$ with $c\in L_m$. Then $\mathrm{Re}(\bar\theta a(0))=\frac74-\|c\|^2$, so $\|c\|^2\in\{1,\frac32,\frac74,2,\frac52\}$. If $\|c\|^2\in\{1,\frac52\}$, the entry at $0$ certifies two-term.
 *Proof.* $\|a\|^2=1+2\|c\|^2+2\mathrm{Re}(\varphi\bar\theta c(0))=\frac52$ gives $\mathrm{Re}(\varphi\bar\theta c(0))=\frac34-\|c\|^2$, and $\bar\theta a(0)=1+\varphi\bar\theta c(0)$. Then apply Lemma 1.1. $\square$
 
-So the $7/4$ shell is two-term once (I) every $7/4$ vector has a Pauli with $|q_Q|=3/4$, and (II) in the cases $\|c\|^2\in\{3/2,7/4,2\}$ some entry of $a$ has real or imaginary part $\pm3/4$.
+So the $7/4$ shell is two-term once (I) every $7/4$ vector has a Pauli with $|q_Q|=3/4$, and (II) in the cases $\|c\|^2\in\{3/2,7/4,2\}$ some entry of $a$ has real or imaginary part $\pm3/4$. (Lemma 1.2 and this plan are not used by Theorem C: Lemma A of 03 replaces (I) up to the eigen case, and Lemma B of 04 settles (II) without Lemma 1.2.)
+
+*Referee notes (referees.md#05-referee-s46020).* That a Clifford maps $L_n$ onto some $\omega^jL_n$ is checked on the generators $H,S,\mathrm{CZ},\mathrm{CNOT}$. In Lemma 1.1, $b\ne p$, so $\|b-p\|^2\in[1,7/4]$ is $1$, $3/2$ or $7/4$.
 
 ## 02 Computations
 
@@ -81,7 +83,7 @@ $$\sum_xf(x)^2=\tfrac14+6\cdot2^{-s}.$$
 - If $|q_Q|=3/4$: take the frame of 01. Lemma B gives $x$ and $j$ with $\mathrm{Re}(i^{-j}\bar\theta a(x))=3/4$, and Lemma 1.1 gives $p\in L_n$, $\|p\|^2=1$, with $\|b-p\|^2=1$. By [[S45901]](1), $p$ and $b-p$ are stabilizer vectors.
 The convention of 01 carries two-term-ness back through the Clifford.
 
-(2) By the normal form in the proof of [[S45740]] (`attacks/auto-S45660-second-shell/README.md#01-two-term-vectors`), a Clifford maps $(p,r)$ to $\theta(|0^n\rangle,\mu|{+}^k\rangle|0^{n-k}\rangle)$ with $z=\langle p,r\rangle=\mu2^{-k/2}$ and $|z|^2=2^{-k}$, so $z=\epsilon\varphi^{-k}$ for a unit $\epsilon$. $\|b\|^2=2+2\mathrm{Re}\,z=7/4$ needs $\mathrm{Re}\,z=-1/8$. Since $\mathrm{Re}\,z\in\{0,\pm2^{-\lceil k/2\rceil}\}$, $k\in\{5,6\}$: $k=5$ gives $z=(-1\pm i)/8$, $\mu=e^{\pm3\pi i/4}$; $k=6$ gives $z=-1/8$, $\mu=-1$.
+(2) By the normal form in the proof of [[S45740]] (`attacks/auto-S45660-second-shell/README.md#01-two-term-vectors`), a Clifford maps $(p,r)$ to $\theta(|0^n\rangle,\mu|{+}^k\rangle|0^{n-k}\rangle)$ ($z\ne0$, since $\|b\|^2\ne2$) with $z=\langle p,r\rangle=\mu2^{-k/2}$ and $|z|^2=2^{-k}$, so $z=\epsilon\varphi^{-k}$ for a unit $\epsilon$. $\|b\|^2=2+2\mathrm{Re}\,z=7/4$ needs $\mathrm{Re}\,z=-1/8$. Since $\mathrm{Re}\,z\in\{0,\pm2^{-\lceil k/2\rceil}\}$, $k\in\{5,6\}$: $k=5$ gives $z=(-1\pm i)/8$, $\mu=e^{\pm3\pi i/4}$; $k=6$ gives $z=-1/8$, $\mu=-1$.
 
 (3) is [[S45740]](4) for two-term vectors.
 

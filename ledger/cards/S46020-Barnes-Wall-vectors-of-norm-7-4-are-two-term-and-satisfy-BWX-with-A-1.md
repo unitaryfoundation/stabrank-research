@@ -3,14 +3,14 @@ id: S46020
 aliases: [S46020]
 kind: theorem
 title: every Barnes-Wall vector of squared norm 7/4 is two-term, for every n; so the 7/4 shell is |0^5>+e^{+-3 pi i/4}|+^5> or |0^6>-|+^6> up to Cliffords and phases, extent at most 4, and BWX holds with A = 1 and C = log4/log(3/2) on products of lattice vectors of norm at most 7/4
-status: proved
+status: refereed
 priority: high
 date: 2026-12-04
 round: attacks/auto-S45100-seven-quarters
 uses: [S45900, S45901, S45101, S45740, S45741, S2301]
 related: [S45100, S45743, S45660]
 proofs: [attacks/auto-S45100-seven-quarters/README.md#05-the-74-shell]
-referees: []
+referees: [attacks/auto-S45100-seven-quarters/referees.md#05-referee-s46020]
 superseded_by:
 tags: [extent, lattice]
 lean:
@@ -48,3 +48,4 @@ Proof file above. Random Clifford walks and lattice lifts at $n=6$ (147 vectors,
 ## History
 
 - 2026-12-04 proved by agent B (claim S45100, run 83).
+- 2026-12-04 refereed by a fresh-context referee (`05-referee-S46020.md`): Correct, no required fixes. Optional fixes applied in the proof file: the generator check of the Clifford convention, $b\ne p$ in Lemma 1.1, $z\ne0$ in part 2, and a note that Lemma 1.2 is not used. Status refereed.
