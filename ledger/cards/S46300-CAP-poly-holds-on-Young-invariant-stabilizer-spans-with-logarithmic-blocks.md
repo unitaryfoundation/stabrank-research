@@ -3,14 +3,14 @@ id: S46300
 aliases: [S46300]
 kind: theorem
 title: CAP_poly holds on stabilizer spans invariant under a Young subgroup whose blocks have at least max(300, 6 log2 n) qubits - capture at most 6 D^353 F^n, and a list bound charging each term to its block defects
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-04
 round: attacks/auto-S42940-young-blocks
 uses: [S0040, S43700, S43701]
 related: [S42940, S44260, S43861, S43901, S41673]
 proofs: [attacks/auto-S42940-young-blocks/01-agent-young.md#3-capture-bounds-lists-and-cap_poly-for-h-invariant-spans]
-referees: []
+referees: [attacks/auto-S42940-young-blocks/02-referee-S46300.md]
 superseded_by:
 tags: [T-state, capture, approximate-rank, symmetric-subspace, lower-bound]
 lean:
@@ -47,3 +47,10 @@ Proof file above, by a fresh-context agent. Agent B checked it line by line: Lem
 ## History
 
 - 2026-12-04 proved by agent B (claim S42940, run 89, PR 188, ids S46300-S46339).
+- 2026-12-04 refereed by a fresh-context referee (`02-referee-S46300.md`): Correct. The required fixes are wording or arithmetic, all applied in the proof file:
+  - R1: "at least one" correlator equals $+1$ on a triplet pair.
+  - R2: $\log_2(1/F)=0.22845$; the bad-block bound now reads $2+0.22845L\le6\cdot0.041878L$ for $L\ge88$.
+  - R3: $\epsilon_b=0$ on blocks with no good term; $n\ge300$ is implied by the block size.
+  - R4: the file of Lemma 3 is named.
+
+  Status refereed.
