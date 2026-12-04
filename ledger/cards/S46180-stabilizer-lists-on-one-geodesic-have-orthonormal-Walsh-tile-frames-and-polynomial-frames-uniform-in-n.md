@@ -3,7 +3,7 @@ id: S46180
 aliases: [S46180]
 kind: theorem
 title: Stabilizer lists whose Lagrangians lie on one geodesic chain have orthonormal stabilizer frames of size at most k + sum over overlapping pairs of D, and frames of at most 17 k^4 states with Gram eigenvalues in [1 - 17/256, 1 + 17/256] uniformly in n (HF with A = 17, C = 4 for this class), via Walsh phase-plane tiles; such lists need not be their own frames
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-04
 round: attacks/auto-S43742-walsh-tiles
@@ -11,8 +11,8 @@ uses: [S0001, S44620, S45220]
 assumes: []
 concludes: []
 related: [S43742, S44101, S45700, S44100, S45180, S44860]
-proofs: [attacks/auto-S43742-walsh-tiles/01-tiles.md]
-referees: []
+proofs: [attacks/auto-S43742-walsh-tiles/README.md#01-tiles]
+referees: [attacks/auto-S43742-walsh-tiles/referees.md#02-referee-s46180]
 superseded_by:
 lean:
 tags: [conditioning, gram, superspace, stabilizer-geometry]
@@ -30,7 +30,7 @@ $$|U|\le k+\sum_{\{i,j\}:\ s_i\not\propto s_j,\ \langle s_i,s_j\rangle\ne0}D(L_{
 
 ## Description
 
-**Proof** (`attacks/auto-S43742-walsh-tiles/01-tiles.md`).
+**Proof** (`attacks/auto-S43742-walsh-tiles/README.md#01-tiles`).
 - *Staircases.* By [[S45220]], after a Clifford unitary the list consists of products whose $X$-qubits form an initial segment $1..\ell_i$, and $D=|\ell_i-\ell_j|$.
 - *Tiles.* Send $|c\rangle\mapsto\{x_q=c\}$ and $H|c\rangle\mapsto\{\xi_q=c\}$ in $\mathbb F_2^2$, qubit by qubit. Then $|\langle p,p'\rangle|^2=|T(p)\cap T(p')|/2^n$ for all products of $|0\rangle,|1\rangle,|\pm\rangle$: these are Walsh wave packets. Disjoint tiles are orthonormal, and a tile inside their union lies in their span (Parseval).
 - *Covers.* Split qubit $n$ in $Z$ while the top level is empty, otherwise qubit $1$ in $X$. The potential $\Phi=|S|+\sum_{\text{meeting pairs}}|\Delta\ell|$ does not increase, because each doubled level-$0$ tile meets every top-level tile.
@@ -55,3 +55,4 @@ Proof file above. Numerically, for $h\le7$, $k\le7$ and 1960 random staircase se
 ## History
 
 - 2026-12-04 proved by agent E (claim S43742, run 80); awaiting a referee.
+- 2026-12-04 refereed Correct with minor fixes by a fresh-context referee (`attacks/auto-S43742-walsh-tiles/referees.md#02-referee-s46180`). Five presentational fixes were applied to the proof file; no statement or constant changed.
