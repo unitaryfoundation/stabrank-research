@@ -3,14 +3,14 @@ id: S45900
 aliases: [S45900]
 kind: theorem
 title: Pauli descent on the Barnes-Wall lattice - for a Pauli Q, (I + eta R) P_- b lies in L_n with squared norm 2||P_- b||^2 and, for suitable R and eta, is strictly closer to b than ||b||; Paulis with |<b,Qb>| = ||b||^2 for 2^n - 1 values of Q force b to be a Gaussian-integer multiple of a lattice stabilizer vector
-status: proved
+status: refereed
 priority: high
 date: 2026-12-04
 round: attacks/auto-S45100-short-vectors
 uses: [S45101]
 related: [S45100, S45740, S45901]
 proofs: [attacks/auto-S45100-short-vectors/README.md#02-pauli-descent]
-referees: []
+referees: [attacks/auto-S45100-short-vectors/05-referee-S45900.md]
 superseded_by:
 tags: [lattice, stabilizer-geometry]
 lean:
@@ -29,11 +29,11 @@ Let $L_n$ be the Barnes–Wall lattice of [[S45101]], $\varphi=1+i$, $0\ne b\in 
 ## Description
 
 **Proof** (`README.md#02-pauli-descent`).
-- (1) $2=-i\varphi^2$ gives $\varphi P_-b=(i/\varphi)(Q-I)b$, which lies in $L_n$ by [[S45101]](2).
+- (1) $2=-i\varphi^2$ gives $\varphi P_-b=-(i/\varphi)(Q-I)b$, which lies in $L_n$ by [[S45101]](2), since $L_n$ is a $\mathbb Z[i]$-module.
 - (2) With $s=\varphi P_-b$: $\varphi p=(1+\eta)s+\eta(R-I)s\in\varphi L_n$, since $1+\eta\in\varphi\mathbb Z[i]$. $R$ swaps the eigenspaces $V_\pm$ of $Q$, so $P_-b\perp RP_-b$.
 - (3) The Paulis commuting with $Q$ act on $V_-$ as the full $(n-1)$-qubit Pauli group, so the vectors $RP_-b$ span $V_+$. Some inner product with $P_+b$ is nonzero; pick $\eta$ to rotate it into $|\arg|\le\pi/4$.
 - (4) Parseval for the Hilbert–Schmidt basis $\{Q/2^{n/2}\}$ applied to $bb^*$.
-- (5) $|q_Q|=N$ forces $Qb=\pm b$. These $Q$ commute, and with $I$ they form a maximal stabilizer group, so $b$ spans its joint eigenspace. Rounding the coefficient against the lattice phase $s$ of [[S45101]](3) leaves a lattice vector of norm $<1$, which is $0$ by [[S45101]](1).
+- (5) The $Q$ are counted up to sign, as in part 4 (with $-I$ allowed the statement fails at $n=1$). $|q_Q|=N$ forces $Qb=\pm b$. The signed Paulis fixing $b$ form an abelian group $G\not\ni-I$, and its fixed space has dimension $2^n/|G|\ge1$. So $G$ consists of exactly the $2^n$ given elements and $b$ spans its fixed space. Rounding the coefficient against the lattice phase $s$ of [[S45101]](3) leaves a lattice vector of norm $<1$, which is $0$ by [[S45101]](1).
 
 **Use.** Part 3 is a descent: from a Pauli whose halves are both nonzero it produces a lattice vector $p$ of norm $t_-$ that is strictly closer to $b$. With parts 4 and 5 and a norm gap, this classifies short shells ([[S45901]]).
 
@@ -44,3 +44,4 @@ Proof file above.
 ## History
 
 - 2026-12-04 proved by agent B (claim S45100, run 81).
+- 2026-12-04 refereed by a fresh-context referee (`05-referee-S45900.md`): Correct, no required fixes. All five parts were redone by hand, with checks at $n=1$. Optional fixes applied: the sign in part 1, the $\mathbb Z[i]$-module remark, part 5 counted up to sign with the fixer-group argument, and the norm identity in 2.1(c). Status refereed.
