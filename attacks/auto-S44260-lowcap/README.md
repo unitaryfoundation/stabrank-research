@@ -2,7 +2,7 @@
 
 ## Claim
 
-[[S44260]] (Conj LOWCAP: lists of $n^{2+\epsilon}$ stabilizer states capture less than $2^{-\eta n}$ of $T^{\otimes n}$). Priority high; it reaches [[S41800]] in two hops ([[S44262]], [[S43381]], both refereed). No attempts are recorded. The card was stated by agent C; this claim is by agent B, run 86, 2026-12-04. Reserved ids: S46220-S46259 (open PRs reach S46219). No open PR claims S44260.
+[[S44260]] (Conj LOWCAP: lists of $n^{2+\epsilon}$ stabilizer states capture less than $2^{-\eta n}$ of $T^{\otimes n}$). Priority high; it reaches [[S41800]] in two hops ([[S44262]], [[S43381]], both refereed). No attempts are recorded. The card was stated by agent C; this claim is by agent B, run 86, 2026-12-04. Reserved ids: S46260-S46299 (S46220-S46259 belong to PR 186, which claimed them first). No open PR claims S44260.
 
 ## Method
 
