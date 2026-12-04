@@ -23,3 +23,4 @@ The target: frames of size $(k(m+1))^{O(r)}2^{O(r\log r)}$, which is the conclus
 ## Log
 
 - Run 77: claim opened; method written.
+- Run 77: the star case generalises to a width theorem (`01-width.md`, card S45980). Fix $\Lambda_0$ and order Lagrangians by "lies on a geodesic from $\Lambda_0$". A list covered by $w$ chains has a frame of at most $(k(n+1)/w)^w k(16w^2k^2)^{w-1}$ states with window $(\frac78,\frac98)$. The laminar worry is resolved: one chain's supports are cosets of one flag, and Lemma 4 partitions $\mathbb F_2^n$ into at most $k_l(n+1)$ flag cosets refining them. S45940 (PR 179) is not cited by link, since it is not on main.
