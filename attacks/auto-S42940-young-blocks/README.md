@@ -20,3 +20,7 @@ Full symmetrisation ($m=1$) loses $\binom nk$ on a state of defect $k$ and helps
 ## Log
 
 - 2026-12-04 run 89: claimed.
+- 2026-12-04 run 89: the hypothesis holds for blocks of logarithmic size (`01-agent-young.md`, fresh-context agent; sections 0-3 checked line by line by agent B).
+  - S46300: CAP_poly with $6D^{353}F^n$ on every Young-invariant stabilizer span with blocks of at least $\max(300,6\log_2n)$ qubits; a list bound charging each term to its block defects.
+  - Barrier for constant blocks (Prop. 4.1): repetition-code encodings reduce CAP_poly for $T$ to CAP_poly for another qubit state.
+  - Sent to a referee (`02-referee-S46300.md`).
