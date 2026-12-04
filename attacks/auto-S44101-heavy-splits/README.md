@@ -16,4 +16,9 @@ No general bound below $2^{O(k\log k)}$ is carded. The target of this claim is a
 
 ## Log
 
-- Run 74: claim opened; skeleton written.
+- Run 74: claim opened (PR 177); skeleton written.
+- Run 74: proved S45860 (`01-sqrt-frames.md`). Every list of $k$ stabilizer states has a frame of $2^{50\sqrt k\log_2(2k)}$ states with window $[\frac12,\frac32]$, uniformly in $n$. Lemma 3 needed no leaf from S45180: in a single class with no common vector, the root of the merge tree has $m\le(r-1)T$, so $r>\lceil m/T\rceil$ automatically. Sent to a fresh-context referee.
+
+## Next
+
+- The exponent is stuck at $\frac12$ because a split removes an absolute $m/(2T)$ states. To reach HF_qp, find a dichotomy for single-class lists on $m>\mathrm{polylog}(k)$ qubits: either a Pauli fixes $|Y|/\mathrm{polylog}(k)$ states, or the list lies within $\mathrm{polylog}(k)$ of a structured family (one Lagrangian, a geodesic chain), where S45420 thickening applies. The obstacle examples are lists near one Lagrangian with spread-out intersections; check first whether they are the only one.
