@@ -11,6 +11,7 @@ from scipy.optimize import linprog
 from scipy.sparse import csc_matrix
 
 n, CMAX, SEED, RESTARTS, STEPS = (int(a) for a in sys.argv[1:6])
+MODE = int(sys.argv[6]) if len(sys.argv) > 6 else 0   # 0 random tiles, 1 packed near-tilings
 N = 1 << n
 rng = np.random.default_rng(SEED)
 X = np.arange(N)
@@ -58,7 +59,40 @@ def zero_set(tiles):
     return z
 
 
+def grow(tiles, k):
+    """Free fixed coordinates of tile k while it stays disjoint from the others."""
+    m, v = tiles[k]
+    for j in rng.permutation(n):
+        b = 1 << j
+        if m & b and bin(m).count("1") > 1:
+            t = (m & ~b, v & ~b)
+            if all(disjoint(t, s) for i, s in enumerate(tiles) if i != k):
+                m, v = t
+    tiles[k] = (m, v)
+    return tiles
+
+
+def packed_family(c):
+    """Greedy near-tiling: add the largest of many random disjoint tiles, then grow all tiles."""
+    tiles = []
+    for _ in range(c):
+        cands = [random_tile() for _ in range(300)]
+        cands = [t for t in cands if all(disjoint(t, s) for s in tiles)]
+        if not cands:
+            break
+        tiles.append(min(cands, key=lambda t: bin(t[0]).count("1")))
+        for k in range(len(tiles)):
+            tiles = grow(tiles, k)
+    if len(tiles) == c and zero_set(tiles).sum() == 0:
+        tiles[-1] = (N - 1, int(rng.integers(N)))
+        if any(not disjoint(tiles[-1], s) for s in tiles[:-1]):
+            return []
+    return tiles
+
+
 def random_family(c):
+    if MODE == 1:
+        return packed_family(c)
     tiles = []
     for _ in range(400):
         if len(tiles) == c:
@@ -86,7 +120,10 @@ def climb(c):
         s = score(t)
         for _ in range(STEPS):
             u = list(t)
-            u[rng.integers(c)] = random_tile()
+            k = int(rng.integers(c))
+            u[k] = random_tile()
+            if MODE == 1 and all(disjoint(u[k], s) for i, s in enumerate(u) if i != k):
+                u = grow(u, k)
             if any(not disjoint(u[i], u[j]) for i in range(c) for j in range(i)):
                 continue
             su = score(u)

@@ -39,6 +39,7 @@ $Z=\mathbb F_2^n\setminus\bigsqcup_{i\le c}T_i$, tile $T_i=\{y:y_{R_i}=a_i\}$ of
 - The values for $c\le3$ agree at $n=6,7$. For $c=1$ the value is $(1+2^{-3/2})/(1-2^{-3/2})$: a codimension-3 tile, decomposed as $1-1_T$.
 - The Paley tiling ($n=7$, $c=14$, $|Z|=16$, from `attacks/auto-S43742-tree-lists/README.md`) has $\xi_{\rm sub}=8.85$, attained by a partition of $Z$ into 7 edges and 2 points.
 - Every family tested so far has $\xi_{\rm sub}\le2c+1$.
+- Non-tree near-tilings (`hit_part.py`): random split/merge walks give subcube partitions, the $c$ largest pieces become the tiles, and the rest is $Z$. Best $\xi_{\rm sub}$ at $n=8$: $2.09,3.89,4.77,5.57,6.81$ for $c=1..5$; $10.66$ ($c=10$), $16.80$ ($c=16$), $19.31$ ($c=20$), $22.20$ ($c=24$). At $n=6$ the best for $c\le20$ is $12.9$. Always $\xi_{\rm sub}\le c+2$.
 - Caveat: the maximizers found have density $|Z|/2^n\ge0.4$. Random tiles rarely produce near-tilings, which are the only cases where the trivial bound (Fact 1.2) is weak. For larger $c$ the search is weak.
 
 ## 03 Single-coordinate splits reach only the quasi-polynomial scale
@@ -53,3 +54,4 @@ The two-sided case forces $K(c)^2=c^{\Theta(\log^2c)}$, and greedy chain splits 
 ## Log
 
 - run 84: claim opened. Facts 1.1–1.3. LP search at $n=4,6,7$ found $\xi_{\rm sub}\le2c+1$ everywhere, but only dense maximizers. Single-coordinate splits stall at the quasi-polynomial scale (03). Next: search near-tilings directly (minimize $|Z|$ first, then maximize $\xi_{\rm sub}$), test slices and lifted families, and look for a split rule that uses signs.
+- run 85: partition-based near-tilings at $n=6,8$ (`hit_part.py`), still $\xi_{\rm sub}\le c+2$, though the walks give $Z$ of density about $1/2$. Two fresh agents started: 04 (polynomial bound) and 05 (counterexample or barrier).
