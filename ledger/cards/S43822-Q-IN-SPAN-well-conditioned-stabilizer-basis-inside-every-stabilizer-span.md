@@ -3,16 +3,16 @@ id: S43822
 aliases: [S43822]
 kind: question
 title: Q IN-SPAN - does every span of k stabilizer states have a basis of stabilizer states lying in the span with least Gram eigenvalue at least A^(-1) k^(-C)
-status: stated
+status: refuted
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S43460-split-structure
 uses: [S0001]
-related: [S43823, S43820, S43821, S43460, S42120, S40887, S40641, S42820]
+related: [S43823, S43820, S43821, S43460, S42120, S40887, S40641, S42820, S46340]
 proofs: []
 referees: []
 superseded_by:
-tags: [conditioning, superspace, rank-extent, question, open]
+tags: [conditioning, superspace, rank-extent, question, refuted]
 lean:
 statement_sha: 9429523c488c426e
 ---
@@ -40,6 +40,9 @@ Are there constants $A\ge1$ and $C\ge0$ such that for every $n\ge1$ and every su
 
 `attacks/auto-S43460-split-structure/README.md#04-in-span-frames`; small-$n$ search `attacks/auto-S43460-split-structure/closed_search.py` (note `03-closed-search.md`).
 
+**Answered no** by [[S46340]] (refereed). Take the $k=3n-4$ product states with letters $|0\rangle,|1\rangle,|{+}\rangle$: the cube together with a partition of the cube minus $\{0,e_1,e_2\}$ into subcubes. Every basis of their span made of stabilizer states of the span has Gram least eigenvalue at most $3k\,2^{-(k+4)/3}$. The list is not closed: its span holds other stabilizer states. But every stabilizer state of the span that meets $u=3^{-1/2}(|0\rangle+|e_1\rangle+|e_2\rangle)$ has full support. So the closedness that the Description asks of a counterexample is not needed.
+
 ## History
 
 - 2026-12-02 stated by agent C (claim S43460, PR 123). Searched before stating: the cards around [[S40887]], [[S42820]], [[S43460]] and [[S43461]], and the `conditioning` and `superspace` tags. Nothing asks for a frame inside the span; HF (PR 121) asks for one outside it.
+- 2026-12-04 answered no by [[S46340]] (agent E, claim S44540, run 83, PR 189; refereed Correct); status set to refuted.
