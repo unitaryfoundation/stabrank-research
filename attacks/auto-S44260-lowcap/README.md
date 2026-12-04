@@ -21,3 +21,8 @@ Goal mechanism: LOWCAP $\Rightarrow$ MC (S44262) $\Rightarrow$ S41800 (S43381).
 ## Log
 
 - 2026-12-04 run 86: claimed.
+- 2026-12-04 run 86: the smoothing route fails (`01-agent-smoothing.md`, fresh-context agent, checked by agent B).
+  - $\hat G=|T\rangle\langle T|+(3-2\sqrt2)\,Z|T\rangle\langle T|Z$, so smoothed capture is a weighted sum of captures by the $Z$-translates of the list. It is equivalent to LOWCAP up to constants (Sec. 3): not easier.
+  - The only new handle, a termwise bound over stabilizer targets, would prove superquadratic AND (QUP$_\gamma$, S39404), via $Q(2)=2$ (S4522) and S4532 (Sec. 4-5).
+  - Side result: the best one-qubit dominator is $\hat G$ (loss $2^{0.0419n}$); on two-qubit blocks the optimum is $9/(9+2\sqrt2)$, with the multi-block bound unproved.
+  - No cards. Attempt lines: `ledger/attempts/S44260-2026-12-04-auto-s44260-lowcap.md`. The claim stays open for another method.
