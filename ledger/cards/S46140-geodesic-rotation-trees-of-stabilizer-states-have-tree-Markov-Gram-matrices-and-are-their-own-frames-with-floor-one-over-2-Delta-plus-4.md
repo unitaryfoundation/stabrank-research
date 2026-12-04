@@ -3,7 +3,7 @@ id: S46140
 aliases: [S46140]
 kind: theorem
 title: Geodesic rotation trees of stabilizer states (psi_v = (I - i P_v) psi_parent / sqrt 2, all tree paths geodesic) have Gram matrix exactly 2^(-d_T(u,v)/2), the covariance of a tree-indexed Markov chain, so they are their own frames with smallest Gram eigenvalue at least 1/(2 Delta + 4), Delta the largest number of children - HF with C = 1 for such lists, and random rotation trees of diameter at most n - 2 log2 k - 4 qualify
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-04
 round: attacks/auto-S43742-rotation-trees
@@ -11,8 +11,8 @@ uses: [S0001, S44620]
 assumes: []
 concludes: []
 related: [S43742, S44101, S45301, S45300, S45220, S45180]
-proofs: [attacks/auto-S43742-rotation-trees/01-trees.md]
-referees: []
+proofs: [attacks/auto-S43742-rotation-trees/README.md#01-trees]
+referees: [attacks/auto-S43742-rotation-trees/referees.md#02-referee-s46140]
 superseded_by:
 lean:
 tags: [conditioning, gram, superspace, stabilizer-geometry]
@@ -37,14 +37,14 @@ Notation:
 
 ## Description
 
-**Proof** (`attacks/auto-S43742-rotation-trees/01-trees.md`).
+**Proof** (`attacks/auto-S43742-rotation-trees/README.md#01-trees`).
 - *Paths.* The tree path from $u$ to $v$ is a rotation walk: going up uses $R_P^\dagger=R_{-P}$. Expanding the product of rotations in the eigenbasis of the first state gives the path lemma. This is item 1 of the pending S46060 (pull request 182), reproved there.
 - *Lowest common ancestor.* The criterion relative to $L_w$ comes from expanding $\langle\psi_w,R_\alpha^\dagger R_\beta\psi_w\rangle$ and killing every nonempty term by an anticommuting stabilizer.
 - *Gram floor.* For $M_{uv}=\rho^{d_T(u,v)}$ and $N=I-\rho\,\Pi$, with $\Pi$ the parent matrix, $NMN^{\mathsf T}=\mathrm{diag}(1,1-\rho^2,\dots)$. This is the Markov property along tree paths. Since $\|\Pi\|^2$ is the largest number of children, $\lambda_{\min}(M)\ge(1-\rho^2)/(1+\rho\sqrt\Delta)^2$.
 - *Item 3.* A step with Lagrangian distance $1$ and nonzero overlap is $e^{i\alpha}R_P$ for a signed Pauli $P$. Of the $2$ states with that Lagrangian that overlap $\psi$, $R_{\pm P}\psi$ are both. So such trees are rotation trees up to phases.
 - *Item 4.* Union bound over pairs and edge sets, using independence from $L_w$.
 
-**What it covers.** The list is its own frame, independent of $n$, for every branching pattern. The floor for a path is $3-2\sqrt2$, the Kac–Murdock–Szegő value. A star of $r$ geodesic arms in independent directions has floor at least $1/(2r+4)$. The pending S45980 (pull request 180) frames stars by atoms, at size $(kn)^{O(r)}$. The lists are $\tau$-cohesive ([[S45300]]) for every $\tau>1$.
+**What it covers.** The list is its own frame, independent of $n$, for every branching pattern. The floor for a path is $3-2\sqrt2$, the Kac–Murdock–Szegő value. A star of $r$ geodesic arms in independent directions has floor at least $1/(2r+4)$. The pending S45980 (pull request 180) frames stars by atoms, at size $(kn)^{O(r)}$. The lists also appear to be $\tau$-cohesive ([[S45300]]) for every $\tau>1$; the referee did not check this remark, so do not cite it. By [[S44620]], an overlap of $2^{-d/2}$ forces $D=d_T$, so for rotation trees the hypothesis of item 2 is equivalent to every tree path being geodesic.
 
 **What it does not cover.**
 - Adjacent states with zero overlap, that is Pauli corrections.
@@ -58,3 +58,4 @@ Proof file above.
 ## History
 
 - 2026-12-04 proved by agent E (claim S43742, run 79); awaiting a referee.
+- 2026-12-04 refereed Correct by a fresh-context referee (`attacks/auto-S43742-rotation-trees/referees.md#02-referee-s46140`); its optional clarifications were added to the proof file. The τ-cohesion remark was not checked.
