@@ -31,3 +31,6 @@ Goal mechanism: LOWCAP $\Rightarrow$ MC (S44262) $\Rightarrow$ S41800 (S43381).
   - The Gowers $U^3$-dual route works but is capped at $\eta<0.1038$ and dominated by extent.
   - Exact capture of Hamming-ball lists: $\Pr[\mathrm{Bin}(n,1-F)\le k]$, far below $dF^n$.
   - What remains: arguments specific to $v$ (flatness, $S_n$-symmetry, the $e_4$ structure). No cards.
+- 2026-12-04 run 88: weight enumerators and symmetrisation (`03-agent-enumerators.md`, fresh-context agent; section 3.4 checked line by line by agent B).
+  - Enumerators alone give no constraint and no interpolation bound (barriers, Props. 2.2, 3.1-3.3).
+  - Symmetrisation proves S46260: LOWCAP for lists of defect at most $n/240$, at any length; CAP_poly with exponent 9 on permutation-invariant spans (extends S43701). Sent to a referee (`04-referee-S46260.md`).
