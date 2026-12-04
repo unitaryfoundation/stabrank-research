@@ -26,3 +26,8 @@ Goal mechanism: LOWCAP $\Rightarrow$ MC (S44262) $\Rightarrow$ S41800 (S43381).
   - The only new handle, a termwise bound over stabilizer targets, would prove superquadratic AND (QUP$_\gamma$, S39404), via $Q(2)=2$ (S4522) and S4532 (Sec. 4-5).
   - Side result: the best one-qubit dominator is $\hat G$ (loss $2^{0.0419n}$); on two-qubit blocks the optimum is $9/(9+2\sqrt2)$, with the multi-block bound unproved.
   - No cards. Attempt lines: `ledger/attempts/S44260-2026-12-04-auto-s44260-lowcap.md`. The claim stays open for another method.
+- 2026-12-04 run 87: full-support lists (`02-agent-full-support.md`, fresh-context agent, checked by agent B).
+  - Restricting to full-support phase states buys only a factor 2 (S2322). Clifford-invariant bounds are LOWCAP proofs; full-support conditioning bounds imply superquadratic AND (S39404).
+  - The Gowers $U^3$-dual route works but is capped at $\eta<0.1038$ and dominated by extent.
+  - Exact capture of Hamming-ball lists: $\Pr[\mathrm{Bin}(n,1-F)\le k]$, far below $dF^n$.
+  - What remains: arguments specific to $v$ (flatness, $S_n$-symmetry, the $e_4$ structure). No cards.
