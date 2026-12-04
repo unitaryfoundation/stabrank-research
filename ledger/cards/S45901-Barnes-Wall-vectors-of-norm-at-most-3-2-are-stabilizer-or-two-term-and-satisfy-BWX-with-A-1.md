@@ -10,7 +10,7 @@ round: attacks/auto-S45100-short-vectors
 uses: [S45900, S45101, S45740, S45741, S2301]
 related: [S45100, S45743, S45660]
 proofs: [attacks/auto-S45100-short-vectors/README.md#03-short-shells]
-referees: [attacks/auto-S45100-short-vectors/06-referee-S45901.md]
+referees: [attacks/auto-S45100-short-vectors/referees.md#06-referee-s45901]
 superseded_by:
 tags: [extent, lattice]
 lean:

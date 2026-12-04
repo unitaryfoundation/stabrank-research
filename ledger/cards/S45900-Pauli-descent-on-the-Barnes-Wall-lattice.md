@@ -10,7 +10,7 @@ round: attacks/auto-S45100-short-vectors
 uses: [S45101]
 related: [S45100, S45740, S45901]
 proofs: [attacks/auto-S45100-short-vectors/README.md#02-pauli-descent]
-referees: [attacks/auto-S45100-short-vectors/05-referee-S45900.md]
+referees: [attacks/auto-S45100-short-vectors/referees.md#05-referee-s45900]
 superseded_by:
 tags: [lattice, stabilizer-geometry]
 lean:
