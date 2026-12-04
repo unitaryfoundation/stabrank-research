@@ -55,6 +55,7 @@ _no live card lists it in `uses`_
 - [[S43742-Conj-HF-every-stabilizer-span-has-a-polynomial-well-conditioned-stabilizer-frame|S43742]] **open** Conj HF - every span of t stabilizer states lies in the span of at most A t^C unit stabilizer states whose Gram matrix has smallest eigenvalue at least 1/(A t^C) (conjecture)
 - [[S4550-code-mass-of-a-product-state|S4550]] **refereed** Code mass of a product state - a stabilizer group of rank l captures at most F^l of phi^n, in particular of T^n (theorem, priority high)
 - [[S4554-anatomy-of-pauli-recursions|S4554]] **refereed** Anatomy of Pauli recursions - any product of Pauli projections is a Clifford times one code projector, depth at most n, and for T the certificate barrier holds for all stabilizer states (theorem, priority high)
+- [[S45940-barrier-random-CSS-lists-have-no-Pauli-fixing-more-than-m-plus-2-over-log2-k-states-so-heavy-splits-of-S45860-are-sharp|S45940]] **refereed** Barrier - for m >= 3 and ceil(2 log2 k) <= m/2 there are k distinct single-class CSS states on m qubits, all within distance ceil(2 log2 k) of one Lagrangian, with no Pauli fixing (m+2)/log2 k of them; the heavy-vector count of S45860 is sharp up to a constant factor, and the eigenstate count of a Pauli split cannot be a fraction of every list (theorem)
 
 ## Dead ends nearby
 
@@ -66,5 +67,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2496 cards; by this card's tags: [[object-S0001--capture|capture]] (42), [[object-S0001--conditioning|conditioning]] (89)
+- [[object-S0001]] stabilizer rank chi and the T state: 2500 cards; by this card's tags: [[object-S0001--capture|capture]] (42), [[object-S0001--conditioning|conditioning]] (91)
 

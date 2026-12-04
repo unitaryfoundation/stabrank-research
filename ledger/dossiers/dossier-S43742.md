@@ -105,6 +105,7 @@ _no live card lists it in `uses`_
 - [[S45420-stabilizer-frames-survive-thickening-lists-within-Lagrangian-distance-d-of-few-Lagrangians-or-of-a-geodesic-chain-have-frames-of-the-size-for-k-2-to-the-d-states|S45420]] **refereed** Stabilizer frames survive thickening - lists whose Lagrangians lie within distance d of a set of at most L Lagrangians, or of a geodesic chain, have frames of the size given by S45180, resp. S45220, for k 2^d states; HF_qp's conclusion for d polylogarithmic in k, uniformly in n (theorem)
 - [[S45700-Conj-HF-qp-n-quasi-polynomial-stabilizer-frames-in-n-and-k|S45700]] **open** Conj HF_qp^n - every list of k unit stabilizer states on n qubits has a frame of at most 2^(C log2^b(2nk)) unit stabilizer states with smallest Gram eigenvalue at least 2^(-C log2^b(2nk)); equivalent to HF_qp (S44101) (conjecture)
 - [[S45701-reduction-HF-qp-n-implies-HF-qp-uniformity-in-n-is-free|S45701]] **refereed** reduction - HF_qp^n (S45700, frames quasi-polynomial in n and k) with constants (C, b) gives HF_qp (S44101) with constants (1 + C(2+b+log2 M)^b, b), M = M(C, b); only lists on at most (k-1) M log2^b(2k) qubits are used, and polynomial frames in nk give HF (S43742) (theorem)
+- [[S45860-every-stabilizer-list-has-a-frame-of-2-to-the-50-sqrt-k-log-2k-states-with-window-one-half-three-halves|S45860]] **refereed** Every list of k unit stabilizer states has a frame of at most 2^(50 sqrt(k) log2(2k)) unit stabilizer states with Gram eigenvalues in [1/2, 3/2], uniformly in n - heavy Pauli splits are lossless and far classes glue (theorem)
 
 ## Dead ends nearby
 
@@ -116,5 +117,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2496 cards; by this card's tags: [[object-S0001--extent|extent]] (121), [[object-S0001--rank-extent|rank-extent]] (67), [[object-S0001--conditioning|conditioning]] (89), [[object-S0001--gram|gram]] (54)
+- [[object-S0001]] stabilizer rank chi and the T state: 2500 cards; by this card's tags: [[object-S0001--extent|extent]] (123), [[object-S0001--rank-extent|rank-extent]] (67), [[object-S0001--conditioning|conditioning]] (91), [[object-S0001--gram|gram]] (56)
 
