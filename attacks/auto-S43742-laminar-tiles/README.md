@@ -21,7 +21,7 @@ Target: $f(S)\le\Phi(S):=|S|+\sum_{\text{meeting pairs}}d(t,u)\le k+\binom k2n$ 
 Reductions, each keeping $\Phi$:
 - a qubit with one basis and one bit is dropped;
 - a qubit with one basis and two bits is split, with no duplication;
-- a tile meeting no other tile is removed ($f$ and $\Phi$ both drop by at least 1).
+- (unproved, see Log) a tile meeting no other tile is removed. This needs $f(S)\le f(S\setminus t)+1$, which is open.
 
 **Lemma A (proved here, not refereed).** If some maximal pattern $R$ has a private qubit $q$ (in no other pattern), the Z-split at $q$ gives $\Phi(S_0)+\Phi(S_1)\le\Phi(S)$.
 
@@ -44,3 +44,6 @@ Scripts are in the session scratchpad and are not committed.
 ## Log
 
 - Run 81: claim; Lemma A; the Case B obstruction to a one-step potential; the transfer of S45701 to laminar lists.
+- Run 81, prover subagent (`02-case-b-notes.md`, not refereed, no computation): exact one-split accounting, including "$q$-twins" (tiles of $U$ disjoint only through their bit at $q$, which meet after restriction). It also gives an antichain split lemma (Lemma A+) and a forbidden-tile covering problem $g(S;F)$. Case B is not settled.
+- **Gap found in section 02.** Removing an isolated tile needs $f(S)\le f(S\setminus t)+1$, which is unproved. In the Case B example, $f$ is not additive over the two meeting components: $f(S)=10$, while $f(K_1)\le6$ and $f(K_2)\le3$. Lemma A therefore covers only lists in which every duplicated tile meets a tile outside $U$. S46180 (PR 185) is not affected: its rule (B) gets $N\ge|\mathcal D|$ from a top-level tile that meets every level-0 tile, not from a removal.
+- Next target: $g(S;F)\le\Phi(S)$ for laminar $S\cup F$, or frames that are not orthonormal covers.
