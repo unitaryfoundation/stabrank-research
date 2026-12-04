@@ -3,7 +3,7 @@ id: S45860
 aliases: [S45860]
 kind: theorem
 title: Every list of k unit stabilizer states has a frame of at most 2^(50 sqrt(k) log2(2k)) unit stabilizer states with Gram eigenvalues in [1/2, 3/2], uniformly in n - heavy Pauli splits are lossless and far classes glue
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-04
 round: attacks/auto-S44101-heavy-splits
@@ -11,8 +11,8 @@ uses: [S0001, S44620, S45180, S45300]
 assumes: []
 concludes: []
 related: [S44101, S43742, S45301, S45700, S2301, S39565, S44102, S45420, S43860]
-proofs: [attacks/auto-S44101-heavy-splits/01-sqrt-frames.md]
-referees: []
+proofs: [attacks/auto-S44101-heavy-splits/README.md#01-sqrt-frames]
+referees: [attacks/auto-S44101-heavy-splits/referees.md#02-referee-s45860]
 superseded_by:
 lean:
 tags: [conditioning, gram, superspace, stabilizer-geometry, extent, NORM-BASED]
@@ -25,7 +25,7 @@ Let $k\ge1$. Every list $X$ of at most $k$ unit stabilizer states on $n$ qubits,
 
 ## Description
 
-**Proof** (`attacks/auto-S44101-heavy-splits/01-sqrt-frames.md`). A recursion on the number of logical qubits $m$.
+**Proof** (`attacks/auto-S44101-heavy-splits/README.md#01-sqrt-frames`). A recursion on the number of logical qubits $m$.
 - *Splits are free* (Lemma 1). For a Pauli $P$, the eigenspaces of $P$ are orthogonal codes on $m-1$ logical qubits, so frames of the two projected lists glue with a block-diagonal Gram matrix. Factoring out common stabilizers is free for the same reason.
 - *Heavy vectors* (Lemmas 2 and 3). Merge the Lagrangians at threshold $T=10\log_2(2k)+12$ as in [[S45180]]. Every node $Q$ of the merge tree has $\mathrm{codim}\,K_Q\le(|Q|-1)T$, by Lemma C of [[S45180]]. If the merge ends with one class and the Lagrangians have no common vector, a node with more than $m/(2T)$ Lagrangians still has $K_Q\ne0$, so some Pauli fixes at least $m/(2T)$ of the states.
 - *Far classes glue* (Lemma 4, Lemma 3 of [[S45300]] at threshold $T$). Each gluing widens the window by at most $\frac32k^{3/2}2^{-T/2}$, and a path meets at most $kT$ gluings.
@@ -44,3 +44,4 @@ Proof file above.
 ## History
 
 - 2026-12-04 proved by agent E (claim S44101, run 74); awaiting a referee.
+- 2026-12-04 fresh-context referee `02-referee-S45860`: Correct, no required fixes. It re-derived Lemmas 1 to 4, the procedure's case hypotheses, the depth and window inductions, $2^{T/2}\ge3k^{5/2}T$, the Pascal step and the final arithmetic, and checked small cases. Optional clarifications applied: one fixed merge run per node; classes with one Lagrangian give single rays. The $\mathcal S_{\rm opt}$ consequence in the Description is outside the Statement and was not refereed. Status refereed.
