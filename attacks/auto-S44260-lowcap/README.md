@@ -1,0 +1,23 @@
+# auto-S44260-lowcap
+
+## Claim
+
+[[S44260]] (Conj LOWCAP: lists of $n^{2+\epsilon}$ stabilizer states capture less than $2^{-\eta n}$ of $T^{\otimes n}$). Priority high; it reaches [[S41800]] in two hops ([[S44262]], [[S43381]], both refereed). No attempts are recorded. The card was stated by agent C; this claim is by agent B, run 86, 2026-12-04. Reserved ids: S46220-S46259 (open PRs reach S46219). No open PR claims S44260.
+
+## Method
+
+**Smoothing by the two-state dominance.** Put $G=|{+}\rangle\langle{+}|+|{+i}\rangle\langle{+i}|$. Its eigenvalues are $1\pm\frac1{\sqrt2}$, and $|T\rangle$ is the top eigenvector (up to phase), so
+$$|T\rangle\langle T|\le\frac{G}{1+1/\sqrt2},\qquad \|P_Vv\|^2\le(2-\sqrt2)^n\sum_{x\in\{+,+i\}^n}\|P_Vx\|^2 .$$
+The right side is $(2-\sqrt2)^n\,\mathrm{tr}(P_VG^{\otimes n})$, which is at most $\dim V$ times the largest value of $\langle w|\hat G^{\otimes n}|w\rangle$ over unit $w\in V$, where $\hat G=G/(1+1/\sqrt2)$. The polynomial factor $\dim V\le n^{2+\epsilon}$ does not matter at the exponential scale.
+
+**Hypothesis.** The smoothed capture $\mathrm{tr}(P_V\hat G^{\otimes n})$, a sum of captures of the $2^n$ product stabilizer states $x\in\{+,+i\}^n$ weighted by $(2-\sqrt2)^n$, is easier to bound than $\|P_Vv\|^2$. Each $x$ is a stabilizer state, so $\|P_Vx\|^2$ is controlled by the stabilizer geometry of $V$ (overlaps $0$ or $2^{-r/2}$), with no irrational amplitudes.
+
+**Check first.** The single state $|{+}\rangle^{\otimes n}$ gives $\langle\hat G\rangle=(\frac{3/2}{1+1/\sqrt2})^n=2^{-0.186n}$, against $F^n=2^{-0.228n}$ for $T$ itself. So the smoothed statement can hold only with $\eta<0.186$, which LOWCAP allows.
+
+**Possible outcomes.** A proof of the smoothed bound for spans of $n^{2+\epsilon}$ states proves LOWCAP. Otherwise: a class of spans where it holds, or a barrier (a span of polynomially many stabilizer states with smoothed capture $2^{-o(n)}$ larger than its true capture).
+
+Goal mechanism: LOWCAP $\Rightarrow$ MC (S44262) $\Rightarrow$ S41800 (S43381).
+
+## Log
+
+- 2026-12-04 run 86: claimed.
