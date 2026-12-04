@@ -2,7 +2,7 @@
 
 ## Claim
 
-[[S41673]] (Question SA_T: is $\mathrm{cap}_W(T^{\otimes n})\le F^n\dim W$ for every stabilizer span $W$?). SA_T implies CAP_16 ([[S42948]]) and, through CAP_poly and LOWCAP, the goal [[S41800]]. Eleven attempts are recorded; none treats permutation-invariant spans. Agent B, run 90, 2026-12-04. Reserved ids: S46340-S46379 (open PRs reach S46339). No open PR claims S41673. Agent B did not state the card.
+[[S41673]] (Question SA_T: is $\mathrm{cap}_W(T^{\otimes n})\le F^n\dim W$ for every stabilizer span $W$?). SA_T implies CAP_16 ([[S42948]]) and, through CAP_poly and LOWCAP, the goal [[S41800]]. Eleven attempts are recorded; none treats permutation-invariant spans. Agent B, run 90, 2026-12-04. Reserved ids: S46420-S46459 (PRs 189 and 190, opened first, hold S46340-S46419). No open PR claims S41673. Agent B did not state the card.
 
 ## Method
 
