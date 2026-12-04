@@ -51,6 +51,53 @@ The natural induction is on $(c_Q,\dim Q)$ for the claim $\Lambda_{\rm sub}(1_{Z
 
 The two-sided case forces $K(c)^2=c^{\Theta(\log^2c)}$, and greedy chain splits along the largest tile give $c^{\Theta(\log c)}$ Z-leaves. Both are at or above the scale $2^{O(\log^2c)}$ that [[S44100]] already gives. A polynomial bound needs an argument that does not pay for the tiles copied by a split, for instance one that uses signs inside the pieces.
 
+## 04 Compatible splits: reduction to prime families, linear bound on substitution closures
+
+From agent 04 (`04-agent-upper.md`, section 2), checked and rewritten here. A *node* is $(B,\mathcal F)$: a subcube $B$ and a family $\mathcal F$ of $c$ pairwise disjoint subcubes of $B$, with zero set $Z=B\setminus\bigcup\mathcal F$. $\xi_{\rm sub}(Z)=\Lambda_{\rm sub}(1_Z)^2/|Z|$ does not depend on the ambient cube.
+
+**Gluing.** If $Z=Z_1\sqcup Z_2$, then $\Lambda_{\rm sub}(1_Z)\le\Lambda_{\rm sub}(1_{Z_1})+\Lambda_{\rm sub}(1_{Z_2})$, so by Cauchy–Schwarz $\xi_{\rm sub}(Z)\le\xi_{\rm sub}(Z_1)+\xi_{\rm sub}(Z_2)$ (an empty part counts $0$).
+
+**One tile.** If $c=1$ and the tile has codimension $w\ge1$ in $B$, then $1_Z=1_B-1_T$ gives $\xi_{\rm sub}(Z)\le(1+2^{-w/2})^2/(1-2^{-w})\le(1+2^{-1/2})^2\cdot2<6$.
+
+**Moves.**
+- *Compatible subcubes.* $Q\subseteq B$ is *compatible* if every tile lies in $Q$ or misses $Q$. Write $\mathcal F_{\rm in}$ for the tiles inside $Q$ and $\mathcal F_{\rm out}$ for the rest.
+- *Span.* The span $S$ is the least subcube containing all tiles: $S=\{y\in B:y_J=v_J\}$, where $J$ is the set of coordinates fixed by every tile to the same value $v_j$.
+- (M1) If $S\ne B$: $Z=(B\setminus S)\sqcup(Z\cap S)$. The first piece is the zero set of the one-tile node $(B,\{S\})$, so $\xi_{\rm sub}<6$. The second is the node $(S,\mathcal F)$.
+- (M2) If $Q\subsetneq B$ is compatible with $2\le|\mathcal F_{\rm in}|\le c-1$: $Z=(Z\cap Q)\sqcup(Z\setminus Q)$. These are the zero sets of the nodes $(Q,\mathcal F_{\rm in})$ and $(B,\mathcal F_{\rm out}\cup\{Q\})$. The second family is disjoint because the outer tiles miss $Q$. The tile counts satisfy $(|\mathcal F_{\rm in}|-1)+(|\mathcal F_{\rm out}|+1-1)=c-1$.
+
+A node is *prime* if $c\ge2$, $S=B$, and no move M2 applies.
+
+**Theorem D.** Let $(B,\mathcal F)$ have $c\ge2$ tiles. Apply M1 and M2 until neither applies, never applying M1 to a node produced by M1, and drop nodes with empty zero set. The stopped nodes $\ell$ that are not M1 pieces are prime, their zero sets are disjoint pieces of $Z$, and
+$$\sum_\ell(c_\ell-1)\le c-1,\qquad\xi_{\rm sub}(Z)\le6(2c-3)+\sum_\ell\xi_{\rm sub}(Z_\ell).$$
+*Proof.*
+- *Potential.* Let $F$ be the number of current non-M1 leaves and $P=\sum(c_v-1)$ over them. Initially $P-F=c-2$, and $P-F\ge0$ always, since each $c_v\ge2$: M2 children have at least 2 tiles, and M1 keeps $c$.
+- *Effect of the moves.* M1 changes neither $P$ nor $F$. An M2 with two nonempty children keeps $P$ and raises $F$ by one. An M2 with one empty child keeps $F$ and lowers $P$ by at least one. Both children empty is impossible, since $Z\ne\emptyset$.
+- *Counting.* So there are at most $c-2$ M2 moves, hence at most $2c-3$ non-M1 nodes, hence at most $2c-3$ M1 pieces, each of $\xi_{\rm sub}<6$. $P$ never increases, so $P\le c-1$ at the end.
+- *Termination and the bound.* The process ends because both counts are bounded. A stopped node produced by M1 already has span equal to its cube, so every stopped node is prime. The inequality is the gluing step along the tree. $\square$
+
+**Corollary D1 (prime families carry HIT for $\xi_{\rm sub}$).** If every prime node with $c$ tiles has $\xi_{\rm sub}\le Ac^C$ with $C\ge1$, then every node with $c\ge2$ tiles has $\xi_{\rm sub}\le12c+2Ac^C$.
+*Proof.* $\sum_\ell Ac_\ell^C\le A\max_\ell\frac{c_\ell^{C}}{c_\ell-1}\sum_\ell(c_\ell-1)\le2Ac^{C-1}(c-1)$. $\square$
+
+**Corollary D2 (substitution closures).**
+- *Substitution.* Replace a tile $Q\in\mathcal F$ ($|\mathcal F|\ge2$) by a family $\mathcal G$ of $|\mathcal G|\ge2$ disjoint subcubes of $Q$.
+- *The class.* $\mathcal C_{c_0}$ is the least class containing all families with at most $c_0$ tiles and closed under substitution.
+- *Claim.* For $c_0\ge2$ and every family in $\mathcal C_{c_0}$ with $c\ge2$ tiles and $Z\ne\emptyset$,
+$$\xi_{\rm sub}(Z)\le\beta(c_0)(c-1),\qquad\beta(c_0)=\frac{(1+\sqrt{c_0})^2\,2^{c_0}}{c_0-1}.$$
+*Proof.*
+- *Base.* For $2\le c\le c_0$: Facts 1.1 and 1.2 give $\xi_{\rm sub}\le(1+\sqrt c)^22^c$. Also $(1+\sqrt c)^22^c/(c-1)$ is increasing for $c\ge2$, with values $23.3$ at $c=2$ and $29.9$ at $c=3$.
+- *Step.* In $\mathcal F[Q\leftarrow\mathcal G]$ the cube $Q$ is compatible with $\mathcal F_{\rm in}=\mathcal G$, and $2\le|\mathcal G|\le c-1$. M2 at $Q$ gives exactly the nodes $(Q,\mathcal G)$ and $(B,\mathcal F)$, with $(|\mathcal G|-1)+(|\mathcal F|-1)=c-1$. Apply induction and gluing; a child with empty zero set contributes $0$. $\square$
+
+**Remarks.**
+- $\mathcal C_3$ already contains non-tree families. For example, the pinwheel $\{01{*},{*}01,1{*}0\}$ in $\mathbb F_2^3$ has zero set $\{000,111\}$, and substitutions into any of its tiles stay in the class.
+- Tree families are reached with M1 moves as well, which gives $\xi_{\rm sub}<36c$, the order of [[S45261]] (`04-agent-upper.md`, Cor 2.4).
+- Products $Z_1\times Z_2$ are reducible. So hard instances, if any, are prime.
+- Agent 04 also proved that a bound polynomial in $c$ and $\log(1/\mu)$, or in $c$ and the largest codimension, is equivalent to HIT itself. So such bounds are not partial results.
+
+**Agent 05 (lower bounds, `05-agent-lower.md`).**
+- $\Lambda_{\rm sub}$ is exactly multiplicative on products, and $\Lambda_{\rm sub}(1_{\{01,10,11\}})=1+\sqrt2$. So the exponent of any polynomial bound on $\xi_{\rm sub}$ is at least $\log_2\frac{(1+\sqrt2)^2}{3}\approx0.958$.
+- Dual witnesses built from one Fourier character give at most $c$. Witnesses built from the rectangles of one split of the bits give at most $(c+1)(n+2)^2$, because $1_Z$ has rank at most $c+1$ across every split.
+- No superpolynomial family was found.
+
 ## Log
 
 - run 84: claim opened. Facts 1.1–1.3. LP search at $n=4,6,7$ found $\xi_{\rm sub}\le2c+1$ everywhere, but only dense maximizers. Single-coordinate splits stall at the quasi-polynomial scale (03). Next: search near-tilings directly (minimize $|Z|$ first, then maximize $\xi_{\rm sub}$), test slices and lifted families, and look for a split rule that uses signs.
