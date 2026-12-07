@@ -69,6 +69,8 @@ _no live card lists it in `uses`_
 - [[S43190-rank-two-vectors-have-stabilizer-fidelity-at-least-3-8|S43190]] **refereed** rank-two fidelity floor - every vector of stabilizer rank at most 2, on any number of qubits, has stabilizer fidelity at least 3/8, with equality only on the Clifford orbit of (|0000> - |++++>) tensor |0...0> (theorem)
 - [[S43191-fidelity-is-multiplicative-on-rank-two-products-so-FID-poly-needs-degree-at-least-log2-8-3|S43191]] **refereed** fidelity is multiplicative on tensor products of rank-two vectors; (|0000> - |++++>)^L has rank at most 2^L and fidelity (3/8)^L, so FID_poly needs degree C >= log2(8/3) = 1.415 and S_opt(k) >= (3/8) k^(log2(8/3)) (theorem)
 - [[S43780-aligned-fidelity-is-multiplicative-and-gives-FID-poly-degree-floors-without-alignment|S43780]] **refereed** The aligned fidelity a = max_m F_m is multiplicative for all states, is the exact tensor-power fidelity rate of real states, and gives FID_poly degree floors without alignment (theorem)
+- [[S46501-separated-stabilizer-clusters-have-frames-of-size-k-2-to-the-R-with-Gram-floor-one-half|S46501]] **refereed** separated clusters - stabilizer lists in clusters of Lagrangian radius R whose centres are D apart with 2^(D/2) >= 2k 2^R have a frame of at most k 2^R stabilizer states with Gram floor 1/2, so fidelity >= 1/(2k 2^R) and extent <= 2k 2^R on the span (lemma)
+- [[S46502-rank-three-fidelity-floor-every-vector-of-stabilizer-rank-at-most-3-has-stabilizer-fidelity-above-0.0466|S46502]] **refereed** rank-three fidelity floor - every unit vector of stabilizer rank at most 3, on any number of qubits, has stabilizer fidelity above 0.0466 > 1/22 (theorem)
 
 ## Dead ends nearby
 
@@ -80,6 +82,6 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 258 cards; by this card's tags: [[object-S0040--fidelity|fidelity]] (30)
-- [[object-S0001]] stabilizer rank chi and the T state: 2509 cards; by this card's tags: [[object-S0001--fidelity|fidelity]] (54), [[object-S0001--rank-extent|rank-extent]] (69)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 267 cards; by this card's tags: [[object-S0040--fidelity|fidelity]] (32)
+- [[object-S0001]] stabilizer rank chi and the T state: 2529 cards; by this card's tags: [[object-S0001--fidelity|fidelity]] (55), [[object-S0001--rank-extent|rank-extent]] (72)
 

@@ -54,7 +54,30 @@ So [[S45265]] (product fidelity $1/(64c^4)$) and HIT both use disjointness. A re
 
 **What a proof needs.** Either an order $\pi$ (or a choice of the splitting tile) with total excess $O(1)$ amortised, or a signed move that charges the excess to tile removal. A tile free at $\pi(1)$ is cut in half by the split, so its pieces are lighter relative to $Q$. Charging the excess to the light pieces is the next thing to try.
 
+## 04 Products, partition number, flattenings and decision trees (run 90, notes)
+
+Write $\Lambda_{\rm sub}$ and $\xi_{\rm sub}$ as in [[S46101]], and $d(Z)$ for the least number of subcubes that partition $Z$.
+
+**$\Lambda_{\rm sub}$ is multiplicative.** For $f_1$ on $\mathbb F_2^{n_1}$ and $f_2$ on $\mathbb F_2^{n_2}$, $\Lambda_{\rm sub}(f_1\otimes f_2)=\Lambda_{\rm sub}(f_1)\Lambda_{\rm sub}(f_2)$.
+- $\le$: multiply two decompositions. A product of subcubes is a subcube, and $\sqrt{|Q_1\times Q_2|}=\sqrt{|Q_1|}\sqrt{|Q_2|}$.
+- $\ge$: by LP duality $\Lambda_{\rm sub}(f)=\max\{\langle f,g\rangle:|\langle1_Q,g\rangle|\le\sqrt{|Q|}\ \forall Q\}$. Every subcube of $\mathbb F_2^{n_1+n_2}$ is a product $Q_1\times Q_2$, so $g_1\otimes g_2$ is feasible when $g_1,g_2$ are.
+
+So $\xi_{\rm sub}(Z_1\times Z_2)=\xi_{\rm sub}(Z_1)\xi_{\rm sub}(Z_2)$ exactly, unlike the stabilizer extent.
+
+**Partition bound.** Gluing gives $\xi_{\rm sub}(Z)\le d(Z)$. With products this is consistent with HIT: the complement of $Z_1\times Z_2$ is $(Z_1^c\times B_2)\sqcup(Z_1\times Z_2^c)$, so it uses at most $c_1+d(Z_1)c_2$ tiles. Powers $Z_1^{\times k}$ then give $\xi_{\rm sub}$ polynomial in $c$ with exponent at most $\log\xi_{\rm sub}(Z_1)/\log d(Z_1)\le1$. **A counterexample to HIT through $\xi_{\rm sub}$ needs $d(Z)$ superpolynomial in $c$.** It also needs the signed forms to fail, since $Z=B\setminus\{\text{pt}\}$ has $d=n$, $c=1$ and $\xi_{\rm sub}<6$.
+
+**Flattening lower bounds cannot refute HIT.** For any split of the coordinates, a subcube flattens to a rank-one matrix of nuclear norm $\sqrt{|Q|}$, so $\|M_Z\|_*\le\Lambda_{\rm sub}(1_Z)$. But $M_Z=J-\sum_iM_{T_i}$ has rank at most $c+1$, so $\|M_Z\|_*^2\le(c+1)|Z|$. Nuclear-norm witnesses certify at most $\xi_{\rm sub}\ge c+1$.
+
+**Decision trees, numerics** (`dt.py`, scratchpad only). DP over all $3^n$ subcubes of the signed decision-tree cost: a leaf $L$ costs $\sqrt{|L|}+\sum_i\sqrt{|T_i\cap L|}$, or $0$ if $Z\cap L=\emptyset$, and an inner node splits one coordinate. Results:
+- Random-merge partitions at $n=7$ with $Z$ = 1 to 3 parts: $\xi_{DT}\le2.7$.
+- A local search maximising $\xi_{DT}/c$ at $n=8$, $c=12$ (300 steps) ends on a single dense leaf with $\xi_{DT}=23.3\approx2c$, the trivial bound.
+
+Random local search does not reach sparse, spread zero sets, so this says nothing about growth.
+
+**Why decision trees alone may stop at quasi-polynomial.** The cost of a tree is at least $\sum_{\rm leaves}\sqrt{|Z\cap L|}$. If every tree with dense $Z$-leaves needs $c^{\Omega(\log c)}$ balanced leaves, the method is quasi-polynomial at best. Query complexity has quasi-polynomial gaps between subcube partition number and decision-tree size (Kothari–Racicot-Desloges–Santha 2015, Göös–Pitassi–Watson 2015). I did not check that they transfer to dense-leaf trees. If they do, they explain the quasi-polynomial recursion of `auto-S45263-hitting-families` section 03 and of section 03 here. A proof of HIT would then need non-tree signed forms on prime families ([[S46101]] part 1).
+
 ## Log
 
 - Run 88: claim opened. Exact form of the anchored expansion. A single anchor fails on random points unless light tiles are subtracted directly. Small numerics give no growth rate. Held for run 89.
 - Run 89: disjointness is essential (a CNF example), signed tile removal stays in the class, and the split along the largest tile closes by Hölder exactly when the tile multiplicities sum to $c-1$. The excess multiplicity is the obstruction. No proof; held for run 90.
+- Run 90: $\Lambda_{\rm sub}$ is exactly multiplicative, $\xi_{\rm sub}\le d(Z)$, and flattening witnesses cap at $c+1$. Decision-tree DP numerics found only the trivial dense case. Decision trees are probably quasi-polynomial at best. No proof; held for run 91.

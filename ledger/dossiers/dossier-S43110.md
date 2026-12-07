@@ -18,6 +18,14 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 - 2026-12-03 **partial** `attacks/auto-S43110-two-lagrangians/README.md#01-two-lagrangians`: for vectors with a length-$k$ decomposition into stabilizer states with at most two distinct Lagrangians, worked sector by sector of $K=\Lambda_1\cap\Lambda_2$. The Gram matrix is block diagonal over sectors. A sector with $a_\sigma b_\sigma\le2^d/4$ keeps its states, with cross-block norm at most $\frac12$. A heavier sector is replaced by its $2^d<4a_\sigma b_\sigma$ basis states of $\Lambda_1$. This gives a frame of size $k+k^2$ with Gram floor $\frac12$, so $\xi(v)\le4k^2\|v\|^2$: degree 2 on this class ([[S44980]]). For three or more Lagrangians the sectors of different pairs do not refine one another, and the argument does not extend directly. EXT_3 for general vectors stays open.
 
+### On cards one reduction away
+
+- [[S43106-Conj-FID-3-stabilizer-fidelity-at-least-rank-to-the-minus-3|S43106]]: 2026-12-07 **partial** `attacks/auto-S43106-one-witness/README.md#01-agent-witness`: witness lemmas. - The list witness $F\ge\lambda_{\min}(G_T)/|T|$ reduces FID_3 to well-conditioned frames, as in HF ([[S43742]]). - The Lagrangian-support witness $F\ge\|v\|^2/\sum_i2^{d(L,L_i)}$ is the coefficient lemma of [[S45420]] and is not new. It gives FID_3 when some Lagrangian is within $2\log_2k+O(1)$ of every term of a minimal decomposition.
+- [[S43106-Conj-FID-3-stabilizer-fidelity-at-least-rank-to-the-minus-3|S43106]]: 2026-12-07 **partial** `attacks/auto-S43106-one-witness/README.md#01-agent-witness`: separated clusters at one scale ([[S46501]]) give FID_3 and EXT_3 at radius $2\log_2k+O(1)$. Iterating over several scales stalls: the scales grow geometrically, which gives only quasi-polynomial bounds. This is the stall already recorded on [[S43742]].
+- [[S43106-Conj-FID-3-stabilizer-fidelity-at-least-rank-to-the-minus-3|S43106]]: 2026-12-07 **partial** `attacks/auto-S43106-one-witness/README.md#01-agent-witness`: uniform rank-3 floor $F>0.0466$ ([[S46502]]), not sharp. - An exact rank-3 normal form stalled: the pair normal form of [[S43190]] does not extend to three states. - Rank 4 needs an explicit Gram floor for triples.
+- [[S43106-Conj-FID-3-stabilizer-fidelity-at-least-rank-to-the-minus-3|S43106]]: 2026-12-07 **stalled** `attacks/auto-S43106-one-witness/README.md#01-agent-witness`: a dichotomy on the given decomposition. - On the lists of [[S44580]], the list, support and cluster witnesses all fail while the span has a good product basis. So the witness must come from a different decomposition. - $\ell_1$ exchange with minimality stalled, because stabilizer states inside a span can all be poor witnesses ([[S46340]]).
+- [[S43106-Conj-FID-3-stabilizer-fidelity-at-least-rank-to-the-minus-3|S43106]]: 2026-12-07 **reduced** `attacks/auto-S43106-one-witness/README.md#01-agent-witness`: adversary search. Through the Dicke fidelity bound [[S4300]], FID_C gives $\chi(D^n_k)^C\gtrsim\binom nk(3+2\sqrt2)^{-k}$. So a counterexample to FID_3 could be a Dicke state $D^n_k$ with fixed $k\ge4$ and rank $O(n^a)$, $a<k/3.27$. This is not carded, because exact Dicke routes are parked. None was found.
+
 ## Chains to the goal and to milestones
 
 - to the goal, 2 hops: [[S43111-reduction-EXT-3-implies-FID-3|S43111]] (refereed) -> [[S43106-Conj-FID-3-stabilizer-fidelity-at-least-rank-to-the-minus-3|S43106]]; [[S43107-reduction-FID-3-gives-c-T-at-least-0.07|S43107]] (refereed) -> [[S43105-Q-improve-the-exact-T-exponent-to-0.07|S43105]]
@@ -63,6 +71,7 @@ _no live card lists it in `uses`_
 - [[S45660-Q-BWX-exp-least-exponent-of-the-Barnes-Wall-extent-conjecture|S45660]] **open** Q BWX_exp - is the least exponent C* of BWX (S45100) at most 4 (question, priority high)
 - [[S45661-a-Barnes-Wall-vector-of-norm-3-2-and-extent-18-5-forces-BWX-exponent-at-least-3.159|S45661]] **refereed** a Barnes-Wall vector of squared norm 3/2 and extent 18/5 - its tensor powers force the BWX exponent C >= log(18/5)/log(3/2) = 3.159 (theorem, priority high)
 - [[S45743-tensor-powers-of-0000-minus-plus-plus-plus-plus-force-BWX-exponent-at-least-log4-over-log1.5|S45743]] **refereed** tensor powers of b_0 = |0000> - |++++> lie in L_4m with squared norm (3/2)^m and extent 4^m, so the BWX exponent satisfies C >= log 4 / log(3/2) = 3.419, sharp for products of two-term vectors (theorem, priority high)
+- [[S46501-separated-stabilizer-clusters-have-frames-of-size-k-2-to-the-R-with-Gram-floor-one-half|S46501]] **refereed** separated clusters - stabilizer lists in clusters of Lagrangian radius R whose centres are D apart with 2^(D/2) >= 2k 2^R have a frame of at most k 2^R stabilizer states with Gram floor 1/2, so fidelity >= 1/(2k 2^R) and extent <= 2k 2^R on the span (lemma)
 
 ## Dead ends nearby
 
@@ -74,5 +83,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2509 cards; by this card's tags: [[object-S0001--extent|extent]] (127), [[object-S0001--rank-extent|rank-extent]] (69)
+- [[object-S0001]] stabilizer rank chi and the T state: 2529 cards; by this card's tags: [[object-S0001--extent|extent]] (130), [[object-S0001--rank-extent|rank-extent]] (72)
 
