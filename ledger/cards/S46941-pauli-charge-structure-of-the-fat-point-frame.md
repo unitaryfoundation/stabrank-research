@@ -11,8 +11,8 @@ uses: [S42200, S43540]
 assumes: []
 concludes: []
 related: [S42205, S46940]
-proofs: [attacks/auto-S42205-clifford-isotypic/01-agent-frame.md#1-clifford-decomposition-at-small-k]
-referees: [attacks/auto-S42205-clifford-isotypic/03-referee-S46941.md]
+proofs: [attacks/auto-S42205-clifford-isotypic/README.md#1-clifford-decomposition-at-small-k]
+referees: [attacks/auto-S42205-clifford-isotypic/referees.md#03-referee-s46941]
 superseded_by:
 tags: [polynomial-method, fat-points, spectral, clifford]
 lean:
@@ -35,7 +35,7 @@ Proof sketch. (1) The central element $iI$ acts by $i^k$, a faithful central cha
 
 ## Evidence
 
-`attacks/auto-S42205-clifford-isotypic/01-agent-frame.md#1-clifford-decomposition-at-small-k` (Prop. 1.3).
+`attacks/auto-S42205-clifford-isotypic/README.md#1-clifford-decomposition-at-small-k` (Prop. 1.3).
 
 ## History
 

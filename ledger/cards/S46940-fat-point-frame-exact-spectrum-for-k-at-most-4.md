@@ -11,7 +11,7 @@ uses: [S42200, S43540]
 assumes: []
 concludes: []
 related: [S42205, S43541, S43542]
-proofs: [attacks/auto-S42205-clifford-isotypic/01-agent-frame.md#2-the-frame-on-each-component]
+proofs: [attacks/auto-S42205-clifford-isotypic/README.md#2-the-frame-on-each-component]
 referees: []
 superseded_by:
 tags: [polynomial-method, fat-points, spectral, clifford]
@@ -43,7 +43,7 @@ Use. Far from the regime of [[S42205]]: here $J$ is full and $t\le4$, so the bou
 
 ## Evidence
 
-`attacks/auto-S42205-clifford-isotypic/01-agent-frame.md#2-the-frame-on-each-component` (Prop. 2.1, 2.2, checks at $n=1$), with the decomposition in `#1-clifford-decomposition-at-small-k`.
+`attacks/auto-S42205-clifford-isotypic/README.md#2-the-frame-on-each-component` (Prop. 2.1, 2.2, checks at $n=1$), with the decomposition in `#1-clifford-decomposition-at-small-k`.
 
 ## History
 

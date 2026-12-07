@@ -11,8 +11,8 @@ uses: [S42200, S43540, S43542]
 assumes: []
 concludes: []
 related: [S42205, S46940, S46943]
-proofs: [attacks/auto-S42205-clifford-isotypic/01-agent-frame.md#3-transfer-to-large-k-or-barrier]
-referees: [attacks/auto-S42205-clifford-isotypic/04-referee-S46942.md]
+proofs: [attacks/auto-S42205-clifford-isotypic/README.md#3-transfer-to-large-k-or-barrier]
+referees: [attacks/auto-S42205-clifford-isotypic/referees.md#04-referee-s46942]
 superseded_by:
 tags: [polynomial-method, fat-points, spectral]
 lean:
@@ -36,7 +36,7 @@ Proof sketch. (1) $\mathbf 1[\hat n\ge t]\ge\mathbf 1[\hat n'\ge t]$ for the com
 
 ## Evidence
 
-`attacks/auto-S42205-clifford-isotypic/01-agent-frame.md#3-transfer-to-large-k-or-barrier` (Prop. 3.1, Cor. 3.2, Rem. 3.3, 3.4).
+`attacks/auto-S42205-clifford-isotypic/README.md#3-transfer-to-large-k-or-barrier` (Prop. 3.1, Cor. 3.2, Rem. 3.3, 3.4).
 
 ## History
 

@@ -11,8 +11,8 @@ uses: [S43540]
 assumes: []
 concludes: []
 related: [S42205, S42207, S46940, S46941]
-proofs: [attacks/auto-S42205-clifford-isotypic/01-agent-frame.md#3-transfer-to-large-k-or-barrier]
-referees: [attacks/auto-S42205-clifford-isotypic/06-referee-S46944.md]
+proofs: [attacks/auto-S42205-clifford-isotypic/README.md#3-transfer-to-large-k-or-barrier]
+referees: [attacks/auto-S42205-clifford-isotypic/referees.md#06-referee-s46944]
 superseded_by:
 tags: [polynomial-method, fat-points, spectral, clifford, barrier]
 lean:
@@ -33,7 +33,7 @@ Proof sketch. The centre $\langle e^{i\pi/4}I\rangle$ of $\mathcal C_n$ acts on 
 
 ## Evidence
 
-`attacks/auto-S42205-clifford-isotypic/01-agent-frame.md#3-transfer-to-large-k-or-barrier` (Prop. 3.6).
+`attacks/auto-S42205-clifford-isotypic/README.md#3-transfer-to-large-k-or-barrier` (Prop. 3.6).
 
 ## History
 

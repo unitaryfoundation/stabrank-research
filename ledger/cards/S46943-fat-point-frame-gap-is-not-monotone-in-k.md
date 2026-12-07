@@ -11,8 +11,8 @@ uses: [S43540]
 assumes: []
 concludes: []
 related: [S42205, S43541, S46942]
-proofs: [attacks/auto-S42205-clifford-isotypic/01-agent-frame.md#3-transfer-to-large-k-or-barrier]
-referees: [attacks/auto-S42205-clifford-isotypic/05-referee-S46943.md]
+proofs: [attacks/auto-S42205-clifford-isotypic/README.md#3-transfer-to-large-k-or-barrier]
+referees: [attacks/auto-S42205-clifford-isotypic/referees.md#05-referee-s46943]
 superseded_by:
 tags: [polynomial-method, fat-points, spectral, counterexample]
 lean:
@@ -33,7 +33,7 @@ Proof sketch. $\mathrm{Sym}^k(\mathbb C^2)$ is spin $k/2$, the six states are th
 
 ## Evidence
 
-`attacks/auto-S42205-clifford-isotypic/01-agent-frame.md#3-transfer-to-large-k-or-barrier` (Prop. 3.5), with the numbers of `attacks/auto-S42205-bosonic-frame/README.md#04-numerics`.
+`attacks/auto-S42205-clifford-isotypic/README.md#3-transfer-to-large-k-or-barrier` (Prop. 3.5), with the numbers of `attacks/auto-S42205-bosonic-frame/README.md#04-numerics`.
 
 ## History
 
