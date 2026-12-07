@@ -84,8 +84,28 @@ With $\psi_k=\psi_{k-1}f_0^{(k)}$ and $B_{k,t}=\psi_{k-1}f_t^{(k)}$ on block $k$
 
 If all three hold, closed lists are exponentially ill-conditioned, and S43460 then has to be decided by superspaces.
 
+## 05 Telescoping is never closed; the floor is monotone in n (run 97, notes)
+
+**The block-identity plan of section 04 fails by construction.** From $1=a_0f_0+\sum_{t\ge1}a_tf_t$ we get $f_0=a_0^{-1}\bigl(1-\sum_ta_tf_t\bigr)\in\mathrm{span}\{1,f_1,\dots,f_r\}$. In the chained list, $\psi_1=f_0^{(1)}=a_0^{-1}\bigl(1-\sum_ta_tB_{1,t}\bigr)$ is a stabilizer state in the span that is not in the list. Adding the $\psi_k$ to the list makes it exactly dependent. The same holds for the compressed chain [[S40641]]: $\psi_1=(1-\beta B_1)/\alpha$.
+
+In general, a list is closed iff no linear combination of two or more of its states is proportional to a stabilizer state. Any construction whose near-null vector is a telescoping sum has stabilizer partial residuals, so it is never closed. A near-null vector of a closed list must be *collective*: none of its partial sums is a stabilizer ray. This matches the spread vectors of section 04.
+
+**Monotonicity in $n$.** Write $\lambda^{\rm cl}(k,n)$ for the least $\lambda_{\min}(G)$ over closed independent lists of $k$ stabilizer states on $n$ qubits. Then $\lambda^{\rm cl}(k,n+1)\le\lambda^{\rm cl}(k,n)$. The map $L\mapsto L\otimes|0\rangle$ keeps the Gram matrix. It keeps closure because a stabilizer state $s$ in $\mathrm{span}(L)\otimes|0\rangle$ satisfies $s=(I\otimes|0\rangle\langle0|)s$, so $s=s'\otimes|0\rangle$ with $s'$ a stabilizer state in $\mathrm{span}(L)$. So more qubits can only lower the closed floor. The $n=4$ values of section 03 are upper bounds for every $n\ge4$, and the question is the limit $\lambda^{\rm cl}(k)=\inf_n\lambda^{\rm cl}(k,n)$.
+
+**Search at $n=5$** (`closed5.py`, scratchpad only). It enumerates the orbit of $|0^n\rangle$ under $H$, $S$ and $CZ$ as phase codes, finding $2423520$ states at $n=5$ and $36720$ at $n=4$. A move replaces a list state by a random 1-to-3-gate neighbour of a list state. Closure is checked against all states, only when $\lambda_{\min}$ does not rise. Three restarts of 1500 moves gave:
+
+| $k$ | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+|---|---|---|---|---|---|---|---|---|---|
+| closed, $n=5$ search | 0.207 | 0.150 | 0.087 | 0.058 | 0.037 | 0.069 | 0.023 | 0.011 | 0.032 |
+| closed, $n=4$ (section 03) | 0.194 | 0.131 | 0.082 | 0.050 | 0.033 | 0.021 | 0.011 | 0.0055 | 0.0072 |
+
+By monotonicity, the $n=4$ row is already an upper bound at $n=5$. The $n=5$ search never beats it, and its spread across restarts is large (at $k=9$, $0.069$ to $0.089$). So the search is too weak in the larger space to measure $\lambda^{\rm cl}(k,5)$. These numerics cannot tell a polynomial floor from an exponential one. A sharper test needs structured candidates, not local search.
+
+**Next.** Compare the closed-list question with the walk embeddings on main ([[S46582]], [[S46620]]) and with frames for rotation walks ([[S47024]]): if every stabilizer list embeds in a walk whose frame is well conditioned, case (a) of SPLIT may hold through frames without any closed-list bound.
+
 ## Log
 
 - Run 94: claim opened. Closed-list search at $n\le4$: the floor falls from $0.317$ ($k=3$) to $0.027$ ($k=9$), roughly geometrically, and closure barely helps at $n=4$. A Steiner-triple family has $\lambda_{\min}\lesssim k^{-1/2}$, closure not checked. Held for run 95.
 - Run 95: longer search; at $n=4$ the closed floor falls about $0.6\times$ per state up to $k=11$ ($0.0055$). Closure excludes Pauli-related pairs and the compressed chain's steps. The route may be a refutation. Held for run 96.
 - Run 96: near-null vectors of the best lists are spread (participation about $7$), with all overlaps at $j\in\{3,4\}$. Small $n$ cannot test SPLIT, since $\tau_{\rm stab}\le2^n$. Planned a block-identity telescoping construction (section 04). Held for run 97.
+- Run 97: telescoping lists are never closed, since partial residuals are stabilizer states in the span. The closed floor is nonincreasing in $n$. The $n=5$ search (all $2423520$ states) did not beat the $n=4$ floors, so it is inconclusive (section 05). Held for run 98.
