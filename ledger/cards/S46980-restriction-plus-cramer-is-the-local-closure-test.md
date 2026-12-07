@@ -11,8 +11,8 @@ uses: [S0001, S0040, S41585]
 assumes: []
 concludes: []
 related: [S44741, S44740, S46981, S46982]
-proofs: [attacks/auto-S44741-certificate-height/01-agent-height.md#1-local-closure-the-exact-strength-of-restriction-plus-cramer]
-referees: [attacks/auto-S44741-certificate-height/02-referee-S46980.md]
+proofs: [attacks/auto-S44741-certificate-height/README.md#1-local-closure-the-exact-strength-of-restriction-plus-cramer]
+referees: [attacks/auto-S44741-certificate-height/referees.md#02-referee-s46980]
 superseded_by:
 tags: [T-state, approximate-rank, integrality, error-ladder, NORM-BASED]
 lean:
@@ -36,7 +36,7 @@ Proof sketch. (1) Take $X'$ minimal; if its relation space had dimension at leas
 
 ## Evidence
 
-`attacks/auto-S44741-certificate-height/01-agent-height.md#1-local-closure-the-exact-strength-of-restriction-plus-cramer`, with Lemma 0.2 in `#0-setup`.
+`attacks/auto-S44741-certificate-height/README.md#1-local-closure-the-exact-strength-of-restriction-plus-cramer`, with Lemma 0.2 in `#0-setup`.
 
 ## History
 

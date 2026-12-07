@@ -11,8 +11,8 @@ uses: [S0001, S41585, S46980]
 assumes: []
 concludes: []
 related: [S44741, S44740, S46982]
-proofs: [attacks/auto-S44741-certificate-height/01-agent-height.md#2-barrier-for-the-local-closure-and-why-it-stops-at-m3]
-referees: [attacks/auto-S44741-certificate-height/03-referee-S46981.md]
+proofs: [attacks/auto-S44741-certificate-height/README.md#2-barrier-for-the-local-closure-and-why-it-stops-at-m3]
+referees: [attacks/auto-S44741-certificate-height/referees.md#03-referee-s46981]
 superseded_by:
 tags: [T-state, approximate-rank, integrality, error-ladder, barrier, reed-muller]
 lean:
@@ -36,7 +36,7 @@ Proof sketch. (1) Independent point vectors on every set of at most $K$ points. 
 
 ## Evidence
 
-`attacks/auto-S44741-certificate-height/01-agent-height.md#2-barrier-for-the-local-closure-and-why-it-stops-at-m3`; hand check of item 2 at $m=2$, $r=0,1$.
+`attacks/auto-S44741-certificate-height/README.md#2-barrier-for-the-local-closure-and-why-it-stops-at-m3`; hand check of item 2 at $m=2$, $r=0,1$.
 
 ## History
 

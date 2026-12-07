@@ -11,8 +11,8 @@ uses: [S0040, S41570, S46982]
 assumes: [S46983]
 concludes: [S44741]
 related: [S44744, S44740]
-proofs: [attacks/auto-S44741-certificate-height/01-agent-height.md#4-reduction-of-e_2-to-a-tau-free-separation-statement-checks-stalled-lines]
-referees: [attacks/auto-S44741-certificate-height/05-referee-S46984.md]
+proofs: [attacks/auto-S44741-certificate-height/README.md#4-reduction-of-e_2-to-a-tau-free-separation-statement-checks-stalled-lines]
+referees: [attacks/auto-S44741-certificate-height/referees.md#05-referee-s46984]
 superseded_by:
 tags: [reduction, T-state, approximate-rank, error-ladder, lattice]
 lean:
@@ -31,7 +31,7 @@ The hypothesis is the question [[S46983]] answered yes; the conclusion is [[S447
 
 ## Evidence
 
-`attacks/auto-S44741-certificate-height/01-agent-height.md#4-reduction-of-e_2-to-a-tau-free-separation-statement-checks-stalled-lines` (Corollary 4.1).
+`attacks/auto-S44741-certificate-height/README.md#4-reduction-of-e_2-to-a-tau-free-separation-statement-checks-stalled-lines` (Corollary 4.1).
 
 ## History
 

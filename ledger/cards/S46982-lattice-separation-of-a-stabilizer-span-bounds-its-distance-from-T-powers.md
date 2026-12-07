@@ -11,8 +11,8 @@ uses: [S0001, S41585]
 assumes: []
 concludes: []
 related: [S44741, S44740, S46980, S46981, S41583]
-proofs: [attacks/auto-S44741-certificate-height/01-agent-height.md#3-full-integer-certificates-are-governed-by-the-separation-of-w-from-mathbb-zin]
-referees: [attacks/auto-S44741-certificate-height/04-referee-S46982.md]
+proofs: [attacks/auto-S44741-certificate-height/README.md#3-full-integer-certificates-are-governed-by-the-separation-of-w-from-mathbb-zin]
+referees: [attacks/auto-S44741-certificate-height/referees.md#04-referee-s46982]
 superseded_by:
 tags: [T-state, approximate-rank, integrality, error-ladder, lattice, NORM-BASED]
 lean:
@@ -38,7 +38,7 @@ Proof sketch. (1) The real orthogonal complement of the relation space $U$ is $\
 
 ## Evidence
 
-`attacks/auto-S44741-certificate-height/01-agent-height.md#3-full-integer-certificates-are-governed-by-the-separation-of-w-from-mathbb-zin`; hand check at $m=1$ ($\mathrm{sep}=2^{-1/2}$, equality in item 3).
+`attacks/auto-S44741-certificate-height/README.md#3-full-integer-certificates-are-governed-by-the-separation-of-w-from-mathbb-zin`; hand check at $m=1$ ($\mathrm{sep}=2^{-1/2}$, equality in item 3).
 
 ## History
 

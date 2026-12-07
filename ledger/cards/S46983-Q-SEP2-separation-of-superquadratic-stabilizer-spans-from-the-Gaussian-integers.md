@@ -33,7 +33,7 @@ It is stronger in form than E$_2$: it covers all integer targets, stabilizer sta
 
 ## Evidence
 
-None either way beyond the Hadamard bound; `attacks/auto-S44741-certificate-height/01-agent-height.md#4-reduction-of-e_2-to-a-tau-free-separation-statement-checks-stalled-lines`.
+None either way beyond the Hadamard bound; `attacks/auto-S44741-certificate-height/README.md#4-reduction-of-e_2-to-a-tau-free-separation-statement-checks-stalled-lines`.
 
 ## History
 
