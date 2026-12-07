@@ -33,3 +33,6 @@ have $g_U>1$.
 ## Log
 
 - 2026-12-07: claim opened.
+- 2026-12-07: the attack agent was stopped by model safeguards (API error, request
+  req_011ChnQuT9UgjPjizetRqom4) after writing only the setup section. Per the owner's rule the
+  run was not worked around and stopped here; no result, no cards, the claim stays a draft.
