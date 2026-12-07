@@ -16,7 +16,11 @@ There is a constant $A\ge1$ such that every unit vector $|v\rangle\in(\mathbb C^
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/auto-S43105-degree-thresholds`._
+- 2026-12-07 **partial** `attacks/auto-S43106-one-witness/README.md#01-agent-witness`: witness lemmas. - The list witness $F\ge\lambda_{\min}(G_T)/|T|$ reduces FID_3 to well-conditioned frames, as in HF ([[S43742]]). - The Lagrangian-support witness $F\ge\|v\|^2/\sum_i2^{d(L,L_i)}$ is the coefficient lemma of [[S45420]] and is not new. It gives FID_3 when some Lagrangian is within $2\log_2k+O(1)$ of every term of a minimal decomposition.
+- 2026-12-07 **partial** `attacks/auto-S43106-one-witness/README.md#01-agent-witness`: separated clusters at one scale ([[S46501]]) give FID_3 and EXT_3 at radius $2\log_2k+O(1)$. Iterating over several scales stalls: the scales grow geometrically, which gives only quasi-polynomial bounds. This is the stall already recorded on [[S43742]].
+- 2026-12-07 **partial** `attacks/auto-S43106-one-witness/README.md#01-agent-witness`: uniform rank-3 floor $F>0.0466$ ([[S46502]]), not sharp. - An exact rank-3 normal form stalled: the pair normal form of [[S43190]] does not extend to three states. - Rank 4 needs an explicit Gram floor for triples.
+- 2026-12-07 **stalled** `attacks/auto-S43106-one-witness/README.md#01-agent-witness`: a dichotomy on the given decomposition. - On the lists of [[S44580]], the list, support and cluster witnesses all fail while the span has a good product basis. So the witness must come from a different decomposition. - $\ell_1$ exchange with minimality stalled, because stabilizer states inside a span can all be poor witnesses ([[S46340]]).
+- 2026-12-07 **reduced** `attacks/auto-S43106-one-witness/README.md#01-agent-witness`: adversary search. Through the Dicke fidelity bound [[S4300]], FID_C gives $\chi(D^n_k)^C\gtrsim\binom nk(3+2\sqrt2)^{-k}$. So a counterexample to FID_3 could be a Dicke state $D^n_k$ with fixed $k\ge4$ and rank $O(n^a)$, $a<k/3.27$. This is not carded, because exact Dicke routes are parked. None was found.
 
 ### On cards one reduction away
 
@@ -63,6 +67,8 @@ _no live card lists it in `uses`_
 - [[S42132-Conj-FLR-low-rank-vectors-keep-fidelity-above-the-T-rate|S42132]] **open** Conj FLR - unit vectors of stabilizer rank at most n^(2+eps) on n qubits have stabilizer fidelity at least 2^(-c n) with c < log2(1/cos^2(pi/8)) (conjecture)
 - [[S43780-aligned-fidelity-is-multiplicative-and-gives-FID-poly-degree-floors-without-alignment|S43780]] **refereed** The aligned fidelity a = max_m F_m is multiplicative for all states, is the exact tensor-power fidelity rate of real states, and gives FID_poly degree floors without alignment (theorem)
 - [[S44980-two-Lagrangian-stabilizer-lists-have-frames-of-size-k-plus-k-squared-and-extent-of-degree-two|S44980]] **refereed** Stabilizer lists whose states have at most two distinct stabilizer groups modulo phases lie in the span of at most k + k^2 stabilizer states with Gram eigenvalues in [1/2, 3/2], so every vector in their span has extent at most 4 k^2 times its squared norm - EXT of degree 2 on two-Lagrangian vectors (theorem)
+- [[S46501-separated-stabilizer-clusters-have-frames-of-size-k-2-to-the-R-with-Gram-floor-one-half|S46501]] **refereed** separated clusters - stabilizer lists in clusters of Lagrangian radius R whose centres are D apart with 2^(D/2) >= 2k 2^R have a frame of at most k 2^R stabilizer states with Gram floor 1/2, so fidelity >= 1/(2k 2^R) and extent <= 2k 2^R on the span (lemma)
+- [[S46502-rank-three-fidelity-floor-every-vector-of-stabilizer-rank-at-most-3-has-stabilizer-fidelity-above-0.0466|S46502]] **refereed** rank-three fidelity floor - every unit vector of stabilizer rank at most 3, on any number of qubits, has stabilizer fidelity above 0.0466 > 1/22 (theorem)
 
 ## Dead ends nearby
 
@@ -74,6 +80,6 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 258 cards; by this card's tags: [[object-S0040--fidelity|fidelity]] (30), [[object-S0040--norm-based|norm-based]] (31)
-- [[object-S0001]] stabilizer rank chi and the T state: 2509 cards; by this card's tags: [[object-S0001--fidelity|fidelity]] (54), [[object-S0001--rank-extent|rank-extent]] (69)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 267 cards; by this card's tags: [[object-S0040--fidelity|fidelity]] (32), [[object-S0040--norm-based|norm-based]] (33)
+- [[object-S0001]] stabilizer rank chi and the T state: 2529 cards; by this card's tags: [[object-S0001--fidelity|fidelity]] (55), [[object-S0001--rank-extent|rank-extent]] (72)
 

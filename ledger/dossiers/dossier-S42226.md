@@ -18,7 +18,14 @@ with $\Psi_2$ the second stabilizer Renyi moment of [[S41400]] and $\chi$ the st
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/auto-S42226-sre-quasipoly-wte`._
+- 2026-12-07 **reduced** `attacks/auto-S42226-walk-reduction/README.md#01-agent-walks`: walk embedding ([[S46620]]) plus the qubit reduction of [[S41400]](5). SRE_qp follows from the walk question WALK_qp ([[S46621]]) with the constant multiplied by $4$ ([[S46622]]), and the converse holds with the same constant. The threshold for walks is $c_1<\frac1{32\log_215}$.
+- 2026-12-07 **stalled** `attacks/auto-S42226-walk-reduction/README.md#01-agent-walks`: geodesic (non-unit) steps to avoid the factor $m$ in the walk length. A bound in the number of geodesic pieces loses the rotation structure, and a single geodesic piece already has $\Psi_2$ depending on its length.
+- 2026-12-07 **stalled** `attacks/auto-S42226-walk-reduction/README.md#01-agent-walks`: shortening the walk to $O(s\log s)$ inside cohesive classes. This needs a direct gluing lemma for $\Psi_2$ across codes far in pairing rank; frames would do it but cost a cube.
+- 2026-12-07 **barrier** `attacks/auto-S42226-walk-reduction/README.md#01-agent-walks`: frames to Renyi through [[S44140]]. Quasi-polynomial frames with exponent $2$ reach the threshold only for constant $A<0.0107$ (window $(\frac12,\frac32)$), and the cohesive route [[S45302]] gives $c\ge3$, about $94$ times the threshold.
+- 2026-12-07 **barrier** `attacks/auto-S42226-walk-reduction/README.md#01-agent-walks`: dyadic halving recursions on walks (accounting, not an impossibility theorem). The loss per level must be at most $L^{0.016}$, essentially what the polynomial question [[S42221]] needs.
+- 2026-12-07 **reduced** `attacks/auto-S42226-walk-reduction/README.md#01-agent-walks`: commuting walks are lists of full-support phases ([[S46623]]), so the commuting case of WALK_qp is SRE on full-support lists, the setting of [[S4580]].
+- 2026-12-07 **partial** `attacks/auto-S42226-walk-reduction/README.md#01-agent-walks`: loop decomposition of commuting-walk Gram matrices ([[S46624]]). Kac-Murdock-Szego plus one rank-two term per loop window; at most $J$ bad eigenvalues; polynomial on the good part; quasi-polynomial in the loop rank with constant about $72$. The loop subspace itself is not controlled.
+- 2026-12-07 **stalled** `attacks/auto-S42226-walk-reduction/README.md#01-agent-walks`: adversary candidates (T-type phases, the calibrations of [[S41480]], cyclic basis walks). All are polynomial in the walk length.
 
 ### On cards one reduction away
 
@@ -32,7 +39,7 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 Proving it would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]] [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] [[S44741-Conj-E2-superquadratic-approximate-rank-of-T-powers-at-error-2-to-the-minus-m-squared|S44741]] (`*`: only through a reduction that is not proved).
 
-Open cards that would settle it: [[S42120-Q-polynomial-rank-extent|S42120]] [[S42122-Conj-rank-extent-degree-16|S42122]] [[S42221-Q-polynomial-stabilizer-renyi-moment-in-rank|S42221]] [[S43021-Q-FID-poly-stabilizer-fidelity-polynomial-in-the-rank|S43021]] [[S43060-Conj-FID-16-stabilizer-fidelity-at-least-rank-to-the-minus-16|S43060]] [[S43742-Conj-HF-every-stabilizer-span-has-a-polynomial-well-conditioned-stabilizer-frame|S43742]] [[S45100-Conj-BWX-Barnes-Wall-lattice-vectors-have-extent-polynomial-in-their-norm|S45100]] [[S45581-Conj-BWX-poly-Barnes-Wall-vectors-have-extent-polynomial-in-norm-and-qubit-number|S45581]] [[S45620-Conj-BWX-flat-flat-Barnes-Wall-vectors-have-extent-polynomial-in-their-norm|S45620]].
+Open cards that would settle it: [[S42120-Q-polynomial-rank-extent|S42120]] [[S42122-Conj-rank-extent-degree-16|S42122]] [[S42221-Q-polynomial-stabilizer-renyi-moment-in-rank|S42221]] [[S43021-Q-FID-poly-stabilizer-fidelity-polynomial-in-the-rank|S43021]] [[S43060-Conj-FID-16-stabilizer-fidelity-at-least-rank-to-the-minus-16|S43060]] [[S43742-Conj-HF-every-stabilizer-span-has-a-polynomial-well-conditioned-stabilizer-frame|S43742]] [[S45100-Conj-BWX-Barnes-Wall-lattice-vectors-have-extent-polynomial-in-their-norm|S45100]] [[S45581-Conj-BWX-poly-Barnes-Wall-vectors-have-extent-polynomial-in-norm-and-qubit-number|S45581]] [[S45620-Conj-BWX-flat-flat-Barnes-Wall-vectors-have-extent-polynomial-in-their-norm|S45620]] [[S46621-Q-WALK-qp-is-the-stabilizer-Renyi-moment-quasi-polynomial-in-the-length-on-spans-of-rotation-walks|S46621]].
 
 ## What it rests on (21 cards in the `uses` cone)
 
@@ -89,6 +96,7 @@ _no live card lists it in `uses`_
 ## Reductions
 
 - into it: [[S42228-reduction-SRE-poly-implies-SRE-qp|S42228]] **refereed** reduction - a polynomial stabilizer-Renyi bound (S42221) gives the quasi-polynomial one (S42226) for every c > 0 (theorem); assumes [[S42221-Q-polynomial-stabilizer-renyi-moment-in-rank|S42221]]
+- into it: [[S46622-reduction-WALK-qp-implies-SRE-qp-with-the-constant-multiplied-by-four|S46622]] **refereed** reduction - WALK_qp (S46621) with constant c_1 gives SRE_qp (S42226) with every constant c > 4 c_1, through the qubit reduction for Psi_2 and the rotation-walk embedding; any c_1 > 0 gives superpolynomial approximate rank of T powers at error 2^(-lambda k) (theorem); assumes [[S46621-Q-WALK-qp-is-the-stabilizer-Renyi-moment-quasi-polynomial-in-the-length-on-spans-of-rotation-walks|S46621]]
 - out of it: [[S42227-reduction-SRE-qp-implies-WTE|S42227]] **refereed** reduction - a quasi-polynomial stabilizer-Renyi bound Psi_2 >= A_0^(-1) 2^(-c log2^2 chi) with c < 1/(8 log2 15) (S42226) gives WTE (S42080) with A = log2(4/3), hence S41800 (theorem); assumes [[S42226-Q-quasi-polynomial-stabilizer-renyi-moment-in-rank|S42226]]; concludes [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]]
 
 ## Related
@@ -100,6 +108,10 @@ _no live card lists it in `uses`_
 - [[S41401-direct-Psi-q-holder-dp-halving-S41165-and-beating-S4391-on-T-state|S41401]] **refereed** Direct Psi_q Holder DP - unconditional Sinha-Lovitz-free bounds halving S41165(4) to 4 sqrt(2 s log2(2s)) + 8 and beating S4391 on chi(T^n) by 65 percent via Psi_4 (theorem, priority high)
 - [[S41480-Psi2-calibrations-refutation-of-xi-minus-3-and-massive-cancellation-dichotomy-corrected|S41480]] **refereed** Tight calibrations of Psi_2^min(s) (s^-3 Kerdock multiplexer and s^-3.400 destructive-interference tensor power), refutation of Psi_2 >= xi^-3, and massive-cancellation dichotomy for SRE_gamma (corrects S41403) (theorem, priority high)
 - [[S42120-Q-polynomial-rank-extent|S42120]] **open** Q - is the optimal rank-extent function polynomial, S_opt(k) <= A k^C (question, priority high)
+- [[S46620-unit-steps-are-Pauli-rotations-geodesics-are-commuting-rotation-walks-and-every-stabilizer-list-embeds-in-a-rotation-walk|S46620]] **refereed** rotation-walk embedding - non-orthogonal stabilizer states at Lagrangian distance d are joined by a commuting Pauli-rotation walk of d steps, so every unit step with nonzero overlap is a rotation R_Q up to phase, and every list of k stabilizer states on m qubits is a sublist of one rotation walk of length at most 1 + (k-1)(m+1) made of at most 2k-2 commuting segments (theorem)
+- [[S46621-Q-WALK-qp-is-the-stabilizer-Renyi-moment-quasi-polynomial-in-the-length-on-spans-of-rotation-walks|S46621]] **open** Q WALK_qp - is the stabilizer Renyi moment quasi-polynomial in the length on spans of Pauli-rotation walks, Psi_2(f) >= A_1^(-1) 2^(-c_1 log2^2 L) with c_1 < 1/(32 log2 15) (question)
+- [[S46623-commuting-rotation-walks-are-lists-of-full-support-stabilizer-phases-normal-form-distances-and-converse-embedding|S46623]] **refereed** commuting rotation walks are lists of full-support phases - up to a Clifford and a stabilizer ancilla, the states of a commuting Pauli-rotation walk are i^(sum_{u<t} eps_u [a_u.y]) on r qubits, at distance rank of sum a_u a_u^T; conversely k full-support stabilizer states on r qubits lie on a commuting walk of length at most 1+(k-1)(2r+2); general lists are not of this kind (theorem)
+- [[S46624-loop-formula-commuting-walk-Gram-matrices-are-Kac-Murdock-Szego-plus-one-rank-two-term-per-loop-window|S46624]] **refereed** loop formula - the Gram matrix of a commuting rotation walk is a Kac-Murdock-Szego matrix plus one trace-free rank-two term per loop window, so at most J eigenvalues lie below 3 - 2 sqrt 2, vectors with a good component of weight eta have Psi_2 >= (3-2 sqrt 2)^4 eta^4 L^(-5), and loop rank delta gives Psi_2 >= K_1(2^delta L)^(-3)/81 (theorem)
 
 ## Dead ends nearby
 
@@ -111,5 +123,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2509 cards; by this card's tags: [[object-S0001--rank-extent|rank-extent]] (69)
+- [[object-S0001]] stabilizer rank chi and the T state: 2529 cards; by this card's tags: [[object-S0001--rank-extent|rank-extent]] (72)
 

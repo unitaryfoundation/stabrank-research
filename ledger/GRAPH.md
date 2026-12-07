@@ -3444,6 +3444,31 @@ graph LR
   S46260["S46260 LOWCAP holds for near-symmetric stabilizer lists of any length, and CAP_poly with exponent 9 holds for every permutation-invariant stabilizer span"]:::refereed
   S46300["S46300 CAP_poly holds on stabilizer spans invariant under a Young subgroup whose blocks have at least max(300, 6 log2 n) qubits - capture at most 6 D^353 F^n, and a list bound charging each term to its block defects"]:::refereed
   S46340["S46340 IN-FID and IN-SPAN fail on product lists - 3n-4 product stabilizer states with letters 0, 1, + (the cube and a partition of the cube minus three points) whose span contains a unit vector with in-span stabilizer fidelity exactly 3 2^(-n), so every in-span stabilizer basis has Gram floor at most 3(3n-4) 2^(-n)"]:::refereed
+  S46380["S46380 multi-alphabet frames for subcube lists - expanding each word toward its own alphabet (|+› = (|0›+|1›)/sqrt2, |0› = sqrt2|+› - |1›, |1› = sqrt2|+› - |0›) gives two-letter blocks that glue by Weyl when every word meets each earlier alphabet in Delta ≥ 6 log2 N + 2 more qubits; frames of at most k 2^(D') states with Gram spectrum in [N^(-2)/2, N], uniformly in n; the cube with its 2n half-cubes gets n+1 states where split frames need 2^n"]:::deprecated
+  S46381["S46381 multi-alphabet frames for subcube lists (corrected S46380) - expanding each word toward its own alphabet gives two-letter blocks that glue by Weyl when every word meets each earlier alphabet in Delta ≥ 6 log2 N + 2 more qubits; frames of at most k 2^(D') states with Gram spectrum in [N^(-2)/2, N], uniformly in n, also after splitting into subcubes whose fixed letters the alphabets keep; the cube with its 2n half-cubes gets n+1 states where Z-split frames with two-letter leaves need 2^n"]:::refereed
+  S46460["S46460 a fixed three-basis container U_r holds every stabilizer state of defect at most r/8 and captures at most 6/(1-2 eps_0) 2^(-D(r/n||1-F) n); near-symmetric lists of any length capture at most 7 2^(-0.1023n)"]:::refereed
+  S46461["S46461 Friedrichs capture lemma - cap(A+B) ≤ 2(cap A + cap B)/mu(A,B), mu the squared sine of the Friedrichs angle"]:::refereed
+  S46462["S46462 one arbitrary term - a stabilizer state outside the container U_r has squared distance at least 2^(-2r-2) from it, so a near-symmetric span plus one arbitrary stabilizer state captures at most 2^(-0.0356n+7)"]:::refereed
+  S46463["S46463 Conj FF (Friedrichs floor) - for r ≤ n/30 the Friedrichs gap between the container U_r and any span of k = o(n^2/log n) stabilizer states is at least 2^(-delta n), some delta ‹ 0.1023"]:::open
+  S46464["S46464 reduction - cap(V_1+V_2) ≤ 2(cap U_r + S(k) F^n)/mu(U_r,V_2) for near-symmetric V_1 and a k-term span V_2, hence Conj FF (S46463) gives mixed LOWCAP (S46465)"]:::refereed
+  S46465["S46465 Q mixed LOWCAP - does a span of any number of stabilizer states of defect ≤ n/240 plus k = o(n^2/log n) arbitrary stabilizer states capture 2^(-Omega(n)) of T^n"]:::open
+  S46466["S46466 Friedrichs gap as a product of distances; for a one-basis container H^sigma_r the gap to a stabilizer span is at least 2^(-sum of sigma-support dimensions), so mixed LOWCAP holds when V_1 lies in H^sigma_r and the extra terms have small total support"]:::refereed
+  S46467["S46467 barrier - symmetrising V_1 + V_2 cannot prove mixed LOWCAP: one X-basis product state has symmetrised capture Theta(n^(-1/2)) while its true capture with any near-symmetric span is 2^(-Omega(n))"]:::refereed
+  S46501["S46501 separated clusters - stabilizer lists in clusters of Lagrangian radius R whose centres are D apart with 2^(D/2) ≥ 2k 2^R have a frame of at most k 2^R stabilizer states with Gram floor 1/2, so fidelity ≥ 1/(2k 2^R) and extent ≤ 2k 2^R on the span"]:::refereed
+  S46502["S46502 rank-three fidelity floor - every unit vector of stabilizer rank at most 3, on any number of qubits, has stabilizer fidelity above 0.0466 › 1/22"]:::refereed
+  S46540["S46540 phase safety - encodings along isotropic K with K cap Z = 0 preserve phases; a Pauli projection of a phase of class E by p = (a,b) is a phase iff a.(Ea+b) = 1; pairing ranks of common intersections of phase Lagrangians are ranks of E_q + E_q' on Y_Q x Y_Q'"]:::refereed
+  S46541["S46541 variable-radius centre frames - expanding each full-support phase in the basis of a centre class gives a phase frame with Gram eigenvalues in [1-eta,1+eta] when the Schur-Gershgorin row sums are at most eta ‹ 1, so tau ≤ (1-eta)^(-1) sum_i 2^(d_i)"]:::refereed
+  S46542["S46542 barrier - centre frames of S46541 certified with eta ‹ 2^(-delta/2) on a list whose distance-delta graph is connected use a single centre and have at least 2^(ceil(Delta/2)) states; on the Z_4 chain this is 2^(ceil((s-1)/2)) while tau ≤ (3+2 sqrt 2) s"]:::refereed
+  S46543["S46543 phase-safe code gluing with thickened leaves - the S45860 recursion with the heavy split replaced by thickening around one class gives phase frames with Gram window [1/2,3/2], so d-decomposable lists of k phases have tau ≤ 2k 2^d; the Z_4 chain is not d-decomposable for d ‹ ceil((s-1)/2)"]:::refereed
+  S46544["S46544 geodesic chains of phase classes are block-diagonal up to phase-preserving maps; simultaneously congruence-diagonal classes give tau = 2^(O(log^2 s)) via S4545, and thickened geodesic chains with no alternating step give tau = 2^(O((d + log s)^2))"]:::refereed
+  S46580["S46580 rotation-walk windows - a rotation walk whose step vectors span a space of dimension r lies in one sector of L_0 cap A-perp, a code with at most r logical qubits; windows whose codes are pairwise far in pairing rank glue to a frame of g 2^w states with window [1/2,3/2]"]:::refereed
+  S46581["S46581 barrier - random rotation walks of k steps on m qubits have no Pauli fixing more than 3(m + ceil(log2(k+1)) + 3) states, are geodesic on segments of length m - O(log k), and need (l_0+1)/(2(2d+1)) centres to be thickened at radius d, yet are well-conditioned; so heavy-or-thick node dichotomies for MESO are false"]:::refereed
+  S46582["S46582 walk embedding - every list of k' stabilizer states on m qubits is a sublist of a list of at most k'(m+1) stabilizer states whose consecutive Lagrangians are at distance at most 1, so MESO for unit-step walks of length m^(2-eps) covers general lists only below m^(1-eps) states"]:::refereed
+  S46620["S46620 rotation-walk embedding - non-orthogonal stabilizer states at Lagrangian distance d are joined by a commuting Pauli-rotation walk of d steps, so every unit step with nonzero overlap is a rotation R_Q up to phase, and every list of k stabilizer states on m qubits is a sublist of one rotation walk of length at most 1 + (k-1)(m+1) made of at most 2k-2 commuting segments"]:::refereed
+  S46621["S46621 Q WALK_qp - is the stabilizer Renyi moment quasi-polynomial in the length on spans of Pauli-rotation walks, Psi_2(f) ≥ A_1^(-1) 2^(-c_1 log2^2 L) with c_1 ‹ 1/(32 log2 15)"]:::open
+  S46622["S46622 reduction - WALK_qp (S46621) with constant c_1 gives SRE_qp (S42226) with every constant c › 4 c_1, through the qubit reduction for Psi_2 and the rotation-walk embedding; any c_1 › 0 gives superpolynomial approximate rank of T powers at error 2^(-lambda k)"]:::refereed
+  S46623["S46623 commuting rotation walks are lists of full-support phases - up to a Clifford and a stabilizer ancilla, the states of a commuting Pauli-rotation walk are i^(sum_{u‹t} eps_u [a_u.y]) on r qubits, at distance rank of sum a_u a_u^T; conversely k full-support stabilizer states on r qubits lie on a commuting walk of length at most 1+(k-1)(2r+2); general lists are not of this kind"]:::refereed
+  S46624["S46624 loop formula - the Gram matrix of a commuting rotation walk is a Kac-Murdock-Szego matrix plus one trace-free rank-two term per loop window, so at most J eigenvalues lie below 3 - 2 sqrt 2, vectors with a good component of weight eta have Psi_2 ≥ (3-2 sqrt 2)^4 eta^4 L^(-5), and loop rank delta gives Psi_2 ≥ K_1(2^delta L)^(-3)/81"]:::refereed
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -35769,6 +35794,200 @@ graph LR
   S44580 -.-> S46340
   S44900 -.-> S46340
   S44380 -.-> S46340
+  S0001 --> S46380
+  S44380 --> S46380
+  S43742 -.-> S46380
+  S46381 -.-> S46380
+  S46340 -.-> S46380
+  S46220 -.-> S46380
+  S44380 -.-> S46380
+  S45300 -.-> S46380
+  S45701 -.-> S46380
+  S44100 -.-> S46380
+  S0001 --> S46381
+  S44380 --> S46381
+  S43742 -.-> S46381
+  S46380 -.-> S46381
+  S46340 -.-> S46381
+  S46220 -.-> S46381
+  S44380 -.-> S46381
+  S45300 -.-> S46381
+  S45701 -.-> S46381
+  S44100 -.-> S46381
+  S43700 --> S46460
+  S44260 -.-> S46460
+  S46260 -.-> S46460
+  S46300 -.-> S46460
+  S46462 -.-> S46460
+  S43461 -.-> S46461
+  S46464 -.-> S46461
+  S44260 -.-> S46461
+  S46460 --> S46462
+  S46461 --> S46462
+  S4550 --> S46462
+  S43700 --> S46462
+  S44260 -.-> S46462
+  S46465 -.-> S46462
+  S46463 -.-> S46462
+  S46260 -.-> S46462
+  S46460 --> S46463
+  S46461 --> S46463
+  S44260 -.-> S46463
+  S46462 -.-> S46463
+  S46464 -.-> S46463
+  S46465 -.-> S46463
+  S46466 -.-> S46463
+  S46460 --> S46464
+  S46461 --> S46464
+  S2305 --> S46464
+  S4550 --> S46464
+  S44260 -.-> S46464
+  S2301 -.-> S46464
+  S46462 -.-> S46464
+  S46463 ==> S46464
+  S46464 ==> S46465
+  S46460 --> S46465
+  S44260 -.-> S46465
+  S46260 -.-> S46465
+  S46462 -.-> S46465
+  S46463 -.-> S46465
+  S46464 -.-> S46465
+  S46460 --> S46466
+  S46461 --> S46466
+  S2305 --> S46466
+  S4550 --> S46466
+  S46463 -.-> S46466
+  S46465 -.-> S46466
+  S44260 -.-> S46466
+  S46462 --> S46467
+  S46465 -.-> S46467
+  S46260 -.-> S46467
+  S46300 -.-> S46467
+  S44260 -.-> S46467
+  S44620 --> S46501
+  S45420 --> S46501
+  S44860 --> S46501
+  S0040 --> S46501
+  S43106 -.-> S46501
+  S43110 -.-> S46501
+  S43742 -.-> S46501
+  S43021 -.-> S46501
+  S43190 --> S46502
+  S44620 --> S46502
+  S45420 --> S46502
+  S0040 --> S46502
+  S0001 --> S46502
+  S43106 -.-> S46502
+  S43021 -.-> S46502
+  S2305 -.-> S46502
+  S44860 -.-> S46502
+  S4490 --> S46540
+  S44620 --> S46540
+  S44940 --> S46540
+  S45300 --> S46540
+  S45860 --> S46540
+  S3505 --> S46540
+  S4580 -.-> S46540
+  S41161 -.-> S46540
+  S46543 -.-> S46540
+  S44620 --> S46541
+  S44940 --> S46541
+  S45420 --> S46541
+  S45860 --> S46541
+  S4547 --> S46541
+  S4580 -.-> S46541
+  S46542 -.-> S46541
+  S44860 -.-> S46541
+  S46541 --> S46542
+  S44620 --> S46542
+  S45420 --> S46542
+  S4547 --> S46542
+  S4580 -.-> S46542
+  S4461 -.-> S46542
+  S46060 -.-> S46542
+  S40640 -.-> S46542
+  S40641 -.-> S46542
+  S46540 --> S46543
+  S45860 --> S46543
+  S45420 --> S46543
+  S44940 --> S46543
+  S44620 --> S46543
+  S4547 --> S46543
+  S4580 -.-> S46543
+  S46542 -.-> S46543
+  S46544 -.-> S46543
+  S4545 --> S46544
+  S45420 --> S46544
+  S44940 --> S46544
+  S4547 --> S46544
+  S4580 -.-> S46544
+  S45220 -.-> S46544
+  S46180 -.-> S46544
+  S40643 -.-> S46544
+  S46543 -.-> S46544
+  S0001 --> S46580
+  S44620 --> S46580
+  S45180 --> S46580
+  S45300 --> S46580
+  S45860 --> S46580
+  S46060 --> S46580
+  S1710 --> S46580
+  S42125 -.-> S46580
+  S45420 -.-> S46580
+  S0001 --> S46581
+  S44620 --> S46581
+  S46060 --> S46581
+  S45420 --> S46581
+  S45940 --> S46581
+  S42125 -.-> S46581
+  S45860 -.-> S46581
+  S42821 -.-> S46581
+  S0001 --> S46582
+  S44620 --> S46582
+  S2301 --> S46582
+  S42125 -.-> S46582
+  S46581 -.-> S46582
+  S45220 -.-> S46582
+  S0001 --> S46620
+  S46060 --> S46620
+  S44620 --> S46620
+  S42229 --> S46620
+  S42226 -.-> S46620
+  S45220 -.-> S46620
+  S42125 -.-> S46620
+  S46582 -.-> S46620
+  S41400 --> S46621
+  S46060 --> S46621
+  S42226 -.-> S46621
+  S46620 -.-> S46621
+  S42229 -.-> S46621
+  S0001 --> S46622
+  S41400 --> S46622
+  S46620 --> S46622
+  S42227 --> S46622
+  S42080 -.-> S46622
+  S41800 -.-> S46622
+  S44140 -.-> S46622
+  S46621 ==> S46622
+  S46622 ==> S42226
+  S0001 --> S46623
+  S46060 --> S46623
+  S41400 --> S46623
+  S46620 --> S46623
+  S4580 -.-> S46623
+  S40641 -.-> S46623
+  S42820 -.-> S46623
+  S42226 -.-> S46623
+  S44940 -.-> S46623
+  S46623 --> S46624
+  S46060 --> S46624
+  S44140 --> S46624
+  S44100 --> S46624
+  S41400 --> S46624
+  S42226 -.-> S46624
+  S4580 -.-> S46624
+  S40641 -.-> S46624
+  S45420 -.-> S46624
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000
