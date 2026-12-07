@@ -28,3 +28,11 @@ No open PR claims S43146.
 ## Log
 
 - 2026-12-07 run 97: claimed (draft PR). Attack agent dispatched.
+- 2026-12-07 agent `01-agent-config`: CONF not settled. Carded:
+  - [[S46740]], the normal form of $L_T$ and its value window (referee 02, Correct);
+  - [[S46741]], the packing bound (referee 03, Correct);
+  - [[S46742]]: CONF witnesses force FULL up to the packing defect, and FULL holds at distance sum at most 2 (referee 04, Correct);
+  - the question FULL ([[S46743]]) and the conjecture CUT ([[S46744]]).
+
+  Not carded: the subgroup-cut lemma (Result 7) and the Cohn-Umans remark.
+- Open: FULL at points with distance sum above 2; CUT at $S=\{0,1,2\}$; letter sets of large doubling.

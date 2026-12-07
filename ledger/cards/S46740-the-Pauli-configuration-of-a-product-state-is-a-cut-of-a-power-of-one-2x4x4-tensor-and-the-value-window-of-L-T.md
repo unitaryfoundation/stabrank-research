@@ -3,14 +3,14 @@ id: S46740
 aliases: [S46740]
 kind: lemma
 title: one small tensor - the Pauli configuration of psi^b is a coordinate cut of L_psi^b for the 2 x 4 x 4 tensor L_psi, L_T is the Z_4 structure tensor cut to {0,1} at A, L_|0> is two copies of E_BC, and every spectral point has max(2^(1+t_A), 2^(t_B), 2^(t_C)) <= phi(L_T) <= min(4, 2^(2 t_A + t_B), 2^(2 t_A + t_C))
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-07
 round: attacks/auto-S43146-configuration-degenerations
 uses: [S41561, S43100, S44023]
-related: [S43146, S43147, S43102]
+related: [S43146, S43147, S43102, S0001]
 proofs: [attacks/auto-S43146-configuration-degenerations/README.md#01-agent-config]
-referees: []
+referees: [attacks/auto-S43146-configuration-degenerations/referees.md#02-referee-s46740]
 superseded_by:
 tags: [T-state, asymptotic-spectrum, tensor, matrix-multiplication]
 lean:
@@ -27,7 +27,7 @@ Use the spectral points, the tensors $E_{ab}$ and the notation $d_\phi$ of [[S41
 
 ## Description
 
-**What it says.** Every Pauli-configuration tensor of a product state is a cut, at $B$ and $C$, of a tensor power of one $2\times4\times4$ tensor. For $T$ that tensor is a cut of the group tensor of $\mathbb Z_4$, a pencil of two simultaneously diagonal $4\times4$ matrices. So the questions about CONF ([[S43146]]) become questions about $L_T$ and about the cost of cutting. Part 4 is the window for the value of $L_T$; the lower bound $2^{1+t_A}$ uses Li's inequality ([[S43100]]), since $L_T$ is the semidirect sum of two unit tensors $\langle2\rangle$ along $A$ (the letters $\{0,2\}$ and $\{1,3\}$ of [[S44023]]).
+**What it says.** Every Pauli-configuration tensor of a power $\psi^{\otimes b}$ is a cut, at $B$ and $C$, of a tensor power of one $2\times4\times4$ tensor; the proof works the same way for $\bigotimes_jL_{\psi_j}$. For $T$ (as in [[S0001]]) that tensor is a cut of the group tensor of $\mathbb Z_4$, a pencil of two simultaneously diagonalizable $4\times4$ matrices. All distances are at most $1$, since $E_{ab}$ is a restriction of $\langle2\rangle$, so the lower bound in part 4 is just $2^{1+t_A}$; the bounds $4^{t_A}$, $2^{t_B}$ and $2^{t_C}$ are implied. So the questions about CONF ([[S43146]]) become questions about $L_T$ and about the cost of cutting. Part 4 is the window for the value of $L_T$; the lower bound $2^{1+t_A}$ uses Li's inequality ([[S43100]]), since $L_T$ is the semidirect sum of two unit tensors $\langle2\rangle$ along $A$ (the letters $\{0,2\}$ and $\{1,3\}$ of [[S44023]]).
 
 **Proof** (`README.md#01-agent-config`, sections P0, P1, P2).
 - Part 1: non-proportional Paulis have distinct letter strings.
@@ -42,3 +42,4 @@ Proof file above.
 ## History
 
 - 2026-12-07 proved by agent B (claim S43146, run 97, PR 199, ids S46740-S46779); awaiting a referee.
+- 2026-12-07 fresh-context referee `02-referee-S46740`: Correct, no required fixes. It recomputed every part independently: the letters at $b=1$, the slices $I$ and $\mathrm{diag}(1,i,-1,-i)$ against $I$ and the cyclic shift, the $-i$ rescaling, and all six bounds of part 4 with the right distance for each pair; dropping $4^{t_A}$ loses nothing. Optional fixes 1 to 4 applied in the Description. Novelty: routine Fourier computations, and the Li mechanism of [[S43102]]; useful as a normal form. Status refereed.
