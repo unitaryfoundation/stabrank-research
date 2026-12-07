@@ -109,7 +109,7 @@ Methods already tried on this card that did not settle it. Read the notes before
 - [[S42216-Conj-EXT-lin-linear-exponent-extent-at-superquadratic-rank|S42216]]: 2026-12-02 **stalled** `attacks/auto-S42216-n-aware-conditioning/README.md#01-halving`: syndrome splitting with a qubit count and Gershgorin leaves (norm-based, cancellation-free); the leaf criterion needs a well-conditioned stabilizer basis that splitting does not supply.
 - [[S42216-Conj-EXT-lin-linear-exponent-extent-at-superquadratic-rank|S42216]]: 2026-12-02 **stalled** `attacks/auto-S42216-n-aware-conditioning/README.md#03-induction`: induction on $n$ for $S\le At^B2^{(1-\delta)n}$ closes when a Pauli fixes a constant fraction of the list; it breaks on large ill-conditioned close-graph components with only polynomially heavy Paulis.
 - [[S42216-Conj-EXT-lin-linear-exponent-extent-at-superquadratic-rank|S42216]]: 2026-12-02 **stalled** `attacks/auto-S42216-n-aware-conditioning/README.md#04-rebasis`: S2301 block elimination with a qubit count gains nothing; the Jensen factor 2 per level cancels the halving of the code.
-- and 5 more
+- and 11 more
 
 ## Chains to the goal and to milestones
 
@@ -222,5 +222,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2529 cards; by this card's tags: [[object-S0001--extent|extent]] (130), [[object-S0001--rank-extent|rank-extent]] (72), [[object-S0001--sinha-lovitz|sinha-lovitz]] (51)
+- [[object-S0001]] stabilizer rank chi and the T state: 2533 cards; by this card's tags: [[object-S0001--extent|extent]] (134), [[object-S0001--rank-extent|rank-extent]] (75), [[object-S0001--sinha-lovitz|sinha-lovitz]] (51)
 

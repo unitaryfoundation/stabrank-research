@@ -3469,6 +3469,15 @@ graph LR
   S46622["S46622 reduction - WALK_qp (S46621) with constant c_1 gives SRE_qp (S42226) with every constant c › 4 c_1, through the qubit reduction for Psi_2 and the rotation-walk embedding; any c_1 › 0 gives superpolynomial approximate rank of T powers at error 2^(-lambda k)"]:::refereed
   S46623["S46623 commuting rotation walks are lists of full-support phases - up to a Clifford and a stabilizer ancilla, the states of a commuting Pauli-rotation walk are i^(sum_{u‹t} eps_u [a_u.y]) on r qubits, at distance rank of sum a_u a_u^T; conversely k full-support stabilizer states on r qubits lie on a commuting walk of length at most 1+(k-1)(2r+2); general lists are not of this kind"]:::refereed
   S46624["S46624 loop formula - the Gram matrix of a commuting rotation walk is a Kac-Murdock-Szego matrix plus one trace-free rank-two term per loop window, so at most J eigenvalues lie below 3 - 2 sqrt 2, vectors with a good component of weight eta have Psi_2 ≥ (3-2 sqrt 2)^4 eta^4 L^(-5), and loop rank delta gives Psi_2 ≥ K_1(2^delta L)^(-3)/81"]:::refereed
+  S46660["S46660 qubit-aware merge frames - for a partition of the Lagrangians of k stabilizer states into classes whose cores have pairwise pairing rank at least 3 log2 k + 2, the span lies in a frame of at most k 2^c_max stabilizer states with Gram eigenvalues in [1/2, 3/2], c_max the largest core codimension; greedy merging gives c_Q ≤ min(n, (m_Q - 1)(tau - 1)), so EXT_lin holds on lists with short merge chains, generic lists included"]:::deprecated
+  S46661["S46661 barrier - restriction to a uniformly random stabilizer code of codimension c gives only M(k,n) ≤ 2^c M(k,n-c), the averaging loses between 2^c(1-2^(c-n))^2 and 2^c in extent on every stabilizer state, and the code contains on average k 2^(-c) prod_(j‹c) (2^(n-j)+1)^(-1) of k given stabilizer states; so code restriction reduces EXT_lin only to a stronger statement on fewer qubits"]:::refereed
+  S46662["S46662 flat witnesses are short - every w with |‹s|w›| ≤ 1 on all n-qubit stabilizer states has ||w||^2 ≤ (2^n+2)/3, so the stabilizer fidelity is at least 3/(2^n+2) and xi(v) ≤ (2^n+2)/3 ||v||^2 for every v"]:::refereed
+  S46663["S46663 merge frames at an integer threshold - for a partition of the Lagrangians of k stabilizer states into classes whose cores have pairwise pairing rank at least an integer tau ≥ 3 log2 k + 2, the span lies in a frame of at most k 2^c_max stabilizer states with Gram eigenvalues in [1/2, 3/2]; greedy merging gives c_Q ≤ min(n, (m_Q - 1)(tau - 1)), so EXT_lin holds on lists with short merge chains, generic lists included"]:::refereed
+  S46740["S46740 one small tensor - the Pauli configuration of psi^b is a coordinate cut of L_psi^b for the 2 x 4 x 4 tensor L_psi, L_T is the Z_4 structure tensor cut to {0,1} at A, L_|0› is two copies of E_BC, and every spectral point has max(2^(1+t_A), 2^(t_B), 2^(t_C)) ≤ phi(L_T) ≤ min(4, 2^(2 t_A + t_B), 2^(2 t_A + t_C))"]:::refereed
+  S46741["S46741 packing bound - for a letter set S in Z_4^b, phi(Theta_S) ≤ phi(L_T)^b cap(S)^(-d(B,C)) with cap(S) the Shannon capacity of the Cayley graph of S - S, so in the configuration bound of S43147 a Pauli set never beats the full Pauli set, up to the packing defect of S, which vanishes when S tiles Z_4^b"]:::refereed
+  S46742["S46742 CONF witnesses force FULL up to the packing defect - a witness (P,Q,G) of S43146 gives t_B + t_C + (91/32) t_A ≤ 2 log2 phi(L_T) + (t_A/P) delta(S) at every spectral point, so tiling letter sets force FULL, a point violating FULL by mu forces |S - S| ≥ |S| 2^(P mu / t_A), and FULL holds at every point with t_B + t_C + (27/32) t_A ≤ 2"]:::refereed
+  S46743["S46743 Q FULL - does every spectral point satisfy d(A,B) + d(A,C) + (91/32) d(B,C) ≤ 2 log2 phi(L_T); a negative answer excludes every CONF witness whose letter set tiles"]:::open
+  S46744["S46744 Conj CUT - every letter set S in Z_4^b has phi(Theta_S) ≤ phi(L_T)^b (|S|/4^b)^(d(B,C)) at every spectral point; true for tiling S and at quantum functionals, and with CONF it implies FULL"]:::open
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -35988,6 +35997,74 @@ graph LR
   S4580 -.-> S46624
   S40641 -.-> S46624
   S45420 -.-> S46624
+  S0001 --> S46660
+  S2301 --> S46660
+  S1710 --> S46660
+  S44620 --> S46660
+  S45180 --> S46660
+  S42216 -.-> S46660
+  S45860 -.-> S46660
+  S44180 -.-> S46660
+  S44421 -.-> S46660
+  S0001 --> S46661
+  S2301 --> S46661
+  S42216 -.-> S46661
+  S45180 -.-> S46661
+  S46660 -.-> S46661
+  S0001 --> S46662
+  S2301 --> S46662
+  S42216 -.-> S46662
+  S46660 -.-> S46662
+  S0001 --> S46663
+  S2301 --> S46663
+  S1710 --> S46663
+  S44620 --> S46663
+  S45180 --> S46663
+  S42216 -.-> S46663
+  S46660 -.-> S46663
+  S45300 -.-> S46663
+  S45860 -.-> S46663
+  S44180 -.-> S46663
+  S44421 -.-> S46663
+  S41561 --> S46740
+  S43100 --> S46740
+  S44023 --> S46740
+  S43146 -.-> S46740
+  S43147 -.-> S46740
+  S43102 -.-> S46740
+  S0001 -.-> S46740
+  S41561 --> S46741
+  S43100 --> S46741
+  S43147 --> S46741
+  S44023 --> S46741
+  S46740 --> S46741
+  S43146 -.-> S46741
+  S43102 -.-> S46741
+  S43104 -.-> S46741
+  S41561 --> S46742
+  S43147 --> S46742
+  S44023 --> S46742
+  S46740 --> S46742
+  S46741 --> S46742
+  S43146 -.-> S46742
+  S43148 -.-> S46742
+  S43104 -.-> S46742
+  S46743 -.-> S46742
+  S46744 -.-> S46742
+  S41561 --> S46743
+  S46740 --> S46743
+  S43146 -.-> S46743
+  S46742 -.-> S46743
+  S46744 -.-> S46743
+  S43104 -.-> S46743
+  S41561 --> S46744
+  S44023 --> S46744
+  S46740 --> S46744
+  S46741 -.-> S46744
+  S46742 -.-> S46744
+  S46743 -.-> S46744
+  S43102 -.-> S46744
+  S43146 -.-> S46744
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000
