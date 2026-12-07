@@ -29,3 +29,7 @@ parallel-sum bound for separated clusters. This run asks for the Renyi versions:
 ## Log
 
 - 2026-12-07: claim opened.
+- 2026-12-07: `01-agent-renyi.md`: two codes are a far sum and the cube-root parallel sum
+  (S46860); lossless separated induction for degree $C>3$ (S46861); $m$ separated codes
+  (S46862); explicit rank-two floor $0.05398$ (S46863); rank three at least $0.00444>3^{-5}$
+  outside a residue on 8 to 11 qubits (S46864). Fresh referees started (`02` to `06`).
