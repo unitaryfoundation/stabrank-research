@@ -31,3 +31,7 @@ proof.
 ## Log
 
 - 2026-12-07: claim opened.
+- 2026-12-07: `01-agent-triples.md`: triple normal form (S46820); far sums, $\mu_3\le3/11$
+  (S46821); parallel-sum bound for separated clusters (S46822); rank three reduced to at most
+  64 qubits below $F=0.27$ (S46823); four Lagrangians need not split (S46824, a barrier for
+  the method only). Fresh referees started, one per card (`02` to `06`).
