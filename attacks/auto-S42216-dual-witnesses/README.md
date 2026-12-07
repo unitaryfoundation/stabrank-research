@@ -30,3 +30,10 @@ Prior routes not to repeat:
 ## Log
 
 - 2026-12-07 run 96: claimed (draft PR). Attack agent dispatched.
+- 2026-12-07 agent `01-agent-dual`: EXT_lin not settled. Carded:
+  - [[S46660]] (merge frames), deprecated after referee 02 (Wrong at non-integer $\tau$) and replaced by [[S46663]] (integer $\tau$), refereed by 05 (Correct with fixes);
+  - [[S46661]], a barrier for code restriction, refereed by 03 (Correct);
+  - [[S46662]], flat witnesses $\|w\|^2\le(2^n+2)/3$, refereed by 04 (Correct; folklore, likely Liu and Winter).
+
+  The agent's Proposition 4, the anatomy of a counterexample, is in the Description of S46663.
+- Open: a counterexample needs a long greedy merge chain of entangled Lagrangians, with a core of codimension $\Omega(n)$. Inside a merged class a new idea is needed: a re-basis along the chain, or thickening.

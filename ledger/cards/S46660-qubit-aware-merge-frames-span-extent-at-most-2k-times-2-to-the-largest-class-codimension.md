@@ -3,7 +3,7 @@ id: S46660
 aliases: [S46660]
 kind: theorem
 title: qubit-aware merge frames - for a partition of the Lagrangians of k stabilizer states into classes whose cores have pairwise pairing rank at least 3 log2 k + 2, the span lies in a frame of at most k 2^c_max stabilizer states with Gram eigenvalues in [1/2, 3/2], c_max the largest core codimension; greedy merging gives c_Q <= min(n, (m_Q - 1)(tau - 1)), so EXT_lin holds on lists with short merge chains, generic lists included
-status: proved
+status: deprecated
 priority: normal
 date: 2026-12-07
 round: attacks/auto-S42216-dual-witnesses
@@ -11,7 +11,7 @@ uses: [S0001, S2301, S1710, S44620, S45180]
 related: [S42216, S45860, S44180, S44421]
 proofs: [attacks/auto-S42216-dual-witnesses/README.md#01-agent-dual]
 referees: []
-superseded_by:
+superseded_by: S46663
 tags: [extent, rank-extent, conditioning, gram, stabilizer-geometry, NORM-BASED]
 lean:
 statement_sha: 0b0deb82dbb39640
@@ -50,3 +50,4 @@ Proof file above.
 ## History
 
 - 2026-12-07 proved by agent B (claim S42216, run 96, PR 197, ids S46660-S46699); awaiting a referee.
+- 2026-12-07 fresh-context referee `02-referee-S46660`: Wrong. Part 2 is false for non-integer $\tau$: merging at $a<\tau$ gives only $a\le\lceil\tau\rceil-1$ (counterexample $k=2$, $\tau=5.5$, $n=5$, $|0^5\rangle$ and $|+^5\rangle$, where $c_Q=5>4.5$), and part 4 is proved only for integer $j$. Everything else was confirmed, at integer $\tau$. Deprecated; superseded by [[S46663]], which takes $\tau$ an integer.

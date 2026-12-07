@@ -5,7 +5,7 @@
 Target: [[S42216]] (EXT_lin). There are $\epsilon>0$ and $\theta'<\theta=\log_2(1/\cos^2\frac\pi8)$ with $\xi(v)\le2^{\theta'n}\|v\|^2$ whenever $\chi(v)\le n^{2+\epsilon}$, for large $n$. Methods from the brief: A dual witnesses, B code restriction, C obstruction. No proof of EXT_lin is claimed. What is proved here:
 - Theorem 2: a qubit-aware, per-class form of the Lagrangian merge of [[S45180]], which gives EXT_lin on lists with short merge chains, a class that contains generic lists and does not depend on the number of Lagrangians.
 - Proposition 1: flat witnesses have $\|w\|^2\le(2^n+2)/3$ (3-design moments), so $\xi\le\frac{2^n+2}3\|v\|^2$ always.
-- Proposition 3 (barrier for B): restriction to random stabilizer codes of codimension $c$ loses a factor $2^c$, exactly on every stabilizer state, so it reduces EXT_lin only to a stronger EXT statement on fewer qubits; random codes of positive codimension contain on average fewer than $k2^{-c-cn+c(c-1)/2}$ of the list states.
+- Proposition 3 (barrier for B): restriction to random stabilizer codes of codimension $c$ loses a factor $2^c$, up to the factor $(1-2^{c-n})^2$, on every stabilizer state (referee 03 fix), so it reduces EXT_lin only to a stronger EXT statement on fewer qubits; random codes of positive codimension contain on average fewer than $k2^{-c-cn+c(c-1)/2}$ of the list states.
 - Proposition 4: anatomy of a counterexample (what a span with extent $2^{cn}$ at rank $k$ must look like).
 
 ## Setting
@@ -24,14 +24,14 @@ Target: [[S42216]] (EXT_lin). There are $\epsilon>0$ and $\theta'<\theta=\log_2(
 
 **Lemma (sector overlaps; restated from [[S45180]], proof included).** For isotropic $K_1,K_2$ and sectors $\Pi_1,\Pi_2$ of them, $\|\Pi_1\Pi_2\|^2\in\{0,2^{-a}\}$ with $a=a(K_1,K_2)$, and $\dim(K_1+K_2)\le n+a$.
 
-**Theorem 2 (qubit-aware merge frames).** Let $s_1,\dots,s_k$ be unit stabilizer states on $n$ qubits, $V$ their span, and $\tau\ge3\log_2k+2$. Call a partition $\mathcal Q$ of the set of distinct Lagrangians $\{L_{s_i}\}$ *admissible* if $a(K_Q,K_{Q'})\ge\tau$ for all distinct classes, where $K_Q=\bigcap_{S\in Q}S$. For every admissible partition:
+**Theorem 2 (qubit-aware merge frames).** Let $s_1,\dots,s_k$ be unit stabilizer states on $n$ qubits, $V$ their span, and $\tau$ an integer with $\tau\ge3\log_2k+2$ (referee 02 fix: for non-integer $\tau$ the greedy bound below fails). Call a partition $\mathcal Q$ of the set of distinct Lagrangians $\{L_{s_i}\}$ *admissible* if $a(K_Q,K_{Q'})\ge\tau$ for all distinct classes, where $K_Q=\bigcap_{S\in Q}S$. For every admissible partition:
 1. $V\subseteq\mathrm{span}\,U$ for unit stabilizer states $U$ with $|U|\le\sum_Qs_Q2^{c_Q}\le k\,2^{c_{\max}}$, where $c_Q=\mathrm{codim}\,K_Q\le n$, $s_Q\le$ the number of list states in class $Q$, $c_{\max}=\max_Qc_Q$;
 2. every eigenvalue of the Gram matrix of $U$ lies in $[\frac12,\frac32]$; hence $\xi_V\le2k\,2^{c_{\max}}$.
 
 Admissible partitions exist: greedy merging of classes with $a<\tau$, from singletons, ends in one whose classes satisfy $c_Q\le\min(n,(m_Q-1)(\tau-1))$, $m_Q$ the number of Lagrangians in $Q$. The one-class partition is always admissible, with $c=\mathrm{codim}\bigcap_iL_{s_i}$.
 
 **Corollary 2a (EXT_lin on short merge chains).** Fix $\theta'>0$. Let $\tau_k=\lceil3\log_2k\rceil+2$. If the list has an admissible partition (at $\tau_k$) with $c_{\max}\le\theta'n-\log_2(2k)$, then $\xi_V\le2^{\theta'n}$. In particular this holds when greedy merging at $\tau_k$ ends with every class of at most $1+(\theta'n-\log_2(2k))/(\tau_k-1)$ Lagrangians. For $k\le n^{2+\epsilon}$ that is about $\theta'n/(3(2+\epsilon)\log_2n)$ Lagrangians per class, with no bound on the total number $L$ of Lagrangians (compare [[S45180]], whose bound is $k(16L^2k^2)^{L-1}$). The class contains:
-- lists whose distinct Lagrangians are pairwise at distance $d\ge\tau_k$ (all classes singletons, $\xi_V\le2k$), which includes $k$ independent uniform stabilizer states with probability at least $1-k^22^{-j(j-1)/2}$, $j=n-\tau_k+1$ (Proof of 2a; this tends to 1 for $k\le n^3$);
+- lists whose distinct Lagrangians are pairwise at distance $d\ge\tau_k$ (all classes singletons, $\xi_V\le2k$), which includes $k$ independent uniform stabilizer states with probability at least $1-\frac{k^2}22^{-j(j-1)/2}$ (referee 05 fix), $j=n-\tau_k+1$ (Proof of 2a; this tends to 1 for $k\le n^3$);
 - lists whose Lagrangians share a common isotropic core of codimension at most $\theta'n-\log_2(2k)$.
 
 **Proposition 3 (code restriction loses the codimension).** Let $1\le c<n$ and let $C$ be a uniformly random code of codimension $c$ (uniform isotropic $K$ of dimension $c$, uniform signs), $\Pi_C$ its projector.
@@ -72,21 +72,21 @@ For the dimension: the form restricted to $K_1+K_2$ has radical $R_0$, and $(K_1
 $$\|E\|\le\max_Q\sum_{Q'\ne Q}\|E_{QQ'}\|\le2^{-\tau/2}\sqrt{s_Q}\sum_{Q'}\sqrt{s_{Q'}}\le2^{-\tau/2}\sqrt k\cdot\sqrt{|\mathcal Q|\,k}\le2^{-\tau/2}k^{3/2}\le\tfrac12,$$
 using Cauchy-Schwarz, $|\mathcal Q|\le k$, and $2^{\tau/2}\ge2k^{3/2}$. So the eigenvalues of $G$ lie in $[\frac12,\frac32]$, $U$ is linearly independent, and the frame inequality ([[S1710]]: write $v=\sum_uc_uu$, then $\|c\|_2^2\le\|v\|^2/\lambda_{\min}$ and $\|c\|_1^2\le|U|\,\|c\|_2^2$) gives $\xi(v)\le2|U|\,\|v\|^2\le2k2^{c_{\max}}\|v\|^2$.
 
-*Greedy merging.* Start with singleton classes ($K=S$, $c=0$). While two classes have $a(K_Q,K_{Q'})\le\tau-1$, replace them by $Q\cup Q'$, whose core is $K_Q\cap K_{Q'}$. By the dimension part of the sector lemma,
+*Greedy merging.* Start with singleton classes ($K=S$, $c=0$). While two classes have $a(K_Q,K_{Q'})<\tau$, which for integer $\tau$ is $a\le\tau-1$ (referee 02 fix), replace them by $Q\cup Q'$, whose core is $K_Q\cap K_{Q'}$. By the dimension part of the sector lemma,
 $$c_{Q\cup Q'}=n-\dim K_Q-\dim K_{Q'}+\dim(K_Q+K_{Q'})\le c_Q+c_{Q'}+a\le c_Q+c_{Q'}+\tau-1 .$$
 By induction on merges, $c_Q\le(m_Q-1)(\tau-1)$; trivially $c_Q\le n$. Each merge lowers the number of classes, so the process stops, and then every pair has $a\ge\tau$: the final partition is admissible. The one-class partition is admissible vacuously. $\square$
 
-Remark. The per-class form is the point: the bound depends on the largest merged class, not on the number $L$ of Lagrangians. The proof is the bookkeeping of [[S45180]] with the threshold $3\log_2k+2$ and the trivial cap $c_Q\le n$; S45180 states only the worst case $c_Q\le(L-1)\log_2(16L^2k^2)$.
+Remark. The per-class form is the point: the bound depends on the largest merged class, not on the number $L$ of Lagrangians. The proof is the bookkeeping of [[S45180]] with the threshold $3\log_2k+2$ and the trivial cap $c_Q\le n$; S45180's card states only the worst case $c_Q\le(L-1)\log_2(16L^2k^2)$, but its proof keeps the per-class invariant I3; the gluing at a general threshold is Lemma 4 of the S45860 proof file (referee 05 fix).
 
 ### P4. Corollary 2a
 
 If $c_{\max}\le\theta'n-\log_2(2k)$ then $\xi_V\le2k2^{c_{\max}}\le2^{\theta'n}$. The class-size version follows from $c_Q\le(m_Q-1)(\tau_k-1)$. Common core: take the one-class partition. Pairwise far Lagrangians: singleton classes are admissible because $a(S,T)=d(S,T)$ for Lagrangians; then $c_{\max}=0$ and $\xi_V\le2k$.
 
-Random lists. Assume $j=n-\tau_k+1\ge1$ (otherwise the claim is vacuous). For a uniform stabilizer state $t$, $L_t$ is a uniform Lagrangian (each Lagrangian carries $2^n$ states). For a fixed isotropic $J$ of dimension $j$, counting ordered isotropic bases gives
+Random lists. Let $\tau$ be the integer threshold of part 2 and assume $j=n-\tau+1\ge1$, an integer (otherwise the claim is vacuous); in the rest of this paragraph $\tau_k$ stands for this $\tau$ (referee 02 fix). For a uniform stabilizer state $t$, $L_t$ is a uniform Lagrangian (each Lagrangian carries $2^n$ states). For a fixed isotropic $J$ of dimension $j$, counting ordered isotropic bases gives
 $$\Pr[J\subseteq L_t]=\frac{\#\{j\text{-subspaces of a Lagrangian}\}}{\#\{\text{isotropic }j\text{-subspaces}\}}=\prod_{i=0}^{j-1}\frac{2^n-2^i}{2^{2n-i}-2^i}=\prod_{i=0}^{j-1}\frac1{2^{n-i}+1}.$$
 For fixed $S$, the number of $j$-subspaces of $S$ is $\prod_{i<j}\frac{2^{n-i}-1}{2^{j-i}-1}$, so
 $$\Pr[\dim(S\cap L_t)\ge j]\le\prod_{i=0}^{j-1}\frac{2^{n-i}-1}{(2^{j-i}-1)(2^{n-i}+1)}\le\prod_{m=1}^{j}\frac1{2^m-1}\le2^{-j(j-1)/2}.$$
-$d(S,L_t)<\tau_k$ means $\dim(S\cap L_t)\ge j$. A union bound over at most $k^2/2$ pairs of independent states finishes. $\square$
+$d(S,L_t)<\tau_k$ means $\dim(S\cap L_t)\ge j$. A union bound over at most $k^2/2$ pairs of independent states finishes, giving failure probability at most $\frac{k^2}22^{-j(j-1)/2}$. $\square$
 
 ### P5. Proposition 3
 
@@ -111,8 +111,6 @@ No list of $n^{2+\epsilon}$ stabilizer states with span extent $2^{cn}$ was foun
 - **Tensor products.** $\xi$ is submultiplicative under $\otimes$ (tensor two decompositions), and $\chi(v_1\otimes v_2)\ge\chi(v_1)$ (apply $I\otimes\langle x|$ with $\langle x|v_2\rangle\ne0$; it maps stabilizer states to multiples of stabilizer states or to 0). For products $v=\bigotimes_j\psi_j$ of one-qubit states, $\xi(v)=\prod\xi(\psi_j)$ (Bravyi et al. 2019), so EXT_lin restricted to such products says exactly: $\prod_j\xi(\psi_j)>2^{\theta'n}$ implies $\chi(\bigotimes\psi_j)>n^{2+\epsilon}$. That contains the exact form of the goal for $T^{\otimes n}$ and is no easier. Products of $m=O(\log n)$ blocks of bounded rank have polynomial extent; to reach $2^{cn}$ a product needs at least $cn/b$ non-stabilizer factors on $b$ qubits each (as $\xi\le\frac{2^b+2}3$ per factor by Proposition 1), and then polynomial rank is the open question itself. Heuristic, not a theorem: such products should have rank $2^{\Omega(n/b)}$.
 - **Rank-2 seeds.** The rank-2 three-qubit state of extent $12/5$ ([[S42214]]) gives, by tensor powers, extent $2^{0.421n}$ at rank $2^{n/3}$: exponential rank, so irrelevant at rank $n^{2+\epsilon}$. Any refutation of EXT_lin needs $\mathcal S_{\rm opt}(k)\ge2^{c\,k^{1/(2+\epsilon)}}$, a superpolynomial lower bound on the rank-extent function, far beyond the known $k^{1.26}$.
 
-## Obstruction
-
 ## Next
 
 1. **The open case is a long merge chain.** By Proposition 4(2), a counterexample needs a greedy class of more than $(cn-\log_2(2k))/(\tau_k-1)\approx cn/(9\log_2n)$ Lagrangians, consecutive merges at pairing rank below $\tau_k$, whose core has codimension above $cn-\log_2(2k)$, with entangled terms. A concrete test family: Lagrangians $S_0,\dots,S_m$ along a path of symplectic transvections by entangling Paulis, $d(S_i,S_{i+1})=1$, $d(S_0,S_m)=m$, with a few sectors per Lagrangian. Compute $\xi_V$ at $n\le5$ with the certified column-generation SDP of `attacks/auto-S39565-kappa-sdp/`.
@@ -122,7 +120,7 @@ No list of $n^{2+\epsilon}$ stabilizer states with span extent $2^{cn}$ was foun
 
 ## Proposed cards
 
-Ids are suggestions from the run's block S46660-S46699; the coordinator assigns.
+Ids are suggestions from the run's block S46660-S46699; the coordinator assigns. As carded: card 1 is S46660 (deprecated after referee 02, successor S46663 with integer $\tau$), card 3 is S46661, card 2 is S46662; card 4 is folded into the Description of S46663 (referee 02 and 03 fixes).
 
 1. **theorem, S46661 (suggested).** Title: qubit-aware merge frames - for an admissible Lagrangian partition at threshold $\tau\ge3\log_2k+2$, a span of $k$ stabilizer states lies in the span of at most $k2^{c_{\max}}$ stabilizer states with Gram eigenvalues in $[\frac12,\frac32]$, $c_{\max}$ the largest class codimension; greedy merging gives $c_Q\le\min(n,(m_Q-1)(\tau-1))$, so EXT_lin holds on lists with short merge chains.
    Statement: Let $s_1,\dots,s_k$ be unit stabilizer states on $n$ qubits, $V$ their span, $\tau\ge3\log_2k+2$. For a partition $\mathcal Q$ of $\{L_{s_i}\}$ with $a(K_Q,K_{Q'})\ge\tau$ for distinct classes, where $K_Q=\bigcap_{S\in Q}S$ and $a$ is the rank of the commutation pairing, there are unit stabilizer states $U$ with $V\subseteq\mathrm{span}\,U$, $|U|\le k2^{c_{\max}}$, $c_{\max}=\max_Q(n-\dim K_Q)$, and Gram eigenvalues in $[\frac12,\frac32]$; so $\xi(v)\le2k2^{c_{\max}}\|v\|^2$ on $V$. Greedy merging of classes with $a<\tau$ yields such a partition with $n-\dim K_Q\le\min(n,(m_Q-1)(\tau-1))$, $m_Q=|Q|$. In particular, if $c_{\max}\le\theta'n-\log_2(2k)$ then $\xi(v)\le2^{\theta'n}\|v\|^2$ on $V$.
