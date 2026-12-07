@@ -65,9 +65,38 @@ where $e$ assigns to each three-letter qubit of $M$ the letter to eliminate, and
 
 **Anchors.** For one leaf and a choice $e$, $\rho\le\sum_w2^{t_w(e)}$. If $e_q$ is the letter of $\{0,1\}$ opposite to a point $x^*$, then $t_w(e)$ is the Hamming distance from $x^*$ to the subcube $Q_w$, and the leaf becomes a list over $\{x^*_q,{+}\}$. So rewriting toward a point costs $\sum_w2^{\mathrm{dist}(x^*,Q_w)}$ before merging.
 
+## 05 Multi-alphabet frames
+
+**Setting.** Words $w\in\{0,1,{+}\}^n$ give unit product states $\psi_w$ with letters $|0\rangle,|1\rangle,|{+}\rangle$. An *alphabet* is a word $e\in\{0,1,{+}\}^n$, read as the letter to eliminate on each qubit. Put $H_e(w)=\{q:w_q=e_q\}$. Let $\mathrm{Exp}_e(w)$ be the set of the $2^{|H_e(w)|}$ words $u$ with $u_q=w_q$ for $q\notin H_e(w)$ and $u_q\in\{0,1,{+}\}\setminus\{e_q\}$ for $q\in H_e(w)$, and $\mathrm{Exp}_e(W)=\bigcup_{w\in W}\mathrm{Exp}_e(w)$.
+
+**Theorem.** Let $L$ be a list of $k$ distinct words, partitioned as $W_1\sqcup\dots\sqcup W_m$, with alphabets $e_1,\dots,e_m$ and integers $D'\ge0$, $\Delta\ge1$ such that
+- (i) $|H_{e_j}(w)|\le D'$ for every $j$ and $w\in W_j$;
+- (ii) $|H_{e_i}(w)\setminus H_{e_j}(w)|\ge\Delta$ for all $i<j$ and $w\in W_j$.
+
+Put $U_j=\mathrm{Exp}_{e_j}(W_j)$, $U=U_1\cup\dots\cup U_m$ and $N=|U|$. Then:
+1. $\mathrm{span}\{\psi_w:w\in L\}\subseteq\mathrm{span}\{\psi_u:u\in U\}$ and $N\le\sum_j\sum_{w\in W_j}2^{|H_{e_j}(w)|}\le k2^{D'}$.
+2. $|\langle\psi_u|\psi_v\rangle|\le2^{-\Delta/2}$ for $u\in U_i$, $v\in U_j$, $i\ne j$. In particular the $U_j$ are pairwise disjoint.
+3. $\lambda_{\min}(G(U))\ge N^{-2}-(N-1)2^{-\Delta/2}$. So if $\Delta\ge6\log_2N+2$, then $\lambda_{\min}(G(U))\ge\frac12N^{-2}$, and the Gram spectrum of $U$ lies in $[\frac12N^{-2},N]$.
+4. (Splits.) Let $R_1,\dots,R_r$ be pairwise disjoint subcubes of $\mathbb F_2^n$ whose union contains every $Q_w$. For each $\ell$ let $L_\ell$ be the list of distinct subcubes $Q_w\cap R_\ell\ne\emptyset$, written as words. Suppose every alphabet used for $L_\ell$ keeps the letters fixed by $R_\ell$: $e(q)\ne r_\ell(q)$ at every qubit $q$ that $R_\ell$ fixes to the bit $r_\ell(q)$. (Equivalently, frame $L_\ell$ on the free qubits of $R_\ell$, as in section 04. The first version omitted this hypothesis, and the referee's example $L=\{{+}\}$, $R_\ell=\{x=\ell\}$, with alphabets $0$ and $1$, shows that it is needed.) If each $L_\ell$ satisfies (i) and (ii) and its set $U^{(\ell)}$ has $N_\ell$ words with $\Delta_\ell\ge6\log_2N_\ell+2$, then $\bigcup_\ell U^{(\ell)}$ spans a space containing $\mathrm{span}\{\psi_w:w\in L\}$ and has Gram spectrum in $[\frac12(\max_\ell N_\ell)^{-2},\max_\ell N_\ell]$.
+
+None of the bounds depends on $n$.
+
+**Proof.**
+1. On one qubit, $|{+}\rangle=2^{-1/2}(|0\rangle+|1\rangle)$, $|0\rangle=\sqrt2|{+}\rangle-|1\rangle$ and $|1\rangle=\sqrt2|{+}\rangle-|0\rangle$. So each letter is a combination of the two other letters. Expanding $\psi_w$ by multilinearity at every $q\in H_{e_j}(w)$ writes it as a combination of the $\psi_u$, $u\in\mathrm{Exp}_{e_j}(w)$. The count is $|\mathrm{Exp}_e(w)|=2^{|H_e(w)|}$.
+2. By symmetry take $i<j$. Let $v\in\mathrm{Exp}_{e_j}(w)$ with $w\in W_j$, and $u\in U_i$. Every word of $U_i$ avoids $e_i$ on every qubit: off $H_{e_i}(w')$ the letter is $w'_q\ne e_i(q)$, and on $H_{e_i}(w')$ it is chosen $\ne e_i(q)$. For $q\in H_{e_i}(w)\setminus H_{e_j}(w)$ the word $v$ is not expanded at $q$, so $v_q=w_q=e_i(q)\ne u_q$. Two different letters have overlap $0$ (for $0,1$) or $2^{-1/2}$ (when one is ${+}$). All other qubits contribute factors of modulus at most $1$, and by (ii) there are at least $\Delta$ such qubits. Overlap $<1$ excludes $u=v$.
+3. Each $U_j$ uses on each qubit $q$ only the two letters other than $e_j(q)$, whose overlap is $0$ or $2^{-1/2}\le\frac34$. So [[S44380]] (one-qubit blocks) gives $\lambda_{\min}(G(U_j))\ge|U_j|^{-2}\ge N^{-2}$. Write $G(U)=B+E$ with $B$ block diagonal over the $U_j$ and $E$ the off-diagonal blocks. By item 2, every row of $E$ has at most $N-1$ entries, each of modulus at most $2^{-\Delta/2}$, so $\|E\|\le(N-1)2^{-\Delta/2}$, and Weyl's inequality gives the bound. For $\Delta\ge6\log_2N+2$ we get $(N-1)2^{-\Delta/2}<N\cdot\frac12N^{-3}=\frac12N^{-2}$. Also $\lambda_{\max}\le\mathrm{tr}\,G=N$.
+4. $\psi_w$ is proportional to $\mathbf 1_{Q_w}$, which is the sum of the $\mathbf 1_{Q_w\cap R_\ell}$, each a multiple of a subcube state. Every word of $L_\ell$ carries the letter $r_\ell(q)$ at each qubit $q$ fixed by $R_\ell$. By the hypothesis, such a $q$ lies in no $H_e(w)$, so every word of $U^{(\ell)}$ keeps $r_\ell(q)$ there, and its subcube lies in $R_\ell$. States supported in different $R_\ell$ are orthogonal, so the Gram matrix of the union is block diagonal over $\ell$, and item 3 applies to each block. $\square$
+
+**Examples.**
+- $m=1$, $D'=0$: two-letter subcube lists, which are their own frames ([[S44380]]).
+- The cube with its $2n$ half-cubes ($k=2n+1$), with $e=1^n$: $U$ is the cube and the $n$ half-cubes $\{x_q=0\}$, so $N=n+1$. With $m=1$ there are no off-diagonal blocks ($E=0$), so no gap is needed and the floor comes from [[S44380]] directly. Frames built only from Z-splits with two-letter leaves need $2^n$ states on this list. Every qubit is three-letter, and a Z-split at $q$ leaves, in each branch, the cube with the half-cubes of the other qubits (the half-cube $\{x_q=b\}$ merges with the cube or vanishes). So $f(n)=2f(n-1)$, and $f(1)=2$.
+
+**What it does not give.** A polynomial bound for all subcube lists. Condition (ii) needs a gap: words $w$ with $D'<|H_{e_1}(w)|<D'+\Delta$ can go neither into $W_1$ nor into a later class. Since $N$ can be as large as $k2^{D'}$, the gap $\Delta\ge6\log_2N+2$ can exceed $6D'$, and a pigeonhole choice of $D'$ over $k$ words does not give $D'=O(\log k)$ in general.
+
 ## Log
 
 - Run 84: claim opened.
 - Run 84: hybrid frames defined. Exact optima are small in every family tried, and splitting alone is exponential on the half-cube family. No proof of a polynomial bound yet; the claim is held for run 85.
 - Run 85: the three moves share one cost formula. A potential polynomial in $nk$ covers every three-letter qubit except the plus-dominant ones (section 03). Sparse random lists ($n=9$, $k=12$, three fixed letters per word) have exact hybrid cost $23$ to $26$, about $2k$, and Gram floor about $0.35$ on their own. At $n=13$ the cost is $19$ to $24$, so it does not grow with $n$ at this sparsity.
-- Run 86: normal form (section 04): optimal hybrid frames are split trees followed by one alphabet per leaf. Exact hybrid cost on random lists with $k=8$ and $s$ fixed letters per word, about three words fixing each qubit: $10$ to $12$ at $s=2$, $18$ to $19$ at $s=4$, $18$ at $s=6$ (Gram floors $0.12$ to $0.88$). So no growth in $s$ shows at this size; the job for $s=8$ was stopped by the machine's free-memory guard. No proof yet; the claim is held for run 87. No proof yet; the claim is held for run 86.
+- Run 86: normal form (section 04): optimal hybrid frames are split trees followed by one alphabet per leaf. Exact hybrid cost on random lists with $k=8$ and $s$ fixed letters per word, about three words fixing each qubit: $10$ to $12$ at $s=2$, $18$ to $19$ at $s=4$, $18$ at $s=6$ (Gram floors $0.12$ to $0.88$). So no growth in $s$ shows at this size; the job for $s=8$ was stopped by the machine's free-memory guard. No proof yet; the claim is held for run 87.
+- Run 87: multi-alphabet frames (section 05), carded as S46380. Its referee found item 4 (splits) wrong without the hypothesis that each piece's alphabets keep the letters fixed by the piece. S46380 is deprecated, and the corrected S46381 was refereed Correct by a second fresh referee. The claim closes with this partial result; HF on subcube lists stays open.
