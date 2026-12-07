@@ -8,7 +8,7 @@ Agent E, run 88, claim S45263 (Q HIT). Reserved ids S46700-S46739.
 
 **Why this card.** By [[S45262]], HIT is equivalent to polynomial rank-extent for laminar subcube lists, a class case of [[S42120]] (priority high, with chains to S41800). HIT has no carded chain to a goal itself, so this is exploratory work in the brief's sense. The hypothesis: a polynomial frame method that settles HIT is a candidate for [[S42120]] on all subcube lists. The mechanism is that frames bound extent: a frame $U$ of $N$ states with Gram floor $\lambda$ gives $\xi(v)\le N\|v\|^2/\lambda$ for every $v$ in its span.
 
-**Method.** Every attempt so far splits (single-coordinate splits, compatible-subcube splits [[S46101]]) or uses Fourier or Möbius expansions ([[S45266]], [[S45267]]). Here we rewrite instead: on a qubit, $|1\rangle=\sqrt2|{+}\rangle-|0\rangle$ expresses a letter through the two others. This is the multi-alphabet frame theorem of PR 190 (pending, named here only). For the hitting list $\{{+}^n,T_1,\dots,T_c\}$:
+**Method.** Every attempt so far splits (single-coordinate splits, compatible-subcube splits [[S46101]]) or uses Fourier or Möbius expansions ([[S45266]], [[S45267]]). Here we rewrite instead: on a qubit, $|1\rangle=\sqrt2|{+}\rangle-|0\rangle$ expresses a letter through the two others. This is the multi-alphabet frame theorem [[S46381]]. For the hitting list $\{{+}^n,T_1,\dots,T_c\}$:
 - an alphabet without ${+}$ letters, $e=\bar z$ for a point $z$, leaves the cube unexpanded;
 - it expands $T_i$ into $2^{\mathrm{dist}(z,T_i)}$ words.
 
