@@ -34,6 +34,27 @@ The prior LP found the subcube extent at most $2c+1$ on its families, so these r
 
 **Next.** Find which cancellations make $\mu_z(R)$ vanish for small $R$. A plausible form: $\mu_z(R)$ is a signed count of tiles whose interval $[F_i^0,F_i]$ contains $R$, and it vanishes when these tiles tile the subcube $\{x_R=z_R\}$ up to zeros. A proof would bound the number of $R$ with $\mu_z(R)\ne0$ and $|R|<n-\log_2|Z|$ for a good anchor $z$.
 
+## 03 Disjointness, tile removal and the multiplicity of a split (run 89, notes)
+
+**Disjointness is essential.** If the subcubes may overlap, the analogue of HIT fails. Then $Z$ is the solution set of a CNF with $c$ clauses. Take $n=2c$ and the $c$ subcubes $\{x_{2j-1}=x_{2j}=0\}$, so that $Z=\{01,10,11\}^c$ and $\psi_Z$ is the $c$-fold tensor power of $\phi=(|01\rangle+|10\rangle+|11\rangle)/\sqrt3$.
+- Its product fidelity is at most $(3/4)^c$: stabilizer fidelity is multiplicative over factors of at most $3$ qubits, and $F(\phi)=3/4$, attained by $|{+}{+}\rangle$.
+- Its extent is at least $\xi(\phi)^c$ by the same multiplicativity, and $\xi(\phi)>1$.
+
+So [[S45265]] (product fidelity $1/(64c^4)$) and HIT both use disjointness. A recursion must keep the family disjoint at every step. In particular "$Z\setminus A$ is the zero set of the tiles and $A$" leaves the class.
+
+**Signed tile removal keeps the class.** $\mathbf 1_Z=\mathbf 1_{Z\cup T_1}-\mathbf 1_{T_1}$, and $Z\cup T_1$ is the zero set of the $c-1$ disjoint tiles $T_2,\dots,T_c$. So $\Lambda(\mathbf 1_Z)\le\Lambda(\mathbf 1_{Z\cup T_1})+\sqrt{|T_1|}$. It pays only when $|T_1|\le\mathrm{poly}(c)|Z|$ (light tiles). Choosing a light/heavy threshold with a gap by pigeonhole over $c$ scales gives thresholds up to $(2c)^c$, so removal alone does not answer HIT.
+
+**Splitting along the largest tile.** Let all tiles meet the ambient subcube $Q$, and let $\delta=|Z\cap Q|/|Q|$.
+- If $\delta\ge\varepsilon$, then $\Lambda(\mathbf 1_{Z\cap Q})\le\sqrt{|Q|}+\sum_i\sqrt{|T_i\cap Q|}\le(1+\sqrt{c_Q})\sqrt{|Z\cap Q|/\varepsilon}$, with $c_Q$ the number of tiles meeting $Q$.
+- Otherwise the largest tile $T_1$ has $|T_1\cap Q|\ge(1-\varepsilon)|Q|/c$, so it fixes $f\le\log_2(2c)$ coordinates of $Q$. Order them as $\pi(1),\dots,\pi(f)$, and split $Q\setminus T_1$ into the pieces $B_j$ that agree with $T_1$ on $\pi(1),\dots,\pi(j-1)$ and disagree at $\pi(j)$.
+- Each piece carries a disjoint family again.
+- A tile $T_i$ meets $B_j$ exactly when $j$ is its first clash with $T_1$ in the order $\pi$, or $j$ comes before that clash and $T_i$ is free at $\pi(j)$. So its multiplicity is one plus the number of free coordinates of $T_i$ before its first clash.
+- If the multiplicities sum to at most $c-1$ over the pieces, then Hölder ($\sum_jc_j^\alpha\sqrt{|Z_j|}\le(\sum_jc_j)^\alpha\sqrt{|Z|}$ for $\alpha\ge\frac12$) closes the induction $\Lambda\le Pc^\alpha\sqrt{|Z|}$.
+- The excess multiplicity, from tiles that are free on $T_1$'s coordinates, is what makes the recursion quasi-polynomial, as in the attempt `auto-S45263-hitting-families` section 03.
+
+**What a proof needs.** Either an order $\pi$ (or a choice of the splitting tile) with total excess $O(1)$ amortised, or a signed move that charges the excess to tile removal. A tile free at $\pi(1)$ is cut in half by the split, so its pieces are lighter relative to $Q$. Charging the excess to the light pieces is the next thing to try.
+
 ## Log
 
 - Run 88: claim opened. Exact form of the anchored expansion. A single anchor fails on random points unless light tiles are subtracted directly. Small numerics give no growth rate. Held for run 89.
+- Run 89: disjointness is essential (a CNF example), signed tile removal stays in the class, and the split along the largest tile closes by Hölder exactly when the tile multiplicities sum to $c-1$. The excess multiplicity is the obstruction. No proof; held for run 90.
