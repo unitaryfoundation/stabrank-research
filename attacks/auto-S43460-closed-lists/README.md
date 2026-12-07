@@ -103,9 +103,50 @@ By monotonicity, the $n=4$ row is already an upper bound at $n=5$. The $n=5$ sea
 
 **Next.** Compare the closed-list question with the walk embeddings on main ([[S46582]], [[S46620]]) and with frames for rotation walks ([[S47024]]): if every stabilizer list embeds in a walk whose frame is well conditioned, case (a) of SPLIT may hold through frames without any closed-list bound.
 
+## 06 Walks, stars and subcube lists (run 98, notes)
+
+**The walk cards on main.**
+- [[S46620]](3) and [[S47024]] put every stabilizer list inside a rotation walk. So frames for walks are as strong as frames for lists, and those give HF_qp.
+- The ill-conditioned walk of [[S47023]] is a *star*: an orthonormal list $\psi_0,\dots,\psi_{m-1}$ plus $\psi_m=\sum_s2^{-(m-s)/2}\psi_s+2^{-m/2}|0^n\rangle$, with floor about $2^{-m}$ and an orthonormal frame.
+- It is not closed. Consecutive states sit at overlap $2^{-1/2}$, and $|0^n\rangle$ lies in the span. This is the telescoping pattern of section 05 again. So none of these cards bears on closed lists directly.
+- Frames escape the span, so a closed-list floor matters for SPLIT only on closed spans. Non-closed spans cannot be made closed by changing the basis.
+
+**Closed stars from subcubes.** Take $\psi=|{+}\rangle^{\otimes n}$ and subcube states $\psi_{Q_s}$ on disjoint pieces covering all but a set $M$, as in [[S46340]]. Then $\lambda_{\min}\approx|M|2^{-n-1}$. Closure forces three things:
+- Distinct pieces have distinct fixed-coordinate sets. Two pieces with the same fixed set are translates, hence an orthogonal Pauli-related pair.
+- Every piece fixes at least $3$ coordinates ([[S43821]]: the overlap with $\psi$ is $2^{-|F|/2}$).
+- $M$ supports no stabilizer state. Since $\mathbf 1_M\in V$, we need $|M|\ge3$ and $M$ not affine.
+
+Recursing on $M$ (refine each point of $M$ on fresh qubits) needs a *different* partition for each point of $M$, to keep fixed sets distinct. The leftover then multiplies by $|M|\ge3$ per level. With $L$ levels of $n_0$ qubits, $k\approx|M|^L$ while $\lambda\approx(|M|2^{-n_0})^L$, a *polynomial* floor $k^{-\log_2(2^{n_0}/|M|)/\log_2|M|}$. A single-point leftover would give an exponential floor, but closure forbids it. This is a heuristic for the subcube class, not a proof.
+
+**Closed $0/1/{+}$ lists.** For product states with letters $0,1,+$:
+- The overlap is $0$ if the two words conflict on a fixed coordinate, and $2^{-|S\triangle S'|/2}$ otherwise, where $S,S'$ are the $+$-positions.
+- Closure means each $+$-pattern $S$ occurs at most once, and two compatible words have $|S\triangle S'|\ge3$.
+
+Search (`letters.py`, scratchpad, closure checked against all states):
+
+| $k$ | 3 | 4 | 5 | 6 | 7 | 8 | $\ge9$ |
+|---|---|---|---|---|---|---|---|
+| closed $0/1/{+}$, $n=4$ | 0.500 | 0.293 | 0.245 | 0.146 | 0.108 | 0.086 | none found |
+
+At $k=8$ the $0/1/{+}$ floor is $0.086$, against $0.033$ for general closed lists. Greedy construction found no closed $0/1/{+}$ list beyond $k=8$ at $n=4$. At $n=5$ (two restarts of 600 moves):
+
+| $k$ | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
+|---|---|---|---|---|---|---|---|---|---|
+| closed $0/1/{+}$, $n=5$ | 0.179 | 0.108 | 0.128 | 0.106 | 0.074 | 0.099 | 0.064 | 0.059 | 0.065 |
+
+From $k=7$ to $14$ the $0/1/{+}$ floor falls by less than a factor of $2$. General closed lists fall by a factor of about $0.6$ per state at $n=4$. Within this class the numerics fit the polynomial heuristic above. The search is short, and $k=15,16$ were still running when this was written.
+
+**Where this leaves the claim.**
+- Closed lists bear on SPLIT only for closed spans. Neither the walk cards nor S46340 touch them.
+- The candidate statement CLOSED-SUB is that closed lists of subcube states have $\lambda_{\min}\ge k^{-C}$. It is plausible but would cover only a narrow class.
+- General closed lists at $n\le5$ are not decided by local search.
+
+The six-run limit falls at run 99.
+
 ## Log
 
 - Run 94: claim opened. Closed-list search at $n\le4$: the floor falls from $0.317$ ($k=3$) to $0.027$ ($k=9$), roughly geometrically, and closure barely helps at $n=4$. A Steiner-triple family has $\lambda_{\min}\lesssim k^{-1/2}$, closure not checked. Held for run 95.
 - Run 95: longer search; at $n=4$ the closed floor falls about $0.6\times$ per state up to $k=11$ ($0.0055$). Closure excludes Pauli-related pairs and the compressed chain's steps. The route may be a refutation. Held for run 96.
 - Run 96: near-null vectors of the best lists are spread (participation about $7$), with all overlaps at $j\in\{3,4\}$. Small $n$ cannot test SPLIT, since $\tau_{\rm stab}\le2^n$. Planned a block-identity telescoping construction (section 04). Held for run 97.
 - Run 97: telescoping lists are never closed, since partial residuals are stabilizer states in the span. The closed floor is nonincreasing in $n$. The $n=5$ search (all $2423520$ states) did not beat the $n=4$ floors, so it is inconclusive (section 05). Held for run 98.
+- Run 98: the walk cards (S46620, S47023, S47024) do not touch closed lists, since their ill-conditioned walks are telescoping stars. Closed subcube stars force distinct fixed sets and a leftover of at least $3$ points, which heuristically gives a polynomial floor. Closed $0/1/{+}$ lists decay slowly at $n=5$ (section 06). Held for run 99.
