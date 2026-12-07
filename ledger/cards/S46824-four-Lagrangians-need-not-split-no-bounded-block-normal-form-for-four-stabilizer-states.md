@@ -3,14 +3,14 @@ id: S46824
 aliases: [S46824]
 kind: proposition
 title: four Lagrangians need not split - for every n >= 2 the Lagrangians of |0^n>, |+^n> and of two graph-type states with matrices J (reversal) and JN (reversal times shift) admit no nontrivial orthogonal splitting, so there is no bounded block normal form for four stabilizer states
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-07
 round: attacks/auto-S43021-rank-three-fidelity
 uses: [S0001]
 related: [S46820, S43021, S46822]
 proofs: [attacks/auto-S43021-rank-three-fidelity/01-agent-triples.md]
-referees: []
+referees: [attacks/auto-S43021-rank-three-fidelity/06-referee-S46824.md]
 superseded_by:
 tags: [stabilizer-states, normal-form, barrier]
 lean:
@@ -40,3 +40,4 @@ Proof file above, with the cases $n=2,3$ written out.
 ## History
 
 - 2026-12-07 proved by agent B (claim S43021, run 98b, PR 201, ids S46820-S46859); awaiting a referee.
+- 2026-12-07 fresh-context referee `06-referee-S46824`: Correct, no required fixes. It checked by hand that $J$ and $JN$ are symmetric, that a splitting is forced into the product form (using the half-dimension count), that $JU'=Z'$ and $NU'\subseteq U'$, and that $e_n$ lies in every nonzero $N$-invariant subspace. It also checked the $n=2,3$ cases and the distances. It did not referee the Description's remark that [[S46822]] covers this family. Novelty: standard, the symplectic analogue of the four-subspace problem (one indecomposable nilpotent Jordan block); still a valid barrier for [[S46820]]. Status refereed.

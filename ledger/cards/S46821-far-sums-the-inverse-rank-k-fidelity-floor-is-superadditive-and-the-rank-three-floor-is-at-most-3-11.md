@@ -3,14 +3,14 @@ id: S46821
 aliases: [S46821]
 kind: theorem
 title: far sums - with mu_k the least stabilizer fidelity of vectors of stabilizer rank at most k (over all n), 1/mu_(k+l) >= 1/mu_k + 1/mu_l; in particular the rank-three floor is at most 3/11, with explicit rank-3 vectors of fidelity below 0.3357 on 13 qubits and below 0.3163 on 14 qubits
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-07
 round: attacks/auto-S43021-rank-three-fidelity
 uses: [S43190, S0040, S0001]
-related: [S43021, S43191, S46502, S46822]
+related: [S43021, S43191, S46502, S46822, S2305]
 proofs: [attacks/auto-S43021-rank-three-fidelity/01-agent-triples.md]
-referees: []
+referees: [attacks/auto-S43021-rank-three-fidelity/03-referee-S46821.md]
 superseded_by:
 tags: [fidelity, adversary, NORM-BASED]
 lean:
@@ -26,7 +26,7 @@ Let $F(f)=\max_\phi|\langle\phi|f\rangle|^2/\|f\|^2$, the maximum over stabilize
 
 ## Description
 
-An adversary for [[S43021]] at small rank. The exact search recorded on S43021 found a least aligned fidelity of about $0.349$ at rank three on 5 qubits. The far-sum family goes below that only from 13 qubits, so the search could not see it. The bound $3/11$ is the parallel sum of the rank-2 floor $3/8$ ([[S43190]]) and $1$. In the limit the three terms themselves are optimal witnesses, and the lower bound of [[S46822]] shows the family tends to exactly $3/11$. As a degree bound it gives only $\log_2(11/3)/\log_23=1.18$, below the product bound $\log_2(8/3)$ of [[S43191]]: far sums make $1/\mu_k$ grow at least linearly, products geometrically.
+All $\mu_k$ are positive (the rank-fidelity bound of [[S2305]]), so every term in part 2 is finite. An adversary for [[S43021]] at small rank. The exact search recorded on S43021 found a least aligned fidelity of about $0.349$ at rank three on 5 qubits. The far-sum family goes below that only from 13 qubits, so the search could not see it. The bound $3/11$ is the parallel sum of the rank-2 floor $3/8$ ([[S43190]]) and $1$. In the limit the three terms themselves are optimal witnesses, and the lower bound of [[S46822]] shows the family tends to exactly $3/11$. As a degree bound it gives only $\log_2(11/3)/\log_23=1.18$, below the product bound $\log_2(8/3)$ of [[S43191]]: far sums make $1/\mu_k$ grow at least linearly, products geometrically.
 
 **Proof** (`01-agent-triples.md`, Lemma I and Proposition U).
 - Contracting a stabilizer state with $\langle0^D|$ or $\langle{+}^D|$ on $D$ qubits gives $0$ or $2^{-e/2}$ times a stabilizer state.
@@ -40,3 +40,4 @@ Proof file above, with the numerical values of part 3 written out.
 ## History
 
 - 2026-12-07 proved by agent B (claim S43021, run 98b, PR 201, ids S46820-S46859); awaiting a referee.
+- 2026-12-07 fresh-context referee `03-referee-S46821`: Correct. It checked Lemma I, the overlap bound (including the convexity step and the case of a vanishing partial overlap), the norm bound and the recursion. It recomputed $0.335674$ at $D=9$ and $0.316225$ at $D=10$, and confirmed $F(w/\|w\|)=3/8$ and rank at most 3. Required fixes: the statement matches the checked text, with no claim of $\mu_3=3/11$ (confirmed); positivity of $\mu_k$ (added to the Description, from [[S2305]]). Novelty: elementary construction, no known prior statement. Status refereed.

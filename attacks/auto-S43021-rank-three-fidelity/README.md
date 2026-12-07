@@ -35,3 +35,6 @@ proof.
   (S46821); parallel-sum bound for separated clusters (S46822); rank three reduced to at most
   64 qubits below $F=0.27$ (S46823); four Lagrangians need not split (S46824, a barrier for
   the method only). Fresh referees started, one per card (`02` to `06`).
+- 2026-12-07: all five referees Correct. Required fixes applied in the proof file: standing
+  hypotheses in Theorem R3D, and the hypothesis $k^22^{-D/2}<1$ with the $h\ge1/k$ step in
+  Corollary NO. Positivity of $\mu_k$ added to S46821. All five cards set refereed.

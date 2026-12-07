@@ -68,7 +68,7 @@ and sends $(U,\beta)\mapsto(U,\beta+S|_{U\times U})$. Both fix $L_1$.
 
 **Step 3 (the Lagrangians).** Let $(U_2,\beta_2),(U_3,\beta_3)$ describe $L_2,L_3$ and $W'=U_2\cap U_3$.
 Choose a basis of $U_2+U_3$ of the form (basis of $W'$, then of a complement $X'$ of $W'$ in $U_2$,
-then of a complement $Y'$ in $U_3$), complete it, and let $A$ map it to the standard basis. Now
+then of a complement $Y'$ of $W'$ in $U_3$), complete it, and let $A$ map it to the standard basis. Now
 $U_2,U_3$ are coordinate subspaces on qubit sets $W\cup X$ and $W\cup Y$. Kill $\beta_2$ with $S=\beta_2$
 extended by zero. Then add $S'$ with $S'(W,Y)=\beta_3(W,Y)$, $S'(Y,Y)=\beta_3(Y,Y)$ and zero
 elsewhere; it is symmetric and vanishes on $(W\cup X)^2$, so $\beta_2$ stays $0$ and $\beta_3$ becomes
@@ -87,7 +87,9 @@ $Q(u+a)\equiv Q(u)+Q(a)+2\delta(u,a)\pmod 4$ for the $\mathbb Z_4$-valued quadra
 
 **Step 5 (compress $R$).** On $R$ the three states are $|0\rangle,|\alpha'_R\rangle,|\gamma'_R\rangle$. A CNOT
 circuit $M$ on $R$ alone fixes $|0\rangle$, permutes basis states, and can map $\alpha'_R,\gamma'_R$ into the
-span of the first two coordinates. The distances follow from (F4) blockwise: $|\langle0|{+}\rangle|^2=|\langle{+}|{+i}\rangle|^2=\frac12$
+span of the first two coordinates. The distances follow from the Lagrangian intersections
+blockwise (for instance $\dim(L_2\cap L_3)=|W_0|+|R|$; referee note of `02-referee-S46820`: use
+intersections, not overlap moduli, which signs can make zero); as a cross-check, by (F4): $|\langle0|{+}\rangle|^2=|\langle{+}|{+i}\rangle|^2=\frac12$
 per qubit, $|\langle{+}{+}|CZ|{+}{+}\rangle|^2=\frac14$ per pair, and $|\langle0^w|\cdot\rangle|^2=2^{-w}$ on $W$. $\square$
 
 **Corollary N1.** If $f\in\mathrm{span}\{s_1,s_2,s_3\}$, then $f$ is Clifford equivalent to $g\otimes|0^{n-N}\rangle$ with
@@ -172,7 +174,8 @@ $1/\mu_4\ge\max(\frac{16}3,\frac{64}9)=\frac{64}9$.
 <a id="22-reduction"></a>
 ### 2.2 Rank three reduces to a bounded number of qubits
 
-**Theorem R3D.** Let $D,D'\ge1$ be integers, $\epsilon_1=3\cdot2^{-D/2}$ and $\epsilon_2=3\cdot2^{D-1}2^{-D'/2}$. Let $f$ be
+**Theorem R3D.** Let $D,D'\ge1$ be integers, $\epsilon_1=3\cdot2^{-D/2}$ and $\epsilon_2=3\cdot2^{D-1}2^{-D'/2}$, and assume
+$3\epsilon_1<1$ and $\frac{11}3\epsilon_2<1$ (standing hypotheses; referee fix 1 of `05-referee-S46823`). Let $f$ be
 a unit vector with $\chi(f)=3$, $f=\sum_{i\le3}c_is_i$ minimal, labelled so that $d_{12}=\min_{i<j}d_{ij}$. Then:
 1. if $d_{12}\ge D$ and $3\epsilon_1<1$: $F(f)\ge\dfrac{(1-3\epsilon_1)^2}{3(1+\epsilon_1)}$;
 2. if $d_{12}\le D-1$, $d_{13},d_{23}\ge D'$ and $\frac{11}3\epsilon_2<1$: $F(f)\ge\dfrac3{11}\cdot\dfrac{(1-\frac{11}3\epsilon_2)^2}{1+\epsilon_2}$;
@@ -219,8 +222,8 @@ set, and $F$ is continuous; so the infimum is a minimum. $\square$
 
 **Theorem PS.** Let $f=\sum_{i\le k}c_is_i$ be a unit vector, $s_i$ stabilizer states with Lagrangians $L_i$.
 Let $\{1,\dots,k\}=C_1\sqcup\dots\sqcup C_p$ with centre Lagrangians $\Lambda_a$ such that $d(\Lambda_a,L_i)\le R$ for $i\in C_a$
-and $d(\Lambda_a,\Lambda_b)\ge D$ for $a\ne b$. Put $f_a=\sum_{i\in C_a}c_is_i$ (assume $f_a\ne0$; empty or zero clusters are
-dropped), $F_a=F(f_a/\|f_a\|)$,
+and $d(\Lambda_a,\Lambda_b)\ge D$ for $a\ne b$. Put $f_a=\sum_{i\in C_a}c_is_i$ (empty or zero clusters are
+dropped from $h$, while $\epsilon$ keeps the total number $k$ of terms), $F_a=F(f_a/\|f_a\|)$,
 $$h=\Big(\sum_a\frac1{F_a}\Big)^{-1},\qquad \epsilon=k\,2^R\,2^{-D/2}.$$
 If $\epsilon<h$, then
 $$F(f)\ \ge\ \frac{h\,(1-\epsilon/h)^2}{1+\epsilon}.$$
@@ -250,7 +253,8 @@ $\frac12(1-2^{2-d/2})^2/(1+2^{1-d/2})\to\frac12$, consistent with the exact $\mi
 two distinct Lagrangians are at distance $\ge2$, so the theorem is vacuous there, as it should be.
 
 **Corollary NO (near-orthogonality).** If all pairwise distances of a $k$-term decomposition are at
-least $D$, then (singletons, $R=0$, $h=1/k$)
+least $D$ and $k^22^{-D/2}<1$, then (singletons, $R=0$; PS gives $h=1/p'\ge1/k$ with $p'$ the number of
+nonzero $c_i$, and its bound increases in $h$ for $h>\epsilon$; referee fix of `04-referee-S46822`)
 $$F(f)\ \ge\ \frac1k\cdot\frac{(1-k^22^{-D/2})^2}{1+k2^{-D/2}},$$
 and also $\sqrt{F(f)}\ge\|c\|_\infty-\sqrt k\,2^{-D/2}(1-k2^{-D/2})^{-1/2}$ (from $|\langle s_i|f\rangle|\ge|c_i|-2^{-D/2}\|c\|_1$ and
 $\|c\|_2^2\le\lambda_{\min}(G)^{-1}\le(1-k2^{-D/2})^{-1}$ by Gershgorin). The leading constant $\frac1k$ is sharp (iterate

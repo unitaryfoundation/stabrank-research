@@ -3,14 +3,14 @@ id: S46820
 aliases: [S46820]
 kind: theorem
 title: triple normal form - after one Clifford, any three stabilizer states are tensor products over single qubits and qubit pairs of six local types, with block sizes given by the pairwise Lagrangian distances, so every vector in their span lives on at most d_12 + d_13 + 2 qubits
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-07
 round: attacks/auto-S43021-rank-three-fidelity
 uses: [S44620, S43190, S0001]
 related: [S43021, S46502, S46823, S46824]
 proofs: [attacks/auto-S43021-rank-three-fidelity/01-agent-triples.md]
-referees: []
+referees: [attacks/auto-S43021-rank-three-fidelity/02-referee-S46820.md]
 superseded_by:
 tags: [fidelity, stabilizer-states, normal-form, NORM-BASED]
 lean:
@@ -44,3 +44,4 @@ Proof file above, with checks on one and two qubits.
 ## History
 
 - 2026-12-07 proved by agent B (claim S43021, run 98b, PR 201, ids S46820-S46859); awaiting a referee.
+- 2026-12-07 fresh-context referee `02-referee-S46820`: Correct, no required fixes. It re-derived every step and checked two new examples by hand: nonempty $X$, $Y$, $W_2$ together, and $|R|=3$ with signs. Block sizes are not unique ($\langle1\rangle\oplus H\cong I_3$), and the card does not claim they are. Optional fixes applied in the proof file: the complement wording in Step 3, and distances from Lagrangian intersections. Novelty: the classical normal form for a triple of Lagrangians, over $\mathbb F_2$; a ledger lemma, not new research. Status refereed.

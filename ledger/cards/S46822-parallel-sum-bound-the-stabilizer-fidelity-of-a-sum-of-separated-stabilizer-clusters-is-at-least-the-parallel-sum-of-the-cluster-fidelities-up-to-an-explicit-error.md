@@ -3,14 +3,14 @@ id: S46822
 aliases: [S46822]
 kind: theorem
 title: parallel-sum bound - a sum of separated stabilizer clusters has stabilizer fidelity at least h (1 - eps/h)^2 / (1 + eps), with h the parallel sum of the cluster fidelities and eps = k 2^R 2^(-D/2); near-orthogonality with the sharp constant 1/k, transfer of polynomial fidelity from clusters to separated sums, and F >= 1/(132k) for separated clusters of at most three terms
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-07
 round: attacks/auto-S43021-rank-three-fidelity
 uses: [S46501, S44620, S0040, S43190, S46502]
 related: [S43021, S46821, S42229, S43742]
 proofs: [attacks/auto-S43021-rank-three-fidelity/01-agent-triples.md]
-referees: []
+referees: [attacks/auto-S43021-rank-three-fidelity/04-referee-S46822.md]
 superseded_by:
 tags: [fidelity, clusters, NORM-BASED]
 lean:
@@ -45,3 +45,9 @@ Proof file above, with a check against the exact rank-2 values of [[S43190]].
 ## History
 
 - 2026-12-07 proved by agent B (claim S43021, run 98b, PR 201, ids S46820-S46859); awaiting a referee.
+- 2026-12-07 fresh-context referee `04-referee-S46822`: Correct. It checked every inequality of the main bound: frames, norm, witness localisation, cross terms and choice of cluster. Part 2 is PS with singletons, and part 4 is part 3 with $C=1$ and $A=8/3$ or $22$. Required fixes:
+  - part 2 must carry $k^22^{-D/2}<1$, which the card does (without it the bound fails: 9 product states on 3 qubits at $D=2$);
+  - add that hypothesis, and the step $h=1/p'\ge1/k$, to Corollary NO in the proof file (applied);
+  - zero clusters are dropped from $h$ while $\epsilon$ keeps $k$, which the card states (made explicit in the proof file).
+
+  Novelty: a modest but genuine strengthening of [[S46501]]; the witness localisation is new. Status refereed.

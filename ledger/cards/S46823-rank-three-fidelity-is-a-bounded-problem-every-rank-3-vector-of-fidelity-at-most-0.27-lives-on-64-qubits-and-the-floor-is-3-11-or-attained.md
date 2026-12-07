@@ -3,14 +3,14 @@ id: S46823
 aliases: [S46823]
 kind: theorem
 title: rank three is a bounded problem - every unit vector of stabilizer rank at most 3 with stabilizer fidelity at most 0.27 is Clifford equivalent to g tensor |0>^(n-64), and the rank-three fidelity floor mu_3 either equals 3/11 or is attained on a bounded number of qubits
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-07
 round: attacks/auto-S43021-rank-three-fidelity
 uses: [S46820, S46821, S46822, S43190]
 related: [S43021, S46502]
 proofs: [attacks/auto-S43021-rank-three-fidelity/01-agent-triples.md]
-referees: []
+referees: [attacks/auto-S43021-rank-three-fidelity/05-referee-S46823.md]
 superseded_by:
 tags: [fidelity, NORM-BASED]
 lean:
@@ -41,3 +41,8 @@ Proof file above, with the constants computed.
 ## History
 
 - 2026-12-07 proved by agent B (claim S43021, run 98b, PR 201, ids S46820-S46859); awaiting a referee.
+- 2026-12-07 fresh-context referee `05-referee-S46823`: Correct. It checked that the cases are exhaustive and how PS is applied in both separated cases, recomputed $14161/50304=0.281509$ and $0.271066$, and checked the qubit count $64$ and the compactness argument. Required fixes:
+  - make $3\epsilon_1<1$ and $\frac{11}3\epsilon_2<1$ standing hypotheses of Theorem R3D (applied in the proof file);
+  - confirm the card states only Corollary R3D', restricted to $n\ge64$ (confirmed).
+
+  Novelty: modest, new as far as the referee knows. Status refereed.
