@@ -86,9 +86,32 @@ This agrees with the earlier LP bound $\xi_{\rm sub}\le2c+1$ ([[S46101]], Eviden
 
 **Candidate sharp form.** $\xi_{\rm sub}(Z)\le2c+1$ for every hitting family. It is not carded, because nothing here proves it. A proof would have to handle prime families ([[S46101]] part 1). Section 04 suggests it must use signed forms that are not trees.
 
+## 06 Dense subcube partitions, a target past trees (run 92, notes)
+
+For $0<\varepsilon\le1$ let $p_\varepsilon(Z)$ be the least number of parts meeting $Z$ in a partition of $B$ into subcubes in which every part $Q$ that meets $Z$ has $|Z\cap Q|\ge\varepsilon|Q|$. The partition need not come from a decision tree. Partitions always exist: the tiles together with the points of $Z$ form one.
+
+**Bound.** $\xi_{\rm sub}(Z)\le(1+\sqrt c)^2\,p_\varepsilon(Z)/\varepsilon$.
+- On a part $Q$: $1_{Z\cap Q}=1_Q-\sum_i1_{T_i\cap Q}$, so $\Lambda_{\rm sub}(1_{Z\cap Q})\le(1+\sqrt c)\sqrt{|Q|}\le(1+\sqrt c)\sqrt{|Z\cap Q|/\varepsilon}$.
+- Sum over the parts and apply Cauchy–Schwarz: $\sum_Q\sqrt{|Z\cap Q|}\le\sqrt{p_\varepsilon|Z|}$.
+
+**Question DP.** Is $p_\varepsilon(Z)\le\mathrm{poly}(c)$ with $\varepsilon=1/\mathrm{poly}(c)$, uniformly in $n$? A yes gives HIT. Section 03's recursion is the special case of tree partitions, and section 04 explains why trees may stop at quasi-polynomial. A general partition can cut tiles anywhere and is not bound by the tree lower bounds.
+
+**Checks.**
+- *Caterpillar* with $Z$ a point or a subcube: the tiles and $Z$ form a partition, so $p_1=1$.
+- *Pinwheel* $\{01{*},{*}01,1{*}0\}$: $p_1(\{000,111\})=2$.
+- *$B\setminus\{\mathrm{pt}\}$*: $p_{1/2}=1$, from the whole cube as a single part.
+- *Products.* Product partitions give $p_{\varepsilon_1\varepsilon_2}(Z_1\times Z_2)\le p_{\varepsilon_1}(Z_1)\,p_{\varepsilon_2}(Z_2)$, so density can decay like $\varepsilon^k$ on $k$-fold powers. On the two power families above that stays $\ge1/\mathrm{poly}(c)$:
+  - $(B\setminus T)^{\times k}$ with $T$ of codimension $f\ge2$ has $c\approx f^k$ and density $(1-2^{-f})^k\ge2^{-k}$;
+  - pinwheel powers have $p_1=2^k\approx c/3$.
+
+**A fact that does not help.** Each tile, removed in increasing order of size, is at most as large as the zero set at that stage. This is the mechanism behind $\mu\ge2^{-c}$ ([[S46101]], Fact 1.2). Signed removal along it doubles $|Z|$ per step, so it is exponential.
+
+Nothing here is proved beyond the bound. DP is the cleanest open target I can state for the next runs.
+
 ## Log
 
 - Run 88: claim opened. Exact form of the anchored expansion. A single anchor fails on random points unless light tiles are subtracted directly. Small numerics give no growth rate. Held for run 89.
 - Run 89: disjointness is essential (a CNF example), signed tile removal stays in the class, and the split along the largest tile closes by Hölder exactly when the tile multiplicities sum to $c-1$. The excess multiplicity is the obstruction. No proof; held for run 90.
 - Run 90: $\Lambda_{\rm sub}$ is exactly multiplicative, $\xi_{\rm sub}\le d(Z)$, and flattening witnesses cap at $c+1$. Decision-tree DP numerics found only the trivial dense case. Decision trees are probably quasi-polynomial at best. No proof; held for run 91.
 - Run 91: exact LP adversary at $n\le6$; worst $\xi_{\rm sub}/c=1.30$, consistent with a linear law. No proof; held for run 92.
+- Run 92: question DP (dense subcube partitions) stated, with the bound $\xi_{\rm sub}\le(1+\sqrt c)^2p_\varepsilon/\varepsilon$ and checks on the known families. No proof; held for run 93.
