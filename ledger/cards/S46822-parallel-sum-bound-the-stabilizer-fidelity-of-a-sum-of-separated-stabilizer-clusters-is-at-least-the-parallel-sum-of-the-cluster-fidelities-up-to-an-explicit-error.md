@@ -9,8 +9,8 @@ date: 2026-12-07
 round: attacks/auto-S43021-rank-three-fidelity
 uses: [S46501, S44620, S0040, S43190, S46502]
 related: [S43021, S46821, S42229, S43742]
-proofs: [attacks/auto-S43021-rank-three-fidelity/01-agent-triples.md]
-referees: [attacks/auto-S43021-rank-three-fidelity/04-referee-S46822.md]
+proofs: [attacks/auto-S43021-rank-three-fidelity/README.md#01-agent-triples]
+referees: [attacks/auto-S43021-rank-three-fidelity/referees.md#04-referee-s46822]
 superseded_by:
 tags: [fidelity, clusters, NORM-BASED]
 lean:
