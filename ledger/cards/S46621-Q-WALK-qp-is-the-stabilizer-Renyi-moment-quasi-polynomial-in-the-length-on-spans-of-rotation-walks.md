@@ -14,6 +14,7 @@ referees: []
 superseded_by:
 tags: [stabilizer-renyi, rotation-walks, question, open]
 lean:
+statement_sha: 42850b8d71609ec7
 ---
 
 ## Statement

@@ -16,6 +16,7 @@ referees: [attacks/auto-S42226-walk-reduction/referees.md#03-referee-s46622]
 superseded_by:
 tags: [stabilizer-renyi, rotation-walks, reduction]
 lean:
+statement_sha: 973d2b0fcf73f260
 ---
 
 ## Statement
