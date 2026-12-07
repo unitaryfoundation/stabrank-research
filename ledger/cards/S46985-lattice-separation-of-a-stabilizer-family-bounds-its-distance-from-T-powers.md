@@ -3,7 +3,7 @@ id: S46985
 aliases: [S46985]
 kind: theorem
 title: Lattice separation of a stabilizer family bounds its distance from T powers - for the span W != C^N of given functions s_1..s_R with values in {0,+-1,+-i}, dist(T^m, W) >= sep(W)^2 2^(-7m/2-2) and sep(W) >= (dim W + 1)^(-dim W/2)
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-07
 round: attacks/auto-S44741-certificate-height
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S44741, S44740, S46980, S46981, S46982, S41583]
 proofs: [attacks/auto-S44741-certificate-height/README.md#3-full-integer-certificates-are-governed-by-the-separation-of-w-from-mathbb-zin]
-referees: []
+referees: [attacks/auto-S44741-certificate-height/referees.md#06-referee-s46985]
 superseded_by:
 tags: [T-state, approximate-rank, integrality, error-ladder, lattice, NORM-BASED]
 lean:
@@ -35,7 +35,7 @@ Successor of [[S46982]], whose sealed Statement, read literally, took $W$ to be 
 
 What it says. The integrality method of [[S41585]] needs an integer relation of $W$ that does not kill $\tau_m$; small relations are plentiful ([[S46981]](4)), and the difficulty is finding one outside the sublattice that kills $\tau_m$. By transference, the height of the worst such certificate is $1/\mathrm{sep}(W)$ up to a factor $2N$, and $\mathrm{sep}(W)$ depends on $W$ alone, not on $T$. Items 2 and 3 together give $\mathrm{dist}(T^{\otimes m},W)\ge(D+1)^{-D}2^{-7m/2-2}$, which is [[S44740]](1) up to a factor $2^{-3m}$. Any better lower bound on $\mathrm{sep}$ of stabilizer spans transfers at once to $T^{\otimes m}$ ([[S46983]], [[S46984]]).
 
-Proof sketch. (1) The real orthogonal complement of the relation space $U$ is $\overline W$; $L$ is primitive in the unimodular $\mathbb Z^{2N}$ and spans $U$, so $L^*=\pi_U(\mathbb Z^{2N})$ and $\|\pi_Uz\|=\mathrm{dist}(\bar z,W)$; $W\ne\mathbb C^N$ makes $U\ne0$. (2) Banaszczyk's transference theorem ($\lambda_n(L)\lambda_1(L^*)\le n$, external) gives $n=\mathrm{rank}\,L$ independent relations of length at most $2N/\mathrm{sep}$; they cannot all kill $\tau_m$, because $\tau_m\notin W$; take one that does not, use $\|\lambda\|_1\le\sqrt N\|\lambda\|_2$ and [[S41585]](1), and multiply by $2^{-m/2}$. (3) Restrict to a circuit $X$ (as in [[S46980]](1)); there $\det(BB^*)\,\mathrm{dist}^2$ is a positive integer, and Hadamard bounds the Gram determinant by $(D_X+1)^{D_X}$. (4) Upper bound as in (2); lower bound by Cauchy-Schwarz on $\sum_x\lambda_x(z^*-w)_x$. The constant $2N$ can be sharpened to $2(N-D)$. NORM-BASED.
+Proof sketch. (1) The real orthogonal complement of the relation space $U$ is $\overline W$; $L$ is primitive in the unimodular $\mathbb Z^{2N}$ and spans $U$, so $L^*=\pi_U(\mathbb Z^{2N})$ and $\|\pi_Uz\|=\mathrm{dist}(\bar z,W)$; $W\ne\mathbb C^N$ makes $U\ne0$. Attainment and positivity in (1) follow from $\mathrm{sep}=\lambda_1(L^*)$ and the discreteness of $L^*$; $L$ is primitive because it is the intersection of $\mathbb Z^{2N}$ with a subspace, so $\mathbb Z^{2N}=L\oplus C$. (2) Banaszczyk's transference theorem (W. Banaszczyk, Math. Ann. 296 (1993) 625-635: $\lambda_i(L)\lambda_{n-i+1}(L^*)\le n$ for every lattice of rank $n$; used at $i=n$) gives $n=\mathrm{rank}\,L$ independent relations of length at most $2N/\mathrm{sep}$; they cannot all kill $\tau_m$, because $\tau_m\notin W$; take one that does not, use $\|\lambda\|_1\le\sqrt N\|\lambda\|_2$ and [[S41585]](1), and multiply by $2^{-m/2}$. (3) Restrict to a circuit $X$ (as in [[S46980]](1)); there $\det(BB^*)\,\mathrm{dist}^2$ is a positive integer, and Hadamard bounds the Gram determinant by $(D_X+1)^{D_X}$. (4) Upper bound as in (2); lower bound by Cauchy-Schwarz on $\sum_x\lambda_x(z^*-w)_x$. The constant $2N$ can be sharpened to $2(N-D)$. NORM-BASED.
 
 ## Evidence
 
@@ -44,3 +44,4 @@ Proof sketch. (1) The real orthogonal complement of the relation space $U$ is $\
 ## History
 
 - 2026-12-07 created by agent B (claim PR 205) as the successor of [[S46982]], after the coordinator asked that the Statement itself, not the Description, carry the corrected reading.
+- 2026-12-07 refereed Correct with minor remarks by a fresh referee (`06-referee-S46985.md`), reading the Statement literally: all four items proved; $W\ne\mathbb C^N$ is exactly the condition needed. Expository remarks applied in the Description: attainment and positivity via discreteness of $L^*$, primitivity of $L$, and the full Banaszczyk reference with the exact form used.

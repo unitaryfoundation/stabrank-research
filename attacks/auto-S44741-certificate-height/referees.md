@@ -203,3 +203,96 @@ Minor (Description only, the Statement is unaffected):
 No serious issues.
 
 Verdict: Correct with minor remarks
+
+# 06-referee-s46985
+
+## Referee report: S46985
+
+Card: `ledger/cards/S46985-lattice-separation-of-a-stabilizer-family-bounds-its-distance-from-T-powers.md`
+Proof: `attacks/auto-S44741-certificate-height/README.md`, 01-agent-height, section 3 (Lemma 3.1, Theorem 3.2, Propositions 3.3, 3.4), with Lemmas 0.1, 0.2.
+
+### Summary
+
+I read the Statement literally and checked all four items against Lemma 0.1, Lemma 0.2, Lemma 3.1, Theorem 3.2 and Propositions 3.3 and 3.4 of the proof, recomputing every step. All four items are proved as stated. The only inputs from outside the repository are Banaszczyk's transference theorem (stated correctly) and standard linear algebra. The proof never uses the stabilizer structure of the $s_i$, only that their values lie in $\mathbb Z[i]$ and have modulus at most 1. That matches the Statement, which assumes only values in $\{0,\pm1,\pm i\}$. The Statement does not claim more than the proof gives. My remarks are expository: the proof leaves attainment and positivity in item 1, and the primitivity of $L$, implicit.
+
+Conventions I used: $\langle a,b\rangle_{\mathbb R}=\mathrm{Re}\sum_xa_x\bar b_x$ on $\mathbb C^N=\mathbb R^{2N}$, so $\|\cdot\|_2$ is both the Hermitian and the real Euclidean norm. The pairing $\langle\lambda,f\rangle=\sum_x\lambda_xf(x)$ is bilinear. $U=\{\lambda\in\mathbb C^N:\langle\lambda,s_i\rangle=0\ \forall i\}$ and $L=U\cap\mathbb Z[i]^N$.
+
+### Item-by-item checks
+
+#### Item 1
+
+*$U$ and its complement.* $\sum_x\lambda_xs_i(x)=\sum_x\lambda_x\overline{\bar s_i(x)}$, so $U$ is the Hermitian orthogonal complement of $\overline W$. It is a complex subspace of complex dimension $N-D$, because the bilinear annihilator of a $D$-dimensional space has dimension $N-D$. For a complex subspace $V$, Hermitian and real orthogonality coincide: if $\mathrm{Re}\langle\lambda,v\rangle=0$ for all $v\in V$, then applying this to $iv$ gives $\mathrm{Im}\langle\lambda,v\rangle=0$ as well. Hence $U^{\perp_{\mathbb R}}=\overline W$. This is Lemma 3.1(a), and it is correct.
+
+*$L$ is primitive and spans $U$.* $L=U\cap\mathbb Z^{2N}$ is the intersection of a real subspace with $\mathbb Z^{2N}$, so it is saturated (primitive). The proof asserts this without comment, which is acceptable. By Lemma 0.1, $U$ is cut out by equations with coefficients in $\mathbb Q(i)$, so it has a $\mathbb C$-basis $b_1,\dots,b_{N-D}\in\mathbb Q(i)^N$, and clearing denominators puts the basis in $L$. Since $U$ is complex and $i\mathbb Z[i]^N=\mathbb Z[i]^N$, we have $iL=L$. So $b_j,ib_j$ is a real basis of $U$ inside $L$. Hence $L$ has rank $n=2(N-D)$ and spans $U$ over $\mathbb R$. Correct.
+
+*Dual lattice.* Let $L^*=\{y\in U:\langle y,\lambda\rangle_{\mathbb R}\in\mathbb Z\ \forall\lambda\in L\}$.
+- $\pi_U(\mathbb Z^{2N})\subseteq L^*$, because $\langle\pi_Uz,\lambda\rangle=\langle z,\lambda\rangle$ for $\lambda\in U$.
+- Conversely, $\mathbb Z^{2N}/L$ is torsion-free and finitely generated, hence free, so $\mathbb Z^{2N}=L\oplus C$. A $\phi\in L^*$ defines a homomorphism $L\to\mathbb Z$. Extend it by $0$ on $C$; since the standard basis is self-dual, the extension is $\langle z,\cdot\rangle$ for some $z\in\mathbb Z^{2N}$. Then $\pi_Uz-\phi\in U$ is orthogonal to $L$, which spans $U$, so $\pi_Uz=\phi$.
+
+This is Lemma 3.1(b), and it is correct.
+
+*$\lambda_1(L^*)=\mathrm{sep}(W)$.* Since $U^\perp=\overline W$, we have $\|\pi_Uz\|=\mathrm{dist}(z,\overline W)$, and $\pi_Uz\ne0$ iff $z\notin\overline W$. Complex conjugation is an isometry of $\mathbb C^N$ that maps $\overline W$ onto $W$ and permutes $\mathbb Z[i]^N$. So the set of nonzero lengths in $L^*$ equals $\{\mathrm{dist}(z,W):z\in\mathbb Z[i]^N\setminus W\}$. $L^*$ is a full-rank lattice in $U\ne0$, hence discrete. Its minimum is therefore attained and positive, and that gives attainment and positivity of $\mathrm{sep}(W)$: if $\pi_Uz$ is a shortest vector, then $\bar z$ attains $\mathrm{sep}$. The proof states this only through "Lemma 3.1 identifies it with the minimum of a lattice"; the step is immediate.
+
+*Is $W\ne\mathbb C^N$ exactly what is needed?* Yes. $\mathbb Z[i]^N$ spans $\mathbb C^N$, so the set $\{z\in\mathbb Z[i]^N:z\notin W\}$ is nonempty iff $W\ne\mathbb C^N$. Without the assumption, $\mathrm{sep}$ is a minimum over the empty set. Also $L=0$ and $\lambda_1(L^*)$ is undefined. With the assumption, $U\ne0$. So the hypothesis is both necessary for the definitions and sufficient for the proof.
+
+#### Item 2
+
+*Transference.* The theorem I checked against is Banaszczyk (Math. Ann. 296 (1993), 625-635): for a lattice $\Lambda$ of rank $n$ and its dual $\Lambda^*$, taken in the span of $\Lambda$, $1\le\lambda_i(\Lambda)\lambda_{n-i+1}(\Lambda^*)\le n$ for $1\le i\le n$. At $i=n$ this gives $\lambda_n(L)\lambda_1(L^*)\le n$. Here $n=2(N-D)\le2N$, and by item 1, $\lambda_1(L^*)=\mathrm{sep}(W)$. So $\lambda_n(L)\le2N/\mathrm{sep}(W)$, and by definition of the successive minima $L$ has $n$ real-linearly independent vectors of length at most $\lambda_n(L)$.
+
+*One of them does not kill $\tau_m$.* $U_\tau=\{\lambda\in U:\langle\lambda,\tau\rangle=0\}$ is the kernel of a $\mathbb C$-linear functional on $U$, so it is a real subspace. It is proper:
+- the bilinear annihilator of $U=W^{\perp_{\rm bil}}$ contains $W$ and has dimension $N-(N-D)=D$, so it equals $W$;
+- hence $U_\tau=U$ would put $\tau\in W$, which is excluded because $T^{\otimes m}=2^{-m/2}\tau\notin W$.
+
+Lemma 0.1 makes the same point at the level of $L$. $n$ independent vectors span $U$ (real dimension $n$), so they cannot all lie in $U_\tau$. This gives $\lambda\in L$ with $\langle\lambda,\tau\rangle\ne0$ and $\|\lambda\|_2\le2N/\mathrm{sep}$.
+
+*Norms.* Cauchy-Schwarz over $N$ coordinates gives $\|\lambda\|_1=\sum_x|\lambda_x|\le\sqrt N\|\lambda\|_2\le2N^{3/2}/\mathrm{sep}$. This is the $\|\cdot\|_1$ of [[S41585]], with complex moduli, which is what its proof ($|p|+|q|\le\|\lambda\|_1$) uses.
+
+*Applying [[S41585]](1).* For every $g\in W$, $\|g-\tau\|_2\ge\|g-\tau\|_\infty\ge\max_{\mathrm{supp}\lambda}|g-\tau|\ge\|\lambda\|_1^{-2}\ge\mathrm{sep}^2/(4N^3)$. I re-derived [[S41585]](1) as a sanity check (it is refereed). With $p,q$ the even- and odd-weight sums, $p^2-iq^2$ is a nonzero Gaussian integer. So $|p+\zeta q|\ge1/|p-\zeta q|\ge1/\|\lambda\|_1$, and $|p+\zeta q|=|\langle\lambda,\tau-g\rangle|\le\|\lambda\|_1\max|g-\tau|$.
+
+*Final factor.* $W$ is a subspace, so $\mathrm{dist}(2^{-m/2}\tau,W)=2^{-m/2}\mathrm{dist}(\tau,W)\ge2^{-m/2}\mathrm{sep}^2/(4\cdot2^{3m})=\mathrm{sep}^2\,2^{-7m/2-2}$. Correct.
+
+The constant could be improved: $n\le2(N-1)$, and with $\|\lambda\|_1\le\sqrt{|\mathrm{supp}\lambda|}\,\|\lambda\|_2$. The stated bound needs neither.
+
+#### Item 3
+
+Fix $z\in\mathbb Z[i]^N\setminus W$.
+
+*Circuit (Lemma 0.2 with $X=\mathbb F_2^m$).* Take $X'$ minimal with $z|_{X'}\notin W|_{X'}$.
+- $\mathrm{Rel}(X')$ has dimension $|X'|-D_{X'}$, and $W|_{X'}=\mathrm{Rel}(X')^{\perp_{\rm bil}}$, so some $\lambda\in\mathrm{Rel}(X')$ has $\phi(\lambda)=\langle\lambda,z\rangle\ne0$.
+- By minimality, every $\nu\in\mathrm{Rel}(X')$ with a zero coordinate has $\phi(\nu)=0$: dropping that point keeps $\nu$ a relation, so $\phi(\nu)\ne0$ would witness $z\notin W$ on a smaller set. In particular every $\lambda_x\ne0$.
+- Suppose $\dim\mathrm{Rel}(X')\ge2$, and take a plane $S\ni\lambda$. Each $e_x|_S$ is nonzero, and $\ker e_x|_S\subseteq\ker\phi|_S$, with both kernels lines. So each $e_x|_S$ is a multiple of $\phi|_S$, and a nonzero $\nu\in S\cap\ker\phi$ would vanish in every coordinate, a contradiction.
+
+So $|X'|=D_{X'}+1\le D+1$. The degenerate cases ($|X'|=1$, $D_{X'}=0$) fit the argument. Correct.
+
+*Contraction.* $\|z-w\|\ge\|(z-w)|_X\|$, so $\mathrm{dist}(z,W)\ge\mathrm{dist}(z|_X,W|_X)$. Correct.
+
+*Gram integrality.* Let $B$ have rows $\bar s_{i_j}|_X$ for a basis of $W|_X$. Then the column space of $B^*$ is $W|_X$, and $P=B^*(BB^*)^{-1}B$ is the orthogonal projector onto it. $BB^*$ is Hermitian positive definite with entries $\sum_x\bar s_j(x)s_k(x)\in\mathbb Z[i]$, so $\Delta=\det BB^*\in\mathbb R_{>0}\cap\mathbb Z[i]=\mathbb Z_{\ge1}$. Then $\Delta\,\mathrm{dist}^2=\Delta\|z\|^2-(Bz)^*\mathrm{adj}(BB^*)(Bz)$ is real and lies in $\mathbb Z[i]$, because $Bz\in\mathbb Z[i]^{D_X}$ and $\mathrm{adj}$ has Gaussian-integer entries. So it is a nonnegative integer, and it is positive because $z|_X\notin W|_X$.
+
+*Hadamard.* Each row of $B$ has at most $|X|=D_X+1$ nonzero entries, each of modulus at most 1, so $\Delta\le\prod_j\|s_{i_j}|_X\|^2\le(D_X+1)^{D_X}\le(D+1)^D$, using $D_X\le D$. Hence $\mathrm{dist}(z,W)\ge\Delta^{-1/2}\ge(D+1)^{-D/2}$ for every admissible $z$. Correct.
+
+#### Item 4
+
+*Upper bound.* For $z\in\mathbb Z[i]^N\setminus W$, $U_z=\{\lambda\in U:\langle\lambda,z\rangle=0\}$ is a proper real subspace by the same annihilator argument. Among $n$ independent vectors of length at most $\lambda_n(L)\le n/\mathrm{sep}\le2N/\mathrm{sep}$, one lies outside $U_z$. $L$ is discrete, so the minimum defining $h(z)$ exists, and $h(z)\le2N/\mathrm{sep}$. Correct.
+
+*Lower bound.* Let $z^*$ attain $\mathrm{sep}$ (it exists by item 1). Take $\lambda\in L$ with $\langle\lambda,z^*\rangle\ne0$. Then $\langle\lambda,z^*\rangle\in\mathbb Z[i]\setminus0$, so it has modulus at least 1. Since $\lambda$ kills $W$, $\langle\lambda,z^*\rangle=\langle\lambda,z^*-w\rangle$ for the nearest $w\in W$. Cauchy-Schwarz gives $|\sum_x\lambda_x(z^*-w)_x|\le\|\lambda\|_2\|z^*-w\|_2=\|\lambda\|_2\,\mathrm{sep}$ (it holds for the bilinear pairing, through $\sum|\lambda_x||b_x|$). So $\|\lambda\|_2\ge1/\mathrm{sep}$, and $h(z^*)\ge1/\mathrm{sep}$. Correct.
+
+#### Hand check $m=1$
+
+Take $N=2$, $W=\mathrm{span}\{(1,1)\}$, $D=1$.
+- $U=\mathbb C(1,-1)$, $L=\mathbb Z[i](1,-1)$. In $\mathbb R^4$ it is generated by $(1,-1)$ and $(i,-i)$, which are orthogonal and of length $\sqrt2$. So $L^*$ is generated by $(1,-1)/2$ and $(i,-i)/2$, and $\lambda_1(L^*)=1/\sqrt2$.
+- Directly, $\mathrm{dist}(z,W)=|z_0-z_1|/\sqrt2$, which is at least $1/\sqrt2$ for $z_0\ne z_1$ in $\mathbb Z[i]$, with equality at $z=(1,0)$. So $\mathrm{sep}=2^{-1/2}=\lambda_1(L^*)$ (item 1), and $\pi_U(1,0)=(1,-1)/2$.
+- Item 3 gives $(D+1)^{-D/2}=2^{-1/2}$: equality.
+- Item 2: $\mathrm{dist}(T,W)=|1-\zeta|/2=\sin(\pi/8)\approx0.383$, which is at least $2^{-1}2^{-11/2}\approx0.011$.
+- Item 4: $h((1,0))=\|(1,-1)\|=\sqrt2$, which lies in $[1/\mathrm{sep},2N/\mathrm{sep}]=[\sqrt2,4\sqrt2]$. The lower bound is attained.
+
+### Issues
+
+No serious issues. Minor remarks:
+1. Item 1's "attained and positive" is not argued separately in the proof. It follows from $\mathrm{sep}=\lambda_1(L^*)$ and the discreteness of $L^*$, as written out above. A sentence in the proof would close this.
+2. The primitivity of $L$ ($=U\cap\mathbb Z^{2N}$, hence saturated) and the splitting $\mathbb Z^{2N}=L\oplus C$ are standard but stated without justification.
+3. Banaszczyk's theorem is cited by name only. The Evidence or Description should give the reference (Math. Ann. 296 (1993)) and the exact form $\lambda_i(\Lambda)\lambda_{n-i+1}(\Lambda^*)\le n$.
+4. The proof is section 3 of an agent file with $W$ described as "a family $s_1,\dots,s_R$". The Statement correctly says that $W$ is the span of a given family with $W\ne\mathbb C^N$, which fixes the defect of [[S46982]]. No stabilizer structure is used, and none is claimed.
+
+The Statement claims nothing beyond what is proved. The Description's remark that $2N$ can be sharpened to $2(N-D)$ is also correct ($n=2(N-D)$), but it is not part of the Statement.
+
+Verdict: Correct with minor remarks

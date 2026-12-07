@@ -49,6 +49,10 @@ No BWX, HF or SPLIT variants.
 - 2026-12-07: referees 02-05 all Correct with minor remarks; S46980, S46981, S46982, S46984 set
   refereed, wording fixes in Descriptions and History. The spark barrier concerns
   quasi-polynomial families only, so the restriction-plus-Cramer attempt line is `partial`.
+- 2026-12-07: coordinator's check: S46982's sealed Statement, read literally, took $W=\mathbb C^N$.
+  S46982 deprecated, successor S46985 states the finite family and $W\ne\mathbb C^N$; S46983,
+  S46984 and the attempts file repointed. Referee 06 (fresh) Correct with minor remarks; S46985
+  refereed.
 - Literature: not searched in this run. The integrality and Cramer bounds are the ledger's own
   (S41585, S44740), and Banaszczyk's transference theorem (1993) is a standard external citation.
 
