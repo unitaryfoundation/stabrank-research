@@ -7,7 +7,7 @@ status: stated
 priority: normal
 date: 2026-12-07
 round: attacks/auto-S44741-certificate-height
-uses: [S0001, S46982]
+uses: [S0001, S46985]
 assumes: []
 concludes: []
 related: [S44741, S46984, S46980, S46981, S41583]
@@ -38,3 +38,4 @@ None either way beyond the Hadamard bound; `attacks/auto-S44741-certificate-heig
 ## History
 
 - 2026-12-07 stated by agent B (claim PR 205).
+- 2026-12-07 `uses` repointed from [[S46982]] (deprecated) to its successor [[S46985]]. The Statement cites [[S46982]] only for the definition of $\mathrm{sep}$, which is the same in [[S46985]]; the spans here are of at most $m^{2+\epsilon}<2^m$ states, so $W\ne\mathbb C^N$ for large $m$.

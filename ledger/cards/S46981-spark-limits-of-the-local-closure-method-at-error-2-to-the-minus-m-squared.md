@@ -10,7 +10,7 @@ round: attacks/auto-S44741-certificate-height
 uses: [S0001, S41585, S46980]
 assumes: []
 concludes: []
-related: [S44741, S44740, S46982]
+related: [S44741, S44740, S46985]
 proofs: [attacks/auto-S44741-certificate-height/README.md#2-barrier-for-the-local-closure-and-why-it-stops-at-m3]
 referees: [attacks/auto-S44741-certificate-height/referees.md#03-referee-s46981]
 superseded_by:

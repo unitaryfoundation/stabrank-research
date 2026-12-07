@@ -10,7 +10,7 @@ round: attacks/auto-S44741-certificate-height
 uses: [S0001, S0040, S41585]
 assumes: []
 concludes: []
-related: [S44741, S44740, S46981, S46982]
+related: [S44741, S44740, S46981, S46985]
 proofs: [attacks/auto-S44741-certificate-height/README.md#1-local-closure-the-exact-strength-of-restriction-plus-cramer]
 referees: [attacks/auto-S44741-certificate-height/referees.md#02-referee-s46980]
 superseded_by:

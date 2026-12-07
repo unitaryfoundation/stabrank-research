@@ -3,7 +3,7 @@ id: S46982
 aliases: [S46982]
 kind: theorem
 title: Lattice separation of a stabilizer span bounds its distance from T powers - dist(T^m, W) >= sep(W)^2 2^(-7m/2-2) with sep(W) the least distance from W to a Gaussian-integer vector outside W, and sep(W) >= (dim W + 1)^(-dim W/2)
-status: refereed
+status: deprecated
 priority: normal
 date: 2026-12-07
 round: attacks/auto-S44741-certificate-height
@@ -13,7 +13,7 @@ concludes: []
 related: [S44741, S44740, S46980, S46981, S41583]
 proofs: [attacks/auto-S44741-certificate-height/README.md#3-full-integer-certificates-are-governed-by-the-separation-of-w-from-mathbb-zin]
 referees: [attacks/auto-S44741-certificate-height/referees.md#04-referee-s46982]
-superseded_by:
+superseded_by: S46985
 tags: [T-state, approximate-rank, integrality, error-ladder, lattice, NORM-BASED]
 lean:
 statement_sha: 44b2d335169e1588
@@ -44,3 +44,4 @@ Proof sketch. (1) The real orthogonal complement of the relation space $U$ is $\
 
 - 2026-12-07 created by agent B (claim PR 205).
 - 2026-12-07 refereed Correct with minor remarks by a fresh referee (`04-referee-S46982.md`): every step checked, including Banaszczyk transference and the $m=1$ case. Wording remarks: the Statement's "the complex span of functions with values in $\{0,\pm1,\pm i\}$" means the span of a given finite family, as in the proof; item 1 needs $W\ne\mathbb C^N$ (both now stated in the Description, since the Statement is sealed); the constant $2N$ can be sharpened to $2(N-D)$.
+- 2026-12-07 deprecated, superseded by [[S46985]]: read literally, the sealed Statement takes $W$ to be all of $\mathbb C^N$ and omits $W\ne\mathbb C^N$, so the repair belongs in a new Statement, not in the Description (coordinator's check). The mathematics is unchanged.
