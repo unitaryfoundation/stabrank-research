@@ -9,8 +9,8 @@ date: 2026-12-07
 round: attacks/auto-S43108-separated-renyi
 uses: [S41400]
 related: [S43108, S46860, S44140]
-proofs: [attacks/auto-S43108-separated-renyi/01-agent-renyi.md]
-referees: [attacks/auto-S43108-separated-renyi/04-referee-S46862.md]
+proofs: [attacks/auto-S43108-separated-renyi/README.md#01-agent-renyi]
+referees: [attacks/auto-S43108-separated-renyi/referees.md#04-referee-s46862]
 superseded_by:
 tags: [stabilizer-renyi, clusters, NORM-BASED]
 lean:
