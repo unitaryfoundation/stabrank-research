@@ -3,14 +3,14 @@ id: S46862
 aliases: [S46862]
 kind: theorem
 title: m separated codes - if g_a lies in a stabilizer code of dimension at most 2^R and the codes have pairwise pairing rank at least rho, then Psi_2(sum_a g_a) >= M (1 - m 2^(2R-rho) - m^2 2^(R-rho/2))_+^4 (1 + m^(4/3) 2^(2R-rho))^(-3) with M = sum_a ||g_a||^8 Psi_2(g_a/||g_a||); at rho >= 2R + 4 log2 m + 10 this is at least 0.77 times the cube-root parallel sum
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-07
 round: attacks/auto-S43108-separated-renyi
 uses: [S41400]
 related: [S43108, S46860, S44140]
 proofs: [attacks/auto-S43108-separated-renyi/01-agent-renyi.md]
-referees: []
+referees: [attacks/auto-S43108-separated-renyi/04-referee-S46862.md]
 superseded_by:
 tags: [stabilizer-renyi, clusters, NORM-BASED]
 lean:
@@ -42,3 +42,4 @@ Proof file above.
 ## History
 
 - 2026-12-07 proved by agent B (claim S43108, run 99, PR 202, ids S46860-S46899); awaiting a referee.
+- 2026-12-07 fresh-context referee `04-referee-S46862`: Correct, no required fixes. It re-derived (F1) to (F3), the Holder step, a numerator combining exactly to $M(1-\theta)$, the denominator $M(1+\kappa)$ and the normalisation. The constant comes out at $(32/33)^4\cdot0.967^4/1.001^3=0.7708$; sharper bounds give about $0.83$. Optional fix applied in the proof file (the arithmetic for $0.77$). Novelty: standard method, the exact bound not known to be published. Status refereed.

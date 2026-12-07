@@ -3,14 +3,14 @@ id: S46860
 aliases: [S46860]
 kind: theorem
 title: two stabilizer codes are a far sum, and the second stabilizer Renyi moment of a two-cluster sum is at least the cube-root parallel sum (psi_g^(-1/3) + psi_h^(-1/3))^(-3) of the cluster moments up to an error 2^(-rho/2), sharply
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-07
 round: attacks/auto-S43108-separated-renyi
 uses: [S41400]
 related: [S43108, S44140, S44141, S42225]
 proofs: [attacks/auto-S43108-separated-renyi/01-agent-renyi.md]
-referees: []
+referees: [attacks/auto-S43108-separated-renyi/02-referee-S46860.md]
 superseded_by:
 tags: [stabilizer-renyi, pauli-spectrum, clusters, NORM-BASED]
 lean:
@@ -42,3 +42,4 @@ Proof file above, with a one-qubit check and a check against the rank-2 calibrat
 ## History
 
 - 2026-12-07 proved by agent B (claim S43108, run 99, PR 202, ids S46860-S46899); awaiting a referee.
+- 2026-12-07 fresh-context referee `02-referee-S46860`: Correct. It re-derived Lemma 1.1 for codes (the signed group splits as a direct product) and every step of Theorem F: matrix elements, the kept strings and the factor $1-2^{-a}$, $N_4(\varepsilon)\le\epsilon W$, Minkowski, Holder, and the sign cases. It also checked part 3 (Clifford invariance and multiplicativity of $\Psi_2$), the limit and minimisation of part 4, and check (ii) ($0.06642\le65/686$). Implicit in part 3: $g,h\ne0$ and $\rho\ge1$ (at $\rho=0$ the bound is trivial); the statement is unaffected. Novelty: part 1 folklore; parts 2 and 4 elementary, literature not checked. Status refereed.

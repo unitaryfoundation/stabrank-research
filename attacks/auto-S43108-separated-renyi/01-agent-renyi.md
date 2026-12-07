@@ -31,7 +31,7 @@ Near-orthogonal spans: degree exactly 3 (S44140, S44141). Fidelity: $\Psi_2\ge F
 Note that for each fixed rank $s$ a positive floor $\Psi_2^{\min}(s)>0$ already follows from the qubit
 reduction S41400(5) and compactness; the content of a rank-3 theorem is therefore an *explicit*
 constant, namely whether $\Psi_2\ge3^{-5}$, which decides whether tensor powers of a rank-3 state
-can refute S43108.
+can refute S43108 through the count $\chi(f^{\otimes m})\le3^m$.
 
 ## 1 Separated clusters
 
@@ -143,7 +143,8 @@ $(m-1)2^{n+R-\rho}$ strings of $K_a^\perp$ shared with another support, $|\sum_a
 $N_{4/3}(y)^{4/3}\le M+(m^{1/3}-1)(m-1)2^{R-\rho}\sum_aw_a^4\le M(1+\kappa)$. The normalisation claim is (F1) at $P=I$. $\square$
 
 With $\rho\ge2R+4\log_2m+10$ this gives $\theta\le0.033$, $\kappa\le0.001$, $\sum w_a\ge(1+2^{-5})^{-1}$, so
-$\Psi_2(f)\ge0.77\,(\sum_a\psi_a^{-1/3})^{-3}$ (weights optimised). Compared with Theorem F it needs $\rho\gg R$,
+$\Psi_2(f)\ge0.77\,(\sum_a\psi_a^{-1/3})^{-3}$ (weights optimised: $M\ge W^4(\sum_a\psi_a^{-1/3})^{-3}$ with
+$W=\sum_aw_a\ge32/33$, so the constant is $(32/33)^4\cdot0.967^4/1.001^3=0.7708$; optional fix of `04-referee-S46862`). Compared with Theorem F it needs $\rho\gg R$,
 and its constant $0.77$ compounds if it is iterated over nested scales; Theorem F/T avoids both for bipartitions.
 
 ## 2 Rank three
@@ -162,7 +163,8 @@ Orthogonal: S44140(2) gives $2^{-3}$; the hull has dimension $2^{d+1}$ (the comm
 codimension 1 in $L_1\cap L_2$), so (C) gives $2^{-d-1}$. The minimum over all cases is at $d=5$. $\square$
 
 So rank 2 has degree at most $4.211$ (the true value is about $3.40$, S41480(2) and the adversary README),
-and no tensor power of a rank-2 state refutes S43108.
+and no tensor power of a rank-2 state refutes S43108 through the count $\chi(f^{\otimes m})\le2^m$ (a tensor-power
+refutation would need $\chi(f^{\otimes m})\le2^{0.843m}$; required fix of `05-referee-S46863`).
 
 ### 2.2 Splitting a triple
 
@@ -218,7 +220,7 @@ block tensors, the $O(k^8n)$ method of the adversary run; it was not run (no she
 
 1. **Rank-3 residue (finite).** Decide $\Psi_2\ge3^{-5}$ on the triples of 2.3 with $d_{12}\le4$, $a<a_0$,
    $8\le N\le11$. This is a computation on at most 11 qubits; the adversary data (best rank-3 ratio $3.36$,
-   i.e. $\Psi_2\approx0.025$) suggest it passes with room. If it passes, no rank-3 state refutes S43108 by tensor powers.
+   i.e. $\Psi_2\approx0.025$) suggest it passes with room. If it passes, no rank-3 state refutes S43108 by tensor powers through the count $\chi(f^{\otimes m})\le3^m$.
 2. **What Theorem T leaves for general $k$.** A minimal counterexample to SRE$_C$ ($C>3$) has a decomposition
    all of whose bipartitions have hull pairing rank $<a^*(k)=O_C(\log k)$. This is weaker than it looks: the
    pairing rank is at most $\min(\dim K_I,\dim K_J)$, so any bipartition in which one part has a large hull

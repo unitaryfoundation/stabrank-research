@@ -33,3 +33,6 @@ parallel-sum bound for separated clusters. This run asks for the Renyi versions:
   (S46860); lossless separated induction for degree $C>3$ (S46861); $m$ separated codes
   (S46862); explicit rank-two floor $0.05398$ (S46863); rank three at least $0.00444>3^{-5}$
   outside a residue on 8 to 11 qubits (S46864). Fresh referees started (`02` to `06`).
+- 2026-12-07: all five referees Correct. Required fix (S46863): the tensor-power remarks only
+  exclude refutations through the count $\chi(f^{\otimes m})\le s^m$; reworded on S46863, S46864
+  and in the proof file. Optional fixes applied. All five cards set refereed.
