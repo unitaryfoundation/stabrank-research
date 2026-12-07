@@ -3307,7 +3307,7 @@ graph LR
   S43780["S43780 The aligned fidelity a = max_m F_m is multiplicative for all states, is the exact tensor-power fidelity rate of real states, and gives FID_poly degree floors without alignment"]:::refereed
   S43820["S43820 closed stabilizer lists - case (b) of SPLIT is a balanced partition of the list, and a spread near-null Gram vector forces loss 2 lambda_2 ||z_I||^2 ||z_I^c||^2 / lambda_1 on every partition"]:::refereed
   S43821["S43821 the plane of two stabilizer states at overlap 2^(-j/2) contains other stabilizer rays iff j ≤ 2 - four for j = 1, one for j = 2, none for j ≥ 3"]:::refereed
-  S43822["S43822 Q IN-SPAN - does every span of k stabilizer states have a basis of stabilizer states lying in the span with least Gram eigenvalue at least A^(-1) k^(-C)"]:::open
+  S43822["S43822 Q IN-SPAN - does every span of k stabilizer states have a basis of stabilizer states lying in the span with least Gram eigenvalue at least A^(-1) k^(-C)"]:::refuted
   S43823["S43823 reduction - IN-SPAN (S43822) with constants A, C gives S_opt(k) ≤ A k^(C+1), a positive answer to S42120"]:::refereed
   S43860["S43860 orthonormal Pauli-split frames for block-product spans - k stabilizer states that are products over a fixed partition into blocks of at most b qubits span a subspace of the span of at most sum_(i ≤ d) C(n,i) orthonormal block-product stabilizer states, d ≤ (2^(b+1)+2) ln k"]:::refereed
   S43861["S43861 block-local capture of T powers - a span of k Clifford images of block-product stabilizer states (one partition, blocks of at most b qubits) capturing 1 - delta^2 of T^n has (2^(b+1)+2) ln k log2(n+1) ≥ n log2(4 - 2 sqrt2) + log2(1 - delta^2), superpolynomial at fixed error for b ≤ log2 n - 3 log2 log2 n"]:::refereed
@@ -3345,7 +3345,7 @@ graph LR
   S44460["S44460 Block-product lists with linearly independent letters are their own polynomial frames - principal k x k submatrices of a tensor product of letter Gram matrices have least eigenvalue at least k^(-C), with C logarithmic in 1/lambda_min of the letters and exactly log2(1/(1-r)) for two letters of overlap r ≥ 1/2; so stabilizer lists that are block products with independent rays on each block have tau_stab at most k^(1+C) for every n"]:::refereed
   S44500["S44500 Conj NEARF - lists of at most 2^(c1 m) stabilizer states capturing 3/4 of a Pauli-projected T^m have a Pauli fixing a constant fraction of the terms at mass cost 1/4"]:::open
   S44501["S44501 reduction - NEARF (S44500) implies TE (S41583) by a fractional descent with a moving Pauli-projected target"]:::refereed
-  S44540["S44540 Q IN-FID - does every unit vector of a span of k stabilizer states have overlap at least A^(-1) k^(-C) with a stabilizer state lying in that span"]:::open
+  S44540["S44540 Q IN-FID - does every unit vector of a span of k stabilizer states have overlap at least A^(-1) k^(-C) with a stabilizer state lying in that span"]:::refuted
   S44541["S44541 reduction - IN-FID (S44540) with constants A, C is equivalent to in-span extent at most A k^C, and gives S_opt(k) ≤ A k^C, a positive answer to S42120"]:::refereed
   S44542["S44542 reduction - a positive answer to IN-SPAN (S43822) with constants A, C gives IN-FID (S44540) with constants A, C+1"]:::refereed
   S44543["S44543 on a linearly independent closed list, in-span extent is the l1 conditioning of the list coefficients, between 1/lambda_min and k/lambda_min, so IN-FID and IN-SPAN agree there up to one degree"]:::refereed
@@ -3433,6 +3433,17 @@ graph LR
   S45900["S45900 Pauli descent on the Barnes-Wall lattice - for a Pauli Q, (I + eta R) P_- b lies in L_n with squared norm 2||P_- b||^2 and, for suitable R and eta, is strictly closer to b than ||b||; Paulis with |‹b,Qb›| = ||b||^2 for 2^n - 1 values of Q force b to be a Gaussian-integer multiple of a lattice stabilizer vector"]:::refereed
   S45901["S45901 every Barnes-Wall vector of squared norm 1 is a stabilizer vector and every one of squared norm 3/2 is two-term, for every n; so the 3/2 shell is v_*, its conjugate or |0000›-|++++› up to Cliffords, and BWX holds with A = 1 and C = log4/log(3/2) on products of lattice vectors of norm at most 3/2"]:::refereed
   S45940["S45940 Barrier - for m ≥ 3 and ceil(2 log2 k) ≤ m/2 there are k distinct single-class CSS states on m qubits, all within distance ceil(2 log2 k) of one Lagrangian, with no Pauli fixing (m+2)/log2 k of them; the heavy-vector count of S45860 is sharp up to a constant factor, and the eigenstate count of a Pauli split cannot be a fraction of every list"]:::refereed
+  S45980["S45980 Stabilizer lists of geodesic width w (Lagrangians covered by w chains of the order 'lies on a geodesic from a fixed Lagrangian') have frames of at most (k(n+1)/w)^w k (16 w^2 k^2)^(w-1) stabilizer states with Gram eigenvalues in (7/8, 9/8); stars of geodesics are covered, and lists of polylogarithmic width satisfy HF_qp^n"]:::refereed
+  S46020["S46020 every Barnes-Wall vector of squared norm 7/4 is two-term, for every n; so the 7/4 shell is |0^5›+e^{+-3 pi i/4}|+^5› or |0^6›-|+^6› up to Cliffords and phases, extent at most 4, and BWX holds with A = 1 and C = log4/log(3/2) on products of lattice vectors of norm at most 7/4"]:::refereed
+  S46060["S46060 Pauli-rotation walks psi_(t+1) = (I - i P_t) psi_t / sqrt 2 have Gram entries exactly 2^(-(j-i)/2) on geodesic segments, so locally geodesic walks with separated far pairs have Gram eigenvalues near [3 - 2 sqrt 2, 3 + 2 sqrt 2], and random rotation walks of any length satisfy HF with frames of at most 2^25 (k+1)^2 states and Gram floor 1/10"]:::refereed
+  S46100["S46100 hitting families reduce to prime families by compatible-subcube splits, and substitution closures of bounded families have linear extent - zero sets in the substitution closure of families with at most c0 tiles have extent at most beta(c0)(c-1), uniformly in n"]:::deprecated
+  S46101["S46101 hitting families reduce to prime families by compatible-subcube splits, and families of bounded modular width have linear extent - zero sets of families built from families of at most c0 tiles by substituting members into tiles have extent at most beta(c0)(c-1), uniformly in n"]:::refereed
+  S46140["S46140 Geodesic rotation trees of stabilizer states (psi_v = (I - i P_v) psi_parent / sqrt 2, all tree paths geodesic) have Gram matrix exactly 2^(-d_T(u,v)/2), the covariance of a tree-indexed Markov chain, so they are their own frames with smallest Gram eigenvalue at least 1/(2 Delta + 4), Delta the largest number of children - HF with C = 1 for such lists, and random rotation trees of diameter at most n - 2 log2 k - 4 qualify"]:::refereed
+  S46180["S46180 Stabilizer lists whose Lagrangians lie on one geodesic chain have orthonormal stabilizer frames of size at most k + sum over overlapping pairs of D, and frames of at most 17 k^4 states with Gram eigenvalues in [1 - 17/256, 1 + 17/256] uniformly in n (HF with A = 17, C = 4 for this class), via Walsh phase-plane tiles; such lists need not be their own frames"]:::refereed
+  S46220["S46220 Barrier - orthonormal single-qubit split frames (the recursion of S43860 for b=1) of the code list S_C of an affine code of dimension r and distance delta have at least binomial(r+delta-1, r) states; so k product states can need (n/(4 log2 k))^(log2 k) of them, and cohesive lists need 2^((2/9) log2^2 k - o(log^2 k)), making the exponent 2 of S44100 optimal for split frames with gluing"]:::refereed
+  S46260["S46260 LOWCAP holds for near-symmetric stabilizer lists of any length, and CAP_poly with exponent 9 holds for every permutation-invariant stabilizer span"]:::refereed
+  S46300["S46300 CAP_poly holds on stabilizer spans invariant under a Young subgroup whose blocks have at least max(300, 6 log2 n) qubits - capture at most 6 D^353 F^n, and a list bound charging each term to its block defects"]:::refereed
+  S46340["S46340 IN-FID and IN-SPAN fail on product lists - 3n-4 product stabilizer states with letters 0, 1, + (the cube and a partition of the cube minus three points) whose span contains a unit vector with in-span stabilizer fidelity exactly 3 2^(-n), so every in-span stabilizer basis has Gram floor at most 3(3n-4) 2^(-n)"]:::refereed
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -34767,6 +34778,7 @@ graph LR
   S40887 -.-> S43822
   S40641 -.-> S43822
   S42820 -.-> S43822
+  S46340 -.-> S43822
   S0001 --> S43823
   S40887 --> S43823
   S2301 --> S43823
@@ -35042,6 +35054,7 @@ graph LR
   S43021 -.-> S44540
   S43820 -.-> S44540
   S43742 -.-> S44540
+  S46340 -.-> S44540
   S0001 --> S44541
   S2301 --> S44541
   S43823 -.-> S44541
@@ -35651,6 +35664,111 @@ graph LR
   S45301 -.-> S45940
   S45700 -.-> S45940
   S44060 -.-> S45940
+  S0001 --> S45980
+  S44620 --> S45980
+  S45180 --> S45980
+  S45220 --> S45980
+  S45300 --> S45980
+  S45420 --> S45980
+  S45860 --> S45980
+  S45301 -.-> S45980
+  S44101 -.-> S45980
+  S45700 -.-> S45980
+  S44100 -.-> S45980
+  S45940 -.-> S45980
+  S45900 --> S46020
+  S45901 --> S46020
+  S45101 --> S46020
+  S45740 --> S46020
+  S45741 --> S46020
+  S2301 --> S46020
+  S45100 -.-> S46020
+  S45743 -.-> S46020
+  S45660 -.-> S46020
+  S0001 --> S46060
+  S44620 --> S46060
+  S44101 -.-> S46060
+  S45301 -.-> S46060
+  S43742 -.-> S46060
+  S45300 -.-> S46060
+  S45220 -.-> S46060
+  S45860 -.-> S46060
+  S45700 -.-> S46060
+  S2301 --> S46100
+  S45263 -.-> S46100
+  S45262 -.-> S46100
+  S45261 -.-> S46100
+  S45265 -.-> S46100
+  S45267 -.-> S46100
+  S44100 -.-> S46100
+  S42120 -.-> S46100
+  S2301 --> S46101
+  S45263 -.-> S46101
+  S45262 -.-> S46101
+  S45261 -.-> S46101
+  S45265 -.-> S46101
+  S45267 -.-> S46101
+  S44100 -.-> S46101
+  S42120 -.-> S46101
+  S46100 -.-> S46101
+  S0001 --> S46140
+  S44620 --> S46140
+  S43742 -.-> S46140
+  S44101 -.-> S46140
+  S45301 -.-> S46140
+  S45300 -.-> S46140
+  S45220 -.-> S46140
+  S45180 -.-> S46140
+  S0001 --> S46180
+  S44620 --> S46180
+  S45220 --> S46180
+  S43742 -.-> S46180
+  S44101 -.-> S46180
+  S45700 -.-> S46180
+  S44100 -.-> S46180
+  S45180 -.-> S46180
+  S44860 -.-> S46180
+  S0001 --> S46220
+  S43860 --> S46220
+  S45300 --> S46220
+  S45701 --> S46220
+  S44380 --> S46220
+  S43742 -.-> S46220
+  S44100 -.-> S46220
+  S44101 -.-> S46220
+  S45700 -.-> S46220
+  S45860 -.-> S46220
+  S45940 -.-> S46220
+  S45220 -.-> S46220
+  S0040 --> S46260
+  S43700 --> S46260
+  S43701 --> S46260
+  S44260 -.-> S46260
+  S42940 -.-> S46260
+  S43703 -.-> S46260
+  S41673 -.-> S46260
+  S0040 --> S46300
+  S43700 --> S46300
+  S43701 --> S46300
+  S42940 -.-> S46300
+  S44260 -.-> S46300
+  S43861 -.-> S46300
+  S43901 -.-> S46300
+  S41673 -.-> S46300
+  S0001 --> S46340
+  S44540 -.-> S46340
+  S43822 -.-> S46340
+  S42120 -.-> S46340
+  S43742 -.-> S46340
+  S43823 -.-> S46340
+  S44541 -.-> S46340
+  S44542 -.-> S46340
+  S45381 -.-> S46340
+  S44222 -.-> S46340
+  S45380 -.-> S46340
+  S44580 -.-> S46340
+  S44900 -.-> S46340
+  S44380 -.-> S46340
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000

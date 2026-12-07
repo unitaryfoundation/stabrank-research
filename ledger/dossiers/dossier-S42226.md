@@ -32,7 +32,7 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 Proving it would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]] [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] [[S44741-Conj-E2-superquadratic-approximate-rank-of-T-powers-at-error-2-to-the-minus-m-squared|S44741]] (`*`: only through a reduction that is not proved).
 
-Open cards that would settle it: [[S42120-Q-polynomial-rank-extent|S42120]] [[S42122-Conj-rank-extent-degree-16|S42122]] [[S42221-Q-polynomial-stabilizer-renyi-moment-in-rank|S42221]] [[S43021-Q-FID-poly-stabilizer-fidelity-polynomial-in-the-rank|S43021]] [[S43060-Conj-FID-16-stabilizer-fidelity-at-least-rank-to-the-minus-16|S43060]] [[S43742-Conj-HF-every-stabilizer-span-has-a-polynomial-well-conditioned-stabilizer-frame|S43742]] [[S43822-Q-IN-SPAN-well-conditioned-stabilizer-basis-inside-every-stabilizer-span|S43822]] [[S44540-Q-IN-FID-every-vector-of-a-stabilizer-span-has-polynomial-fidelity-with-a-stabilizer-state-of-that-span|S44540]] [[S45100-Conj-BWX-Barnes-Wall-lattice-vectors-have-extent-polynomial-in-their-norm|S45100]] [[S45581-Conj-BWX-poly-Barnes-Wall-vectors-have-extent-polynomial-in-norm-and-qubit-number|S45581]] [[S45620-Conj-BWX-flat-flat-Barnes-Wall-vectors-have-extent-polynomial-in-their-norm|S45620]].
+Open cards that would settle it: [[S42120-Q-polynomial-rank-extent|S42120]] [[S42122-Conj-rank-extent-degree-16|S42122]] [[S42221-Q-polynomial-stabilizer-renyi-moment-in-rank|S42221]] [[S43021-Q-FID-poly-stabilizer-fidelity-polynomial-in-the-rank|S43021]] [[S43060-Conj-FID-16-stabilizer-fidelity-at-least-rank-to-the-minus-16|S43060]] [[S43742-Conj-HF-every-stabilizer-span-has-a-polynomial-well-conditioned-stabilizer-frame|S43742]] [[S45100-Conj-BWX-Barnes-Wall-lattice-vectors-have-extent-polynomial-in-their-norm|S45100]] [[S45581-Conj-BWX-poly-Barnes-Wall-vectors-have-extent-polynomial-in-norm-and-qubit-number|S45581]] [[S45620-Conj-BWX-flat-flat-Barnes-Wall-vectors-have-extent-polynomial-in-their-norm|S45620]].
 
 ## What it rests on (21 cards in the `uses` cone)
 
@@ -111,5 +111,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2500 cards; by this card's tags: [[object-S0001--rank-extent|rank-extent]] (67)
+- [[object-S0001]] stabilizer rank chi and the T state: 2509 cards; by this card's tags: [[object-S0001--rank-extent|rank-extent]] (69)
 

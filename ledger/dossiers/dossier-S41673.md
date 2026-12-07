@@ -126,6 +126,8 @@ _no live card lists it in `uses`_
 - [[S43105-Q-improve-the-exact-T-exponent-to-0.07|S43105]] **open** Improve the explicit lower bound on the exact T-rank exponent to 0.07 (question, priority goal)
 - [[S43500-sector-lemma-capture-of-T-powers-by-any-subspace-via-dictionary-coordinates|S43500]] **refereed** sector lemma - the capture of T^n by any subspace W is at most F^n / E_U[g_U(W)^(-1)], with g_U a Euclidean capture of the all-ones vector by the marginals of the plus/plus-i dictionary coordinates of W, and equality when dim W = 1 (theorem)
 - [[S43701-CAP-poly-holds-for-permutation-orbit-spans-exponent-9|S43701]] **refereed** CAP_poly holds on permutation-orbit spans - span of the S_n-orbit of one stabilizer state captures at most 2^24 d^9 F^n (theorem)
+- [[S46260-LOWCAP-holds-for-near-symmetric-stabilizer-lists-of-any-length-and-CAP-poly-for-permutation-invariant-spans|S46260]] **refereed** LOWCAP holds for near-symmetric stabilizer lists of any length, and CAP_poly with exponent 9 holds for every permutation-invariant stabilizer span (theorem)
+- [[S46300-CAP-poly-holds-on-Young-invariant-stabilizer-spans-with-logarithmic-blocks|S46300]] **refereed** CAP_poly holds on stabilizer spans invariant under a Young subgroup whose blocks have at least max(300, 6 log2 n) qubits - capture at most 6 D^353 F^n, and a list bound charging each term to its block defects (theorem)
 
 ## Dead ends nearby
 
@@ -138,6 +140,6 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 256 cards; by this card's tags: [[object-S0040--t-state|t-state]] (89), [[object-S0040--approximate-rank|approximate-rank]] (83), [[object-S0040--capture|capture]] (57)
-- [[object-S0001]] stabilizer rank chi and the T state: 2500 cards; by this card's tags: [[object-S0001--approximate-rank|approximate-rank]] (89), [[object-S0001--capture|capture]] (42)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 258 cards; by this card's tags: [[object-S0040--t-state|t-state]] (91), [[object-S0040--approximate-rank|approximate-rank]] (85), [[object-S0040--capture|capture]] (59)
+- [[object-S0001]] stabilizer rank chi and the T state: 2509 cards; by this card's tags: [[object-S0001--approximate-rank|approximate-rank]] (89), [[object-S0001--capture|capture]] (42)
 

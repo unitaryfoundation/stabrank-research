@@ -38,7 +38,6 @@ _no live reduction card names it_
 
 ## Related
 
-- [[S44540-Q-IN-FID-every-vector-of-a-stabilizer-span-has-polynomial-fidelity-with-a-stabilizer-state-of-that-span|S44540]] **open** Q IN-FID - does every unit vector of a span of k stabilizer states have overlap at least A^(-1) k^(-C) with a stabilizer state lying in that span (question)
 - [[S43461-reduction-SPLIT-implies-EXT-gamma-by-angle-splitting-of-the-span-robustness|S43461]] **refereed** reduction - SPLIT (S43460) with exponent gamma gives log2 S_opt(k) = O(k^gamma), hence EXT_gamma (S39565), by angle splitting of the span robustness (theorem, priority high)
 - [[S44860-stabilizer-lists-with-at-most-L-distinct-Lagrangians-have-polynomial-frames-with-Gram-floor-three-quarters|S44860]] **refereed** Stabilizer lists whose states have at most L distinct stabilizer groups modulo phases have frames of at most (2L)^(3^(L-1)-1) k^(3^(L-1)) stabilizer states with Gram eigenvalues in (3/4, 5/4), uniformly in n - HF for every fixed L, and HF_qp's conclusion when L <= 1 + log_3 log_2(2k) (theorem)
 
@@ -46,11 +45,11 @@ _no live reduction card names it_
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S44540-Q-IN-FID-every-vector-of-a-stabilizer-span-has-polynomial-fidelity-with-a-stabilizer-state-of-that-span|S44540]] **refuted** Q IN-FID - does every unit vector of a span of k stabilizer states have overlap at least A^(-1) k^(-C) with a stabilizer state lying in that span (question)
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2500 cards; by this card's tags: [[object-S0001--conditioning|conditioning]] (91)
+- [[object-S0001]] stabilizer rank chi and the T state: 2509 cards; by this card's tags: [[object-S0001--conditioning|conditioning]] (97)
 
