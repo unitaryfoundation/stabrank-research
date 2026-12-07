@@ -76,8 +76,19 @@ Random local search does not reach sparse, spread zero sets, so this says nothin
 
 **Why decision trees alone may stop at quasi-polynomial.** The cost of a tree is at least $\sum_{\rm leaves}\sqrt{|Z\cap L|}$. If every tree with dense $Z$-leaves needs $c^{\Omega(\log c)}$ balanced leaves, the method is quasi-polynomial at best. Query complexity has quasi-polynomial gaps between subcube partition number and decision-tree size (Kothari–Racicot-Desloges–Santha 2015, Göös–Pitassi–Watson 2015). I did not check that they transfer to dense-leaf trees. If they do, they explain the quasi-polynomial recursion of `auto-S45263-hitting-families` section 03 and of section 03 here. A proof of HIT would then need non-tree signed forms on prime families ([[S46101]] part 1).
 
+## 05 Exact LP adversary (run 91, notes)
+
+`lpadv.py` (scratchpad only) computes $\xi_{\rm sub}(Z)$ exactly by an LP over all $3^n$ subcubes. A local search then maximises $\xi_{\rm sub}/c$, dropping one or two tiles and refilling with random disjoint tiles of codimension at most $5$.
+- $n=5$, $c\le6$, 30 steps: best $\xi_{\rm sub}=6.87$ at $c=6$.
+- $n=6$, $c=10$, 600 steps: best $\xi_{\rm sub}=13.03$ at $|Z|=36$, so $\xi_{\rm sub}/c=1.30$. It stalls after step 300.
+
+This agrees with the earlier LP bound $\xi_{\rm sub}\le2c+1$ ([[S46101]], Evidence) and points to a linear law, not just a polynomial one. At $n\le6$ the cube is too small for the sparse, spread zero sets that section 04 says a counterexample needs, so this is weak evidence.
+
+**Candidate sharp form.** $\xi_{\rm sub}(Z)\le2c+1$ for every hitting family. It is not carded, because nothing here proves it. A proof would have to handle prime families ([[S46101]] part 1). Section 04 suggests it must use signed forms that are not trees.
+
 ## Log
 
 - Run 88: claim opened. Exact form of the anchored expansion. A single anchor fails on random points unless light tiles are subtracted directly. Small numerics give no growth rate. Held for run 89.
 - Run 89: disjointness is essential (a CNF example), signed tile removal stays in the class, and the split along the largest tile closes by Hölder exactly when the tile multiplicities sum to $c-1$. The excess multiplicity is the obstruction. No proof; held for run 90.
 - Run 90: $\Lambda_{\rm sub}$ is exactly multiplicative, $\xi_{\rm sub}\le d(Z)$, and flattening witnesses cap at $c+1$. Decision-tree DP numerics found only the trivial dense case. Decision trees are probably quasi-polynomial at best. No proof; held for run 91.
+- Run 91: exact LP adversary at $n\le6$; worst $\xi_{\rm sub}/c=1.30$, consistent with a linear law. No proof; held for run 92.
