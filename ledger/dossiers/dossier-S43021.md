@@ -36,7 +36,7 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 Proving it would settle: [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]] [[S42132-Conj-FLR-low-rank-vectors-keep-fidelity-above-the-T-rate|S42132]] [[S42221-Q-polynomial-stabilizer-renyi-moment-in-rank|S42221]] [[S42226-Q-quasi-polynomial-stabilizer-renyi-moment-in-rank|S42226]] [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] [[S44741-Conj-E2-superquadratic-approximate-rank-of-T-powers-at-error-2-to-the-minus-m-squared|S44741]] (`*`: only through a reduction that is not proved).
 
-Open cards that would settle it: [[S42120-Q-polynomial-rank-extent|S42120]] [[S42122-Conj-rank-extent-degree-16|S42122]] [[S42221-Q-polynomial-stabilizer-renyi-moment-in-rank|S42221]] [[S43060-Conj-FID-16-stabilizer-fidelity-at-least-rank-to-the-minus-16|S43060]] [[S43742-Conj-HF-every-stabilizer-span-has-a-polynomial-well-conditioned-stabilizer-frame|S43742]] [[S43822-Q-IN-SPAN-well-conditioned-stabilizer-basis-inside-every-stabilizer-span|S43822]] [[S44540-Q-IN-FID-every-vector-of-a-stabilizer-span-has-polynomial-fidelity-with-a-stabilizer-state-of-that-span|S44540]] [[S45100-Conj-BWX-Barnes-Wall-lattice-vectors-have-extent-polynomial-in-their-norm|S45100]] [[S45581-Conj-BWX-poly-Barnes-Wall-vectors-have-extent-polynomial-in-norm-and-qubit-number|S45581]] [[S45620-Conj-BWX-flat-flat-Barnes-Wall-vectors-have-extent-polynomial-in-their-norm|S45620]].
+Open cards that would settle it: [[S42120-Q-polynomial-rank-extent|S42120]] [[S42122-Conj-rank-extent-degree-16|S42122]] [[S42221-Q-polynomial-stabilizer-renyi-moment-in-rank|S42221]] [[S43060-Conj-FID-16-stabilizer-fidelity-at-least-rank-to-the-minus-16|S43060]] [[S43742-Conj-HF-every-stabilizer-span-has-a-polynomial-well-conditioned-stabilizer-frame|S43742]] [[S45100-Conj-BWX-Barnes-Wall-lattice-vectors-have-extent-polynomial-in-their-norm|S45100]] [[S45581-Conj-BWX-poly-Barnes-Wall-vectors-have-extent-polynomial-in-norm-and-qubit-number|S45581]] [[S45620-Conj-BWX-flat-flat-Barnes-Wall-vectors-have-extent-polynomial-in-their-norm|S45620]].
 
 ## What it rests on (2 cards in the `uses` cone)
 
@@ -69,18 +69,17 @@ _no live card lists it in `uses`_
 - [[S43190-rank-two-vectors-have-stabilizer-fidelity-at-least-3-8|S43190]] **refereed** rank-two fidelity floor - every vector of stabilizer rank at most 2, on any number of qubits, has stabilizer fidelity at least 3/8, with equality only on the Clifford orbit of (|0000> - |++++>) tensor |0...0> (theorem)
 - [[S43191-fidelity-is-multiplicative-on-rank-two-products-so-FID-poly-needs-degree-at-least-log2-8-3|S43191]] **refereed** fidelity is multiplicative on tensor products of rank-two vectors; (|0000> - |++++>)^L has rank at most 2^L and fidelity (3/8)^L, so FID_poly needs degree C >= log2(8/3) = 1.415 and S_opt(k) >= (3/8) k^(log2(8/3)) (theorem)
 - [[S43780-aligned-fidelity-is-multiplicative-and-gives-FID-poly-degree-floors-without-alignment|S43780]] **refereed** The aligned fidelity a = max_m F_m is multiplicative for all states, is the exact tensor-power fidelity rate of real states, and gives FID_poly degree floors without alignment (theorem)
-- [[S44540-Q-IN-FID-every-vector-of-a-stabilizer-span-has-polynomial-fidelity-with-a-stabilizer-state-of-that-span|S44540]] **open** Q IN-FID - does every unit vector of a span of k stabilizer states have overlap at least A^(-1) k^(-C) with a stabilizer state lying in that span (question)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S44540-Q-IN-FID-every-vector-of-a-stabilizer-span-has-polynomial-fidelity-with-a-stabilizer-state-of-that-span|S44540]] **refuted** Q IN-FID - does every unit vector of a span of k stabilizer states have overlap at least A^(-1) k^(-C) with a stabilizer state lying in that span (question)
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 256 cards; by this card's tags: [[object-S0040--fidelity|fidelity]] (30)
-- [[object-S0001]] stabilizer rank chi and the T state: 2500 cards; by this card's tags: [[object-S0001--fidelity|fidelity]] (54), [[object-S0001--rank-extent|rank-extent]] (67)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 258 cards; by this card's tags: [[object-S0040--fidelity|fidelity]] (30)
+- [[object-S0001]] stabilizer rank chi and the T state: 2509 cards; by this card's tags: [[object-S0001--fidelity|fidelity]] (54), [[object-S0001--rank-extent|rank-extent]] (69)
 

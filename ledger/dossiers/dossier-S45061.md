@@ -43,7 +43,6 @@ _no live card lists it in `uses`_
 
 ## Related
 
-- [[S44540-Q-IN-FID-every-vector-of-a-stabilizer-span-has-polynomial-fidelity-with-a-stabilizer-state-of-that-span|S44540]] **open** Q IN-FID - does every unit vector of a span of k stabilizer states have overlap at least A^(-1) k^(-C) with a stabilizer state lying in that span (question)
 - [[S45060-Q-TBF-in-span-fidelity-of-two-basis-spans-on-the-Boolean-cube-polynomial-in-2-to-the-d|S45060]] **open** Q TBF - does every unit vector of a span of computational and Hadamard basis states on d qubits have overlap at least A^(-1) 2^(-Cd) with a stabilizer state lying in that span (question)
 - [[S45062-reduction-TBF-implies-IN-FID-2L-by-sectors-of-the-common-Lagrangian|S45062]] **refereed** reduction - a positive answer to TBF (S45060) with constants A, C gives IN-FID-2L (S45061) with constants max(A,2), max(2,2C+1) (theorem)
 - [[S45063-reduction-IN-FID-2L-implies-TBF|S45063]] **refereed** reduction - a positive answer to IN-FID-2L (S45061) with constants A, C gives TBF (S45060) with constants 2^C A, C (theorem)
@@ -54,11 +53,11 @@ _no live card lists it in `uses`_
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S44540-Q-IN-FID-every-vector-of-a-stabilizer-span-has-polynomial-fidelity-with-a-stabilizer-state-of-that-span|S44540]] **refuted** Q IN-FID - does every unit vector of a span of k stabilizer states have overlap at least A^(-1) k^(-C) with a stabilizer state lying in that span (question)
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2500 cards; by this card's tags: [[object-S0001--conditioning|conditioning]] (91)
+- [[object-S0001]] stabilizer rank chi and the T state: 2509 cards; by this card's tags: [[object-S0001--conditioning|conditioning]] (97)
 

@@ -86,7 +86,6 @@ _no live card lists it in `uses`_
 - [[S2301-pauli-block-elimination-and-rank-extent-bound|S2301]] **refereed** Pauli block elimination and the subexponential stabilizer rank-extent bound xi(v) <= 2^(12 sqrt(k log2(2k))) ||v||^2 (theorem, priority high)
 - [[S4580-Q-tau-subexponential-in-root-s|S4580]] **open** Q - is the conditioning number tau(V) of a span of s full-support phases at most 2^(s^c) for some c < 1/2 (question, priority high)
 - [[S43820-closed-lists-case-b-of-SPLIT-is-a-partition-and-crossing-null-vectors-rule-it-out|S43820]] **refereed** closed stabilizer lists - case (b) of SPLIT is a balanced partition of the list, and a spread near-null Gram vector forces loss 2 lambda_2 ||z_I||^2 ||z_I^c||^2 / lambda_1 on every partition (proposition)
-- [[S43822-Q-IN-SPAN-well-conditioned-stabilizer-basis-inside-every-stabilizer-span|S43822]] **open** Q IN-SPAN - does every span of k stabilizer states have a basis of stabilizer states lying in the span with least Gram eigenvalue at least A^(-1) k^(-C) (question)
 - [[S43823-reduction-IN-SPAN-implies-polynomial-rank-extent|S43823]] **refereed** reduction - IN-SPAN (S43822) with constants A, C gives S_opt(k) <= A k^(C+1), a positive answer to S42120 (theorem)
 - [[S43860-orthonormal-pauli-split-frames-for-block-product-stabilizer-spans|S43860]] **refereed** orthonormal Pauli-split frames for block-product spans - k stabilizer states that are products over a fixed partition into blocks of at most b qubits span a subspace of the span of at most sum_(i <= d) C(n,i) orthonormal block-product stabilizer states, d <= (2^(b+1)+2) ln k (theorem)
 - [[S44101-Conj-HF-qp-every-stabilizer-span-has-a-quasi-polynomial-well-conditioned-stabilizer-frame|S44101]] **open** Conj HF_qp - every span of t stabilizer states lies in the span of at most 2^(A log2^a(2t)) unit stabilizer states whose Gram matrix has smallest eigenvalue at least 2^(-A log2^a(2t)), constants independent of n (conjecture)
@@ -97,11 +96,11 @@ _no live card lists it in `uses`_
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S43822-Q-IN-SPAN-well-conditioned-stabilizer-basis-inside-every-stabilizer-span|S43822]] **refuted** Q IN-SPAN - does every span of k stabilizer states have a basis of stabilizer states lying in the span with least Gram eigenvalue at least A^(-1) k^(-C) (question)
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2500 cards; by this card's tags: [[object-S0001--extent|extent]] (123), [[object-S0001--rank-extent|rank-extent]] (67), [[object-S0001--conditioning|conditioning]] (91), [[object-S0001--superspace|superspace]] (44)
+- [[object-S0001]] stabilizer rank chi and the T state: 2509 cards; by this card's tags: [[object-S0001--extent|extent]] (127), [[object-S0001--rank-extent|rank-extent]] (69), [[object-S0001--conditioning|conditioning]] (97), [[object-S0001--superspace|superspace]] (49)
 

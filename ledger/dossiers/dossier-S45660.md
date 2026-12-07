@@ -62,6 +62,7 @@ _no live reduction card names it_
 - [[S45741-BWX-holds-with-A-1-and-C-log4-over-log1.5-on-tensor-products-of-two-term-Barnes-Wall-vectors|S45741]] **refereed** BWX holds with A = 1 and C = log 4 / log(3/2) = 3.419 on tensor products of stabilizer and two-term Barnes-Wall vectors, so tensor powers of such vectors cannot show C* > 3.419 (theorem, priority high)
 - [[S45743-tensor-powers-of-0000-minus-plus-plus-plus-plus-force-BWX-exponent-at-least-log4-over-log1.5|S45743]] **refereed** tensor powers of b_0 = |0000> - |++++> lie in L_4m with squared norm (3/2)^m and extent 4^m, so the BWX exponent satisfies C >= log 4 / log(3/2) = 3.419, sharp for products of two-term vectors (theorem, priority high)
 - [[S45901-Barnes-Wall-vectors-of-norm-at-most-3-2-are-stabilizer-or-two-term-and-satisfy-BWX-with-A-1|S45901]] **refereed** every Barnes-Wall vector of squared norm 1 is a stabilizer vector and every one of squared norm 3/2 is two-term, for every n; so the 3/2 shell is v_*, its conjugate or |0000>-|++++> up to Cliffords, and BWX holds with A = 1 and C = log4/log(3/2) on products of lattice vectors of norm at most 3/2 (theorem, priority high)
+- [[S46020-Barnes-Wall-vectors-of-norm-7-4-are-two-term-and-satisfy-BWX-with-A-1|S46020]] **refereed** every Barnes-Wall vector of squared norm 7/4 is two-term, for every n; so the 7/4 shell is |0^5>+e^{+-3 pi i/4}|+^5> or |0^6>-|+^6> up to Cliffords and phases, extent at most 4, and BWX holds with A = 1 and C = log4/log(3/2) on products of lattice vectors of norm at most 7/4 (theorem, priority high)
 
 ## Dead ends nearby
 
@@ -73,5 +74,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2500 cards; by this card's tags: [[object-S0001--extent|extent]] (123)
+- [[object-S0001]] stabilizer rank chi and the T state: 2509 cards; by this card's tags: [[object-S0001--extent|extent]] (127)
 

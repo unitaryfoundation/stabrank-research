@@ -51,7 +51,6 @@ _no live card lists it in `uses`_
 
 - [[S42941-Conj-CAP-16-capture-of-T-powers-polynomial-of-degree-16|S42941]] **open** Conj CAP_16 - a d-dimensional stabilizer span captures at most A d^16 F^n of T^n (capture exponent at most 16) (conjecture)
 - [[S42940-Conj-CAP-poly-polynomial-capture-of-T-powers-by-stabilizer-spans|S42940]] **open** Conj CAP_poly - a d-dimensional stabilizer span captures at most A d^C F^n of T^n, independent of n (finite capture exponent) (conjecture)
-- [[S43822-Q-IN-SPAN-well-conditioned-stabilizer-basis-inside-every-stabilizer-span|S43822]] **open** Q IN-SPAN - does every span of k stabilizer states have a basis of stabilizer states lying in the span with least Gram eigenvalue at least A^(-1) k^(-C) (question)
 - [[S43742-Conj-HF-every-stabilizer-span-has-a-polynomial-well-conditioned-stabilizer-frame|S43742]] **open** Conj HF - every span of t stabilizer states lies in the span of at most A t^C unit stabilizer states whose Gram matrix has smallest eigenvalue at least 1/(A t^C) (conjecture)
 - [[S4550-code-mass-of-a-product-state|S4550]] **refereed** Code mass of a product state - a stabilizer group of rank l captures at most F^l of phi^n, in particular of T^n (theorem, priority high)
 - [[S4554-anatomy-of-pauli-recursions|S4554]] **refereed** Anatomy of Pauli recursions - any product of Pauli projections is a Clifford times one code projector, depth at most n, and for T the certificate barrier holds for all stabilizer states (theorem, priority high)
@@ -61,11 +60,11 @@ _no live card lists it in `uses`_
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S43822-Q-IN-SPAN-well-conditioned-stabilizer-basis-inside-every-stabilizer-span|S43822]] **refuted** Q IN-SPAN - does every span of k stabilizer states have a basis of stabilizer states lying in the span with least Gram eigenvalue at least A^(-1) k^(-C) (question)
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2500 cards; by this card's tags: [[object-S0001--capture|capture]] (42), [[object-S0001--conditioning|conditioning]] (91)
+- [[object-S0001]] stabilizer rank chi and the T state: 2509 cards; by this card's tags: [[object-S0001--capture|capture]] (42), [[object-S0001--conditioning|conditioning]] (97)
 
