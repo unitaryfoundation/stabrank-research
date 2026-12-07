@@ -296,3 +296,70 @@ No serious issues. Minor remarks:
 The Statement claims nothing beyond what is proved. The Description's remark that $2N$ can be sharpened to $2(N-D)$ is also correct ($n=2(N-D)$), but it is not part of the Statement.
 
 Verdict: Correct with minor remarks
+
+# 08-referee-s46986
+
+## Referee report on S46986 (independent)
+
+Card: `ledger/cards/S46986-padded-growth-gadgets-have-exponentially-small-lattice-separation-so-SEP2-fails.md`
+Proof: `attacks/auto-S44741-certificate-height/README.md#07-agent-sep2-fails`
+Referee: fresh agent, 2026-12-07. Read: the card, the proof file, the Statements of S41605, S46985, S0001 (via dossier), S46983, S46984.
+
+### 1. Statement as read
+
+Item 1: for $2\le d\le m$, $n=2^{d-2}$, there are $R=2^d-1$ linearly independent stabilizer functions on $\mathbb F_2^m$, values in $\{0,\pm1\}$, span $W\ne\mathbb C^N$, with $\mathrm{sep}(W)\le(\frac32(9^n-1))^{-1/2}<3^{-n}=3^{-(\dim W+1)/4}$.
+Item 2: for every $m\ge8$ a span of fewer than $3m^2$ stabilizer states with $\mathrm{sep}(W)<2^{-0.51m^2}$; and for every $\epsilon>0$ and large $m$, a span of at most $m^{2+\epsilon}$ states with $\mathrm{sep}(W)<2^{-m^2/2+2m}$.
+$\mathrm{sep}$ is that of S46985: $\min\{\mathrm{dist}_2(z,W):z\in\mathbb Z[i]^N\setminus W\}$, for a given family with $W\ne\mathbb C^N$.
+
+### 2. Cited cards and their application
+
+- S41605 (refereed, taken as given): on $\mathbb F_2^d$, $d\ge2$, $R=2^d-1$ linearly independent stabilizer functions with span $W_d$, $\delta_{a_1}\notin W_d$, $\mathrm{dist}_2(\delta_{a_1},W_d)=(\frac32(9^n-1))^{-1/2}$. Used with exactly these hypotheses ($d\ge2$). Correct application.
+- S46985: used only for the definition of $\mathrm{sep}$ and, in the Description, items (2) and (3). The card's family satisfies the hypotheses of S46985 (values in $\{0,\pm1\}\subset\{0,\pm1,\pm i\}$, $W\ne\mathbb C^N$). Correct.
+- S0001: only the notion of stabilizer state; tensor products of stabilizer states are stabilizer states (standard). Correct.
+
+### 3. Padded functions are stabilizer functions with values in {0,+-1}
+
+The S41605 family (Description of S41605): $f_t=\delta_{a_t}+\delta_{b_t}+\delta_{c_t}-\delta_{d_t}$ on the coset $F_t$ of $\langle e_1,e_2\rangle$, a quadratic sign $(-1)^{x_1x_2}$ on a 2-flat, hence a stabilizer function; $p_t,p'_t$ and the links $\delta_{d_t}-\delta_{a_{t+1}}$ are signed indicators of 2-point sets, and every 2-point set $\{u,v\}$ is the affine line $u+\langle u+v\rangle$, with a sign that is affine (constant times $(-1)^{\text{linear}}$) on it, hence stabilizer. All values lie in $\{0,\pm1\}$.
+$s'_i=s_i\otimes\delta_0$ is the amplitude function of (stabilizer state on $d$ qubits)$\otimes|0^{m-d}\rangle$, a stabilizer state on $m$ qubits, with the same value set. Tensoring with a fixed nonzero vector is injective and linear, so the $s'_i$ are linearly independent and $\dim W=R$. $R=2^d-1<2^d\le2^m=N$, so $W\ne\mathbb C^N$. Verified.
+
+### 4. The vector delta_(a_1,0): Gaussian integer, outside W, distance
+
+$z=\delta_{(a_1,0)}$ has entries in $\{0,1\}\subset\mathbb Z[i]$. Every $w\in W$ and $z$ vanish off $C=\mathbb F_2^d\times\{0\}$, so $\|z-w\|_2^2$ is computed on $C$, where $z|_C=\delta_{a_1}$ and $W|_C=W_d$ (restriction is a bijection $W\to W_d$). Hence $\mathrm{dist}_2(z,W)=\mathrm{dist}_2(\delta_{a_1},W_d)=(\frac32(9^n-1))^{-1/2}>0$, so $z\notin W$, and $\mathrm{sep}(W)\le\mathrm{dist}_2(z,W)$ by the definition. Verified.
+
+### 5. Numerics
+
+- $\frac32(9^n-1)\ge\frac43 9^n\iff9^n-1\ge\frac89 9^n\iff9^{n-1}\ge1\iff n\ge1$; $n=2^{d-2}\ge1$ for $d\ge2$. So the distance is $\le(\frac34)^{1/2}3^{-n}<3^{-n}$. Verified.
+- $\dim W=R=2^d-1=4\cdot2^{d-2}-1=4n-1$, so $(\dim W+1)/4=n$. Verified.
+- $d$ least integer with $2^d\ge1.3m^2$: minimality gives $2^{d-1}<1.3m^2$, so $2^d<2.6m^2$ and $R<2.6m^2<3m^2$. Verified.
+- $d\le m$: suffices that $2^m\ge1.3m^2$; at $m=8$, $256\ge83.2$ (the proof checks the stronger $2.6m^2=166.4\le256$), and $2^m/m^2$ is increasing for $m\ge3$ since $2m^2\ge(m+1)^2\iff m\ge1+\sqrt2$. In fact $d\le m-1$ for $m\ge8$ ($2^{m-1}\ge1.3m^2$, $128\ge83.2$ at $m=8$). $d\ge2$: $2^d\ge83.2$ forces $d\ge7$. Verified.
+- $n=2^d/4\ge1.3m^2/4=0.325m^2$. $0.325\log_23=0.325\times1.5849625\ldots=0.515113\ldots>0.515>0.51$. So $\mathrm{sep}<3^{-n}\le3^{-0.325m^2}=2^{-0.51511m^2}<2^{-0.51m^2}$. Verified (the proof's "$0.325\cdot1.5849=0.5151$" is $0.51509$ rounded; still $>0.515$).
+- $0.51m^2>m^2/2-2m\iff0.01m^2+2m>0$, true for $m\ge1$. Verified.
+- $3m^2\le m^{2+\epsilon}\iff m\ge3^{1/\epsilon}$. Verified.
+
+### 6. Item 2 versus S46983
+
+S46983 asks: is there $\epsilon>0$ such that for all sufficiently large $m$ every complex span of at most $m^{2+\epsilon}$ stabilizer states (scaled to $\{0,\pm1,\pm i\}$) has $\mathrm{sep}(W)\ge2^{-m^2/2+2m}$? Its negation is: for every $\epsilon>0$ there are infinitely many $m$ with a span of at most $m^{2+\epsilon}$ states and $\mathrm{sep}<2^{-m^2/2+2m}$. Item 2 gives this for every $\epsilon$ and all $m\ge\max(8,3^{1/\epsilon})$, which is stronger. The spans of item 2 are spans of stabilizer states with values in $\{0,\pm1\}$, $W\ne\mathbb C^N$, so they are in the scope of the question. The answer to S46983 is therefore no. Verified.
+
+One literal-reading point: S46983 takes $\mathrm{sep}$ "as in [[S46982]]", a deprecated card whose sealed Statement, read literally, set $W=\mathbb C^N$ (S46985 Description). Under that literal reading $\mathrm{sep}$ is a minimum over the empty set and the question is ill-posed; S46983's History records that the intended definition is the per-span one, identical in S46985. Against that intended reading item 2 is a negative answer. This is a defect of S46983's wording, not of S46986.
+
+### 7. Description claims
+
+- "S46984 is correct but has a false hypothesis": the hypothesis of S46984 is verbatim SEP$_2$ answered yes (for some $\epsilon$ and all large $m$); item 2 refutes it for every $\epsilon$. Accurate.
+- "No uniform lower bound on sep over spans of $m^{2+\epsilon}$ states can prove E$_2$ through S46985(2)": the spans of item 2 have fewer than $3m^2\le m^{2+\epsilon}$ states, so any uniform lower bound is below $2^{-0.51m^2}$, and S46985(2) then yields at most $2^{-1.02m^2-7m/2-2}<2^{-m^2}$. Accurate.
+- "The Hadamard bound $(D+1)^{-D/2}$ is sharp up to the factor $\log_2(D+1)$ in the exponent": lower exponent $\frac D2\log_2(D+1)$, upper exponent from item 1 $\frac{\log_23}{4}(D+1)$; the ratio is $\frac{2}{\log_23}\frac{D}{D+1}\log_2(D+1)\approx1.26\log_2(D+1)$. So the gap is a factor $\Theta(\log(D+1))$, not literally $\log_2(D+1)$, and it is shown only along $D=2^d-1$. Accurate up to a constant; see remark 1.
+- "It does not refute E$_2$": correct as a disclaimer. The card proves no upper bound on $\mathrm{dist}(T^{\otimes m},W)$; for the item 2 spans $d\le m-1$, $W$ lives on a proper subcube, $\tau_m$ (unnormalised, entries of modulus 1) is at sup distance exactly 1 from $W$ (attained by $w=0$, forced off the subcube), and the bad integer direction $z$ is a point mass inside the subcube. Accurate (in the unnormalised scale; for item 1 with $d=m$ the subcube remark does not apply, but the Description speaks of the item 2 spans).
+- "Foreshadowed by S41605": S41605's Description does say that strategies showing integer targets cannot be approached fail, and its Corollary 6.2 is the same padding. Accurate; the card's novelty claim ("none beyond explicit parameters") is fair.
+
+### Errors and gaps
+
+None. Every step of items 1 and 2 follows from S41605 (applied with $d\ge2$) and the definition of $\mathrm{sep}$ in S46985, and every numerical step checks.
+
+### Minor remarks
+
+1. "Sharp up to the factor $\log_2(D+1)$ in the exponent" (Description and proof item 2) would read better as "up to a factor $O(\log(D+1))$ in the exponent" (the constant is $2/\log_23\approx1.26$), and it is exhibited only for $D$ of the form $2^d-1$ (the card claims nothing for other $D$).
+2. Proof (3): "$0.325\cdot1.5849=0.5151$" is $0.51509$; harmless since it exceeds $0.515$.
+3. Proof (3) checks $2.6m^2\le2^m$ where $1.3m^2\le2^m$ suffices; harmless.
+4. The sup-distance-1 remark is in the unnormalised scale of S41605; for unit vectors it is $2^{-m/2}$. Saying so would avoid confusion with S46985(2), which uses $T^{\otimes m}$ normalised.
+5. S46983 still cites the deprecated S46982 for $\mathrm{sep}$ in its sealed Statement; the coordinator may want the refutation recorded against the intended (S46985) definition in S46983's History.
+
+Verdict: Correct with minor remarks

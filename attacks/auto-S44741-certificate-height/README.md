@@ -192,3 +192,35 @@ Attempt lines for [[S44741]] (for `ledger/attempts/S44741-2026-12-07-certificate
 - stalled: projection onto non-$Z$ Pauli codes; projected spans of generic families do not collapse, same defect as subcube restriction (Section 1).
 - stalled: 2-adic saturation of circuit lattices; about $O(D)$ bits gained per level against $\frac D2\log_2D$ for Hadamard, not carried out, and out of the owner's scope (Section 4).
 - stalled: removing the $\log$ at error $2^{-m^2}$ ($\chi\ge cm^2$); would need $\mathrm{sep}\ge2^{-O(D)}$ at $D\approx m^2$, no argument found.
+
+# 07-agent-sep2-fails
+
+## 07 — SEP_2 fails: padded growth gadgets have exponentially small separation
+
+Agent B, 2026-12-07, after PR 205 was first marked ready. Card S46986.
+
+### Proposition (S46986)
+
+Notation of [[S46985]]: $\mathrm{sep}(W)=\min\{\mathrm{dist}_2(z,W):z\in\mathbb Z[i]^N\setminus W\}$, $N=2^m$.
+
+1. For $2\le d\le m$ and $n=2^{d-2}$ there are $R=2^d-1$ stabilizer functions on $\mathbb F_2^m$ with values in $\{0,\pm1\}$, with span $W$ of dimension $R$, such that $W\ne\mathbb C^N$ and
+$$\mathrm{sep}(W)\le\mathrm{dist}_2(\delta_{(a_1,0)},W)=\Big(\tfrac32(9^n-1)\Big)^{-1/2}<3^{-n}.$$
+2. Hence $\mathrm{sep}(W)<3^{-(D+1)/4}$ with $D=\dim W$: the bound $(D+1)^{-D/2}$ of [[S46985]](3) is sharp up to the factor $\log_2(D+1)$ in the exponent.
+3. For every $m\ge8$ there is a span $W$ of fewer than $3m^2$ stabilizer states on $m$ qubits with $\mathrm{sep}(W)<2^{-0.51m^2}<2^{-m^2/2+2m}$. So the question SEP$_2$ ([[S46983]]) has answer no, for every $\epsilon>0$.
+
+### Proof
+
+(1) Take the family $s_1,\dots,s_R$ of [[S41605]] on $\mathbb F_2^d$ and put $s'_i=s_i\otimes\delta_0$ on $\mathbb F_2^m=\mathbb F_2^d\times\mathbb F_2^{m-d}$, i.e. $s'_i(x,y)=s_i(x)[y=0]$. Each $s'_i$ is the amplitude function of the product of a stabilizer state on $d$ qubits with $|0^{m-d}\rangle$, so it is a stabilizer function with values in $\{0,\pm1\}$ (the members of the family are $f_t$, a signed indicator of a 2-flat; $p_t,p'_t$ and the links, signed indicators of 2-point sets, which are affine lines). Their span is $W=W_d\otimes\delta_0$ with $W_d$ the span on $d$ qubits, of dimension $R$ by [[S41605]]; $R=2^d-1<2^m$ gives $W\ne\mathbb C^N$.
+
+Let $z=\delta_{(a_1,0)}\in\mathbb Z[i]^N$. Every vector of $W$ is supported on the subcube $C=\mathbb F_2^d\times\{0\}$, and so is $z$. For $w\in W$, $\|z-w\|_2$ is computed on $C$, where $z$ restricts to $\delta_{a_1}$ and $W$ restricts to $W_d$. Hence $\mathrm{dist}_2(z,W)=\mathrm{dist}_2(\delta_{a_1},W_d)=(\frac32(9^n-1))^{-1/2}$ by [[S41605]](2), which also gives $\delta_{a_1}\notin W_d$, so $z\notin W$. By definition $\mathrm{sep}(W)\le\mathrm{dist}_2(z,W)$. Finally $\frac32(9^n-1)\ge\frac32\cdot\frac89\cdot9^n=\frac43 9^n$ for $n\ge1$, so the distance is at most $(3/4)^{1/2}3^{-n}<3^{-n}$.
+
+(2) $D=R=2^d-1=4n-1$, so $n=(D+1)/4$.
+
+(3) Given $m\ge8$, let $d$ be the least integer with $2^d\ge1.3m^2$. Then $2^d<2.6m^2$, so $R=2^d-1<3m^2$, and $d\le m$ because $2.6m^2\le2^m$ for $m\ge8$ ($2.6\cdot64=166.4<256$, and the ratio $2^m/m^2$ increases for $m\ge3$). Also $d\ge2$. Item (1) gives $\mathrm{sep}(W)<3^{-n}$ with $n=2^{d-2}\ge0.325m^2$, and $3^{-0.325m^2}=2^{-0.325\log_2 3\,m^2}<2^{-0.515m^2}$ since $\log_23>1.5849$ and $0.325\cdot1.5849=0.51509>0.515$. Since $0.51m^2>m^2/2-2m$ for all $m\ge1$, $\mathrm{sep}(W)<2^{-m^2/2+2m}$. For any $\epsilon>0$ and $m$ large, $3m^2\le m^{2+\epsilon}$, so this $W$ is a span of at most $m^{2+\epsilon}$ stabilizer states violating the bound SEP$_2$ asks for. $\square$
+
+### Consequences
+
+- [[S46984]] (SEP$_2\Rightarrow$ E$_2$) stays a correct implication, but its hypothesis is false: it gives nothing.
+- A uniform lower bound on $\mathrm{sep}$ over all spans of $m^{2+\epsilon}$ stabilizer states cannot prove E$_2$ through [[S46985]](2); already at $3m^2$ states the uniform separation is below $2^{-m^2/2}$. A proof through certificates must use information about the particular $W$ that approximates $T^{\otimes m}$, e.g. that the bad integer directions of the padded gadget are point masses on a subcube, far from $\tau_m$ in sup norm ([[S41605]], "What it does not say").
+- This was foreshadowed: [[S41605]]'s Description already notes that strategies which "show that integer targets cannot be approached" fail. Novelty: none beyond making the parameters explicit against SEP$_2$.
+- It does not refute E$_2$ ([[S44741]]): for the padded gadget, $\tau_m$ is at sup distance $1$ from $W$.
