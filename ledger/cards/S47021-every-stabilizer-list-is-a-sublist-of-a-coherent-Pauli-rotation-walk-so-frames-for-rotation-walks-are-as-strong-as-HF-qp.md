@@ -3,17 +3,17 @@ id: S47021
 aliases: [S47021]
 kind: theorem
 title: Universality of rotation walks - every list of k stabilizer states on n qubits is, up to phases, a sublist of a coherent Pauli-rotation walk of at most 1 + (k-1)(n+2) states, coherent distance-one chains are signed rotation walks, and Pauli-corrected walks embed in uncorrected ones, so frames for rotation walks are as strong as HF_qp
-status: proved
+status: deprecated
 priority: normal
 date: 2026-12-07
 round: attacks/auto-S45301-drifting-chains
 uses: [S0001, S44620, S45220, S45300, S46060]
 assumes: []
 concludes: []
-related: [S45301, S44101, S45700, S45701, S45302, S45980, S45420, S47022, S47023]
-proofs: [attacks/auto-S45301-drifting-chains/01-agent-walks.md]
+related: [S45301, S44101, S45700, S45701, S45302, S45980, S45420, S47022, S47023, S46620, S46582, S47024]
+proofs: [attacks/auto-S45301-drifting-chains/README.md#01-agent-walks]
 referees: []
-superseded_by:
+superseded_by: S47024
 tags: [conditioning, gram, superspace, stabilizer-geometry, rotation-walk, reduction]
 lean:
 statement_sha: efb39e8fca779074
@@ -36,8 +36,9 @@ What it does not say. It does not show that HF_qp in floor form gives back the w
 
 ## Evidence
 
-`attacks/auto-S45301-drifting-chains/01-agent-walks.md`, Section 1 (Lemma 1, Proposition 2, Theorem 3, Corollary) and Section 4 (small cases by hand).
+`attacks/auto-S45301-drifting-chains/README.md#01-agent-walks`, Section 1 (Lemma 1, Proposition 2, Theorem 3, Corollary) and Section 4 (small cases by hand).
 
 ## History
 
 - 2026-12-07 created by agent B (claim PR 206) from the round's agent file 01.
+- 2026-12-07 deprecated before merge, superseded by [[S47024]]: items 1 and 2 restate [[S46620]](1),(3), already on main, which has the better length $1+(k-1)(m+1)$ ([[S46582]] is the earlier unit-step form). [[S47024]] keeps the new items 3 to 5 and the consequence for [[S45301]], citing [[S46620]]. The referee started on this card was stopped before it finished; its partial report is not committed.

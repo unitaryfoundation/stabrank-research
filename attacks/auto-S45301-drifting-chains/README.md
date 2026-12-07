@@ -19,3 +19,227 @@ Ids reserved: S47020-S47059 (main's highest is S46864; open blocks: PR 203 S4690
 ## Notes
 
 (agent files follow, folded at the end of the round)
+
+# 01-agent-walks
+
+## Agent 01: Pauli-corrected walks and returning walks (target [[S45301]])
+
+Agent 01, claim `auto-S45301-drifting-chains`, 2026-12-07. Ids used: S47021-S47023 (S47020 spare).
+
+**Summary.**
+- (A) *Coherent steps are rotations.* A chain of stabilizer states with steps of Lagrangian distance at most $1$ and nonzero consecutive overlaps is, up to a phase on each state, a signed rotation walk, so [[S46060]](1),(2) apply to it verbatim. Pauli corrections matter only at *jumps* (consecutive states orthogonal).
+- (B) *Universality.* Every list of $k$ unit stabilizer states on $n$ qubits is, up to phases, a sublist of an uncorrected rotation walk with at most $1+(k-1)(n+2)$ states, every step of distance exactly $1$ and overlap of modulus $2^{-1/2}$. A corrected walk is a sublist of an uncorrected walk three times longer. So frames for (coherent, returning, uncorrected) walks of length $K$ give frames for all lists of $K/(n+2)$ states: restricting S45301 to walks, or to corrected walks whose running Paulis have rank $0$, loses nothing (the restriction still implies HF_qp, through [[S45700]] and [[S45701]]). The rank of the running group is not a usable parameter; returns are the whole problem.
+- (C) *Commuting corrections are free.* If the corrections lie in an isotropic $H$ and every rotation axis commutes with $H$, the corrected walk is a convex mix of $2^a$ rotation walks with the same reduced Lagrangians $\bar L_t=(L_t\cap H^\perp)+H$, so its Gram spectrum lies in the Kac–Murdock–Szegő window of [[S46060]](2) computed from the $\bar L_t$. Reduction to $\bar L$ is $1$-Lipschitz for $D$.
+- (D) *What breaks.* Corrections that anticommute with later axes: an explicit corrected walk on one geodesic chain ($m+1$ product states) has $\lambda_{\min}\in[2^{-m-1},2^{-m}]$ but an orthonormal frame of $m+1$ states; embedded as in (B) it gives a coherent returning walk of $3m+1$ states with $\lambda_{\min}\le2^{-m}$, again with an orthonormal frame. Coherent returning walks can be exponentially ill-conditioned; whether some have no quasi-polynomial frame (floor form) is exactly whether HF_qp^n, equivalently HF_qp, fails.
+
+### 0. Setting and notation
+
+As in [[S46060]] and [[S44620]]. $W(a,b)=i^{a\cdot b}Z(a)X(b)$ is Hermitian with square $I$; a signed Pauli is $P=\pm W(p)$, $p\in\mathbb F_2^{2n}$ (including $p=0$). $R_P=(I-iP)/\sqrt2$. $L_\phi$ is the Lagrangian of a unit stabilizer state $\phi$, $D(\Lambda,\Lambda')=n-\dim(\Lambda\cap\Lambda')$, $\omega$ the symplectic form. $\mathcal B(\Lambda)$ is an orthonormal basis of unit stabilizer states with Lagrangian $\Lambda$ (one per joint eigenspace of a set of generators); every unit stabilizer state with Lagrangian $\Lambda$ is a phase times a member. A (signed) rotation walk is $\psi_{t+1}=R_{P_t}\psi_t$ with $\psi_0$ a unit stabilizer state; a corrected walk is $\psi_{t+1}=Q_tR_{P_t}\psi_t$ with $Q_t$ Paulis. A frame of a list $X$ is a list $U$ of unit stabilizer states with $\mathrm{span}\,X\subseteq\mathrm{span}\,U$.
+
+Facts used (all proved in [[S46060]], Lemma 2 and item 1, or [[S44620]]):
+- (F1) $R_P$ is a Clifford unitary; conjugation by it sends $W(v)$ to a phase times $W(T_p v)$, $T_p v=v+\omega(v,p)p$ (if $\omega(v,p)=1$, $R_PW(v)R_P^\dagger=-iPW(v)$). So $L_{R_P\psi}=T_p(L_\psi)$, and also $L_{Q\psi}=L_\psi$ for every Pauli $Q$.
+- (F2) For $\psi$ with Lagrangian $L$ and a Pauli $Q$ with vector $q$: $\langle\psi,Q\psi\rangle=0$ if $q\notin L$, and $\{Q\psi\}$ runs over $\mathcal B(L)$ up to phases as $q$ runs over $\mathbb F_2^{2n}$.
+- (F3) If $D(L_\phi,\Lambda)=d$, exactly $2^d$ members of $\mathcal B(\Lambda)$ are non-orthogonal to $\phi$, each with overlap of modulus $2^{-d/2}$.
+- (F4) $R_{-P}=R_P^\dagger$, $R_P^2=-iP$, and $R_{-P}=iR_PP$.
+
+### 1. Steps of distance one, and universality of walks
+
+#### Lemma 1 (one step)
+
+Let $L,L'$ be Lagrangians with $D(L,L')=1$ and $M=L\cap L'$. Pick $x\in L\setminus M$, $y\in L'\setminus M$ and put $p=x+y$. Then $p\notin L$ and $T_p(L)=L'$. If $\psi$ has Lagrangian $L$ and $P=\pm W(p)$, the members of $\mathcal B(L')$ non-orthogonal to $\psi$ are, up to phases, exactly $R_P\psi$ and $R_{-P}\psi$; these two are orthogonal, and each has overlap of modulus $2^{-1/2}$ with $\psi$.
+
+*Proof.* $\dim M=n-1$. Since $y\in L'$, $\omega(y,M)=0$; if $\omega(y,x)=0$ then $y\in(M+\langle x\rangle)^\perp=L^\perp=L$, so $y\in L\cap L'=M$, false. So $\omega(x,y)=1$. Then $\omega(p,x)=\omega(y,x)=1$, so $p\notin L^\perp=L$. For $v\in M$: $\omega(v,p)=\omega(v,x)+\omega(v,y)=0$, so $T_pv=v$. And $T_px=x+\omega(x,p)p=x+p=y$. Hence $T_p(L)=T_p(M+\langle x\rangle)=M+\langle y\rangle=L'$.
+By (F1) and (F4), $R_P\psi$ and $R_{-P}\psi=iR_P(P\psi)$ both have Lagrangian $T_p(L_\psi)=L'$ (as $L_{P\psi}=L$), so they are phases times members of $\mathcal B(L')$. Since $p\notin L$, (F2) gives $\langle\psi,P\psi\rangle=0$, hence $\langle\psi,R_{\pm P}\psi\rangle=2^{-1/2}$ and $\langle R_P\psi,R_{-P}\psi\rangle=\frac12\big(1+2i\,\mathrm{Re}\langle\psi,P\psi\rangle-1\big)=0$. By (F3) with $d=1$ exactly two members of $\mathcal B(L')$ are non-orthogonal to $\psi$; we have exhibited two orthogonal ones. $\square$
+
+*Check, $n=1$.* $L=\langle z\rangle$, $L'=\langle x\rangle$, $M=0$, $p=z+x$ is the $Y$ vector. $R_Y|0\rangle=|+\rangle$ and $R_{-Y}|0\rangle=|-\rangle$ (with $R_Y=\frac1{\sqrt2}\begin{pmatrix}1&-1\\1&1\end{pmatrix}$). Both overlaps are $2^{-1/2}$.
+
+#### Proposition 2 (coherent chains are signed walks)
+
+Let $\psi_0,\dots,\psi_k$ be unit stabilizer states with $D(L_t,L_{t+1})\le1$ and $\langle\psi_t,\psi_{t+1}\rangle\ne0$ for all $t$. Then there are signed Paulis $P_t$ and unit scalars $\omega_t$ with $\psi_t=\omega_t\phi_t$, where $\phi_0=\psi_0$, $\phi_{t+1}=R_{P_t}\phi_t$. Consequently the Gram matrix of $(\psi_t)$ is $\Omega^*G^\phi\Omega$ with $\Omega$ diagonal unitary, and [[S46060]](1),(2) hold for $(\psi_t)$ as stated there (with $|G_{ij}|$ in place of $G_{ij}$ in item 1).
+
+*Proof.* Induction. Given $\psi_t=\omega_t\phi_t$: if $D(L_t,L_{t+1})=0$, $\psi_{t+1}$ and $\phi_t$ are non-orthogonal members of $\mathcal B(L_t)$ up to phase, so $\psi_{t+1}=\omega\phi_t$; take $P_t=I$ ($R_I=e^{-i\pi/4}I$). If $D=1$, Lemma 1 gives $\psi_{t+1}=\omega R_{\pm P}\phi_t$. [[S46060]] is stated for signed Paulis, so it applies to $(\phi_t)$; its items 1 and 2 concern only the Lagrangians, the moduli $|G_{ij}|$ and the spectrum, which are the same for $(\psi_t)$ and $(\phi_t)$. $\square$
+
+So every distance-$\le1$ chain splits into maximal *coherent runs* (signed walks, covered by [[S46060]]) separated by *jumps* $\langle\psi_t,\psi_{t+1}\rangle=0$. A correction $Q_t$ is a jump unless $q_t\in L_{t+1}$ or $q_t+p_t\in L_{t+1}$ (then it is absorbed into a phase or a sign; use $R_{-P}\psi=iPR_P\psi$).
+
+#### Theorem 3 (universality of rotation walks)
+
+Let $s_1,\dots,s_k$ ($k\ge1$) be unit stabilizer states on $n\ge1$ qubits.
+1. There is a rotation walk $\psi_0,\dots,\psi_K$ (no corrections) with $K\le(k-1)(n+2)$, indices $0=t_1\le t_2\le\dots\le t_k\le K$ and unit scalars $\omega_i$ with $s_i=\omega_i\psi_{t_i}$. Every step has $p_t\notin L_t$, so $D(L_t,L_{t+1})=1$ and $|\langle\psi_t,\psi_{t+1}\rangle|=2^{-1/2}$.
+2. A corrected walk $\psi_{t+1}=Q_tR_{P_t}\psi_t$ ($0\le t<k$, $Q_t$ Paulis, possibly with phases) is, up to phases, the sublist $(\phi_{3t})_{t\le k}$ of the rotation walk $\phi_{3t+1}=R_{P_t}\phi_{3t}$, $\phi_{3t+2}=R_{Q'_t}\phi_{3t+1}$, $\phi_{3t+3}=R_{Q'_t}\phi_{3t+2}$, where $Q'_t$ is the Hermitian signed Pauli $W(q_t)$.
+3. Every rotation walk, and every list whose consecutive members have $D\le1$, is $\tau$-cohesive in the sense of [[S45300]] for every $\tau>1$.
+4. Hence, for any window $\mathcal W$ and any $F$: if every rotation walk of at most $1+(k-1)(n+2)$ states on $n$ qubits has a frame of at most $F$ states with window $\mathcal W$, then so does every list of $k$ unit stabilizer states on $n$ qubits.
+
+*Proof of 1.* It suffices to join $s=s_i$ to $s'=s_{i+1}$ by at most $n+2$ steps and concatenate. Let $L=L_s$, $L'=L_{s'}$, $d=D(L,L')\le n$. By [[S45220]](1) there is a Clifford $C$ sending $L$ to $\langle Z_1,\dots,Z_n\rangle$ and $L'$ to $\langle X_1,\dots,X_d,Z_{d+1},\dots,Z_n\rangle$; the Lagrangians $\Lambda_j=C^{-1}\langle X_1,\dots,X_j,Z_{j+1},\dots,Z_n\rangle$, $0\le j\le d$, have $D(\Lambda_j,\Lambda_{j+1})=1$. Apply Lemma 1 to each pair: with $p^{(j)}$ as there, $\phi^{(0)}=s$, $\phi^{(j+1)}=R_{P^{(j)}}\phi^{(j)}$ has Lagrangian $\Lambda_{j+1}$ by (F1), and $p^{(j)}\notin\Lambda_j$. After $d$ steps, $b=\phi^{(d)}$ has Lagrangian $L'$. By (F2), $s'=\omega W(r)b$ for some $r$ and unit $\omega$. If $r\in L'$, $s'$ is a phase times $b$; stop. Otherwise append $R_{W(r)}b$ and $R_{W(r)}^2b=-iW(r)b$ (F4), a phase times $s'$. The middle state has Lagrangian $T_r(L')$, and $r\notin T_r(L')$ (as $T_r$ is an involution fixing $r$ and $r\notin L'$), so both added steps have $p_t\notin L_t$. At most $d+2\le n+2$ steps. Finally, $p_t\notin L_t$ gives $\langle\psi_t,P_t\psi_t\rangle=0$ by (F2), so $|\langle\psi_t,R_{P_t}\psi_t\rangle|=2^{-1/2}$, and $D(L_t,L_{t+1})=1$ since $T_{p}(L)\ne L$ when $p\notin L$ ($T_p$ moves any $v\in L$ with $\omega(v,p)=1$ to $v+p\notin L$) and $D\le1$ by [[S46060]](1).
+
+*Proof of 2.* By (F4), $R_{Q'}^2=-iQ'$, and $Q_t$ is a unit scalar times $Q'_t$. By induction $\phi_{3t}$ is a unit scalar times $\psi_t$.
+
+*Proof of 3.* As in the remarks of [[S46060]]: in a partition of $\mathcal L(X)$ into at least two classes some consecutive pair $L_t,L_{t+1}$ lies in different classes $P,P'$; the pairing rank $a$ does not increase when a space shrinks, and $a(\Lambda,\Lambda')=D(\Lambda,\Lambda')$ for Lagrangians (the pairing $\Lambda\times\Lambda'\to\mathbb F_2$ has kernel $\Lambda\cap\Lambda'$ on each side). So $a(K_P,K_{P'})\le D(L_t,L_{t+1})\le1<\tau$.
+
+*Proof of 4.* A frame of the walk of item 1 contains $\mathrm{span}\{\psi_{t_i}\}=\mathrm{span}\{s_i\}$. $\square$
+
+#### Corollary (what the walk case is worth)
+
+Suppose every rotation walk of at most $k'$ states, on any $n$, has a frame of at most $2^{A\log_2^a(2k')}$ states with window $[\frac12,\frac32]$ (S45301 restricted to walks; walks are $\tau_{k'}$-cohesive by item 3, as $\tau_{k'}\ge6$). Take $k'=1+(k-1)(n+2)\le3nk$. Then $\log_2(2k')\le\log_2(2nk)+\log_23\le3\log_2(2nk)$, so every list of $k$ states on $n$ qubits has a frame of at most $2^{3^aA\log_2^a(2nk)}$ states with $\lambda_{\min}\ge\frac12$: this is HF_qp^n ([[S45700]]) with $(C,b)=(3^aA,a)$, hence HF_qp ([[S44101]]) by [[S45701]]. So **S45301 restricted to rotation walks already implies HF_qp**, which is the only use of S45301 in the ledger (reduction [[S45302]]). (Whether HF_qp, a floor-only statement, gives back the window $[\frac12,\frac32]$ of S45301 is not claimed.) In the floor-only form the restriction is an equivalence: all rotation walks of $K$ states on $n$ qubits have frames with $|U|,1/\lambda_{\min}\le2^{C\log_2^b(2nK)}$ for some constants iff HF_qp^n holds, by item 4 one way and trivially the other. The same holds for walks with any fixed bound on the running group (rank $0$ is already universal), and for corrected walks (item 2).
+
+Consequences for this round's two questions.
+- *Line 1.* No hypothesis on the size or rank of the group generated by the running Paulis can make the problem easier than HF_qp: uncorrected walks are already universal. A useful hypothesis must constrain how corrections interact with the axes (Section 2) or the return structure.
+- *Line 2.* The universal walks of item 1 return: each label jump is a segment $L',T_r(L'),L'$. "Returns are absorbed" for all coherent walks (in the floor form) is therefore equivalent to HF_qp^n, hence to HF_qp, and a coherent returning walk without a quasi-polynomial frame exists iff HF_qp^n fails (for walk length $K$, lists of $\approx K/(n+2)$ states). There is no walk-specific adversary to find: any adversary for HF_qp is one, after item 1. Section 3 shows coherent returning walks can be exponentially ill-conditioned, but the example has an orthonormal frame.
+- *Extent check.* A frame with window $[\frac12,\frac32]$ forces $\xi(v)\le2|U|\,\|v\|^2$ on the span. The embedding of item 1 keeps the span of the original list inside the walk's span, so every vector of the original list keeps its extent; the known adversary [[S42214]] (extent $k^{1.263}$ in a span of $k$ states) becomes a walk of at most $1+(k-1)(n+2)$ states with the same extent. That is polynomial in the walk length, so it rules out frames of fewer than $\frac12k^{1.263}$ states and nothing quasi-polynomial.
+
+*Heuristic remark (not proved).* The returns in item 1 can be made less local. For $n$ qubits, the coherent path $|0^n\rangle\to|{+}0^{n-1}\rangle\to\dots\to|{+}^n\rangle\to|x_1{+}^{n-1}\rangle\to\dots\to|x\rangle$ (rotate each qubit to $X$, then each back to $Z$ with label $x_u$) has $D(\Lambda_s,\Lambda_{n+u})=\min(s,u)+n-\max(s,u)$, so it is geodesic on every segment of length at most $n$; it realizes any label jump in $2n$ steps. So universality should survive with $n$-locally geodesic walks, and then only the far-pair term of [[S46060]](2) separates good walks from universal ones. I have not checked the junctions between consecutive pieces, so this is not claimed.
+
+### 2. Commuting corrections are free
+
+For an isotropic $H\le\mathbb F_2^{2n}$ and a Lagrangian $L$ put $\bar L=(L\cap H^\perp)+H$, the *reduction of $L$ by $H$*.
+
+#### Lemma 4a (reduction)
+
+1. $\bar L$ is a Lagrangian containing $H$.
+2. $D(\bar L,\bar L')\le D(L,L')$ for all Lagrangians $L,L'$.
+
+*Proof.* 1. $H\subseteq H^\perp$, $L\cap H^\perp$ is isotropic and orthogonal to $H$, so $\bar L$ is isotropic. Put $h=\dim H$. Since $(L\cap H^\perp)^\perp=L^\perp+H=L+H$ has dimension $n+h-\dim(L\cap H)$, $\dim(L\cap H^\perp)=n-h+\dim(L\cap H)$. As $(L\cap H^\perp)\cap H=L\cap H$, $\dim\bar L=n-h+\dim(L\cap H)+h-\dim(L\cap H)=n$.
+2. $\bar L\cap\bar L'\supseteq(L\cap L'\cap H^\perp)+H$, of dimension $\dim(L\cap L'\cap H^\perp)+h-\dim(L\cap L'\cap H)$. The map $f:L\cap L'\to H^*$, $f(v)=\omega(v,\cdot)|_H$, has kernel $L\cap L'\cap H^\perp$, and its image kills $(L\cap H)+(L'\cap H)$ (isotropy of $L$ and of $L'$), so $\mathrm{rank}f\le h-\dim((L\cap H)+(L'\cap H))\le h-\dim(L\cap L'\cap H)$. Hence $\dim(L\cap L'\cap H^\perp)\ge\dim(L\cap L')-h+\dim(L\cap L'\cap H)$ and $\dim(\bar L\cap\bar L')\ge\dim(L\cap L')$. $\square$
+
+#### Theorem 4 (corrections in a commuting isotropic group)
+
+Let $\phi_0,\dots,\phi_k$ be a rotation walk with signed Paulis $P_t$ (vectors $p_t$) and Lagrangians $L_t$. Let $H$ be isotropic with every $p_t\in H^\perp$, and let $\psi_t=c_tW(r_t)\phi_t$ with $r_t\in H$, $|c_t|=1$. (Every corrected walk $\psi_{t+1}=Q_tR_{P_t}\psi_t$ whose correction vectors $q_t$ lie in an isotropic $H$ with all $p_t\in H^\perp$ has this form: each $Q_t$ commutes with each $R_{P_s}$, so $\psi_t=Q_{t-1}\cdots Q_0\phi_t$.) Let $\bar L_t$ be the reduction of $L_t$ by $H$. Then:
+1. There are $2^a$ rotation walks $\hat\phi^{(\chi)}$, $a=h-\dim(L_0\cap H)$, each with the same signed Paulis $P_t$ and with Lagrangians exactly $\bar L_0,\dots,\bar L_k$, and weights $\nu_\chi>0$ with $\sum_\chi\nu_\chi^2=1$, such that $G^\psi=\sum_\chi\nu_\chi^2D_\chi^*\hat G^{(\chi)}D_\chi$ with $D_\chi$ diagonal unitary and $\hat G^{(\chi)}$ the Gram matrix of $\hat\phi^{(\chi)}$. Hence every eigenvalue of $G^\psi$ lies in $[\min_\chi\lambda_{\min}(\hat G^{(\chi)}),\max_\chi\lambda_{\max}(\hat G^{(\chi)})]$.
+2. Let $\tau\ge0$ with $D(\bar L_i,\bar L_j)=|i-j|$ whenever $|i-j|\le\tau$. Then every eigenvalue of $G^\psi$ lies in $[3-2\sqrt2-\bar\varepsilon,\,3+2\sqrt2+\bar\varepsilon]$, $\bar\varepsilon=(4+2\sqrt2)2^{-(\tau+1)/2}+\max_i\sum_{|j-i|>\tau}2^{-D(\bar L_i,\bar L_j)/2}$. In particular $(\psi_t)$ is its own frame, of $k+1$ states, with that window.
+3. The hypothesis of 2 implies the same hypothesis for the $L_t$ (Lemma 4a(2) and $D(L_i,L_j)\le|i-j|$), and the far term of $\bar\varepsilon$ is at least the corresponding term for the $L_t$; so 2 is [[S46060]](2) (row-sum form) for the reduced walk, extended to all such corrections.
+
+*Proof.* **Group and sectors.** Let $h_1,\dots,h_h$ be a basis of $H$ and $g_l=W(h_l)$: Hermitian, $g_l^2=I$, pairwise commuting ($H$ isotropic). $\mathcal H=\{g^e=\prod_lg_l^{e_l}:e\in\mathbb F_2^h\}$ is an abelian group of $2^h$ Hermitian involutions, and $g^e$ has vector $\sum e_lh_l$, so $g^e\ne\pm I$ for $e\ne0$. For $r\in H$, $W(r)$ is a unit scalar times the element of $\mathcal H$ with vector $r$; absorbing the scalar into $c_t$, write $\psi_t=c_tg_t\phi_t$, $g_t\in\mathcal H$. For $\chi\in\{\pm1\}^h$ put $\Pi_\chi=\prod_l\frac12(I+\chi_lg_l)$: orthogonal projections, $\sum_\chi\Pi_\chi=I$, $\Pi_\chi\Pi_{\chi'}=0$ for $\chi\ne\chi'$, and $g^e\Pi_\chi=\chi(e)\Pi_\chi$ with $\chi(e)=\prod_l\chi_l^{e_l}\in\{\pm1\}$.
+**The walk commutes with the sectors.** $p_t\in H^\perp$ means $P_t$ commutes with every $g_l$, so $R_{P_t}$ commutes with every $\Pi_\chi$. Hence $\Pi_\chi\phi_t=R_{P_{t-1}}\cdots R_{P_0}\Pi_\chi\phi_0$ and $\nu_\chi:=\|\Pi_\chi\phi_t\|=\|\Pi_\chi\phi_0\|$ for all $t$.
+**Which sectors.** $\nu_\chi^2=\langle\phi_0,\Pi_\chi\phi_0\rangle=2^{-h}\sum_e\chi(e)\langle\phi_0,g^e\phi_0\rangle$. By (F2) the term vanishes unless the vector of $g^e$ lies in $L_0\cap H$; those $e$ form a subgroup $E_0$ of size $2^{h-a}$, on which $g^e\phi_0=\sigma(e)\phi_0$ with $\sigma$ a character. So $\nu_\chi^2=2^{-a}$ if $\chi|_{E_0}=\sigma$ ($2^a$ characters) and $0$ otherwise; $\sum_\chi\nu_\chi^2=1$.
+**The sector walks.** For $\nu_\chi>0$ put $\hat\phi^{(\chi)}_t=\Pi_\chi\phi_t/\nu_\chi$, a unit vector with $\hat\phi^{(\chi)}_{t+1}=R_{P_t}\hat\phi^{(\chi)}_t$. It is fixed by $\chi_lg_l$ for every $l$, and by every signed stabilizer $g$ of $\phi_t$ whose vector lies in $L_t\cap H^\perp$ (such $g$ commutes with $\Pi_\chi$). These generate an abelian group of signed Paulis fixing a nonzero vector (so not containing $-I$) whose vector space is $\bar L_t$, of dimension $n$ by Lemma 4a; so $\hat\phi^{(\chi)}_t$ is the unique (up to phase) stabilizer state of that group, a unit stabilizer state with Lagrangian $\bar L_t$. Thus $\hat\phi^{(\chi)}$ is a rotation walk with Lagrangians $\bar L_t$.
+**Gram.** Using $g_i^\dagger=g_i$ and that $g_i,g_j$ commute with $\Pi_\chi$:
+$$G^\psi_{ij}=\bar c_ic_j\langle\phi_i,g_ig_j\phi_j\rangle=\bar c_ic_j\sum_\chi\langle\Pi_\chi\phi_i,g_ig_j\Pi_\chi\phi_j\rangle=\sum_{\nu_\chi>0}\nu_\chi^2\,\overline{d_{\chi,i}}\,d_{\chi,j}\,\hat G^{(\chi)}_{ij},$$
+with $d_{\chi,t}=c_t\chi(g_t)$ (here $\chi(g_t)$ is $\chi(e)$ for $g_t=g^e$; it is real). This is item 1 with $D_\chi=\mathrm{diag}(d_{\chi,t})$. For $x\in\mathbb C^{k+1}$, $x^*G^\psi x=\sum\nu_\chi^2(D_\chi x)^*\hat G^{(\chi)}(D_\chi x)$ and $\|D_\chi x\|=\|x\|$, which gives the eigenvalue range.
+**Item 2.** Each $\hat\phi^{(\chi)}$ is a rotation walk with Lagrangians $\bar L_t$, so [[S46060]](2), with the row-sum choice in its $\varepsilon$ (which depends only on the Lagrangians), places the spectrum of every $\hat G^{(\chi)}$ in the stated interval. Item 1 transfers it to $G^\psi$. Item 3 was shown with the statement. $\square$
+
+*Remarks.*
+- The frame is the list itself; no factor $2^h$ is paid, and $h$ may be as large as $n$.
+- Without corrections ($r_t=0$) and $H=0$ this is [[S46060]](2) (row-sum form). With $H\subseteq L_0$ and $p_t\in H^\perp$, every $T_{p_t}$ fixes $H$ pointwise, so $H\subseteq L_t$ for all $t$, $\bar L_t=L_t$, and the corrections are phases ($a=0$).
+- Ancilla example: $n'+1$ qubits, $H=\langle z_{\rm anc}\rangle$, a walk $\phi'_t$ on the first $n'$ qubits and $\phi_t=\phi'_t\otimes|+\rangle$. Then $\psi_t=\phi'_t\otimes|\sigma_t\rangle$ with arbitrary signs $\sigma_t\in\{+,-\}$, $a=1$, both sector walks are $\phi'_t\otimes|0\rangle$, $\phi'_t\otimes|1\rangle$ with Gram $G'$, and item 1 reads $G^\psi=\frac12(G'+SG'S)$, $S=\mathrm{diag}(\sigma_t)$, i.e. $G^\psi_{ij}=G'_{ij}[\sigma_i=\sigma_j]$, as a direct computation gives.
+
+### 3. What breaks: anticommuting corrections, and returns
+
+#### Proposition 5 (a corrected walk on one geodesic chain that is not its own frame)
+
+Let $1\le m\le n$. Put $\theta_j=|{+}\rangle^{\otimes j}|0\rangle^{\otimes(n-j)}$ for $0\le j\le m$, and
+$$\psi_s=|{+}\rangle^{\otimes s}|1\rangle|0\rangle^{\otimes(n-s-1)}\ (0\le s\le m-1),\qquad\psi_m=\theta_m .$$
+1. $(\psi_t)$ is a corrected walk: $\psi_{s+1}=Q_sR_{Y_{s+1}}\psi_s$ with $Q_s=-Z_{s+1}X_{s+2}$ for $s\le m-2$ and $Q_{m-1}=-Z_m$. Equivalently $\psi_t=W(r_t)\theta_t$ with $r_t=x_{t+1}$ ($t<m$), $r_m=0$, where $(\theta_t)$ is the uncorrected walk $\theta_{t+1}=R_{Y_{t+1}}\theta_t$: the corrections lie in the isotropic $H=\langle x_1,\dots,x_m\rangle$, and each axis $y_{t+1}$ anticommutes with $x_{t+1}\in H$.
+2. $L_{\psi_t}=\langle X_1,\dots,X_t,Z_{t+1},\dots,Z_n\rangle$, so $D(L_i,L_j)=|i-j|$ for all $i,j$: one geodesic chain, every segment geodesic.
+3. $\langle\psi_s,\psi_{s'}\rangle=0$ for $s\ne s'<m$, $\langle\psi_s,\psi_m\rangle=2^{-(m-s)/2}$, and $\lambda_{\min}(G^\psi)=1-\sqrt{1-2^{-m}}\in[2^{-m-1},2^{-m}]$, $\lambda_{\max}=1+\sqrt{1-2^{-m}}$.
+4. $U=\{\psi_0,\dots,\psi_{m-1},|0^n\rangle\}$ is an orthonormal frame: $\psi_m=\sum_{s<m}2^{-(m-s)/2}\psi_s+2^{-m/2}|0^n\rangle$.
+5. The rotation walk of $3m+1$ states $\psi_s,\ R_{Y_{s+1}}\psi_s,\ R_{V_s}R_{Y_{s+1}}\psi_s,\ R_{V_s}^2R_{Y_{s+1}}\psi_s,\dots$ with $V_s=Z_{s+1}X_{s+2}$ ($s\le m-2$), $V_{m-1}=Z_m$ (each block of three steps continuing from the phase multiple of $\psi_{s+1}$ just reached) contains every $\psi_t$ up to a phase, has every step of distance $1$ with overlap of modulus $2^{-1/2}$, returns ($L_{s+1},T_{v_s}L_{s+1},L_{s+1}$), has $\lambda_{\min}\le2^{-m}$, and has the same orthonormal frame $U$ (its span has dimension $m+1$).
+
+*Proof.* 1. $R_Y=\frac1{\sqrt2}\begin{pmatrix}1&-1\\1&1\end{pmatrix}$ maps $|0\rangle\mapsto|{+}\rangle$, $|1\rangle\mapsto-|{-}\rangle$. So $R_{Y_{s+1}}\psi_s=-|{+}\rangle^{\otimes s}|{-}\rangle|0\rangle^{\otimes(n-s-1)}$; $Z_{s+1}$ turns $|{-}\rangle$ into $|{+}\rangle$ and $X_{s+2}$ turns the $|0\rangle$ on qubit $s+2\le m$ into $|1\rangle$; with the sign of $Q_s$ this is $\psi_{s+1}$. Same for $s=m-1$ without $X_{s+2}$. Also $\theta_{t+1}=R_{Y_{t+1}}\theta_t$, and $\psi_t=X_{t+1}\theta_t$ for $t<m$; $W(x_{t+1})=X_{t+1}$.
+2. $|{+}\rangle$, $|0\rangle$, $|1\rangle$ have stabilizers $X$, $Z$, $-Z$. The Lagrangians are the flag Lagrangians, and qubitwise comparison gives $D=|i-j|$.
+3. For $s<s'<m$, qubit $s'+1\le m\le n$ is $|0\rangle$ in $\psi_s$ (as $s'+1>s+1$) and $|1\rangle$ in $\psi_{s'}$. For $s<m$: qubits $\le s$ give $\langle{+}|{+}\rangle=1$, qubit $s+1$ gives $\langle1|{+}\rangle$, qubits $s+2,\dots,m$ give $\langle0|{+}\rangle$, the rest $1$; product $2^{-(m-s)/2}$. So $G=I+ve_m^*+e_mv^*$ with $v_s=2^{-(m-s)/2}$, $v_m=0$, $\|v\|^2=\sum_{d=1}^m2^{-d}=1-2^{-m}$. On $\mathrm{span}\{v,e_m\}$, $G$ acts as $\begin{pmatrix}1&\|v\|\\\|v\|&1\end{pmatrix}$, and as $I$ on the complement. Finally $x/2\le1-\sqrt{1-x}\le x$ for $x\in[0,1]$. For comparison, $\langle\theta_i,\theta_j\rangle=\langle0|{+}\rangle^{|i-j|}=2^{-|i-j|/2}$, so the uncorrected walk $(\theta_t)$ has the Kac–Murdock–Szegő Gram matrix and spectrum in $[3-2\sqrt2,3+2\sqrt2]$ (Lemma 3 of [[S46060]]'s proof).
+4. Orthonormality as in 3, plus $\langle0^n|\psi_s\rangle=\langle0|1\rangle=0$ on qubit $s+1$. Writing the $|{+}\rangle$ on qubit $j$ of $\theta_j$ as $2^{-1/2}(|0\rangle+|1\rangle)$ gives $\theta_j=2^{-1/2}\theta_{j-1}+2^{-1/2}\psi_{j-1}$; iterate from $j=m$ to $j=1$.
+5. $V_s=W(v_s)$ with $v_s=z_{s+1}+x_{s+2}$ (no common ones), Hermitian. $R_{V_s}^2R_{Y_{s+1}}\psi_s=-iV_sR_{Y_{s+1}}\psi_s=i\psi_{s+1}$ by (F4) and 1, since $-Q_s=V_s$. Steps: $y_{s+1}\notin L_{\psi_s}$ (it anticommutes with $Z_{s+1}$); $R_{Y_{s+1}}\psi_s$ has Lagrangian $L_{s+1}$, and $v_s\notin L_{s+1}$ (anticommutes with $X_{s+1}$), and $v_s\notin T_{v_s}L_{s+1}$ as in Theorem 3. So all steps have distance $1$ and overlap modulus $2^{-1/2}$ (Theorem 3, proof of 1). The Gram submatrix on the states $\psi_t$ is $\Omega^*G^\psi\Omega$ with $\Omega$ diagonal unitary, and by Cauchy interlacing $\lambda_{\min}$ of the whole Gram is at most that of the submatrix. Span: $R_{Y_{s+1}}\psi_s=-|{+}\rangle^{\otimes s}|{-}\rangle|0\rangle^{\otimes(n-s-1)}=-2^{-1/2}(\theta_s-\psi_s)$; $R_{V_s}$ of it is a combination of it and $V_s$ of it, a multiple of $\psi_{s+1}$; and each $\theta_s$ lies in $\mathrm{span}\,U$ by the recursion of 4. $\square$
+
+*What Proposition 5 shows.*
+- Theorem 4 needs $p_t\in H^\perp$: here $H$ is isotropic, the corrections lie in $H$, every segment is geodesic, and only the commutation fails; the list's own floor drops to $2^{-m-1}$ with $k=m+1$ states. The reductions $\bar L_t=\langle X_1,\dots,X_m,Z_{m+1},\dots,Z_n\rangle$ are all equal, so the hypothesis of Theorem 4(2) would fail for every $\tau\ge1$ as well.
+- The mechanism of [[S46060]] (the list is its own frame) does not extend to corrected walks, even on one geodesic chain. Frames different from the list are needed; here [[S45220]] (and the explicit $U$) supply them.
+- Coherent returning walks can be exponentially ill-conditioned ($\lambda_{\min}\le2^{-(K-1)/3}$ for $K=3m+1$ states) and still have orthonormal frames. Ill-conditioning alone is not evidence against S45301; an adversary needs large extent in a low-dimensional span, and by Theorem 3 any such walk comes from a list adversary.
+
+#### Structure on geodesic windows (remark, proved here, not carded)
+
+If $L_i,\dots,L_j$ is a geodesic chain with unit steps, a Clifford maps it to the flag $\langle X_1,\dots,X_s,Z_{s+1},\dots,Z_n\rangle$, $0\le s\le j-i$ (Theorem 3, proof of 1, applied to $L_i,L_j$; a unit-step geodesic from $L_i$ to $L_j$ is a maximal flag in the interval, and [[S45220]](1),(2) give the adapted basis). Then $\psi_{i+s}$ is, up to phase, $\bigotimes_{u\le s}|\beta^{(s)}_u\rangle\otimes\bigotimes_{u>s}|\alpha^{(s)}_u\rangle$ with $X$-labels $\beta\in\{{+},{-}\}$ and $Z$-labels $\alpha\in\{0,1\}$. An uncorrected walk keeps every label fixed in time; corrections flip labels. Qubitwise: for $s<s'<s''$, if $G_{ss'}\ne0$ and $G_{s's''}\ne0$ then $G_{ss''}=G_{ss'}G_{s's''}$ (with these product phases). So the support relation $s\sim s'$ ($G_{ss'}\ne0$) is transitive along increasing triples. Whether it obeys other constraints I have not settled; Proposition 5 realizes the star pattern ($s\sim m$ for all $s$, no other relations), which already gives an exponentially small floor. A frame theorem for corrected drifting walks must therefore build frames window by window (where [[S45220]] applies) and glue across windows; the gluing is what remains open, because adjacent windows are close.
+
+### 4. Small cases by hand
+
+- *Lemma 1, $n=1$*: checked above ($p=y$; $R_{\pm Y}|0\rangle=|{\pm}\rangle$).
+- *Theorem 3, $n=1$, $k=2$*: $|0\rangle,|1\rangle$; same Lagrangian, $r=x$; walk $|0\rangle$, $R_X|0\rangle=2^{-1/2}(|0\rangle-i|1\rangle)$, $R_X^2|0\rangle=-i|1\rangle$; $K=2\le3$.
+- *Theorem 3, $n=2$*: $s_1=|00\rangle$, $s_2=|{+}{-}\rangle$, $d=2$. Steps $p=y_1$: $|{+}0\rangle$; $p=y_2$: $b=|{+}{+}\rangle$; $s_2=Z_2b$, $r=z_2\notin\langle x_1,x_2\rangle$; then $R_{Z_2}b=|{+}\rangle\otimes2^{-1/2}(|{+}\rangle-i|{-}\rangle)$ (a $Y_2$ eigenstate) and $R_{Z_2}^2b=-i|{+}{-}\rangle$. $K=4=(k-1)(n+2)$: the bound is attained.
+- *Theorem 4*: the ancilla example in its remarks, checked entrywise.
+- *Proposition 5, $m=1$*: $\psi_0=|1\rangle|0\cdots\rangle$, $\psi_1=|{+}\rangle|0\cdots\rangle$, Gram eigenvalues $1\pm2^{-1/2}$; $\lambda_{\min}=0.293\in[\frac14,\frac12]$.
+- *Proposition 5, $m=n=2$*: $\psi_0=|10\rangle$, $\psi_1=|{+}1\rangle$, $\psi_2=|{+}{+}\rangle$; overlaps $0$, $\frac12$, $2^{-1/2}$; $\|v\|^2=\frac34$, $\lambda_{\min}=1-\frac{\sqrt3}2\approx0.134\in[\frac18,\frac14]$; $\psi_2=2^{-1/2}\psi_1+\frac12\psi_0+\frac12|00\rangle$ (expand: $|{+}{+}\rangle=\frac12(|00\rangle+|01\rangle+|10\rangle+|11\rangle)$, and $2^{-1/2}|{+}1\rangle=\frac12(|01\rangle+|11\rangle)$). Corrections: $R_{Y_1}|10\rangle=-|{-}0\rangle$, $-Z_1X_2$ gives $|{+}1\rangle$; $R_{Y_2}|{+}1\rangle=-|{+}{-}\rangle$, $-Z_2$ gives $|{+}{+}\rangle$.
+
+### Proposed cards
+
+#### S47021 - Every stabilizer list is, up to phases, a sublist of a coherent Pauli-rotation walk of at most 1 + (k-1)(n+2) states; coherent distance-one chains are signed rotation walks; so frames for rotation walks (returning, uncorrected) are as strong as HF_qp
+
+- kind: theorem
+- uses: [S0001, S44620, S45220, S45300, S46060]
+- related: [S45301, S44101, S45700, S45701, S45980, S45420]
+- proofs: `attacks/auto-S45301-drifting-chains/README.md#1-steps-of-distance-one-and-universality-of-walks`
+
+**Statement.** For $a,b\in\mathbb F_2^n$ let $W(a,b)=i^{a\cdot b}Z(a)X(b)$; a signed Pauli is $P=\pm W(p)$ with vector $p\in\mathbb F_2^{2n}$, and $R_P=(I-iP)/\sqrt2$. A rotation walk is a list $\psi_0,\dots,\psi_K$ with $\psi_0$ a unit stabilizer state and $\psi_{t+1}=R_{P_t}\psi_t$ for signed Paulis $P_t$. Let $L_\phi$ be the stabilizer group modulo phases of a unit stabilizer state $\phi$, a Lagrangian ([[S44620]]), $L_t=L_{\psi_t}$, and $D(\Lambda,\Lambda')=n-\dim(\Lambda\cap\Lambda')$. A frame of a list $X$ is a list $U$ of unit stabilizer states with $\mathrm{span}\,X\subseteq\mathrm{span}\,U$.
+1. If $\psi,\psi'$ are unit stabilizer states with $D(L_\psi,L_{\psi'})\le1$ and $\langle\psi,\psi'\rangle\ne0$, then $\psi'=\omega R_P\psi$ for a signed Pauli $P$ and a unit scalar $\omega$. Hence every list $\psi_0,\dots,\psi_k$ of unit stabilizer states with $D(L_t,L_{t+1})\le1$ and $\langle\psi_t,\psi_{t+1}\rangle\ne0$ for all $t$ is $\psi_t=\omega_t\phi_t$ with $(\phi_t)$ a rotation walk, $\phi_0=\psi_0$, and unit scalars $\omega_t$.
+2. For all $n,k\ge1$ and unit stabilizer states $s_1,\dots,s_k$ on $n$ qubits there are a rotation walk $\psi_0,\dots,\psi_K$ on $n$ qubits with $K\le(k-1)(n+2)$, indices $0=t_1\le\dots\le t_k\le K$ and unit scalars $\omega_i$ with $s_i=\omega_i\psi_{t_i}$; moreover every step has $D(L_t,L_{t+1})=1$ and $|\langle\psi_t,\psi_{t+1}\rangle|=2^{-1/2}$.
+3. If $Q_0,\dots,Q_{k-1}$ are Paulis (with any unit scalar factors) and $\psi_{t+1}=Q_tR_{P_t}\psi_t$, then each $\psi_t$ is a unit scalar times $\phi_{3t}$, where $(\phi_s)_{s\le3k}$ is the rotation walk with $\phi_0=\psi_0$ and steps $R_{P_t},R_{Q'_t},R_{Q'_t}$, $Q'_t=W(q_t)$ for the vector $q_t$ of $Q_t$.
+4. Every list of unit stabilizer states whose consecutive members have $D\le1$ (in particular every rotation walk) is $\tau$-cohesive in the sense of [[S45300]] for every $\tau>1$.
+5. Consequently, for every $n,k\ge1$, every $F$ and every interval $\mathcal W$: if every rotation walk of at most $1+(k-1)(n+2)$ states on $n$ qubits has a frame of at most $F$ states with all Gram eigenvalues in $\mathcal W$, then every list of $k$ unit stabilizer states on $n$ qubits has such a frame.
+
+**Description.** Item 1 is Lemma 1 and Proposition 2 (the two non-orthogonal neighbours of $\psi$ in the basis of $L'$ are $R_{\pm P}\psi$, $p=x+y$); so [[S46060]](1),(2) cover every coherent distance-one chain, and Pauli corrections matter only at jumps (orthogonal consecutive states). Item 2 joins consecutive states by a unit-step geodesic of Lagrangians ([[S45220]](1)) and a label jump $b\to W(r)b$ realized as $R_{W(r)}^2=-iW(r)$, a return $L',T_r(L'),L'$. With items 4, 5 and [[S45701]]: S45301 restricted to rotation walks implies HF_qp^n ([[S45700]]) with $(C,b)=(3^aA,a)$, hence HF_qp ([[S44101]]), which is all S45301 is used for ([[S45302]]); in floor form, frames for all rotation walks are equivalent to HF_qp^n; no bound on the group generated by running Paulis (rank $0$ is universal) and no walk-specific argument for returns can be weaker than HF_qp. A walk adversary exists iff a list adversary does (with walk length about $n+2$ times the list length).
+
+#### S47022 - Pauli-corrected rotation walks whose corrections lie in an isotropic H commuting with every rotation axis are convex mixes of rotation walks with the reduced Lagrangians (L cap H-perp) + H, so they keep the Kac-Murdock-Szego window of S46060 computed from the reduced Lagrangians; reduction by H is 1-Lipschitz
+
+- kind: theorem
+- uses: [S0001, S44620, S46060]
+- related: [S45301, S44101, S47021, S47023, S45860]
+- proofs: `attacks/auto-S45301-drifting-chains/README.md#2-commuting-corrections-are-free`
+
+**Statement.** Notation of [[S46060]]: $W(a,b)=i^{a\cdot b}Z(a)X(b)$, signed Paulis $P=\pm W(p)$, $R_P=(I-iP)/\sqrt2$, rotation walks $\phi_{t+1}=R_{P_t}\phi_t$ from a unit stabilizer state $\phi_0$, $L_t$ the Lagrangian of $\phi_t$ ([[S44620]]), $D(\Lambda,\Lambda')=n-\dim(\Lambda\cap\Lambda')$, $\omega$ the symplectic form. For an isotropic subspace $H\le\mathbb F_2^{2n}$ and a Lagrangian $L$ put $\bar L=(L\cap H^\perp)+H$.
+1. $\bar L$ is a Lagrangian, and $D(\bar L,\bar L')\le D(L,L')$ for all Lagrangians $L,L'$.
+2. Let $\phi_0,\dots,\phi_k$ be a rotation walk with vectors $p_t$, let $H$ be isotropic with $p_t\in H^\perp$ for all $t$, and let $\psi_t=c_tW(r_t)\phi_t$ with $r_t\in H$ and $|c_t|=1$. (Every walk $\psi_{t+1}=Q_tR_{P_t}\psi_t$ with Paulis $Q_t$ whose vectors lie in such an $H$ has this form.) Let $a=\dim H-\dim(L_0\cap H)$. There are $2^a$ rotation walks $\hat\phi^{(\chi)}_0,\dots,\hat\phi^{(\chi)}_k$, each with steps $R_{P_t}$ and Lagrangians $\bar L_0,\dots,\bar L_k$, and diagonal unitaries $D_\chi$, with $G^\psi=2^{-a}\sum_\chi D_\chi^*\hat G^{(\chi)}D_\chi$, where $G^\psi$, $\hat G^{(\chi)}$ are the Gram matrices. Hence every eigenvalue of $G^\psi$ lies between $\min_\chi\lambda_{\min}(\hat G^{(\chi)})$ and $\max_\chi\lambda_{\max}(\hat G^{(\chi)})$.
+3. If moreover $\tau\ge0$ and $D(\bar L_i,\bar L_j)=|i-j|$ whenever $|i-j|\le\tau$, then every eigenvalue of $G^\psi$ lies in $[3-2\sqrt2-\bar\varepsilon,\,3+2\sqrt2+\bar\varepsilon]$ with $\bar\varepsilon=(4+2\sqrt2)2^{-(\tau+1)/2}+\max_i\sum_{|j-i|>\tau}2^{-D(\bar L_i,\bar L_j)/2}$.
+
+**Description.** Proof: the sector projections $\Pi_\chi$ of $H$ commute with every $R_{P_t}$, have constant weight $2^{-a}$ or $0$ along the walk, and turn each $\phi_t$ into a stabilizer state with Lagrangian $\bar L_t$; the corrections act on sector $\chi$ as the signs $\chi(r_t)$. Item 3 is [[S46060]](2) (row-sum form) applied in each sector. The list is its own frame; no factor $2^{\dim H}$. The hypothesis $p_t\in H^\perp$ cannot be dropped, even for isotropic $H$ on one geodesic chain ([[S47023]]).
+
+#### S47023 - Barrier: a Pauli-corrected rotation walk of m+1 product states on one geodesic chain, with corrections in an isotropic group anticommuting with the axes, has Gram floor 1 - sqrt(1 - 2^(-m)) < 2^(-m), and a coherent returning rotation walk of 3m+1 states containing it has floor at most 2^(-m); both have orthonormal frames of m+1 states
+
+- kind: theorem (barrier)
+- uses: [S0001, S44620, S46060]
+- related: [S47021, S47022, S45301, S45220, S44101]
+- proofs: `attacks/auto-S45301-drifting-chains/README.md#3-what-breaks-anticommuting-corrections-and-returns`
+
+**Statement.** Let $1\le m\le n$, $R_P=(I-iP)/\sqrt2$, and on $n$ qubits put $\theta_j=|{+}\rangle^{\otimes j}|0\rangle^{\otimes(n-j)}$ ($0\le j\le m$), $\psi_s=|{+}\rangle^{\otimes s}|1\rangle|0\rangle^{\otimes(n-s-1)}$ ($0\le s\le m-1$) and $\psi_m=\theta_m$.
+1. $\psi_{s+1}=Q_sR_{Y_{s+1}}\psi_s$ with $Q_s=-Z_{s+1}X_{s+2}$ for $s\le m-2$ and $Q_{m-1}=-Z_m$; and $\psi_t=X_{t+1}\theta_t$ ($t<m$), where $\theta_{t+1}=R_{Y_{t+1}}\theta_t$. The stabilizer Lagrangian of $\psi_t$ is $\langle X_1,\dots,X_t,Z_{t+1},\dots,Z_n\rangle$, so $D(L_{\psi_i},L_{\psi_j})=|i-j|$ for all $i,j\le m$.
+2. The Gram matrix of $\psi_0,\dots,\psi_m$ has smallest eigenvalue $1-\sqrt{1-2^{-m}}\in[2^{-m-1},2^{-m}]$, while the Gram matrix of $\theta_0,\dots,\theta_m$ has all eigenvalues in $[3-2\sqrt2,3+2\sqrt2]$.
+3. $\{\psi_0,\dots,\psi_{m-1},|0^n\rangle\}$ is orthonormal and $\psi_m=\sum_{s<m}2^{-(m-s)/2}\psi_s+2^{-m/2}|0^n\rangle$.
+4. Let $V_s=Z_{s+1}X_{s+2}$ ($s\le m-2$), $V_{m-1}=Z_m$. The rotation walk $\phi_0=\psi_0$, $\phi_{3s+1}=R_{Y_{s+1}}\phi_{3s}$, $\phi_{3s+2}=R_{V_s}\phi_{3s+1}$, $\phi_{3s+3}=R_{V_s}\phi_{3s+2}$ ($0\le s<m$) has $\phi_{3s}=i^s\psi_s$, every step of Lagrangian distance $1$ with overlap of modulus $2^{-1/2}$, $L_{\phi_{3s+3}}=L_{\phi_{3s+1}}$, smallest Gram eigenvalue at most $2^{-m}$, and span of dimension $m+1$ equal to the span of the orthonormal list of item 3.
+
+**Description.** Proposition 5. The corrections lie in the isotropic $H=\langle x_1,\dots,x_m\rangle$, but each axis $y_{t+1}$ anticommutes with $x_{t+1}$, so [[S47022]] does not apply, and the list is not its own frame although every segment is geodesic: the mechanism of [[S46060]](2) fails for corrected walks. The support pattern is a star ($\psi_m$ meets all, the others are pairwise orthogonal). Item 4 shows that coherent walks that return can be exponentially ill-conditioned, $\lambda_{\min}\le2^{-(K-1)/3}$ with $K=3m+1$ states, and still have orthonormal frames; so ill-conditioning of a walk is no evidence against S45301, and (by [[S47021]]) only list adversaries with large extent could refute it.
+
+### Attempts
+
+One line per method, for `ledger/attempts/S45301-2026-12-07-<slug>.md` (coordinator).
+
+- **reduced** (`#1-steps-of-distance-one-and-universality-of-walks`): pushed Pauli corrections through rotations and asked for frames of walks with a small running group. Every list of $k$ states embeds, up to phases, in an uncorrected rotation walk of at most $1+(k-1)(n+2)$ states (geodesic Lagrangian path plus a label jump $R_{W(r)}^2=-iW(r)$, a return), and corrected walks embed in uncorrected walks three times longer ([[S47021]]). So S45301 for walks (any running-group rank, rank $0$ included) already implies HF_qp via [[S45700]] and [[S45701]], and in floor form frames for walks are equivalent to HF_qp^n; restricting to walks gains nothing unless a geometric hypothesis (local geodesicity, separation of far pairs) is added.
+- **partial** (`#2-commuting-corrections-are-free`): sector decomposition of an isotropic correction group $H$. When every axis commutes with $H$, the corrected walk is a convex mix of $2^a$ rotation walks with Lagrangians $(L_t\cap H^\perp)+H$, and the Kac–Murdock–Szegő window of [[S46060]](2) survives with the reduced distances ([[S47022]]); no factor $2^{\dim H}$.
+- **barrier** (`#3-what-breaks-anticommuting-corrections-and-returns`): dropping the commutation. A corrected walk of $m+1$ product states on one geodesic chain, corrections in the isotropic $\langle x_1,\dots,x_m\rangle$ anticommuting with the axes, has floor $1-\sqrt{1-2^{-m}}$; its coherent returning embedding of $3m+1$ states has floor at most $2^{-m}$; both have orthonormal frames of $m+1$ states ([[S47023]]). The list-is-its-own-frame mechanism cannot reach corrected or returning walks; frames must differ from the list.
+- **stalled** (`#structure-on-geodesic-windows-remark-proved-here-not-carded`): window-by-window frames for corrected locally geodesic walks. On a geodesic window the walk is a Clifford image of a product list with label flips ([[S45220]]) and the Gram support is transitive along increasing triples, so windows have quasi-polynomial frames; gluing adjacent windows fails because adjacent windows are at small distance and their frames are not nearly orthogonal (thickening to one Lagrangian per window gives cross blocks of norm up to $1$).
+- **stalled** (line 2, adversary search): looked for a coherent returning walk with no quasi-polynomial frame. By [[S47021]] any such walk is equivalent to a list adversary for HF_qp; the explicit ill-conditioned returning walks found ([[S47023]]) have low-dimensional spans with orthonormal frames, i.e. small extent, so they are not candidates. Known extent adversary [[S42214]] ($k^{1.263}$) transfers to walks but is polynomial.
+
+*Heuristic, not proved:* universality probably survives for $n$-locally geodesic walks (the $2n$-step label jump through the $X$ basis in Section 1), which would leave the far-pair term of [[S46060]](2) as the only separation between framed and universal walks.
+
+# 05-agent-successor
+
+## 05 — Successor of S47021: what is new after S46620 and S46582
+
+Agent B, 2026-12-07. Card S47024.
+
+The coordinator pointed out that items 1 and 2 of [[S47021]] are already on main: [[S46620]](1) is item 1 (non-orthogonal states at distance $1$ differ by $R_Q$ up to phase, and more: a commuting walk of $d$ steps at distance $d$), and [[S46620]](3) is item 2 with the better length $1+(k-1)(m+1)$ (the walk of [[S46582]] is a unit-step Lagrangian walk without the rotation form). So [[S47021]] is deprecated and S47024 keeps only what is new: Pauli-corrected walks embed in uncorrected ones, unit-step lists are cohesive, and the consequence for S45301 ([[S45301]]).
+
+Notation of [[S46620]] and [[S45300]]: $W(a,b)=i^{a\cdot b}Z(a)X(b)$ (Hermitian), $R_P=(I-iP)/\sqrt2$, rotation walks, Lagrangians $L_\phi$, $D(\Lambda,\Lambda')=n-\dim(\Lambda\cap\Lambda')$, frames, windows, $\tau$-cohesive, $\tau_k=\log_2(64k^5)$.
+
+### Item 1 (corrected walks)
+
+For a Hermitian Pauli $Q'$, $R_{Q'}^2=\frac12(I-2iQ'+(-i)^2Q'^2)=\frac12(I-2iQ'-I)=-iQ'$. If $Q_t=c_tQ'_t$ with $|c_t|=1$ and $Q'_t=W(q_t)$, then $Q_tR_{P_t}\psi_t=ic_t\,R_{Q'_t}R_{Q'_t}R_{P_t}\psi_t$. By induction on $t$, $\psi_t=\omega_t\phi_{3t}$ with $\omega_{t+1}=ic_t\omega_t$, where $\phi$ is the rotation walk with steps $R_{P_t},R_{Q'_t},R_{Q'_t}$. (Same as [[S47021]](3), `README.md#01-agent-walks` Section 1.)
+
+### Item 2 (unit-step lists are cohesive)
+
+The pairing rank of two Lagrangians is $a(L,L')=n-\dim(L\cap L')=D(L,L')$, since the radical of the pairing on $L$ is $L\cap L'^\perp=L\cap L'$. Lemma 1 of [[S45300]]: $a(K_1,K_2)\le a(K'_1,K'_2)$ when $K_i\subseteq K'_i$. Let $X=(\psi_0,\dots,\psi_K)$ with $D(L_t,L_{t+1})\le1$ and let $\mathcal P$ be a partition of $\mathcal L(X)$ with at least two classes. Some consecutive pair has $L_t\in P$, $L_{t+1}\in P'$ with $P\ne P'$ (the walk visits both classes). Then $K_P\subseteq L_t$, $K_{P'}\subseteq L_{t+1}$, so $a(K_P,K_{P'})\le D(L_t,L_{t+1})\le1<\tau$, and $\mathcal P$ is not $\tau$-far. So the only $\tau$-far partition has one class. A rotation walk has $D(L_t,L_{t+1})\le1$: $R_P$ fixes $L\cap p^\perp$ ([[S46620]], Lemma (R)).
+
+### Item 3 (walk frames give list frames)
+
+By [[S46620]](3), a list $s_1,\dots,s_k$ is, up to phases, a sublist of a rotation walk of length at most $1+(k-1)(n+1)$. A frame of the walk contains the span of the walk, hence of the $s_i$ (phases do not change spans); the window is a property of $U$ alone.
+
+### Item 4 (consequence for HF_qp^n)
+
+Let $k$ states on $n$ qubits be given and $K=1+(k-1)(n+1)\le k(n+1)\le2nk$. Then $2K\le4nk\le(2nk)^2$, so $\log_2(2K)\le2\log_2(2nk)$. By item 3 and the hypothesis, the list has a frame of at most $2^{A\log_2^a(2K)}\le2^{2^aA\log_2^a(2nk)}$ states with window $[\frac12,\frac32]$, so $\lambda_{\min}\ge\frac12\ge2^{-2^aA\log_2^a(2nk)}$ (the exponent is at least $1$ since $2nk\ge2$, $A\ge1$). This is [[S45700]] with $(C,b)=(2^aA,a)$. With [[S45701]] it gives HF_qp ([[S44101]]).
+
+The hypothesis of item 4 follows from S45301 with the same $(A,a)$: a walk of $K$ states is $\tau_K$-cohesive by item 2 ($\tau_K\ge6>1$). So S45301 restricted to rotation walks implies HF_qp, the only use of S45301 ([[S45302]]). Whether HF_qp (floor only) gives back the window $[\frac12,\frac32]$ is not claimed.

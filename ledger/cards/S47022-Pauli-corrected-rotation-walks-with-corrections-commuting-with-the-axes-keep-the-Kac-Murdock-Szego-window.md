@@ -3,16 +3,16 @@ id: S47022
 aliases: [S47022]
 kind: theorem
 title: Commuting corrections are free - Pauli-corrected rotation walks whose corrections lie in an isotropic H commuting with every rotation axis are convex mixes of rotation walks with the reduced Lagrangians (L cap H-perp) + H, so they keep the Kac-Murdock-Szego window of S46060 computed from the reduced Lagrangians; reduction by H is 1-Lipschitz
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-07
 round: attacks/auto-S45301-drifting-chains
 uses: [S0001, S44620, S46060]
 assumes: []
 concludes: []
-related: [S45301, S44101, S47021, S47023, S45860]
-proofs: [attacks/auto-S45301-drifting-chains/01-agent-walks.md]
-referees: []
+related: [S45301, S44101, S47024, S47021, S47023, S45860, S46620]
+proofs: [attacks/auto-S45301-drifting-chains/README.md#01-agent-walks]
+referees: [attacks/auto-S45301-drifting-chains/referees.md#03-referee-s47022]
 superseded_by:
 tags: [conditioning, gram, superspace, stabilizer-geometry, rotation-walk]
 lean:
@@ -32,12 +32,15 @@ What it says. Pauli corrections that commute with every rotation axis cost nothi
 
 Proof sketch. The sector projections $\Pi_\chi$ of $H$ commute with every $R_{P_t}$, have constant weight $2^{-a}$ or $0$ along the walk, and turn each $\phi_t$ into a stabilizer state with Lagrangian $\bar L_t$; the corrections act on sector $\chi$ as the signs $\chi(r_t)$. Item 3 is [[S46060]](2) (row-sum form) applied in each sector.
 
-What it does not say. The hypothesis $p_t\in H^\perp$ cannot be dropped, even for isotropic $H$ on one geodesic chain ([[S47023]]). By [[S47021]], walks in general are as hard as HF_qp, so this covers a special class only.
+What it does not say. The hypothesis $p_t\in H^\perp$ cannot be dropped, even for isotropic $H$ on one geodesic chain ([[S47023]]). By [[S46620]](3) and [[S47024]], walks in general are as hard as HF_qp, so this covers a special class only.
+
+Remarks of the referee. In item 2's parenthetical, $\psi_0$ is a unit stabilizer state and $\phi_0=\psi_0$; the diagonal unitaries are $D_\chi=\mathrm{diag}(c_t\chi(g_t))$ (proof file, Section 2); the clause naming the symplectic form $\omega$ in the notation is unused (in [[S44620]] $\omega$ denotes $e^{i\pi/4}$). Hand check by the referee at $n=2$, $H=\langle z_2\rangle$, with nontrivial corrections and $\bar L_t\ne L_t$: the sector formula reproduces the Gram matrix.
 
 ## Evidence
 
-`attacks/auto-S45301-drifting-chains/01-agent-walks.md`, Section 2 (Lemma 4a, Theorem 4) and Section 4.
+`attacks/auto-S45301-drifting-chains/README.md#01-agent-walks`, Section 2 (Lemma 4a, Theorem 4) and Section 4.
 
 ## History
 
 - 2026-12-07 created by agent B (claim PR 206) from the round's agent file 01.
+- 2026-12-07 refereed Correct with minor remarks by a fresh referee (`03-referee-S47022.md`): all three items re-derived; the 1-Lipschitz bound holds for all pairs; sector weights $2^{-a}$ or $0$ confirmed. Remarks recorded in the Description, none touching the Statement. Reference to the deprecated [[S47021]] replaced by [[S46620]] and [[S47024]].
