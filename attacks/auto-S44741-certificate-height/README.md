@@ -41,3 +41,13 @@ No BWX, HF or SPLIT variants.
 ## Log
 
 - 2026-12-07: claim opened.
+- 2026-12-07: agent 01 finished (`01-agent-height.md`). E_2 stays open, and no new weaker rung is
+  proved. Cards: S46980 (restriction plus Cramer is the local-closure test), S46981 (spark
+  limits: barrier above about $m^2\log m$ states, impossible below $m^3/\log^2m$), S46982 (lattice
+  separation bounds the distance), S46983 (question SEP_2), S46984 (SEP_2 implies E_2). Ids
+  S46985-S47019 unused. Referees 02-05 for the four proved cards.
+- 2026-12-07: referees 02-05 all Correct with minor remarks; S46980, S46981, S46982, S46984 set
+  refereed, wording fixes in Descriptions and History. The spark barrier concerns
+  quasi-polynomial families only, so the restriction-plus-Cramer attempt line is `partial`.
+- Literature: not searched in this run. The integrality and Cramer bounds are the ledger's own
+  (S41585, S44740), and Banaszczyk's transference theorem (1993) is a standard external citation.
