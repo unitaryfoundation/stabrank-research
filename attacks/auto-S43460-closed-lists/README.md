@@ -62,7 +62,30 @@ At $n=4$ the closed floor falls by a factor of about $0.6$ per added state up to
 
 **Next.** Read the near-null vectors of the best $k=10,11$ lists (their overlap pattern and Clifford type), and look for a telescoping step at overlap at most $2^{-3/2}$ that can be repeated on fresh qubits.
 
+## 04 Near-null vectors of the best lists, and a telescoping plan (run 96, notes)
+
+**Structure** (`nearnull.py`, scratchpad only, on the best $k=10,11$ lists of section 03):
+- Every nonzero overlap is $2^{-3/2}$ or $2^{-2}$ ($j\in\{3,4\}$); the rest are orthogonal. Supports have sizes $2$ to $16$.
+- The spectrum has a clear gap. At $k=10$: $\lambda_1=0.011$, $\lambda_2=0.216$. At $k=11$: $\lambda_1=0.0055$, $\lambda_2=0.210$.
+- The near-null vector is spread, with participation ratio $6.8$ of $10$ and $7.5$ of $11$. Dropping any single state leaves $\lambda_{\min}$ between $0.011$ and $0.16$. The near-dependency is collective, not carried by a small sublist.
+- By [[S43820]](3), every balanced partition then has $1/(1-c)\gtrsim0.42\,\|z_I\|^2\|z_{I^c}\|^2/\lambda_1$, about $20$ here. So case (b) fails on these lists, as the barrier predicted.
+
+**Caveat: small $n$ cannot test SPLIT.** $W=(\mathbb C^2)^{\otimes n}$ with the computational basis gives $\tau_{\rm stab}(V)\le2^n$ for every $V$. At $n=4$ case (a) holds with $\tau\le16$. The numerics only say that $W=V$ is a bad choice. A counterexample to S43460 needs closed lists with $\lambda_{\min}\le2^{-ck^{\gamma'}}$ on $n\gg k^{1/2}$ qubits, *and* no well-conditioned superspace. Neither is in sight.
+
+**A telescoping construction to test next.** The compressed chain [[S40641]] rests on the exact identity $1=\alpha\,i^{\ell}+\beta\,(-i)^{\ell}$ with $|\alpha|=|\beta|=2^{-1/2}$. It gives $\psi_{k-1}=\alpha\psi_k+\beta B_k$, and telescoping leaves the residual $\alpha^L\psi_L$. A closed analogue needs a *block identity* $1=a_0f_0+\sum_{t=1}^ra_tf_t$ on a block of $m$ fresh qubits with:
+- $f_0,\dots,f_r$ unimodular stabilizer phases and $|a_0|<1$;
+- pairwise ratios $\bar f_tf_s$ of rank at least $3$, or orthogonal but not related by a Pauli;
+- $|\mathbb E f_t|\le2^{-3/2}$.
+
+With $\psi_k=\psi_{k-1}f_0^{(k)}$ and $B_{k,t}=\psi_{k-1}f_t^{(k)}$ on block $k$, the list $\{1\}\cup\{B_{k,t}\}$ has $k=rL+1$ states and a near-null vector of norm $|a_0|^L$. Cross-block overlaps factor as products of block expectations, so they are at most $2^{-3/2}$. What must be checked:
+1. A block identity exists at $m=3$ or $4$ (a finite search over stabilizer phases).
+2. The span of $\{1,f_1,\dots,f_r\}$ on one block holds no other stabilizer ray.
+3. Closure survives the chaining. That is a statement about stabilizer states in $\sum_k\psi_{k-1}\mathrm{span}\{f^{(k)}_t\}$.
+
+If all three hold, closed lists are exponentially ill-conditioned, and S43460 then has to be decided by superspaces.
+
 ## Log
 
 - Run 94: claim opened. Closed-list search at $n\le4$: the floor falls from $0.317$ ($k=3$) to $0.027$ ($k=9$), roughly geometrically, and closure barely helps at $n=4$. A Steiner-triple family has $\lambda_{\min}\lesssim k^{-1/2}$, closure not checked. Held for run 95.
 - Run 95: longer search; at $n=4$ the closed floor falls about $0.6\times$ per state up to $k=11$ ($0.0055$). Closure excludes Pauli-related pairs and the compressed chain's steps. The route may be a refutation. Held for run 96.
+- Run 96: near-null vectors of the best lists are spread (participation about $7$), with all overlaps at $j\in\{3,4\}$. Small $n$ cannot test SPLIT, since $\tau_{\rm stab}\le2^n$. Planned a block-identity telescoping construction (section 04). Held for run 97.
