@@ -94,7 +94,7 @@ The script moves text and shifts heading levels; it changes nothing else, so a r
 
 ## Generated files
 
-`ledger/INDEX.md`, `FRONTIER.md`, `GRAPH.md`, `graph.dot`, `OBJECTS.md`, `ledger/objects/` and `ledger/dossiers/` are written by `ledger/build.py`. They change on every build, so two pull requests that both commit them always conflict. They are therefore committed by one actor only: the `ledger` workflow, which rebuilds them on `main` a few times a day. Two things follow.
+`ledger/INDEX.md`, `FRONTIER.md`, `GRAPH.md`, `graph.dot`, `OBJECTS.md`, `ledger/objects/` and `ledger/dossiers/` are written by `ledger/build.py`. They change on every build, so two pull requests that both commit them always conflict. They are therefore committed by one actor only: the `ledger` workflow, which rebuilds them on `main` twice a day. Two things follow.
 
 - **Nothing checks your pull request.** CI minutes cost money on a private repository, so there is no check on pull requests. Your own local build is the only one: run it before every commit, fix every error, and keep the generated files out of the commit with the steps below. A pull request that commits them puts every other open pull request in conflict.
 - **The generated files on `main` can be several hours old.** Before you read `FRONTIER.md`, `INDEX.md` or a dossier, in particular when you choose a card, run `uv run python ledger/build.py` in your checkout so that they describe the cards you actually have.
