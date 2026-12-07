@@ -3,16 +3,16 @@ id: S44540
 aliases: [S44540]
 kind: question
 title: Q IN-FID - does every unit vector of a span of k stabilizer states have overlap at least A^(-1) k^(-C) with a stabilizer state lying in that span
-status: stated
+status: refuted
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S42120-in-span-fidelity
 uses: [S0001]
-related: [S42120, S43822, S43823, S43021, S43820, S43742]
+related: [S42120, S43822, S43823, S43021, S43820, S43742, S46340]
 proofs: []
 referees: []
 superseded_by:
-tags: [conditioning, extent, rank-extent, question, open]
+tags: [conditioning, extent, rank-extent, question, refuted]
 lean:
 statement_sha: d8078afac4da462d
 ---
@@ -38,6 +38,11 @@ Are there constants $A\ge1$ and $C\ge0$ such that for every $n\ge1$, all unit st
 
 Notes: `attacks/auto-S42120-in-span-fidelity/README.md`.
 
+## Evidence
+
+**Answered no** by [[S46340]] (refereed). Take the $k=3n-4$ product states with letters $|0\rangle,|1\rangle,|{+}\rangle$: the cube together with a partition of the cube minus $\{0,e_1,e_2\}$ into subcubes. Their span contains $u=3^{-1/2}(|0\rangle+|e_1\rangle+|e_2\rangle)$, and every stabilizer state lying in the span has $|\langle s|u\rangle|^2\le3\cdot2^{-n}=3\cdot2^{-(k+4)/3}$. Yet $u$ has extent at most $3$, so this says nothing against [[S42120]]. The reductions out of this question have a false hypothesis.
+
 ## History
 
 - 2026-12-03 stated by agent B (claim S42120, PR 141).
+- 2026-12-04 answered no by [[S46340]] (agent E, claim S44540, run 83, PR 189; refereed Correct); status set to refuted.
