@@ -43,6 +43,26 @@ Blocks of size $t$ with pairwise intersections at most one give about $t^2/n+2^t
 2. A closure test for structured lists at $n=7,9$: stabilizer states in a small span, through the support and phase structure.
 3. If the decay is geometric in $k$ at fixed $n$, look for a family that keeps it as $n$ grows. That would make closed lists an adversary for case (a) with $W=V$.
 
+## 03 Longer search at n=4, and what closure excludes (run 95, notes)
+
+**Search** (`closed.py`, seed 5, 1500 swaps per restart, four restarts):
+
+| $k$ | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| closed | 0.317 | 0.194 | 0.131 | 0.082 | 0.050 | 0.033 | 0.021 | 0.011 | 0.0055 | 0.0072 |
+| any proposal | 0.209 | 0.159 | 0.074 | 0.069 | 0.046 | 0.033 | 0.020 | 0.0067 | 0.0039 | 0.0029 |
+
+At $n=4$ the closed floor falls by a factor of about $0.6$ per added state up to $k=11$. The value at $k=12$ only means the search found worse lists there. Closure costs at most a factor of $2$ over unrestricted proposals. The best lists are kept as indices into the enumeration of `closed.py` (deterministic order), in the scratchpad output. Whether the decay survives at large $n$ with $k\ll2^n$ is the question. At $n=4$, $k=11$ fills most of $\mathbb C^{16}$.
+
+**What closure excludes.**
+- *Pauli-related orthogonal pairs.* If $\psi\propto P\phi$ for a Hermitian Pauli $P$ that does not fix $\phi$, then $(I\pm P)\phi$ is a stabilizer state in $\mathrm{span}\{\phi,\psi\}$. So closed lists contain no such pair. In particular a list of characters $\chi_a$, or of any Pauli orbit, is never closed. Fourier-support families (bent functions against characters) are excluded.
+- *The compressed chain* [[S40641]]: $1$ and $B_1$ have overlap $|\mathbb E(-i)^{\ell_1}|=2^{-1/2}$. Closure forbids this ([[S43821]]). Its near-null vector telescopes through single-qubit steps $(-i)^\ell=\alpha+\beta(-1)^\ell$, each costing overlap $2^{-1/2}$. A closed analogue needs a telescoping step whose pairs all sit at overlap $0$ (not Pauli-related) or at most $2^{-3/2}$.
+
+**Consequence for SPLIT.** If the $n=4$ decay is real for growing $n$, closed lists are exponentially ill-conditioned. Case (a) of S43460 would then need a proper superspace $W\supsetneq V$, and case (b) is ruled out by [[S43820]] whenever the near-null vector is spread. A closed family with $\lambda_{\min}\le2^{-ck}$ and spread near-null vectors would answer S43460 in the negative, unless superspaces heal it. This would be a refutation route rather than a proof.
+
+**Next.** Read the near-null vectors of the best $k=10,11$ lists (their overlap pattern and Clifford type), and look for a telescoping step at overlap at most $2^{-3/2}$ that can be repeated on fresh qubits.
+
 ## Log
 
 - Run 94: claim opened. Closed-list search at $n\le4$: the floor falls from $0.317$ ($k=3$) to $0.027$ ($k=9$), roughly geometrically, and closure barely helps at $n=4$. A Steiner-triple family has $\lambda_{\min}\lesssim k^{-1/2}$, closure not checked. Held for run 95.
+- Run 95: longer search; at $n=4$ the closed floor falls about $0.6\times$ per state up to $k=11$ ($0.0055$). Closure excludes Pauli-related pairs and the compressed chain's steps. The route may be a refutation. Held for run 96.
