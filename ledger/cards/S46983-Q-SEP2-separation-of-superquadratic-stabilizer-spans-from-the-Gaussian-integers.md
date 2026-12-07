@@ -1,0 +1,40 @@
+---
+id: S46983
+aliases: [S46983]
+kind: question
+title: Q SEP_2 - is there eps > 0 such that every span of at most m^(2+eps) stabilizer states on m qubits lies at distance at least 2^(-m^2/2+2m) from every Gaussian-integer vector outside it
+status: stated
+priority: normal
+date: 2026-12-07
+round: attacks/auto-S44741-certificate-height
+uses: [S0001, S46982]
+assumes: []
+concludes: []
+related: [S44741, S46984, S46980, S46981, S41583]
+proofs: []
+referees: []
+superseded_by:
+tags: [approximate-rank, integrality, lattice, error-ladder, question, open]
+lean:
+statement_sha: 0d49aaa8dd347718
+---
+
+## Statement
+
+With $\mathrm{sep}(W)$ as in [[S46982]]: is there $\epsilon>0$ such that, for all sufficiently large $m$, every complex span $W$ of at most $m^{2+\epsilon}$ stabilizer states on $m$ qubits (scaled to functions with values in $\{0,\pm1,\pm i\}$) satisfies $\mathrm{sep}(W)\ge2^{-m^2/2+2m}$?
+
+## Description
+
+Why it matters. A yes answer implies E$_2$ ([[S44741]]) by [[S46984]], and the question does not mention $T$: it asks how close a polynomially generated stabilizer span can come to a Gaussian-integer point it does not contain.
+
+Known. [[S46982]](3) gives $\mathrm{sep}(W)\ge(D+1)^{-D/2}$, so the answer is yes for $D\le(1-o(1))\,m^2/(2\log_2m)$, which is the range of [[S44740]]. SEP$_2$ asks for $2^{-D^{1-\delta}}$ at $D=m^{2+\epsilon}$, i.e. that stabilizer spans are never as ill-conditioned against $\mathbb Z[i]^N$ as the worst $\{0,\pm1\}$ matrices. The circuit argument of [[S46982]](3) shows $\mathrm{sep}(W)$ is at least the least $\mathrm{sep}$ of its restrictions to circuits, so a negative answer needs ill-conditioning on circuits of size at least about $m^2/\log m$. Planted sign matrices on at most $m$ independent points are harmless.
+
+It is stronger in form than E$_2$: it covers all integer targets, stabilizer states among them. A negative answer would not refute E$_2$.
+
+## Evidence
+
+None either way beyond the Hadamard bound; `attacks/auto-S44741-certificate-height/01-agent-height.md#4-reduction-of-e_2-to-a-tau-free-separation-statement-checks-stalled-lines`.
+
+## History
+
+- 2026-12-07 stated by agent B (claim PR 205).
