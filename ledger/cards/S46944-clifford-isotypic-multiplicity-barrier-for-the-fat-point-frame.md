@@ -3,7 +3,7 @@ id: S46944
 aliases: [S46944]
 kind: proposition
 title: Clifford isotypic multiplicity barrier - the largest multiplicity of a Clifford irreducible in Sym^k(C^(2^n)) exceeds D_k 2^(-2n^2-3n), so Schur's lemma reduces the fat-point frame only to matrices of size 2^(n^(C+1)(1-o(1))) at k = n^C
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-07
 round: attacks/auto-S42205-clifford-isotypic
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S42205, S42207, S46940, S46941]
 proofs: [attacks/auto-S42205-clifford-isotypic/01-agent-frame.md#3-transfer-to-large-k-or-barrier]
-referees: []
+referees: [attacks/auto-S42205-clifford-isotypic/06-referee-S46944.md]
 superseded_by:
 tags: [polynomial-method, fat-points, spectral, clifford, barrier]
 lean:
@@ -27,7 +27,7 @@ For fixed $C>2$ and $k=\lceil n^C\rceil$, both quantities are at least $2^{n^{C+
 
 ## Description
 
-What it says. The stabilizer fat-point frame $\Sigma_{k,d}$ of [[S43540]] commutes with $\mathcal C_n$, so on each isotypic part $\tau\otimes\mathbb C^{m_\tau}$ it is $I\otimes X_\tau$ and $\lambda_{k,d}=\min_\tau\lambda^+(X_\tau)$. Exact isotypic computation works while all $m_\tau=1$ ($k\le4$, [[S46940]]), but once $k$ exceeds about $3n$ the blocks $X_\tau$ have exponential size, and at the $k$ of [[S42205]] they are larger than the number of stabilizer states. The Pauli-charge splitting of [[S46941]] divides by $2^n$ or $4^n$ only. This is the representation-side form of the commutant count met on [[S42207]].
+What it says. The stabilizer fat-point frame $\Sigma_{k,d}$ of [[S43540]] commutes with $\mathcal C_n$, so on each isotypic part $\tau\otimes\mathbb C^{m_\tau}$ it is $I\otimes X_\tau$ and $\lambda_{k,d}=\min_\tau\lambda^+(X_\tau)$. Exact isotypic computation works while all $m_\tau=1$ ($k\le4$, [[S46940]]), but once $k\ge(2+\epsilon)n$ the largest block $X_\tau$ has exponential size, and at the $k$ of [[S42205]] it is larger than the number of stabilizer states. The Pauli-charge splitting of [[S46941]] divides by $2^n$ or $4^n$ only. This is the representation-side form of the commutant count met on [[S42207]].
 
 Proof sketch. The centre $\langle e^{i\pi/4}I\rangle$ of $\mathcal C_n$ acts on $\mathrm{Sym}^k$ by one character, so every $\tau$ lies in the matching isotypic part of the regular representation, and $\sum_\tau d_\tau^2\le|\mathcal C_n|/8=4^n|\mathrm{Sp}(2n,2)|<2^{2n^2+3n}$. Then $D_k=\sum m_\tau d_\tau\le\max m_\tau\sum d_\tau^2$ and, by Cauchy-Schwarz, $D_k^2\le\sum m_\tau^2\sum d_\tau^2$. Finally $\log_2D_k\ge k(n-\log_2k)$.
 
@@ -38,3 +38,4 @@ Proof sketch. The centre $\langle e^{i\pi/4}I\rangle$ of $\mathcal C_n$ acts on 
 ## History
 
 - 2026-12-07 created by agent B (claim PR 204).
+- 2026-12-07 refereed Correct with minor remarks by a fresh referee (`06-referee-S46944.md`): the referee supplied the proof that the scalars in $\mathcal C_n$ are $\mu_8$ ($(HS)^3=e^{i\pi/4}I$); the commutant dimension is in fact $2^{2n^{C+1}(1\pm o(1))}$, so the stated lower bound is not sharp; the bound holds for any $C>1$; the Description threshold was corrected from $3n$ to $(2+\epsilon)n$, and only the largest block is shown to be large.

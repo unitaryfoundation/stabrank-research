@@ -3,7 +3,7 @@ id: S46941
 aliases: [S46941]
 kind: proposition
 title: Pauli-charge structure of the fat-point frame - for odd k every eigenvalue has multiplicity divisible by 2^n; for 4 | k the frame preserves the 4^n charge spaces of P^(x k), with the same spectrum on every nonzero charge
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-07
 round: attacks/auto-S42205-clifford-isotypic
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S42205, S46940]
 proofs: [attacks/auto-S42205-clifford-isotypic/01-agent-frame.md#1-clifford-decomposition-at-small-k]
-referees: []
+referees: [attacks/auto-S42205-clifford-isotypic/03-referee-S46941.md]
 superseded_by:
 tags: [polynomial-method, fat-points, spectral, clifford]
 lean:
@@ -40,3 +40,4 @@ Proof sketch. (1) The central element $iI$ acts by $i^k$, a faithful central cha
 ## History
 
 - 2026-12-07 created by agent B (claim PR 204).
+- 2026-12-07 refereed Correct with minor remarks by a fresh referee (`03-referee-S46941.md`): dimensions rechecked at $(n,k)=(1,4),(1,8),(2,4)$; the representation in item 1 is the defining one for $k\equiv1\pmod4$ and its conjugate for $k\equiv3\pmod4$, and the isomorphism can be taken unitary; the facts that every symplectic map lifts to a Clifford and that $\mathrm{Sp}(2n,2)$ is transitive on nonzero vectors are standard and used without citation.

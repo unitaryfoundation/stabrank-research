@@ -3,7 +3,7 @@ id: S46943
 aliases: [S46943]
 kind: proposition
 title: The fat-point frame gap is not monotone in k - at n = 1 and t = d+1 >= 11, lambda_(t+1,t-1) <= 1 - ((t-1)/2) 2^(-(t-1)/2) < 1 - 4 * 2^(-t/2) <= lambda_(t,t-1)
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-07
 round: attacks/auto-S42205-clifford-isotypic
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S42205, S43541, S46942]
 proofs: [attacks/auto-S42205-clifford-isotypic/01-agent-frame.md#3-transfer-to-large-k-or-barrier]
-referees: []
+referees: [attacks/auto-S42205-clifford-isotypic/05-referee-S46943.md]
 superseded_by:
 tags: [polynomial-method, fat-points, spectral, counterexample]
 lean:
@@ -38,3 +38,4 @@ Proof sketch. $\mathrm{Sym}^k(\mathbb C^2)$ is spin $k/2$, the six states are th
 ## History
 
 - 2026-12-07 created by agent B (claim PR 204).
+- 2026-12-07 refereed Correct with minor remarks by a fresh referee (`05-referee-S46943.md`): all steps rechecked; the largest Gershgorin row sum comes from the $|j,j-1\rangle$ rows and is $0.8415$ at $j=6$, $1.089$ at $j=5.5$, so $t\ge11$ is exactly where the argument works; neighbouring axes differ by Euler angle $\beta=\pi/2$ up to phases; at $t=12$ the bounds bracket the computed $\lambda_{13,11}=0.8125$.

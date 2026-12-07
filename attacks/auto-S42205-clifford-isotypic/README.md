@@ -33,3 +33,11 @@ on each Clifford-irreducible piece of its isotypic components.
 ## Log
 
 - 2026-12-07: claim opened.
+- 2026-12-07: agent 01 finished (`01-agent-frame.md`). S42205 stays open. Cards S46940 (exact
+  spectra for $k\le4$), S46941 (Pauli charges), S46942 (chain transfer; full $J$ incompatible with
+  DD'), S46943 (gap not monotone in $k$ at $n=1$), S46944 (isotypic multiplicity barrier).
+  Ids S46945-S46979 unused. Referees 02-06, one per card.
+- 2026-12-07: referees 03-06 Correct with minor remarks; S46941-S46944 set refereed. Referee 02
+  (S46940) was stopped by a safety classifier mid-report, with no Verdict line. Per the owner's rule
+  it was not retried or completed; the partial `02-referee-S46940.md` is left uncommitted, and
+  S46940 stays `proved`. Run stopped here pending the owner; the PR stays a draft.

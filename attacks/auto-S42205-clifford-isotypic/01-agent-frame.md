@@ -281,7 +281,8 @@ S46940-S46979 of the README; external facts E1-E3 of Section 0 are cited in each
    $\lambda_{t+1,t-1}\le1-\frac{t-1}2 2^{-(t-1)/2}<1-4\cdot2^{-t/2}\le\lambda_{t,t-1}$. Uses S43541 (Gershgorin form), S42200.
 7. **barrier** (Prop. 3.6). *Clifford isotypic multiplicities.* The largest multiplicity of a Clifford
    irreducible in $\mathrm{Sym}^k(\mathbb C^{2^n})$ exceeds $D_k2^{-2n^2-3n}$ and the commutant dimension exceeds
-   $D_k^22^{-2n^2-3n}$; at $k=\lceil n^C\rceil$ both are $2^{n^{C+1}(1-o(1))}$, so Schur's lemma reduces $\lambda_{k,d}$ only to least
+   $D_k^22^{-2n^2-3n}$; at $k=\lceil n^C\rceil$ both are at least $2^{n^{C+1}(1-o(1))}$ (the commutant is in fact
+   $2^{2n^{C+1}(1\pm o(1))}$; referee 06), so Schur's lemma reduces $\lambda_{k,d}$ only to least
    eigenvalues of matrices of that size; exact isotypic computation is confined to $k=O(n)$. Uses S42200.
 
 Stalled methods (one line each, for `ledger/attempts/S42205-2026-12-07-clifford-isotypic.md`):

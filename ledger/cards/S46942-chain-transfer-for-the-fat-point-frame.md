@@ -3,7 +3,7 @@ id: S46942
 aliases: [S46942]
 kind: proposition
 title: Chain transfer for the fat-point frame - lambda_(k,d) >= lambda_(k',d) kappa(k' -> k) with kappa supermultiplicative; lossless while J is full, and full J is incompatible with the bound of DD'
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-07
 round: attacks/auto-S42205-clifford-isotypic
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S42205, S46940, S46943]
 proofs: [attacks/auto-S42205-clifford-isotypic/01-agent-frame.md#3-transfer-to-large-k-or-barrier]
-referees: []
+referees: [attacks/auto-S42205-clifford-isotypic/04-referee-S46942.md]
 superseded_by:
 tags: [polynomial-method, fat-points, spectral]
 lean:
@@ -41,3 +41,4 @@ Proof sketch. (1) $\mathbf 1[\hat n\ge t]\ge\mathbf 1[\hat n'\ge t]$ for the com
 ## History
 
 - 2026-12-07 created by agent B (claim PR 204).
+- 2026-12-07 refereed Correct with minor remarks by a fresh referee (`04-referee-S46942.md`): operators on $\mathrm{Sym}^{k'}$ are extended by zero to the full tensor space; $P_k(s^{\otimes t}\otimes y\otimes w)=s^t\cdot P_{k-t}(y\otimes w)$ holds up to a nonzero constant, and only spans are used; $(k/N)^t=2^{-t(n-C\log_2n)+o(1)}$ when $n^C$ is not an integer, absorbed in the $O(1)$; the count of $|S_n|$ is standard.
