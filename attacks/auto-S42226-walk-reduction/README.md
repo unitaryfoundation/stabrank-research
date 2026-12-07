@@ -33,4 +33,13 @@ Prior routes not to repeat:
 
 ## Log
 
-- 2026-12-07 run 95: claimed (draft PR). Attack agent dispatched.
+- 2026-12-07 run 95: claimed (draft PR 196). Attack agent dispatched.
+- 2026-12-07 run 95: agent note `01-agent-walks`. SRE_qp is not settled. Cards:
+  - S46620: rotation-walk embedding;
+  - S46621: Q WALK_qp;
+  - S46622: reduction WALK_qp implies SRE_qp, with the constant multiplied by $4$;
+  - S46623: commuting walks are lists of full-support phases;
+  - S46624: loop formula.
+
+  Four referees dispatched (S46621 is a question card).
+- 2026-12-07 run 95: the fresh referees `02` to `05` found S46620, S46622, S46623 and S46624 Correct. The fixes are recorded in each card's History; the proof-file fixes are marked "referee 02 fix" and "referee 05 fix". S46621 stays stated. SRE_qp stays open.
