@@ -36,7 +36,7 @@ Over $m/4$ stages this gives $K\ge m^{6/5-o(1)}$.
 
 **Next.** Read [[S37384]] and [[S36372]]. Check whether the terms fixed by the block Pauli share a larger common group, and whether block reach has a capture analogue: a capture statement in place of "some term has a large block projection".
 
-## 03 Gap (G1) closes: a robust group R5 move (run 121, notes; proof below, not refereed)
+## 03 Gap (G1) closes: a robust group R5 move (run 121, notes; carded as [[S47300]] in run 122, full proof in `02-proof-S47300.md`)
 
 Notation: blocks $B_1,B_2$ of sizes $a,b$; $\psi_{a,b}=\mathbf 1_{E_a}\otimes\mathbf 1_{E_b}$ (unnormalised $W_a\otimes W_b$, $\|\psi_{a,b}\|^2=ab$); $\Pi_g=\frac12(I-g)$.
 
@@ -66,3 +66,4 @@ From $b=m$ down to $b=m/2$, the factors $\frac b{b-2}$ telescope to $2$. If ever
 
 - Run 120: claim opened (draft PR 215). Section 02 compares the exact superlinear engine at $k=2$ with the robust linear engine of S0062. Isotropic averaging extends from one term's group to any common stabilizer group of a cluster ("group kill"). Two gaps remain: (G1) one Pauli versus a group, and (G2) optimality. Next: S37384 and S36372.
 - Run 121: (G1) closes (section 03). Lemma R, a robust R5 move averaged over the common stabilizer group of a cluster, costs relative error $\frac b{b-2}(1-\beta)^{-1}$ per stage, $\beta=(D+1)2^{-D}$. By [[S37381]] the exact clusters already have $D\ge\pi_u-\mathrm{cd}_u$, so asking $D\ge2\log_2m+2$ costs only an additive $2\log_2m$. What is left is (G2), a robust closure lemma replacing [[S37383]], with normal form $v\perp\mathrm{span}\,T$. Next: card Lemma R and its descent corollary as one proved card plus a reduction, send them to a referee, and start on (G2).
+- Run 122: carded Lemma R as [[S47300]] (proof `02-proof-S47300.md`), and a fresh referee confirmed it (`03-referee-S47300.md`, Correct). There was no duplicate: no card states a robust or approximate R5 move. S47300 does not move the frontier on its own; it is the robust half of the descent. Next: (G2), the robust closure lemma, in the normal form $v\perp\mathrm{span}\,T$.
