@@ -133,3 +133,4 @@ A hard chain needs $r\gg\log L$ and forms chosen adversarially, so that the Gram
 
   A hard list must defeat HF, heavy splits and gluing at once. The certificate is a variant of SYN-16 ([[S44060]]). Next: the S40641 chain with forms in a small subspace.
 - Run 118: section 05 settles that family without numerics. If the forms span $r$ dimensions, the span lies in a code of dimension $2^r$, so $c\le\xi^r$ by [[S4550]], for every choice of forms. Above $r_0=9\log_2(2L)+14$, uniform forms in $R$ are the S40641 list on $r$ qubits, so [[S42820]]'s proof applies. A hard chain needs $r\gg\log L$ with adversarial windows. Next (last run before closing): whether such windows force a heavy Pauli.
+- Run 119: closed as attempts after six runs with no proved card and no carded reduction. Attempt lines are in `ledger/attempts/S42900-2026-12-08-auto-s42900-pauli-certificates.md`. The adversarial-window question of section 05 is left open.
