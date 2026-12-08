@@ -16,6 +16,10 @@ There is a constant $A\ge1$ such that every unit vector $|f\rangle\in(\mathbb C^
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
+- 2026-12-07 **partial** `attacks/auto-S43108-separated-renyi/README.md#01-agent-renyi`: any two stabilizer codes are a far sum after one Clifford, and $\Psi_2$ of a two-cluster sum is at least the cube-root parallel sum of the cluster moments up to $2^{-\rho/2}$, sharply ([[S46860]]); a Renyi degree $C>3$ then passes to every decomposition with a bipartition of pairing rank $O_C(\log k)$ with no loss in the constant ([[S46861]]). A minimal counterexample must be tight at every bipartition and far from orthogonal.
+- 2026-12-07 **partial** `attacks/auto-S43108-separated-renyi/README.md#01-agent-renyi`: rank three holds with $\Psi_2\ge0.00444>3^{-5}$ outside a finite residue of vectors on 8 to 11 qubits ([[S46864]]), using the explicit rank-two floor $0.05398$ ([[S46863]]). The residue is a finite block-tensor computation that was not run.
+- 2026-12-07 **stalled** `attacks/auto-S43108-separated-renyi/README.md#01-agent-renyi`: the frame inequality of [[S44140]] alone at rank three gives only $0.0017$ when one pair is at distance at most 4. The $m$-cluster bound ([[S46862]]) needs pairing rank above $2R+4\log_2m+10$, too much for rank three.
+- 2026-12-07 **stalled** `attacks/auto-S43108-separated-renyi/README.md#01-agent-renyi`: chains (consecutive terms close, no bipartition of pairing rank $\Omega(\log k)$) are not covered by [[S46861]] or [[S46862]]. No barrier was found, and the fidelity route $\Psi_2\ge F_S^4$ was not tried.
 - 2026-12-03 **stalled** `attacks/auto-S43108-low-rank-renyi-adversary/README.md`: adversary search for low-rank states with small $\Psi_2$ beyond rank 2, using exact type sums and an exact $O(k^8n)$ tensor for superpositions of product stabilizer states. - Best ratios $\log_2(1/\Psi_2)/\log_2k$: symmetric superpositions give $3.134$ at rank 3 and $2.135$ at rank 6; product superpositions give $3.3595$ at rank 3 ($n=12$) and about $3.08$ at rank 4 ($n=12$). - All of these are below the rank-2 floor $3.3997$ of [[S41480]]. No candidate against SRE_5. - Near-orthogonal decompositions are now ruled out as counterexamples: they have degree exactly 3 ([[S44140]], [[S44141]]).
 
 ### On cards one reduction away
@@ -97,6 +101,11 @@ _no live card lists it in `uses`_
 - [[S43020-polynomial-inverse-theorem-stabilizer-fidelity-at-least-a-power-of-Psi2|S43020]] **refereed** polynomial inverse theorem in Renyi form - the Weyl moment is Psi_3, and F_S(f) >= Psi_2(f)^(C_0) with an absolute constant C_0 (theorem, priority high)
 - [[S44140-frame-renyi-inequality-and-degree-3-on-near-orthogonal-spans|S44140]] **refereed** Frame Renyi inequality - Psi_2(f) >= (sum_i |<s_i|f>|^2)^4 / (k (sum_ij |<s_i|s_j>|^2)^2) for any k stabilizer states, so near-orthogonal rank-k decompositions have Psi_2 >= k^(-3)/25 (theorem)
 - [[S44141-degree-3-is-sharp-on-orthogonal-stabilizer-spans|S44141]] **refereed** Degree 3 is sharp on orthogonal spans - k^(-1/2) sum_i |i>|m_i> with m_i from k mutually unbiased stabilizer bases has rank <= k and Psi_2 <= k^(-3) + (k+1) 2^(-m) (proposition)
+- [[S46860-two-stabilizer-codes-are-a-far-sum-and-the-Renyi-moment-of-a-two-cluster-sum-is-at-least-the-cube-root-parallel-sum|S46860]] **refereed** two stabilizer codes are a far sum, and the second stabilizer Renyi moment of a two-cluster sum is at least the cube-root parallel sum (psi_g^(-1/3) + psi_h^(-1/3))^(-3) of the cluster moments up to an error 2^(-rho/2), sharply (theorem)
+- [[S46861-separated-induction-a-Renyi-degree-above-3-passes-to-decompositions-with-a-bipartition-of-logarithmic-pairing-rank-with-no-loss-in-the-constant|S46861]] **refereed** separated induction - for every Renyi degree C > 3 the bound Psi_2 >= A^(-1) chi^(-C) passes, with the same constant A, from ranks below k to any vector with a length-k decomposition having a bipartition whose hulls have pairing rank at least (2 + C/2) log2 k + (1/2) log2 A + O_C(1); minimal counterexamples are tight at every bipartition (theorem)
+- [[S46862-m-separated-stabilizer-codes-the-Renyi-moment-of-a-sum-over-m-codes-with-large-pairwise-pairing-rank|S46862]] **refereed** m separated codes - if g_a lies in a stabilizer code of dimension at most 2^R and the codes have pairwise pairing rank at least rho, then Psi_2(sum_a g_a) >= M (1 - m 2^(2R-rho) - m^2 2^(R-rho/2))_+^4 (1 + m^(4/3) 2^(2R-rho))^(-3) with M = sum_a ||g_a||^8 Psi_2(g_a/||g_a||); at rho >= 2R + 4 log2 m + 10 this is at least 0.77 times the cube-root parallel sum (theorem)
+- [[S46863-explicit-rank-two-Renyi-floor-every-vector-of-stabilizer-rank-at-most-2-has-Psi-2-at-least-0.05398|S46863]] **refereed** explicit rank-two Renyi floor - every unit vector of stabilizer rank at most 2, on any number of qubits, has Psi_2 >= (1 - 2^(-5/2))^4 / (2 (2 + 2^(-4))^2) = 0.05398 = 2^(-4.211), with a floor for each Lagrangian distance (proposition)
+- [[S46864-rank-three-Renyi-floor-outside-a-finite-residue-Psi-2-at-least-0.00444-unless-the-vector-lives-on-8-to-11-qubits|S46864]] **refereed** rank-three Renyi floor outside a finite residue - every unit vector of stabilizer rank at most 3 has Psi_2 >= 0.00444 > 3^(-5), unless it is Clifford equivalent to f' tensor |0...0> with f' of rank at most 3 on N qubits, 8 <= N <= 11; hence the rank-3 floor is at least min(0.00444, its value on at most 11 qubits) (theorem)
 
 ## Dead ends nearby
 
@@ -108,5 +117,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2533 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2561 cards
 

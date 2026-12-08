@@ -138,17 +138,21 @@ _no live card lists it in `uses`_
 - [[S44740-approximate-rank-of-T-powers-at-error-2-to-the-minus-m-to-the-B|S44740]] **refereed** approximate rank of T powers at error 2^(-m^B) - a span of R < chi(T^m) stabilizer states is at distance at least 2^(-m/2) (R+1)^(-2) R^(-R) from T^m, so chi at error 2^(-m^B) is at least m^B / (2B log2 m) for B > 1, superquadratic for B > 2 (theorem)
 - [[S44741-Conj-E2-superquadratic-approximate-rank-of-T-powers-at-error-2-to-the-minus-m-squared|S44741]] **open** Conj E_2 - superquadratic approximate rank of T powers at error 2^(-m^2), the first rung of the error ladder that is not known (conjecture)
 - [[S44743-quasi-polynomial-error-is-goal-strength-for-T-powers|S44743]] **refereed** quasi-polynomial error is goal strength - rank m^K of T^m at error 2^(-(log2 m)^a), a < 2, gives chi_delta(T^n) >= n^gamma for every gamma < K at constant delta; at error 2^(-A (log2 m)^2) the degree drops by the factor 1 + A log2 15; so S41800 is equivalent to superquadratic rank at any such error with a < 2 (theorem)
+- [[S46985-lattice-separation-of-a-stabilizer-family-bounds-its-distance-from-T-powers|S46985]] **refereed** Lattice separation of a stabilizer family bounds its distance from T powers - for the span W != C^N of given functions s_1..s_R with values in {0,+-1,+-i}, dist(T^m, W) >= sep(W)^2 2^(-7m/2-2) and sep(W) >= (dim W + 1)^(-dim W/2) (theorem)
+- [[S46986-padded-growth-gadgets-have-exponentially-small-lattice-separation-so-SEP2-fails|S46986]] **refereed** Padded growth gadgets have exponentially small lattice separation - fewer than 3m^2 stabilizer states on m qubits can span W with sep(W) < 2^(-0.51 m^2), so SEP_2 has answer no and the Hadamard bound on sep is sharp up to a log in the exponent (proposition)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
 - [[S41668-Conj-PC-gamma-Gram-conditioning-of-stabilizer-families-REFUTED|S41668]] **refuted** Conj PC_gamma (REFUTED) - every linearly independent family of R stabilizer states has smallest Gram eigenvalue at least exp(-R^gamma) for some gamma < 1/2 (conjecture)
+- [[S46982-lattice-separation-of-a-stabilizer-span-bounds-its-distance-from-T-powers|S46982]] **deprecated** Lattice separation of a stabilizer span bounds its distance from T powers - dist(T^m, W) >= sep(W)^2 2^(-7m/2-2) with sep(W) the least distance from W to a Gaussian-integer vector outside W, and sep(W) >= (dim W + 1)^(-dim W/2) (theorem), superseded by [[S46985-lattice-separation-of-a-stabilizer-family-bounds-its-distance-from-T-powers|S46985]]
+- [[S46983-Q-SEP2-separation-of-superquadratic-stabilizer-spans-from-the-Gaussian-integers|S46983]] **refuted** Q SEP_2 - is there eps > 0 such that every span of at most m^(2+eps) stabilizer states on m qubits lies at distance at least 2^(-m^2/2+2m) from every Gaussian-integer vector outside it (question)
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 267 cards; by this card's tags: [[object-S0040--t-state|t-state]] (96), [[object-S0040--lower-bound|lower-bound]] (43), [[object-S0040--approximate-rank|approximate-rank]] (90)
-- [[object-S0001]] stabilizer rank chi and the T state: 2533 cards; by this card's tags: [[object-S0001--approximate-rank|approximate-rank]] (91)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 276 cards; by this card's tags: [[object-S0040--t-state|t-state]] (99), [[object-S0040--lower-bound|lower-bound]] (43), [[object-S0040--approximate-rank|approximate-rank]] (92)
+- [[object-S0001]] stabilizer rank chi and the T state: 2561 cards; by this card's tags: [[object-S0001--approximate-rank|approximate-rank]] (97)
 

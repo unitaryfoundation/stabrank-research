@@ -90,6 +90,7 @@ _no live card lists it in `uses`_
 - [[S43340-sign-witnesses-of-the-sextic-symmetry-stop-at-six-copies|S43340]] **refereed** sign witnesses of the sextic symmetry stop at six copies - no symmetric tensor of order k >= 7 is anti-fixed by R(T_b) with 0 < |b| < k, so the R(O) relaxation of J_(k,5) is all of Sym^k (proposition)
 - [[S43420-commutant-permutations-fix-stabilizer-powers-and-contain-J|S43420]] **refereed** commutant permutations fix stabilizer tensor powers - R(O) s^(t) = s^(t) for every orthogonal weight-mod-4 O, so J_(k,d) lies in W_(d+1) Sym^(k-d-1) (proposition)
 - [[S43421-commutant-relaxation-of-J-is-exact-at-small-n|S43421]] **refereed** the commutant relaxation of J_(k,d) is exact at small n - stabilizer tensor powers span exactly the transvection-fixed symmetric tensors for n <= 2, 6 <= t <= 10 and n = 3, t = 6, 7 (computation)
+- [[S46944-clifford-isotypic-multiplicity-barrier-for-the-fat-point-frame|S46944]] **refereed** Clifford isotypic multiplicity barrier - the largest multiplicity of a Clifford irreducible in Sym^k(C^(2^n)) exceeds D_k 2^(-2n^2-3n), so Schur's lemma reduces the fat-point frame only to matrices of size 2^(n^(C+1)(1-o(1))) at k = n^C (proposition)
 
 ## Dead ends nearby
 
@@ -101,5 +102,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2533 cards; by this card's tags: [[object-S0001--approximate-rank|approximate-rank]] (91)
+- [[object-S0001]] stabilizer rank chi and the T state: 2561 cards; by this card's tags: [[object-S0001--approximate-rank|approximate-rank]] (97)
 

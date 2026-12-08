@@ -16,6 +16,9 @@ Let $\theta=\log_2(1/\cos^2\frac\pi8)$. For $k>d\ge1$ let $\Sigma_{k,d}=\sum_{s}
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
+- 2026-12-07 **barrier** `attacks/auto-S42205-clifford-isotypic/README.md#3-transfer-to-large-k-or-barrier`: exact Clifford isotypic decomposition of the frame; multiplicity-free only up to $k=4$ ([[S46940]], [[S46941]]), and the largest multiplicity exceeds $D_k2^{-2n^2-3n}$ ([[S46944]]), so Schur's lemma leaves matrices of size $2^{\Omega(nk)}$ once $k$ is past about $3n$, far below the $k\ge n^3$ of S42205.
+- 2026-12-07 **stalled** `attacks/auto-S42205-clifford-isotypic/README.md#3-transfer-to-large-k-or-barrier`: monotone transfer in $k$ at fixed $d$ from $k'=d+1$; false at $n=1$, $t\ge11$ ([[S46943]]), lossless only while $J$ is full, and S42205 needs $J$ proper along the whole chain ([[S46942]], item 4).
+- 2026-12-07 **reduced** `attacks/auto-S42205-clifford-isotypic/README.md#3-transfer-to-large-k-or-barrier`: chain transfer through intermediate $k'$ ([[S46942]]) factors the symmetrization constant of [[S43542]] into one-step constants $\kappa(j\to j+1)$ (single-mode baseline $\binom kt^{-1}=2^{o(nt)}$); no lower bound on the one-step constants for proper $J$.
 - 2026-12-02 **reduced** `attacks/auto-S42205-bosonic-frame/README.md#03-symmetrization-constant`: each frame projector is the occupation projector $\mathbf 1[n_s\ge d+1]$; the normal-ordered moment $\binom{n_s}{d+1}$ costs a factor $\binom k{d+1}=2^{o(nd)}$ ([[S43540]]), the $s^{\otimes(d+1)}$ are nearly orthonormal for $d+1\ge2n+10$ ([[S43541]]), so DD' is equivalent to a lower bound $2^{-cn(d+1)}$ on the symmetrization constant $\kappa$ of $V_{d+1}\otimes\mathrm{Sym}^{k-d-1}$ onto $J_{k,d}$ ([[S43542]]).
 - 2026-12-02 **stalled** `attacks/auto-S42205-bosonic-frame/README.md#03-symmetrization-constant`: a lower bound on $\kappa$ from the near-orthogonality of the $s^{\otimes t}$; it does not pass to the frame, since $s^t\cdot\mathrm{Sym}^{k-t}$ and $s'^t\cdot\mathrm{Sym}^{k-t}$ share $s^t\cdot s'^t\cdot\mathrm{Sym}^{k-2t}$ once $k\ge2t$, and the only test vectors known ($\phi^{\otimes k}$ of low rank) give upper bounds through fidelity (FLR, [[S42132]]).
 - 2026-12-02 **stalled** `attacks/auto-S42205-low-rank-test-vectors/README.md#01-proof`: low-rank test vectors $\phi^{\otimes k}$ in the Rayleigh quotient of the fat-point frame give only an upper bound on the gap ([[S42134]]), so the method can refute DD' but cannot prove it. The bound forces DD' to imply the open fidelity conjecture FLR ([[S42133]], [[S42132]]); no vector of rank $n^{2+\epsilon}$ with fidelity below $2^{-\theta n}$ was found, and the known vectors ($T^{\otimes m}\otimes|0\rangle^{\otimes(n-m)}$) leave the bound above 1.
@@ -79,6 +82,11 @@ _no live card lists it in `uses`_
 - [[S43540-fat-point-frame-is-a-bosonic-moment-operator|S43540]] **refereed** the fat-point frame is a bosonic moment operator - Sigma_(k,d) <= sum_s binom(n_s,d+1) = binom(k,d+1) P_k (Q_(d+1) x I) P_k <= binom(k,d+1) Sigma_(k,d), so mu <= lambda_(k,d) <= binom(k,d+1) mu (proposition)
 - [[S43541-stabilizer-tensor-powers-are-nearly-orthonormal-beyond-2n-plus-10|S43541]] **refereed** stabilizer tensor powers are nearly orthonormal - for t >= 2n+10 the Gram matrix of {s^(tensor t)} is within 0.224 of the identity, so Q_t lies between (1-R_t) and (1+R_t) times the projector onto V_t, dim V_t = |S_n| (proposition)
 - [[S43542-DD-prime-is-a-symmetrization-constant|S43542]] **refereed** DD' is a symmetrization constant - for t = d+1 >= 2n+10, (1-R_t) kappa <= lambda_(k,d) <= (1+R_t) binom(k,t) kappa, where kappa is the least nonzero eigenvalue of P_k (P_(V_t) x I) P_k, the inverse square of the cost of symmetrizing V_t x Sym^(k-t) onto J_(k,d) (proposition)
+- [[S46940-fat-point-frame-exact-spectrum-for-k-at-most-4|S46940]] **proved** Exact spectrum of the stabilizer fat-point frame for k <= 4 - scalar on Sym^k for k <= 3, two Clifford components V_+ and V_- at k = 4, lambda_(k,d) = 2^(n^2/2+3n/2-n(d+1)+O(1)) (proposition)
+- [[S46941-pauli-charge-structure-of-the-fat-point-frame|S46941]] **refereed** Pauli-charge structure of the fat-point frame - for odd k every eigenvalue has multiplicity divisible by 2^n; for 4 | k the frame preserves the 4^n charge spaces of P^(x k), with the same spectrum on every nonzero charge (proposition)
+- [[S46942-chain-transfer-for-the-fat-point-frame|S46942]] **refereed** Chain transfer for the fat-point frame - lambda_(k,d) >= lambda_(k',d) kappa(k' -> k) with kappa supermultiplicative; lossless while J is full, and full J is incompatible with the bound of DD' (proposition)
+- [[S46943-fat-point-frame-gap-is-not-monotone-in-k|S46943]] **refereed** The fat-point frame gap is not monotone in k - at n = 1 and t = d+1 >= 11, lambda_(t+1,t-1) <= 1 - ((t-1)/2) 2^(-(t-1)/2) < 1 - 4 * 2^(-t/2) <= lambda_(t,t-1) (proposition)
+- [[S46944-clifford-isotypic-multiplicity-barrier-for-the-fat-point-frame|S46944]] **refereed** Clifford isotypic multiplicity barrier - the largest multiplicity of a Clifford irreducible in Sym^k(C^(2^n)) exceeds D_k 2^(-2n^2-3n), so Schur's lemma reduces the fat-point frame only to matrices of size 2^(n^(C+1)(1-o(1))) at k = n^C (proposition)
 
 ## Dead ends nearby
 
@@ -90,5 +98,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2533 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2561 cards
 
