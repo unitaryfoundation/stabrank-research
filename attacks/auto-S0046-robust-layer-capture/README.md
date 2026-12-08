@@ -62,8 +62,39 @@ From $b=m$ down to $b=m/2$, the factors $\frac b{b-2}$ telescope to $2$. If ever
 
 **What is left: (G2).** The clusters come from [[S37383]] (Theorem AC), which needs an exact decomposition of a function vanishing off the layer, with no zero-sum subfamily. For an approximant the natural normal form is: $T$ linearly independent and $u=P_{\mathrm{span}T}\psi$, so the error $v$ is orthogonal to every term. The question becomes a **robust closure lemma**: in such a normal form, does a ball $B(u,\rho)$ with $\mathrm{cd}_u\le\pi_u-2\log_2m-2$ always have a term in the shell $(\rho,\rho+H']$, for some $H'=m^{1/2+o(1)}$?
 
+## 04 Gap (G2): Lemma Q is robust; the closure is where exactness remains (run 123, notes)
+
+**Where S37383 uses exactness.** Theorem AC ([[S37383]]) has three steps.
+1. A frame change ([[S37300]]), a Clifford on the qubits outside an information set $B'$, makes the centre $u$ full-support and keeps vanishing on $Y_{B'}$. It is linear and unitary, so it preserves norms and approximants.
+2. Lemma Q ([[S36820]]) on the faces $\{x_a=x_b=1\}$ kills the near sum $f=\sum_{w\in N}c_ww$ there.
+3. Invariance under $J=\bigcap_NI_w(u)$ and the budget extend the vanishing to all of $\mathbb F_2^{N_q}$. A vanishing near sum is a zero-sum, which contradicts zero-sum freeness.
+
+**Lemma $Q_\eta$ (robust Lemma Q; sketch, to be carded).** Take the hypotheses of [[S36820]], with the exact identity removed. Fix the random subspace $V_X$ of its proof (Lemma R1 does not use the identity). Put $s=N2^{\rho-1}$ and $\theta=(r+1)2^\tau\mathcal B(s)2^{-x}$. Then for all $c_j$:
+$$\Big\|f+\sum_jc_jg_j\Big\|^2_{\ell^2(W)}\ \ge\ (1-\theta)\,\|f\|^2_{\ell^2(W)} .$$
+Proof. On a coset $X$, apply the unitary Walsh transform:
+- $\hat f$ is supported on a set $\Sigma$ with $|\Sigma|\le(r+1)2^\tau$;
+- $h=-\sum c_j\hat g_j$ is a combination of $s$ full-support $\mathbb Z_4$-phases ([[S35820]](c)).
+
+The $\ell^\infty$ form of [[S2303]](2) gives $\|h\|_\infty^2\le\mathcal B(s)\,2^{-x}\|h\|_2^2$. So
+$$|\langle\hat f,h\rangle|\le\|\hat f\|_2\,|\Sigma|^{1/2}\|h\|_\infty\le\|\hat f\|_2\|h\|_2\,\theta^{1/2},$$
+and hence $\|\hat f-h\|^2\ge(1-\theta)\|\hat f\|^2$. Sum over the cosets of $V_X$. With one more unit in the hypothesis, $G\ge\Lambda(N)-3+\log_2(r+1)$, the margin in S36820 gives $\theta\le\frac12$. NORM-BASED.
+
+So the uncertainty step is robust at no cost in the threshold. The exact statement is the case $\|f+\sum c_jg_j\|=0$.
+
+**What it gives in the closure.** In an approximant $\sum_Tc_ww=\psi-v$, the target $\psi=\psi_{a,b}$ vanishes on $Y_{B'}$. So on each face the near sum equals $-v-(\text{far pieces})$, and Lemma $Q_\eta$ gives $\|f\|^2_{\rm face}\le2\|v\|^2_{\rm face}$. Step 3 should then give $\|f\|^2\le C\|v\|^2$ on all of $\mathbb F_2^{N_q}$: $f$ is $J$-invariant, and $J$-translates of the faces cover the space with bounded multiplicity. This needs checking against the proof of S37383.
+
+**The remaining wall.** In the normal form ($T$ linearly independent, $v\perp\mathrm{span}\,T$), a near sum of norm at most $C\|v\|$ does not contradict anything. Two ways forward:
+- **Drop move.** Replace $u$ by $u-f$. This removes the whole ball $N$ at error $\|v\|+\|f\|$. Over many stages the error would compound, unless the dropped near sums are nearly orthogonal (for example localised on disjoint pieces of support) so that their squares add.
+- **Conditioning.** If the near terms have Gram least eigenvalue $\lambda$, then $\|c_N\|^2\le C\|v\|^2/\lambda$. That is the rank-extent wall again.
+
+**Next.**
+- Card Lemma $Q_\eta$ (proved, then refereed).
+- Check step 3 of S37383 in norm form.
+- Decide whether drop moves can be charged so that the squared errors add, for example via $v\perp\mathrm{span}\,T$ and the orthogonality of the face restrictions.
+
 ## Log
 
 - Run 120: claim opened (draft PR 215). Section 02 compares the exact superlinear engine at $k=2$ with the robust linear engine of S0062. Isotropic averaging extends from one term's group to any common stabilizer group of a cluster ("group kill"). Two gaps remain: (G1) one Pauli versus a group, and (G2) optimality. Next: S37384 and S36372.
 - Run 121: (G1) closes (section 03). Lemma R, a robust R5 move averaged over the common stabilizer group of a cluster, costs relative error $\frac b{b-2}(1-\beta)^{-1}$ per stage, $\beta=(D+1)2^{-D}$. By [[S37381]] the exact clusters already have $D\ge\pi_u-\mathrm{cd}_u$, so asking $D\ge2\log_2m+2$ costs only an additive $2\log_2m$. What is left is (G2), a robust closure lemma replacing [[S37383]], with normal form $v\perp\mathrm{span}\,T$. Next: card Lemma R and its descent corollary as one proved card plus a reduction, send them to a referee, and start on (G2).
 - Run 122: carded Lemma R as [[S47300]] (proof `02-proof-S47300.md`), and a fresh referee confirmed it (`03-referee-S47300.md`, Correct). There was no duplicate: no card states a robust or approximate R5 move. S47300 does not move the frontier on its own; it is the robust half of the descent. Next: (G2), the robust closure lemma, in the normal form $v\perp\mathrm{span}\,T$.
+- Run 123: section 04. Lemma Q ([[S36820]]) is robust at no cost in the threshold, because the uncertainty step in [[S2303]](2) is an $\ell^2/\ell^\infty$ statement: Lemma $Q_\eta$ gives $\|f+\sum c_jg_j\|^2\ge(1-\theta)\|f\|^2$. In the closure this bounds the near sum by $C\|v\|$ instead of forcing it to vanish. What remains is to turn a small near sum into progress: a drop move with squared errors adding, or conditioning, which is the rank-extent wall. Next: card $Q_\eta$, check step 3 of [[S37383]] in norm form.
