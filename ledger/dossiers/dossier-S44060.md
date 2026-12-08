@@ -19,7 +19,12 @@ Let $F=\cos^2(\pi/8)$ and $\xi=1/F$. There is $d_0$ such that every subspace $W\
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/auto-S42941-small-d-capture`._
+- 2026-12-07 **partial** `attacks/auto-S44060-ill-conditioned-spans/README.md#01-agent-syn`: tested the span of [[S46340]], where the frame certificate (a) is known to fail, against the hull and split certificates. Its hull is the whole space, so (b) fails from $n=785$, but the single split by $Z_1$ has defect $1$ and certifies SYN_C for every $C\ge2$ ([[S47061]], with the defect criterion [[S47062]]); it is not a counterexample.
+- 2026-12-07 **barrier** `attacks/auto-S44060-ill-conditioned-spans/README.md#01-agent-syn`: tensor products, Clifford images and stabilizer-code encodings of [[S46340]]-type spans as counterexamples; certificate (c) is inherited by all of them ([[S47063]](1)).
+- 2026-12-07 **barrier** `attacks/auto-S44060-ill-conditioned-spans/README.md#01-agent-syn`: growth-gadget spans of [[S41605]] and their paddings, and the random CSS lists of [[S45940]] when independent; they lie in the span of few vectors of one stabilizer basis, which gives certificate (c) ([[S47063]](2)). Gadgets spread over an orthonormal frame are covered only when some Pauli has every frame member as an eigenstate ([[S47063]](3)); the general spread case is not settled.
+- 2026-12-07 **partial** `attacks/auto-S44060-ill-conditioned-spans/README.md#01-agent-syn`: decision-tree block spans with one exceptional group of leaves satisfy SYN_C for every $C\ge2$ through one coordinate split, the class is closed under it, and their capture of $T^{\otimes n}$ is at most $14dF^n$ ([[S47064]]).
+- 2026-12-07 **stalled** `attacks/auto-S44060-ill-conditioned-spans/README.md#01-agent-syn`: spread block spans (subcube partitions that are not decision trees, every coordinate free in most blocks) with one exceptional block; single $Z_j$ splits provably fail (proof file, Lemma 6), no exceptional block with in-span fidelity below $d^{-16}$ was found, and abelian groups of rank at least $2$ were not handled.
+- 2026-12-07 **stalled** `attacks/auto-S44060-ill-conditioned-spans/README.md#01-agent-syn`: sums $\sum_UUW_m$ of Clifford images of [[S46340]] spans; the stabilizer states inside such sums, and splits by groups of rank at least $2$, are not controlled.
 
 ### On cards one reduction away
 
@@ -41,7 +46,9 @@ For $\psi\in(\mathbb C^2)^{\otimes n}$, the stabilizer rank $\chi(\psi)$ is the 
 
 ## What uses it
 
-_no live card lists it in `uses`_
+- [[S47061-the-span-of-S46340-satisfies-SYN-C-for-every-C-at-least-2-through-one-Pauli-split|S47061]] **stated** The ill-conditioned product span of S46340 satisfies SYN_C for every C >= 2 through the single split by Z_1 (pieces of dimensions 2n-3 and n), while for C = 16 its frame certificate fails for n >= 142 and its hull certificate for n >= 800, so it is not a counterexample to SYN_16 (theorem, declared refereed)
+- [[S47062-defect-criterion-a-Pauli-meeting-both-eigenspaces-of-a-span-with-small-defect-is-a-syndrome-split-certificate|S47062]] **stated** Defect criterion - a signed Pauli that meets both eigenspaces of a span W and cuts few dimensions (defect c = d - p - q) is a syndrome-split certificate of SYN_C whenever (d-1)^C + (c+1)^C <= d^C (lemma, declared refereed)
+- [[S47063-syndrome-split-certificates-survive-tensor-products-Cliffords-and-encodings-and-cover-spans-inside-few-basis-vectors|S47063]] **stated** Inheritance and covering for SYN_C - syndrome-split certificates survive tensor products with stabilizer spans and Clifford conjugation, and every span inside d^C vectors of one stabilizer basis, or inside an orthonormal stabilizer family of d + e common eigenstates, has one (proposition, declared refereed)
 
 ## Reductions
 
@@ -55,6 +62,7 @@ _no live card lists it in `uses`_
 - [[S4550-code-mass-of-a-product-state|S4550]] **refereed** Code mass of a product state - a stabilizer group of rank l captures at most F^l of phi^n, in particular of T^n (theorem, priority high)
 - [[S4554-anatomy-of-pauli-recursions|S4554]] **refereed** Anatomy of Pauli recursions - any product of Pauli projections is a Clifford times one code projector, depth at most n, and for T the certificate barrier holds for all stabilizer states (theorem, priority high)
 - [[S45940-barrier-random-CSS-lists-have-no-Pauli-fixing-more-than-m-plus-2-over-log2-k-states-so-heavy-splits-of-S45860-are-sharp|S45940]] **refereed** Barrier - for m >= 3 and ceil(2 log2 k) <= m/2 there are k distinct single-class CSS states on m qubits, all within distance ceil(2 log2 k) of one Lagrangian, with no Pauli fixing (m+2)/log2 k of them; the heavy-vector count of S45860 is sharp up to a constant factor, and the eigenstate count of a Pauli split cannot be a fraction of every list (theorem)
+- [[S47064-decision-tree-block-spans-satisfy-SYN-C-for-every-C-at-least-2-and-capture-at-most-14-d-F-to-the-n|S47064]] **stated** Decision-tree block spans - spans of the all-ones vector and the indicators of all but one group of leaves of a decision-tree partition of F_2^n into subcubes satisfy SYN_C for every C >= 2 through one coordinate split of defect at most 1, are closed under it, and capture at most 14 d F^n of T^n (theorem, declared refereed)
 
 ## Dead ends nearby
 
@@ -66,5 +74,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2533 cards; by this card's tags: [[object-S0001--capture|capture]] (46), [[object-S0001--conditioning|conditioning]] (112)
+- [[object-S0001]] stabilizer rank chi and the T state: 2561 cards; by this card's tags: [[object-S0001--capture|capture]] (50), [[object-S0001--conditioning|conditioning]] (120)
 

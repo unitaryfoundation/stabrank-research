@@ -70,16 +70,17 @@ _no live card lists it in `uses`_
 - [[S46060-Pauli-rotation-walks-have-Kac-Murdock-Szego-Gram-matrices-and-random-rotation-walks-have-polynomial-stabilizer-frames|S46060]] **refereed** Pauli-rotation walks psi_(t+1) = (I - i P_t) psi_t / sqrt 2 have Gram entries exactly 2^(-(j-i)/2) on geodesic segments, so locally geodesic walks with separated far pairs have Gram eigenvalues near [3 - 2 sqrt 2, 3 + 2 sqrt 2], and random rotation walks of any length satisfy HF with frames of at most 2^25 (k+1)^2 states and Gram floor 1/10 (theorem)
 - [[S46180-stabilizer-lists-on-one-geodesic-have-orthonormal-Walsh-tile-frames-and-polynomial-frames-uniform-in-n|S46180]] **refereed** Stabilizer lists whose Lagrangians lie on one geodesic chain have orthonormal stabilizer frames of size at most k + sum over overlapping pairs of D, and frames of at most 17 k^4 states with Gram eigenvalues in [1 - 17/256, 1 + 17/256] uniformly in n (HF with A = 17, C = 4 for this class), via Walsh phase-plane tiles; such lists need not be their own frames (theorem)
 - [[S46220-barrier-single-qubit-split-frames-of-product-lists-need-n-to-the-log-k-and-2-to-the-log-squared-k-states-on-cohesive-lists|S46220]] **refereed** Barrier - orthonormal single-qubit split frames (the recursion of S43860 for b=1) of the code list S_C of an affine code of dimension r and distance delta have at least binomial(r+delta-1, r) states; so k product states can need (n/(4 log2 k))^(log2 k) of them, and cohesive lists need 2^((2/9) log2^2 k - o(log^2 k)), making the exponent 2 of S44100 optimal for split frames with gluing (theorem)
+- [[S47024-corrected-rotation-walks-embed-in-uncorrected-ones-unit-step-lists-are-cohesive-and-frames-for-rotation-walks-imply-HF-qp-n|S47024]] **refereed** Walks for S45301 - Pauli-corrected rotation walks are subwalks of uncorrected ones three times longer, every list with unit consecutive Lagrangian steps is tau-cohesive for every tau > 1, and quasi-polynomial frames with window [1/2,3/2] for all rotation walks imply HF_qp^n with constants (2^a A, a) (theorem)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S47021-every-stabilizer-list-is-a-sublist-of-a-coherent-Pauli-rotation-walk-so-frames-for-rotation-walks-are-as-strong-as-HF-qp|S47021]] **deprecated** Universality of rotation walks - every list of k stabilizer states on n qubits is, up to phases, a sublist of a coherent Pauli-rotation walk of at most 1 + (k-1)(n+2) states, coherent distance-one chains are signed rotation walks, and Pauli-corrected walks embed in uncorrected ones, so frames for rotation walks are as strong as HF_qp (theorem), superseded by [[S47024-corrected-rotation-walks-embed-in-uncorrected-ones-unit-step-lists-are-cohesive-and-frames-for-rotation-walks-imply-HF-qp-n|S47024]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2533 cards; by this card's tags: [[object-S0001--extent|extent]] (134), [[object-S0001--rank-extent|rank-extent]] (75), [[object-S0001--conditioning|conditioning]] (112), [[object-S0001--superspace|superspace]] (51), [[object-S0001--gram|gram]] (64)
+- [[object-S0001]] stabilizer rank chi and the T state: 2561 cards; by this card's tags: [[object-S0001--extent|extent]] (134), [[object-S0001--rank-extent|rank-extent]] (75), [[object-S0001--conditioning|conditioning]] (120), [[object-S0001--superspace|superspace]] (55), [[object-S0001--gram|gram]] (68)
 

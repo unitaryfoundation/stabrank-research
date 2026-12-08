@@ -16,7 +16,11 @@ There is $\epsilon>0$ such that $\chi_{2^{-m^2}}(T^{\otimes m})\ge m^{2+\epsilon
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/auto-S41800-error-ladder`._
+- 2026-12-07 **partial** `attacks/auto-S44741-certificate-height/README.md#2-barrier-for-the-local-closure-and-why-it-stops-at-m3`: restriction to point sets, subcubes or affine subspaces followed by Cramer ([[S41585]](2)); its Cramer-Hadamard bound certifies $2^{-m^2}$ exactly when $\tau_m$ lies outside the $K_m$-local closure ([[S46980]]); spark families of $m^{(2+o(1))\log_2m}$ low-degree characters pass every such test ([[S46981]]), but they are far larger than $m^{2+\epsilon}$, so the method is not closed on E_2.
+- 2026-12-07 **partial** `attacks/auto-S44741-certificate-height/README.md#2-barrier-for-the-local-closure-and-why-it-stops-at-m3`: below $m^3/(16\log_2^2m)$ states every family has $\{0,\pm1\}$ relations on at most $K_m$ points ([[S46981]](4)), and an approximation at $2^{-m^2}$ forces all of them to kill $\tau_m$ ([[S46980]](4)); whether a family of $m^{2+\epsilon}$ states with all short relations balanced exists is open.
+- 2026-12-07 **barrier** `attacks/auto-S44741-certificate-height/README.md#3-full-integer-certificates-are-governed-by-the-separation-of-w-from-mathbb-zin`: Siegel and Bombieri-Vaaler kernel vectors; small relations abound but may all kill $\tau_m$; the certificate outside that sublattice is governed by the lattice separation $\mathrm{sep}(W)$ ([[S46985]]), and E_2 would follow from the $T$-free question SEP_2 ([[S46983]], [[S46984]]), but SEP_2 is false: padded growth gadgets give fewer than $3m^2$ stabilizer states with $\mathrm{sep}<2^{-0.51m^2}$ ([[S46986]], from [[S41605]]), so no uniform separation bound proves E_2.
+- 2026-12-07 **stalled** `attacks/auto-S44741-certificate-height/README.md#1-local-closure-the-exact-strength-of-restriction-plus-cramer`: projection onto non-$Z$ Pauli codes in place of point sets; projected spans of generic families do not collapse, the same defect as subcube restriction.
+- 2026-12-07 **stalled** `attacks/auto-S44741-certificate-height/README.md#4-reduction-of-e_2-to-a-tau-free-separation-statement-checks-stalled-lines`: removing the $\log$ at error $2^{-m^2}$ (rank $cm^2$); it would need $\mathrm{sep}\ge2^{-O(D)}$ at $D\approx m^2$, and the only lower bound is Hadamard's $(D+1)^{-D/2}$; 2-adic saturation of circuit lattices was not pursued (out of scope).
 
 ### On cards one reduction away
 
@@ -46,6 +50,7 @@ _no live card lists it in `uses`_
 ## Reductions
 
 - into it: [[S44744-reduction-ESR-implies-E2|S44744]] **refereed** reduction - ESR (S43620) implies E_2 (S44741), superquadratic approximate rank of T powers at error 2^(-m^2) (theorem); assumes [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]]
+- into it: [[S46984-reduction-SEP2-implies-E2|S46984]] **refereed** reduction - SEP_2 (S46983) implies E_2 (S44741), superquadratic approximate rank of T powers at error 2^(-m^2) (theorem, priority archived); assumes [[S46983-Q-SEP2-separation-of-superquadratic-stabilizer-spans-from-the-Gaussian-integers|S46983]]
 
 ## Related
 
@@ -58,17 +63,23 @@ _no live card lists it in `uses`_
 - [[S41585-integer-dual-certificates-gap-one-over-norm-squared-cramer-bound-local-exactness|S41585]] **refereed** integer dual certificates for zeta^|x| - a Gaussian-integer functional killing R stabilizer functions and not zeta^|x| forces sup error >= 1/norm^2; Cramer gives norm <= (R+1) R^(R/2), independent of m (proposition)
 - [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] **open** Conj TE - tiny-error exponential bound - chi_(2^(-Bm))(T^m) >= 2^(c' m) for some constants B and c' > 0 (conjecture, priority high)
 - [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]] **open** Conj WTE - square-root rate at exponentially small error - chi_(2^(-Ak))(T^k) >= 2^(C sqrt k) with C > 2 sqrt(2 A log2 15) (conjecture, priority high)
+- [[S46980-restriction-plus-cramer-is-the-local-closure-test|S46980]] **refereed** Restriction plus Cramer is exactly the local-closure test - at error 2^(-m^2) the Cramer-Hadamard bound on some point set certifies a span W iff tau_m lies outside the K_m-local closure of W, K_m ~ m^2/(2 log2 m); an approximation at that error forces every relation of W on at most K_m points to kill tau_m (proposition)
+- [[S46981-spark-limits-of-the-local-closure-method-at-error-2-to-the-minus-m-squared|S46981]] **refereed** Spark limits of the local-closure method - low-degree character spans of m^((2+o(1)) log2 m) stabilizer states pass every restriction-plus-Cramer test at error 2^(-m^2), but every family of at most (1-o(1)) m^3/(16 log2^2 m) stabilizer functions has a {0,+-1} relation on at most K_m points (proposition)
+- [[S46985-lattice-separation-of-a-stabilizer-family-bounds-its-distance-from-T-powers|S46985]] **refereed** Lattice separation of a stabilizer family bounds its distance from T powers - for the span W != C^N of given functions s_1..s_R with values in {0,+-1,+-i}, dist(T^m, W) >= sep(W)^2 2^(-7m/2-2) and sep(W) >= (dim W + 1)^(-dim W/2) (theorem)
+- [[S46986-padded-growth-gadgets-have-exponentially-small-lattice-separation-so-SEP2-fails|S46986]] **refereed** Padded growth gadgets have exponentially small lattice separation - fewer than 3m^2 stabilizer states on m qubits can span W with sep(W) < 2^(-0.51 m^2), so SEP_2 has answer no and the Hadamard bound on sep is sharp up to a log in the exponent (proposition)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
 - [[S44742-reduction-ESR-implies-E2|S44742]] **deprecated** reduction - ESR (S43620) implies E_2 (S44741), superquadratic approximate rank of T powers at error 2^(-m^2) (theorem), superseded by [[S44744-reduction-ESR-implies-E2|S44744]]
+- [[S46982-lattice-separation-of-a-stabilizer-span-bounds-its-distance-from-T-powers|S46982]] **deprecated** Lattice separation of a stabilizer span bounds its distance from T powers - dist(T^m, W) >= sep(W)^2 2^(-7m/2-2) with sep(W) the least distance from W to a Gaussian-integer vector outside W, and sep(W) >= (dim W + 1)^(-dim W/2) (theorem), superseded by [[S46985-lattice-separation-of-a-stabilizer-family-bounds-its-distance-from-T-powers|S46985]]
+- [[S46983-Q-SEP2-separation-of-superquadratic-stabilizer-spans-from-the-Gaussian-integers|S46983]] **refuted** Q SEP_2 - is there eps > 0 such that every span of at most m^(2+eps) stabilizer states on m qubits lies at distance at least 2^(-m^2/2+2m) from every Gaussian-integer vector outside it (question)
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 267 cards; by this card's tags: [[object-S0040--t-state|t-state]] (96), [[object-S0040--lower-bound|lower-bound]] (43), [[object-S0040--approximate-rank|approximate-rank]] (90)
-- [[object-S0001]] stabilizer rank chi and the T state: 2533 cards; by this card's tags: [[object-S0001--approximate-rank|approximate-rank]] (91)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 276 cards; by this card's tags: [[object-S0040--t-state|t-state]] (99), [[object-S0040--lower-bound|lower-bound]] (43), [[object-S0040--approximate-rank|approximate-rank]] (92)
+- [[object-S0001]] stabilizer rank chi and the T state: 2561 cards; by this card's tags: [[object-S0001--approximate-rank|approximate-rank]] (97)
 
