@@ -134,7 +134,7 @@ At $k=8$ the $0/1/{+}$ floor is $0.086$, against $0.033$ for general closed list
 |---|---|---|---|---|---|---|---|---|---|
 | closed $0/1/{+}$, $n=5$ | 0.179 | 0.108 | 0.128 | 0.106 | 0.074 | 0.099 | 0.064 | 0.059 | 0.065 |
 
-From $k=7$ to $14$ the $0/1/{+}$ floor falls by less than a factor of $2$. General closed lists fall by a factor of about $0.6$ per state at $n=4$. Within this class the numerics fit the polynomial heuristic above. The search is short, and $k=15,16$ were still running when this was written.
+From $k=7$ to $14$ the $0/1/{+}$ floor falls by less than a factor of $2$. General closed lists fall by a factor of about $0.6$ per state at $n=4$. Within this class the numerics fit the polynomial heuristic above. The search is short. The run then finished: $0.061$ at $k=15$ and $0.098$ at $k=16$, where one of two greedy starts failed.
 
 **Where this leaves the claim.**
 - Closed lists bear on SPLIT only for closed spans. Neither the walk cards nor S46340 touch them.
@@ -150,3 +150,4 @@ The six-run limit falls at run 99.
 - Run 96: near-null vectors of the best lists are spread (participation about $7$), with all overlaps at $j\in\{3,4\}$. Small $n$ cannot test SPLIT, since $\tau_{\rm stab}\le2^n$. Planned a block-identity telescoping construction (section 04). Held for run 97.
 - Run 97: telescoping lists are never closed, since partial residuals are stabilizer states in the span. The closed floor is nonincreasing in $n$. The $n=5$ search (all $2423520$ states) did not beat the $n=4$ floors, so it is inconclusive (section 05). Held for run 98.
 - Run 98: the walk cards (S46620, S47023, S47024) do not touch closed lists, since their ill-conditioned walks are telescoping stars. Closed subcube stars force distinct fixed sets and a leftover of at least $3$ points, which heuristically gives a polynomial floor. Closed $0/1/{+}$ lists decay slowly at $n=5$ (section 06). Held for run 99.
+- Run 99: sixth run with no proved card and no carded reduction, so the claim is closed. Attempt lines are in `ledger/attempts/S43460-2026-12-08-auto-s43460-closed-lists.md`. Open directions are the closed-list floor at large $n$ through structured candidates, and CLOSED-SUB for subcube lists.
