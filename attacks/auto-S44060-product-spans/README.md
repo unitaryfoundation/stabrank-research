@@ -44,6 +44,32 @@ So, to induct a bound $c\le d^C$, a $Z$ split needs only $\theta(d_+^C+d_-^C)\le
 
 **Where it can fail.** Product lists in which every qubit carries a dominant high-fidelity letter ($+$ or $+i$), with the other letters rare. Then a $Z$ split loses almost no dimension on either side and costs the factor $2\theta\approx1.17$, and an $X$ split keeps $d_+=d$. Two-letter qubits are handled by the frames of [[S44460]]. The open core is qubits with three letters that are dependent and rare, the same obstacle that the HF attempts on product lists hit.
 
+## 03 A recursive capture certificate for product lists (run 109, notes)
+
+**The certificate** (`rec_cert.py`, scratchpad). For a product list $\mathcal L$,
+$$B(\mathcal L)=\min\Big(\mathrm{leaf}(\mathcal L),\ \min_{j,P}\big(w_+B(\mathcal L_+)+w_-B(\mathcal L_-)\big)\Big),\qquad B(\text{one word})=1 .$$
+- The split runs over single-qubit Paulis $P$ at qubit $j$, with the weights of section 02. $\mathcal L_\pm$ are the rests of the words whose letter at $j$ is not the opposite eigenstate.
+- The leaf is $\tilde R^{1+g_0}$. Here $\tilde R$ counts the distinct words after every letter outside the two most frequent letters at its qubit is rewritten as a combination of those two, so each rewrite doubles the word. Then [[S44460]] bounds $c$ by $\tilde R\cdot\tilde R^{g_0}$.
+- Qubits that carry a single letter are dropped, at a factor of at most $1$.
+
+By section 02 and $W\subseteq\mathrm{span}(\text{rewritten list})$, $c(W)\le B(\mathcal L)$ always (NORM-BASED). So $B\le Ad^C$ for all product lists would give CAP_poly on product spans.
+
+**Numerics.**
+- Random lists over three letters ($0,+,+i$), over rare letters, or over all six, at $n\le7$, $R\le20$: $\log B/\log d\le0.42$, and $B$ is within $10\%$ of the true $c$.
+- Hill-climbed adversary seeded with disjoint heavy sets, stars and random lists, at $n\le8$, $R\le16$: $\log B/\log d\le0.52$ and $B/c\le1.32$.
+
+The recursion is close to exact wherever it was tested. On a full $\{+,+i\}$ subcube, $Z$ splits alone give $(2\theta)^m=F^{-m}$, the exact capture.
+
+**Why both parts are needed.** On $R$ pairwise disjoint heavy sets of $0$s on a $+$ background:
+- Peeling one $0$ of $F_1$ by an $X$ split costs $\kappa$, because only word $1$ reaches the $-$ side. Peeling all of them gives $B\le1+\kappa\sum_i|F_i|$, which grows with $n$.
+- $Z$ splits along $F_1$ give $\theta^fB+\frac{\theta}{1-\theta}B(\mathcal L\setminus w_1)$, a factor $\sqrt2$ per word, which is exponential in $R$.
+- The leaf gives $R^{2.77}$, uniformly in $n$.
+
+So a proof must charge rare letters to splits and dense two-letter structure to leaves. The difficult lists have, in every word, many rare letters spread over many qubits; each one costs $\kappa$ in a split and a factor $2$ in the leaf.
+
+**Next.** Look for a potential that the best split lowers, for example $\Phi=\log\tilde R$ against $\log d$, or prove $B\le Ad^C$ for lists whose rare letters are bounded per qubit.
+
 ## Log
 
 - Run 108: claim opened (PR 212). Two adversaries ran (section 02). There is no SYN failure among product lists ($\min(C_{\rm split},C_{\rm frame})\le2.47$), and capture is at most $0.47d$. I noted the T-weighted single-qubit split, with weights $(\theta,\theta)$ for $Z$ and $(1,\kappa)$ for $X$ and $Y$. Next: an induction for CAP_poly on product spans, combining weighted splits with the two-letter frames of S44460 as leaves. The case to handle is qubits with three dependent letters of which two are rare.
+- Run 109: defined the recursive certificate $B$, which combines weighted splits with rewrite leaves (section 03). It is within a factor $1.32$ of the true capture on random and adversarial lists ($n\le8$). Neither part alone is uniform in $n$. No proof yet.
