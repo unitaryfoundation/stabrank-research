@@ -3,7 +3,7 @@ id: S47301
 aliases: [S47301]
 kind: theorem
 title: Robust Lemma Q - a Fourier-sparse sum stays far from every combination of few unaligned stabilizer pieces, ||f+g||^2 >= (1-2^(-kappa/2))(||f||^2+||g||^2) at threshold Lambda(N)-4+log2(r+1)+kappa
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-08
 round: attacks/auto-S0046-robust-layer-capture
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S0046, S37570, S37383, S36660, S47300]
 proofs: [attacks/auto-S0046-robust-layer-capture/04-proof-S47301.md]
-referees: []
+referees: [attacks/auto-S0046-robust-layer-capture/05-referee-S47301.md]
 superseded_by:
 tags: [uncertainty-principle, capture, lower-bound, robust, NORM-BASED]
 lean:
@@ -33,3 +33,4 @@ The robust form of Lemma Q ([[S36820]]), at the same threshold: the exact statem
 ## History
 
 - 2026-12-08 created by the S0046 claim, run 124 (PR 215).
+- 2026-12-08 refereed Correct by a fresh-context referee (`05-referee-S47301.md`). Its one bookkeeping point: step 2(ii) needs the expansion of a codimension-$c$ stabilizer function into $2^c$ full-support phases, which S35820(c) does not state. That expansion is now written out in the proof, as in the refereed proof of S36820, so the card does not rest on the unrefereed [[S37570]].
