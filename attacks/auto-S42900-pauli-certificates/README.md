@@ -52,7 +52,40 @@ For (ii): the S40641 chain ($s$ states with $\lambda_{\min}<2^{-(s-1)}$ and no h
 
 **Plan.** Replace the pairwise clustering by a dichotomy that charges merges to the conditioning of the cluster, not to its size: either a cluster's span has an in-span stabilizer frame with $\lambda_{\min}\ge2^{-O(k^\gamma)}$, or it contains $k^{1-\gamma}$ states in a code of dimension $2^{O(k^\gamma)}$. First test: random clustered configurations at $n\le6$. Compare the dimension of the smallest code holding $q$ states with the best in-span frame of the cluster.
 
+## 03 Where the factor 2 comes from, and single-Pauli elimination (run 116, notes)
+
+**The weight of a decomposition is fixed by the trace.** Write $I-P=\sum_{g\in H}w_gQ_g$ with $w_g\ge0$. Cauchy–Schwarz as in section 02 gives $c(W,x)\le\|Px\|^2/F(x)+\beta\,b$ with $\beta=\sum_gw_g\rho_g$. Taking traces, $\sum_gw_g=2(1-D/2^n)$. So every such decomposition has total weight about $2$, and $\beta<1$ needs the weight on pieces with $\rho_g>\frac12$ to be small. The uniform one has $\beta=\frac2{|H|}\sum_{g\ne I}\rho_g$:
+- for a single Pauli ($|H|=2$) this is $\rho_g\le1$, with no loss;
+- for the large groups of the clustering it is up to $2(1-1/|H|)$.
+
+**Orthogonal telescoping.** For generators $g_1,\dots,g_m$ of $H$ put $P_j=\prod_{i\le j}\frac{I+g_i}2$. Then $I-P=\sum_jP_{j-1}Q_{g_j}$, and these pieces are mutually orthogonal. Each piece of $W$ is spanned by at most $t-r$ stabilizer states, and there is no Cauchy–Schwarz loss:
+$$c(W,x)\le\frac{\|Px\|^2}{F(x)}+b\sum_{j:\,P_{j-1}Q_{g_j}W\ne0}\rho_j .$$
+By Bessel, $\sum_j\rho_jF(x)=\sum_j|\langle P_{j-1}Q_{g_j}s_j,x\rangle|^2$ is at most the capture of $x$ by an orthonormal family of stabilizer states, one per nonzero piece. This is at most the number of nonzero pieces, which can be of order $m\sim n$. So telescoping helps only if few pieces are nonzero, or if those pieces carry little fidelity.
+
+**Single-Pauli elimination.** Let $g$ be a signed Pauli that fixes $r_+$ of the states with sign $+$ and $r_-$ with sign $-$. Then:
+- $W\subseteq P^+_gW\oplus Q_gW$;
+- $P^+_gW$ is spanned by at most $t-r_-$ stabilizer states and $Q_gW$ by at most $t-r_+$;
+- $c(W,x)\le\rho_+c(P^+_gW,P^+_gx)+\rho_-c(Q_gW,Q_gx)$.
+
+The third line holds because $W$ lies in the orthogonal sum, so $\|P_Wx\|^2\le\|P_{P^+_gW}P^+_gx\|^2+\|P_{Q_gW}Q_gx\|^2$. For $x=T^{\otimes n}$, every one-qubit split has $\rho_++\rho_-=1/F\approx1.17$: $(\theta,\theta)$ for $Z$, $(1,\kappa)$ for $X$ and $Y$. The guess $\rho_++\rho_-\le1/F$ for all Paulis is false. An exhaustive check over all signed Paulis and all stabilizer states (scratch script, not kept) gives a maximum of $1.373$, $1.432$ and $1.471$ for $n=2,3,4$, attained at $x=T^{\otimes n}$ itself. The guess is also not needed. Since $Q_gs$ has norm at most $1$, $\rho_\pm\le1$ always, so $\rho_++\rho_-\le2$. A two-sided heavy Pauli with $r_\pm\ge t^{1-\gamma}$ therefore eliminates $t^{1-\gamma}$ states at a factor at most $2$, which gives $f(k)\le2^{O(k^\gamma)}$ along such steps. That is where block elimination loses: its codes eliminate $r$ states at a factor $2$ but cost $D=2^{\Theta(r\log k)}$.
+
+**Padding.** A one-shot dichotomy "two-sided heavy Pauli, or a frame" is false for the reason the chain-card audit found (S44420, S44421): padding a list with random stabilizer states removes every heavy Pauli in relative terms, while the frame fails on the unpadded part. Gluing ([[S44060]] attempts, section 05 of `attacks/auto-S44060-product-spans/README.md`) is the move that strips the padding: random padding is nearly orthogonal to everything, and $c(W_1+W_2)\le(c_1+c_2)/(1-\gamma)$. So the candidate statement is a recursive certificate with three moves:
+- two-sided Pauli splits;
+- gluing;
+- in-span frame leaves with $\lambda_{\min}\ge2^{-t^\gamma}$.
+
+Each move is proved valid. What is open is that the certificate is always at most $2^{O(k^\gamma)}$.
+
+**Next.** Look for a list on which all three moves lose, starting from S40641 with $L\gg n$, where the in-span frame of section 02 is not available. The constant in the split move is not the issue.
+
 ## Log
 
 - Run 114: claim opened. Next: extend the certificate code from product lists to stabilizer states given by tableaux, and test it on the known ill-conditioned lists ([[S40641]]-type chains).
 - Run 115: Sinha and Lovitz already give the exponent $\frac12$ up to a logarithm ([[S2305]]), so the card asks to beat block elimination. I proved the capture form of block elimination with the fidelity ratios $\rho_g$ (section 02). A constant improvement of the factor $2$ does not change the exponent. What is needed is $\beta=1+k^{-\delta}$, or clusters charged to conditioning rather than size. With independent forms ($L\le n$), the S40641 chain has a Toeplitz in-span frame, although pairwise merging puts it in codes of dimension $2^{\Theta(s)}$; the regime $L\gg n$ is not checked. Next: numerics on clustered configurations.
+- Run 116: dropped the numerics on clustered configurations: at small $n$ capture saturates at $F^{-n}$, so they cannot show growth in $d$. Instead, section 03 shows four things:
+  - the factor $2$ is forced by the trace for any average over a large code group;
+  - single Paulis lose nothing ($\beta=\rho_g\le1$);
+  - orthogonal telescoping is bounded by Bessel but can have about $n$ pieces;
+  - two-sided heavy Paulis eliminate at the constant $\rho_++\rho_-\le2$. This is $1/F$ on one-qubit splits, but already $1.47$ on $T^{\otimes4}$; that does not matter for the exponent.
+
+  The candidate is a recursive certificate (two-sided splits, gluing, in-span frames) instead of a one-shot dichotomy, which padding refutes. Next: a list on which all three moves lose, from S40641 with $L\gg n$.
