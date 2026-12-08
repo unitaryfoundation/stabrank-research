@@ -3508,6 +3508,7 @@ graph LR
   S47062["S47062 Defect criterion - a signed Pauli that meets both eigenspaces of a span W and cuts few dimensions (defect c = d - p - q) is a syndrome-split certificate of SYN_C whenever (d-1)^C + (c+1)^C ≤ d^C"]:::stated
   S47063["S47063 Inheritance and covering for SYN_C - syndrome-split certificates survive tensor products with stabilizer spans and Clifford conjugation, and every span inside d^C vectors of one stabilizer basis, or inside an orthonormal stabilizer family of d + e common eigenstates, has one"]:::stated
   S47064["S47064 Decision-tree block spans - spans of the all-ones vector and the indicators of all but one group of leaves of a decision-tree partition of F_2^n into subcubes satisfy SYN_C for every C ≥ 2 through one coordinate split of defect at most 1, are closed under it, and capture at most 14 d F^n of T^n"]:::stated
+  S47140["S47140 Spans of {0,+} product words - capture of T^n equals F^n times the squared projection of l(S)=(i tau)^|S| onto the span of principal-ideal indicators of the Boolean lattice; Fourier bound, exact on down-sets; tree families capture at most F^n(1+g(2)(R-1)), tight"]:::refereed
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -36314,6 +36315,11 @@ graph LR
   S46340 -.-> S47064
   S47061 -.-> S47064
   S47063 -.-> S47064
+  S41673 -.-> S47140
+  S42044 -.-> S47140
+  S42940 -.-> S47140
+  S46340 -.-> S47140
+  S47064 -.-> S47140
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000
