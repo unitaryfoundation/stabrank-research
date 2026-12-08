@@ -69,7 +69,31 @@ So a proof must charge rare letters to splits and dense two-letter structure to 
 
 **Next.** Look for a potential that the best split lowers, for example $\Phi=\log\tilde R$ against $\log d$, or prove $B\le Ad^C$ for lists whose rare letters are bounded per qubit.
 
+## 04 Lists with no good split, and the remaining core (run 110, notes)
+
+**Reduction to independent lists.** Every product span is spanned by an independent sublist, which is again a product list. So take $R=d$. A Pauli projection of an independent list is a product list whose dimension is at most its number of distinct rests, and it can be reduced again. Induct on $n$ with the hypothesis $c\le AR^C$.
+
+**Lemma (structure of split-resistant qubits; proof below).** Let $n_\ell$ be the number of words with letter $\ell$ at qubit $j$, in an independent list of $R$ words. Words with an eigenletter of $P_j$ lie in that eigenspace and are independent, so they cut the other piece's dimension. Hence:
+- the $Z$ split certifies $c\le AR^C$ if $\theta\big((R-n_1)^C+(R-n_0)^C\big)\le R^C$;
+- the $X$ split certifies it if $(R-n_-)^C+\kappa(R-n_+)^C\le R^C$;
+- the $Y$ split certifies it if $(R-n_{-i})^C+\kappa(R-n_{+i})^C\le R^C$.
+
+If none of the three certifies at $j$, then $n_0,n_1<0.347R/C$ and $n_-,n_{-i}<0.189R/C$. So at least $R(1-1.07/C)$ words carry $+$ or $+i$ at $j$.
+
+*Proof.* If the $Z$ test fails, then $(1-n_0/R)^C>1/\theta-1=1/\sqrt2$, because $(1-n_1/R)^C\le1$. Hence $n_0/R<1-2^{-1/(2C)}\le\ln2/(2C)<0.347/C$. The same holds for $n_1$. If the $X$ test fails, then $(1-n_-/R)^C>1-\kappa$, so $n_-/R<-\ln(1-\kappa)/C<0.189/C$. The same argument applies to $Y$. $\square$
+
+So the core of CAP_poly on product spans is lists dominated by the two letters of fidelity $F$, namely $+$ and $+i$, with each other letter present on at most $O(R/C)$ words per qubit. On such lists a pure $\{+,+i\}$ list is a leaf ([[S44460]]). What remains is how the rare letters are distributed over the words.
+
+**Obstruction for the certificate of section 03.** Take $R$ words over $\{+,+i\}$, and give each word $k$ rare letters $0$, at qubits private to that word ($n\ge kR$).
+- The rewrite leaf costs $(R2^k)^{2.77}$.
+- Peeling the rare letters by $X$ splits costs about $\kappa\,c(\text{the }+i\text{-words})$ for each of the $kR$ rare letters.
+
+Both are superpolynomial when $k\gg\log R$, so $B$ need not be polynomial here. The true capture is small, though: each word has $c\le\theta^k$. Moreover a word with $k\ge(2+g_0)\log_2R+O(1)$ private rare letters is almost orthogonal to the span of the others, since $|\langle w,w'\rangle|\le2^{-k/2}$ and the rest has Gram floor $R^{-g_0}$. So the missing third move is gluing. Split the list into words with few rare letters, which are cheap to rewrite, and words with many, which are nearly orthogonal to everything else, and glue the two parts by Weyl's inequality. For lists over $0,1,+$ this is exactly the multi-alphabet gluing of [[S46381]]. Its HF use stalled on words close to several alphabets (S43742 attempts). Here the weighted splits may be able to remove those intermediate words.
+
+**Next.** Add gluing as a third move in the certificate. Test the obstruction family at $n\approx16$ to $20$ with $R=4$ or $5$. Then try to prove that the three moves close.
+
 ## Log
 
 - Run 108: claim opened (PR 212). Two adversaries ran (section 02). There is no SYN failure among product lists ($\min(C_{\rm split},C_{\rm frame})\le2.47$), and capture is at most $0.47d$. I noted the T-weighted single-qubit split, with weights $(\theta,\theta)$ for $Z$ and $(1,\kappa)$ for $X$ and $Y$. Next: an induction for CAP_poly on product spans, combining weighted splits with the two-letter frames of S44460 as leaves. The case to handle is qubits with three dependent letters of which two are rare.
 - Run 109: defined the recursive certificate $B$, which combines weighted splits with rewrite leaves (section 03). It is within a factor $1.32$ of the true capture on random and adversarial lists ($n\le8$). Neither part alone is uniform in $n$. No proof yet.
+- Run 110: structure lemma (section 04). Without a certifying single-qubit split, $+$ and $+i$ carry all but $1.07R/C$ of the words at every qubit. There is an obstruction family for $B$, with many private rare letters per word, where gluing by near-orthogonality ([[S46381]]) is the missing move. Next: add gluing and test at $n\approx20$.
