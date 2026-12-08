@@ -44,6 +44,36 @@ Per word and per query, a matching query costs $\theta$ ($0/1$ at $Z$) or $1$ ($
 
 **Target.** $\mathrm{cost}^*(\mathcal W)\le AR^C$ for every family of $R$ words, which would give CAP_poly ([[S42940]]) on subcube spans. Compute $\mathrm{cost}^*$ exactly by dynamic programming over partial assignments in $\{0,1,+,-,*\}^n$, which is feasible at $n\le8$. A leaf is optimal once every live word has all its fixed coordinates queried. Then run an adversary on $\mathrm{cost}^*/R$.
 
+## 03 Exact optimal tree cost (run 101, notes)
+
+**DP** (`treecost.py`, scratchpad). Here $g(L,Q)$ is the optimal relative cost below a node with live words $L$ and queried set $Q$:
+- $g=0$ if $L=\emptyset$;
+- $g=1$ if every live word has all its fixed coordinates in $Q$;
+- otherwise $g$ is the minimum over coordinates $q\notin Q$ fixed by some live word of $\theta\bigl(g(L_{0},Q+q)+g(L_{1},Q+q)\bigr)$ ($Z$) and $g(L,Q+q)+\kappa\,g(L_{\pm},Q+q)$ ($X$).
+
+Here $L_0$ ($L_1$) holds the live words with letter $0$ or $+$ ($1$ or $+$) at $q$, and $L_\pm$ holds the words fixed at $q$. Then $\mathrm{cost}^*=g(\text{all},\emptyset)$ and $\mathrm{cap}_W\le F^n\mathrm{cost}^*$. Stopping at a valid leaf is optimal, since any further useful query multiplies by at least $1$.
+
+**Adversary** (`treegrid.py`, maximising $\mathrm{cost}^*/R$ over distinct words, six restarts):
+
+| $(n,R)$ | (6,6) | (7,5) | (7,8) | (8,6) | (8,10) | (9,8) |
+|---|---|---|---|---|---|---|
+| max $\mathrm{cost}^*/R$ | 0.347 | 0.414 | 0.316 | 0.384 | 0.268 | 0.323 |
+| SA ratio of that family | 0.241 | 0.304 | 0.216 | 0.285 | 0.176 | 0.192 |
+
+- On every family tested, the frame bound alone proves SA_T, with a margin of about $2.4$. The frame loses a factor of only $1.4$ to $1.7$ against the true capture.
+- The worst absolute cost grows slowly: $2.07$ ($R=5$), $2.3$ ($R=6$), $2.53$ ($R=8$), $2.68$ ($R=10$). That is closer to $\sqrt R$ or $\log R$ than to $R$.
+
+**Conjecture TREE.** Every family of $R$ distinct words over $\{0,1,+\}$ has a valid mixed tree of cost at most $R$. This would give SA_T on all subcube spans. A sublinear form, $\mathrm{cost}^*=O(\sqrt R)$, would make subcube spans capture far *less* than SA_T allows.
+
+**Why a naive induction fails.** Take the bound $g(L,Q)\le|L|$, and let $a,b,c$ count the live words with $0$, $1$, $+$ at $q$.
+- A $Z$ query keeps the bound iff $\theta(a+b)+\xi c\le a+b+c$, i.e. $c\le(1+\sqrt2)(a+b)$.
+- An $X$ query costs up to $\xi(a+b)+c$ and never keeps the bound.
+
+The potential $\sum_w\xi^{r_w}$, with $r_w$ the number of unqueried fixed coordinates, is never increased by an $X$ query. It reproduces the Fourier bound, and a $Z$ query helps exactly when $\sum_{+\text{ at }q}\xi^{r_w}\le\frac1{2\kappa}\sum_{\text{fixed at }q}\xi^{r_w}$. A proof needs a potential between $|L|$ and $\sum\xi^{r_w}$ that credits shared leaves.
+
+**Next.** Read off the optimal trees of the worst families: which basis each query uses and where the cost sits. Test larger $R$ ($16$, $24$) for the growth of $\mathrm{cost}^*$. Then try to prove TREE, or $\mathrm{cost}^*\le AR^C$, with such a potential.
+
 ## Log
 
 - Run 100: claim opened. On subcube spans the SA ratio is at most $0.62$ at rank $\ge2$, and the weighted form is refuted. Rewrote capture in the $T/T^\perp$ basis, and showed that mixed $Z/X$ decision trees give orthonormal frames. Next: the cost DP and an adversary on $\mathrm{cost}^*/R$ (section 02). Held for run 101.
+- Run 101: exact optimal tree cost by DP. The worst $\mathrm{cost}^*/R$ found is $0.414$ ($n\le9$, $R\le10$), so frames prove SA_T on every family tested. Stated Conjecture TREE ($\mathrm{cost}^*\le R$), and recorded why the naive induction fails (section 03). Held for run 102.
