@@ -94,7 +94,25 @@ So a list on which the certificate is large must, on every sub-span the moves re
 
 No known list does all three. The certificate is a variant of SYN-16 ([[S44060]]): it adds gluing and allows unbalanced splits. I found no list that separates the two.
 
-**Next.** A candidate is the S40641 chain with structured forms, all $\ell_j$ in a subspace of dimension $r\ll L$. There the overlap bound behind S42820 fails, because windows repeat. Check numerically whether it has a two-sided heavy Pauli, or a frame of size $\mathrm{poly}(L)$.
+**Next.** A candidate is the S40641 chain with structured forms, all $\ell_j$ in a subspace of dimension $r\ll L$. There the overlap bound behind S42820 fails, because windows repeat. Check numerically whether it has a two-sided heavy Pauli, or a frame of size $\mathrm{poly}(L)$. (Run 118: done without numerics, see section 05.)
+
+## 05 Chains whose forms span few dimensions (run 118, notes)
+
+Let $\ell_1,\dots,\ell_L$ be any linear forms on $\mathbb F_2^n$, and let $R$ be their span, of dimension $r$. Let $\Phi$ be the S40641 list on them, and $W$ its span.
+
+**Hull bound (every choice of forms).** Put $K=R^\perp\le\mathbb F_2^n$, of dimension $n-r$. Every $\psi_k$, $B_k$ and $u_k$ is a function of $x$ through $(\ell_1(x),\dots,\ell_L(x))$, so it is invariant under $x\mapsto x+b$ for $b\in K$. So $W$ lies in the stabilizer code $C$ fixed by the group $H=\{X(b):b\in K\}$, which has $|H|=2^{n-r}$ and $-I\notin H$. By [[S4550]] with $\ell=n-r$, $\|P_CT^{\otimes n}\|^2\le F^{n-r}$, so
+$$c(W)\le c(C)\le F^{-r}=\xi^r .$$
+This holds for every choice of forms, independent or not.
+
+**Large $r$.** A linear change of variables $x\mapsto(y,z)$ with $y=(m_1(x),\dots,m_r(x))$, for a basis $m_1,\dots,m_r$ of $R$, is a CNOT circuit. It maps every state of the list to $f(y)\otimes|{+}\rangle^{\otimes(n-r)}$, so the list is the S40641 list on $r$ qubits. Forms drawn uniformly from $R$ are uniform forms on $\mathbb F_2^r$. So when $r\ge9\log_2(2L)+14$, the proof of [[S42820]] (failure probability below $1$) gives a choice with an in-span basis whose Gram least eigenvalue is at least $\frac34$.
+
+**Consequence.** Restricting the forms to a subspace does not give a hard chain:
+- below $r_0=9\log_2(2L)+14$ the hull gives $c\le\xi^{r_0}\le9.2\,(2L)^{2.06}$, since $9\log_2\xi\approx2.056$ and $\xi^{14}\approx9.2$;
+- above $r_0$, random forms in $R$ are random forms on $r$ bits.
+
+A hard chain needs $r\gg\log L$ and forms chosen adversarially, so that the Gram matrix of the $u_k$ is ill-conditioned. By S42820's overlap lemma, that means many windows $\ell_j,\dots,\ell_{k-1}$ that contain $\ell_k$ in their span and have $\sum\ell\ell^T$ of small rank.
+
+**Next.** Such adversarial windows force repeated or nearly repeated forms. Check whether they force a heavy Pauli, which would settle the chain family for the certificate.
 
 ## Log
 
@@ -114,3 +132,4 @@ No known list does all three. The certificate is a variant of SYN-16 ([[S44060]]
   - gluing covers padding.
 
   A hard list must defeat HF, heavy splits and gluing at once. The certificate is a variant of SYN-16 ([[S44060]]). Next: the S40641 chain with forms in a small subspace.
+- Run 118: section 05 settles that family without numerics. If the forms span $r$ dimensions, the span lies in a code of dimension $2^r$, so $c\le\xi^r$ by [[S4550]], for every choice of forms. Above $r_0=9\log_2(2L)+14$, uniform forms in $R$ are the S40641 list on $r$ qubits, so [[S42820]]'s proof applies. A hard chain needs $r\gg\log L$ with adversarial windows. Next (last run before closing): whether such windows force a heavy Pauli.
