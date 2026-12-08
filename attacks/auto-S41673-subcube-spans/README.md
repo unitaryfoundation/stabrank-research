@@ -140,9 +140,42 @@ It is enough to find $F$ with a large private part $D$, or with $\langle P_{V'}\
 
 **Next (run 104).** Card the lattice form together with the tree-family theorem (Fourier bound, exact value on down-sets, $1+g(2)(R-1)$ on tree families, tight) as a proved partial result for S41673, and send it to a referee. Try EXINC with the private-part bound; if it does not close, state AFF and EXINC in the notes only.
 
+## 06 Proof of S47140, the lattice form and tree families
+
+Notation. $|T\rangle=(|0\rangle+\omega|1\rangle)/\sqrt2$ with $\omega=e^{i\pi/4}$, and $F=\cos^2(\pi/8)=|\langle{+}|T\rangle|^2$. For $G\subseteq[n]$ put $\psi_G=|0\rangle^{\otimes G}\otimes|{+}\rangle^{\otimes([n]\setminus G)}$. Let $\tau=\sqrt2-1$, $\kappa=\tau^2=3-2\sqrt2$, $\theta=2-\sqrt2$, $z=1+i\tau$, so $|z|^2=1+\kappa=2\theta$. The family is $\mathcal F=\{F_1,\dots,F_R\}$ of distinct subsets, $f_i=|F_i|$, $W=\mathrm{span}\{\psi_{F_i}\}$. Work in $\ell^2(2^{[n]})$ with $\ell(S)=(i\tau)^{|S|}$, $I_i=2^{F_i}$ (all subsets of $F_i$) and $V=\mathrm{span}\{1_{I_i}\}$.
+
+**Step 1 (independence).** Let $A$ be the $R\times2^n$ matrix $A_{iS}=1[S\subseteq F_i]$. Order $\mathcal F$ by a linear extension of inclusion. The columns $S=F_1,\dots,F_R$ form a unitriangular $R\times R$ submatrix, because $F_j\subseteq F_i$ forces $j\le i$. So $A$ has rank $R$, $M=AA^{\mathsf T}$ is positive definite, and $\dim V=R$.
+
+**Step 2 (Gram matrix and overlaps).** One-qubit overlaps are $\langle0|0\rangle=\langle{+}|{+}\rangle=1$ and $\langle0|{+}\rangle=2^{-1/2}$, so
+$$G_{ij}=\langle\psi_{F_i},\psi_{F_j}\rangle=2^{-|F_i\triangle F_j|/2}=2^{-(f_i+f_j)/2}\,2^{|F_i\cap F_j|}.$$
+With $D=\mathrm{diag}(2^{-f_i/2})$ this is $G=DMD$, since $M_{ij}=\#\{S\subseteq F_i\cap F_j\}=2^{|F_i\cap F_j|}$. Also $\langle0|T\rangle=2^{-1/2}$ and $\langle{+}|T\rangle=(1+\omega)/2$, so $t_i=\langle\psi_{F_i},T^{\otimes n}\rangle=2^{-f_i/2}\big(\tfrac{1+\omega}2\big)^{n-f_i}$. A direct computation gives $\tfrac2{1+\omega}=(2-\sqrt2)(1+\bar\omega)=1-i\tau=\bar z$. Hence
+$$(D^{-1}t)_i=\Big(\tfrac{1+\omega}2\Big)^n\bar z^{\,f_i},\qquad \Big|\tfrac{1+\omega}2\Big|^2=F.$$
+
+**Step 3 (lattice form).** The $\psi_{F_i}$ are independent, since $G=DMD$ is positive definite. So $\|P_WT^{\otimes n}\|^2=t^*G^{-1}t=F^n\,\bar y^*M^{-1}\bar y$ with $y_i=z^{f_i}$. Because $M^{-1}$ is real symmetric positive definite, $y^*M^{-1}y$ is real and positive, and $\bar y^*M^{-1}\bar y=\overline{y^*M^{-1}y}=y^*M^{-1}y$. Now $(A\ell)_i=\sum_{S\subseteq F_i}(i\tau)^{|S|}=(1+i\tau)^{f_i}=y_i$. So $y^*M^{-1}y=\ell^*A^{\mathsf T}(AA^{\mathsf T})^{-1}A\ell=\|P_V\ell\|^2$, since $A^{\mathsf T}(AA^{\mathsf T})^{-1}A$ is the orthogonal projector onto the row space $V$ of the real matrix $A$. The same quantity is $\min\{\|x\|^2:Ax=y\}$, attained at $x=P_V\ell$. This proves item 1.
+
+**Step 4 (Fourier bound, down-sets).** $x=\ell\cdot1_{\downarrow\mathcal F}$ satisfies $Ax=y$, because every $S\subseteq F_i$ lies in $\downarrow\mathcal F$. So $\|P_V\ell\|^2\le\sum_{S\in\downarrow\mathcal F}|\ell(S)|^2=\sum_{S\in\downarrow\mathcal F}\kappa^{|S|}$. If $\mathcal F$ is down-closed, every $1_{I_i}$ is supported on $\mathcal F$, and $\dim V=R=|\mathcal F|$. So $V$ is the whole space of functions on $\mathcal F$, $P_V\ell=\ell\cdot1_{\mathcal F}$, and equality holds. This proves item 2.
+
+**Step 5 (tree families).** Assume the order condition of item 3, and put $U_k=\bigcup_{i\le k}I_i$.
+- *Claim:* $I_k\cap U_{k-1}=I_{j(k)}$. "$\supseteq$" holds because $F_{j(k)}\subseteq F_k$ and $j(k)<k$. For "$\subseteq$": if $S\subseteq F_k$ and $S\subseteq F_i$ with $i<k$, then $S\subseteq F_k\cap F_i\subseteq F_{j(k)}$.
+- Let $D_k=I_k\setminus U_{k-1}$. Then $1_{I_k}=1_{I_{j(k)}}+1_{D_k}$, so $V=\mathrm{span}\{1_{I_1},1_{D_2},\dots,1_{D_R}\}$. These $R$ vectors have pairwise disjoint supports ($D_k\cap U_{k-1}=\emptyset$, and $I_1,D_2,\dots,D_{k-1}\subseteq U_{k-1}$). They are nonzero, because $F_k\in D_k$: if $F_k\subseteq F_i$ with $i<k$, then $F_k=F_k\cap F_i\subseteq F_{j(k)}\subseteq F_k$, contradicting distinctness. So they form an orthogonal basis. (Rank and $V$ do not depend on the order, so the order of Step 1 and this one may differ. The index $j(k)$ is unique, since $I_{j(k)}=I_k\cap U_{k-1}$ and the sets are distinct.)
+- So $\|P_V\ell\|^2=\frac{|\langle1_{I_1},\ell\rangle|^2}{|I_1|}+\sum_{k\ge2}\frac{|\langle1_{D_k},\ell\rangle|^2}{|D_k|}$, with $\langle1_{I},\ell\rangle=z^{|F|}$ for $I=2^F$, $\langle1_{D_k},\ell\rangle=z^{f_k}-z^{f_{j(k)}}$ and $|D_k|=2^{f_k}-2^{f_{j(k)}}$.
+- Writing $f_k=f_{j(k)}+d$, the $k$-th term is $\frac{|z|^{2f_{j(k)}}|z^d-1|^2}{2^{f_{j(k)}}(2^d-1)}=\theta^{f_{j(k)}}g(d)$, and the first term is $|z|^{2f_1}/2^{f_1}=\theta^{f_1}$. This is the formula of item 3. Here $d\ge1$, because the sets are distinct.
+
+**Step 6 (the constant).** $z^2=1-\kappa+2i\tau=2\tau(1+i)$, because $1-\kappa=2\sqrt2-2=2\tau$.
+- $g(1)=\kappa\approx0.1716$.
+- $g(2)=\frac{(2\tau-1)^2+4\tau^2}3=\frac{8\kappa-4\tau+1}3=\frac{29-20\sqrt2}3\approx0.2386$.
+- $z^3-1=-3\kappa+i(3\tau-\tau^3)$, so $g(3)=\frac{9\kappa^2+(3\tau-\tau^3)^2}7=\frac{177-124\sqrt2}7\approx0.2339$, using $3\tau-\tau^3=4-2\sqrt2$. Exactly, $g(2)-g(3)=\frac{232\sqrt2-328}{21}>0$, since $232^2\cdot2=107648>107584=328^2$.
+- $z^4=8i\kappa$, so $g(4)=\frac{1+64\kappa^2}{15}\approx0.1923$.
+- For $d\ge5$, $g(d)\le h(d):=\frac{(|z|^d+1)^2}{2^d-1}$. We have $h(5)\approx\frac{(1.4858+1)^2}{31}\approx0.1993$, and $\frac{h(d+1)}{h(d)}\le|z|^2\frac{2^d-1}{2^{d+1}-1}<\frac{|z|^2}2=\theta<1$, using $|z|^{d+1}+1\le|z|(|z|^d+1)$.
+
+So $g\le g(2)$ and $\theta^{f}\le1$, which gives $\|P_V\ell\|^2\le1+g(2)(R-1)\le R$.
+
+**Step 7 (tightness).** Take $n\ge2(R-1)$, $F_1=\emptyset$ and $F_2,\dots,F_R$ pairwise disjoint pairs. Then $F_k\cap F_i=\emptyset\subseteq F_1$ for every $i<k$, so $j(k)=1$, and Step 5 gives exactly $1+(R-1)g(2)$. This proves item 4.
+
 ## Log
 
 - Run 100: claim opened. On subcube spans the SA ratio is at most $0.62$ at rank $\ge2$, and the weighted form is refuted. Rewrote capture in the $T/T^\perp$ basis, and showed that mixed $Z/X$ decision trees give orthonormal frames. Next: the cost DP and an adversary on $\mathrm{cost}^*/R$ (section 02). Held for run 101.
 - Run 101: exact optimal tree cost by DP. The worst $\mathrm{cost}^*/R$ found is $0.414$ ($n\le9$, $R\le10$), so frames prove SA_T on every family tested. Stated Conjecture TREE ($\mathrm{cost}^*\le R$), and recorded why the naive induction fails (section 03). Held for run 102.
 - Run 102: on $\{0,+\}$ words, capture is $F^n\|P_V\ell\|^2$, with $V$ spanned by principal ideals of the Boolean lattice and $\ell(S)=(i\tau)^{|S|}$. Chains satisfy SA_T with $\mathrm{cap}\le F^n(1+0.24(R-1))$. Peeling a coordinate gives the $X$ and $Z$ tree steps exactly; the general family is open (section 04). Held for run 103.
 - Run 103: adversaries on $\{0,+\}$ spans. The worst SA ratio falls from $0.40$ ($R=4$) to $0.13$ ($R=32$). Per-set weighted bounds fail (up to $1.27$). Proved the tree-family formula, $\mathrm{cap}\le F^n(1+g(2)(R-1))$, tight. The data support Conjecture AFF with the same constant, and EXINC (some removal costs at most $1$) would give SA_T. Section 05. Held for run 104.
+- Run 104: carded the lattice form and the tree-family theorem as [[S47140]], with the proof in section 06. A fresh referee returned "Correct with minor remarks" (`referees.md#01-referee-s47140`); the remarks are applied in the proof and recorded in the card's History. The card is refereed and the PR is marked ready as a result. Conjecture AFF and EXINC stay open (section 05).
