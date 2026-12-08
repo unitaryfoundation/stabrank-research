@@ -48,7 +48,7 @@ So capture replaces the factor $2$ by $2\,\mathbb E_g\rho_g$. Also $\|Px\|^2/F(x
 
 For (i): $\rho_g=1$ whenever some stabilizer state $s$ with $gs=-s$ has $|\langle s,x\rangle|^2=F(x)$. For $x=T^{\otimes n}$ this happens exactly when $g$ acts as $I$, $X$ or $Y$ on every qubit and has sign $-1$ (take $s$ a product of $|+\rangle$, $|{+i}\rangle$). So (i) fails for codes whose group is rich in such elements. It would need a choice of code, or a decomposition other than the uniform average over $H$.
 
-For (ii): the S40641 chain ($s$ states with $\lambda_{\min}<2^{-(s-1)}$ and no heavy Pauli) merges into codes of dimension $2^{\Theta(s)}$. Yet its span has the well-conditioned stabilizer basis $\psi_0,\dots,\psi_L$. The chain identity puts every $\psi_k$ in the span, and $B_k\in\mathrm{span}(\psi_{k-1},\psi_k)$. When $\ell_1,\dots,\ell_L$ are linearly independent ($L\le n$), the Gram matrix $\langle\psi_j,\psi_k\rangle=((1+i)/2)^{k-j}$ is Toeplitz, and its symbol is at least $(1-2^{-1/2})/(1+2^{-1/2})\approx0.17$. So merging by pairwise overlap is wasteful exactly where an in-span frame exists. S40641 itself takes $L\gg n$, where the forms are dependent and this Gram matrix is not computed here.
+For (ii): the S40641 chain ($s$ states with $\lambda_{\min}<2^{-(s-1)}$ and no heavy Pauli) merges into codes of dimension $2^{\Theta(s)}$. Yet its span has the well-conditioned stabilizer basis $\psi_0,\dots,\psi_L$. The chain identity puts every $\psi_k$ in the span, and $B_k\in\mathrm{span}(\psi_{k-1},\psi_k)$. When $\ell_1,\dots,\ell_L$ are linearly independent ($L\le n$), the Gram matrix $\langle\psi_j,\psi_k\rangle=((1+i)/2)^{k-j}$ is Toeplitz, and its symbol is at least $(1-2^{-1/2})/(1+2^{-1/2})\approx0.17$. So merging by pairwise overlap is wasteful exactly where an in-span frame exists. S40641 itself takes $L\gg n$, where the forms are dependent. That case is already on main: [[S42820]] (refereed) gives the in-span basis $u_0=1$, $u_k=\psi_{k-1}(-1)^{\ell_k}$ with Gram least eigenvalue at least $\frac34$ for suitable random forms, at every $L$ with $n\ge9\log_2(2L)+14$ (run 117 correction).
 
 **Plan.** Replace the pairwise clustering by a dichotomy that charges merges to the conditioning of the cluster, not to its size: either a cluster's span has an in-span stabilizer frame with $\lambda_{\min}\ge2^{-O(k^\gamma)}$, or it contains $k^{1-\gamma}$ states in a code of dimension $2^{O(k^\gamma)}$. First test: random clustered configurations at $n\le6$. Compare the dimension of the smallest code holding $q$ states with the best in-span frame of the cluster.
 
@@ -76,7 +76,25 @@ The third line holds because $W$ lies in the orthogonal sum, so $\|P_Wx\|^2\le\|
 
 Each move is proved valid. What is open is that the certificate is always at most $2^{O(k^\gamma)}$.
 
-**Next.** Look for a list on which all three moves lose, starting from S40641 with $L\gg n$, where the in-span frame of section 02 is not available. The constant in the split move is not the issue.
+**Next.** Look for a list on which all three moves lose. The constant in the split move is not the issue. (Run 117: S40641 with $L\gg n$ is not such a list, see section 04.)
+
+## 04 The known obstructions against the three moves (run 117, notes)
+
+Leaves may use frames outside the span, as in HF ([[S43742]]) and case (a) of [[S44060]]. If $W\subseteq\mathrm{span}\,U$ for unit stabilizer states $U$, then $\|P_Wx\|^2\le\|P_{\mathrm{span}U}x\|^2\le\lambda_{\min}(G_U)^{-1}\sum_{u\in U}|\langle u,x\rangle|^2$, so $c(W,x)\le|U|/\lambda_{\min}(G_U)$. Each known obstruction to one move is handled by another move, at polynomial cost.
+
+- **In-span frames fail: [[S46340]].** The pieces partition $\mathbb F_2^n\setminus\{0,e_1,e_2\}$, so $\mathbf 1_{\mathbb F_2^n}=\sum_P\mathbf 1_P+\delta_0+\delta_{e_1}+\delta_{e_2}$. Hence $W$ lies in the span of the $k+2$ states $\psi_P$, $|0\rangle$, $|e_1\rangle$, $|e_2\rangle$, which have disjoint supports and are orthonormal. One leaf gives $c\le k+2$. Equivalently, the splits by $Z_1$ and then $Z_2$ reduce $W$ to three orthogonal pieces.
+- **Heavy Paulis fail: [[S45940]].** Take $m\ge6\log_2k+5$ in its construction. For random $t$-dimensional $U_i,U_j\le\mathbb F_2^m$, $\Pr[U_i\cap U_j\ne0]\le(2^t-1)^2/(2^m-1)\le8k^42^{-m}$, using $2^t\le2k^2$. Over all pairs this is at most $4k^62^{-m}\le\frac18$. Trivial intersections imply distinctness, so with the bound $\frac12$ for item 1 from its proof, some choice has item 1 and all $U_i\cap U_j=0$. Then $|\langle U_i|U_j\rangle|=2^{-t}\le k^{-2}$, Gershgorin gives $\lambda_{\min}>1-1/k$, and the list is its own leaf with $c<k/(1-1/k)$.
+- **List conditioning fails: [[S40641]] at any $L$.** [[S42820]] gives an in-span basis with $\lambda_{\min}\ge\frac34$, so $c\le\frac43(L+1)$.
+- **Every one-shot dichotomy fails: padding ([[S44420]]).** Gluing strips nearly orthogonal padding (section 03).
+
+So a list on which the certificate is large must, on every sub-span the moves reach, at once:
+- have no small well-conditioned frame, even outside the span (HF fails there);
+- have no Pauli fixing many states with each sign;
+- not split into nearly orthogonal parts.
+
+No known list does all three. The certificate is a variant of SYN-16 ([[S44060]]): it adds gluing and allows unbalanced splits. I found no list that separates the two.
+
+**Next.** A candidate is the S40641 chain with structured forms, all $\ell_j$ in a subspace of dimension $r\ll L$. There the overlap bound behind S42820 fails, because windows repeat. Check numerically whether it has a two-sided heavy Pauli, or a frame of size $\mathrm{poly}(L)$.
 
 ## Log
 
@@ -89,3 +107,10 @@ Each move is proved valid. What is open is that the certificate is always at mos
   - two-sided heavy Paulis eliminate at the constant $\rho_++\rho_-\le2$. This is $1/F$ on one-qubit splits, but already $1.47$ on $T^{\otimes4}$; that does not matter for the exponent.
 
   The candidate is a recursive certificate (two-sided splits, gluing, in-span frames) instead of a one-shot dichotomy, which padding refutes. Next: a list on which all three moves lose, from S40641 with $L\gg n$.
+- Run 117: S40641 with $L\gg n$ was already settled on main by [[S42820]]; I corrected section 02. Section 04 runs the known obstructions against the three moves:
+  - [[S46340]] has an orthonormal outside-span frame of $k+2$ states;
+  - [[S45940]] with $m\ge6\log_2k+5$ is its own well-conditioned leaf;
+  - [[S42820]] covers S40641;
+  - gluing covers padding.
+
+  A hard list must defeat HF, heavy splits and gluing at once. The certificate is a variant of SYN-16 ([[S44060]]). Next: the S40641 chain with forms in a small subspace.
