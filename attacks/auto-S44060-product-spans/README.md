@@ -24,6 +24,26 @@ Polynomial capture for all product spans is not carded anywhere as far as I can 
 
 **Mechanism to the goals.** SYN_C on product spans would give CAP_poly on product spans, the base case of [[S42940]] that frames have not reached, by a certificate that tolerates ill-conditioning. Entangled spans are not touched. Exploratory within the S44060 chain.
 
+## 02 Numerics and the T-weighted split (run 108, notes)
+
+**Certificates found by an adversary** (`syn_prod.py`, scratchpad). It hill-climbs product lists with a dominant letter $+$ and rare letters drawn from $\{0,+i\}$, from $\{0,1,+i\}$, or from all five others, at $n=5$ to $8$ and $R\le20$. For each list it computes:
+- the best single-qubit split exponent $C_{\rm split}$, the least $C$ with $d_+^C+d_-^C\le d^C$ over all $(j,P)$;
+- the frame exponent of the list itself, $C_{\rm frame}=\log(|B|/\lambda^+)/\log d$.
+
+The adversary maximises $\min(C_{\rm split},C_{\rm frame})$. The maximum found is $2.47$, and it falls with $n$ (to $1.92$ at $n=8$). No list resisted both certificates. At these sizes, however, $\log d$ is small, so this is weak evidence.
+
+**The T-weighted single-qubit split (for capture, not SYN).** For a single-qubit Pauli $P_j$ with eigenstates $e_\pm$, and any stabilizer span $W$, $P_\pm W=e_\pm\otimes W'_\pm$ with $W'_\pm$ stabilizer spans on $n-1$ qubits. Since $\mathrm{cap}_W\le\mathrm{cap}_{P_+W}+\mathrm{cap}_{P_-W}$, writing $c(W)=\mathrm{cap}_W(T^{\otimes n})/F^n$ gives
+$$c(W)\le\frac{|\langle e_+|T\rangle|^2}{F}\,c(W'_+)+\frac{|\langle e_-|T\rangle|^2}{F}\,c(W'_-).$$
+The weights are:
+- for $Z$: $(\theta,\theta)$, with $\theta=1/(2F)\approx0.586$;
+- for $X$ and for $Y$: $(1,\kappa)$, with $\kappa=(1-F)/F\approx0.172$, because $|\langle{+}i|T\rangle|^2=F$ as well.
+
+So, to induct a bound $c\le d^C$, a $Z$ split needs only $\theta(d_+^C+d_-^C)\le d^C$. Even with $d_+=d$ this holds once $d_-\le(1/\theta-1)^{1/C}d\approx(1-0.35/C)\,d$. An $X$ or $Y$ split needs $d_+^C+\kappa d_-^C\le d^C$. This is laxer than certificate (c) of SYN, which has weights $(1,1)$. It is the step pair of the S41673 lattice induction, extended to all six letters and to any stabilizer span split by a single-qubit Pauli.
+
+**True capture on product spans** (`cap_prod.py`, scratchpad). The adversary hill-climbs $c(W)/d$ over product lists, either over $\{+,+i,0\}$ with $+$ dominant or over all six letters, at $n=6,8,10$ and $R\le24$. The maximum of $c/d$ is $0.47$, at $d=5$, and it falls with $d$, to $0.08$ to $0.18$ at $d=24$. Capture itself stays between $2$ and $4.4$ for $d\le24$. The worst lists are made almost entirely of the two high-fidelity letters $+$ and $+i$. So SA_T holds on product spans in these tests with a large margin, and capture looks closer to logarithmic in $d$ than to linear. The target is therefore CAP_poly on product spans, which is the S44060 chain's need, not the sharp constant.
+
+**Where it can fail.** Product lists in which every qubit carries a dominant high-fidelity letter ($+$ or $+i$), with the other letters rare. Then a $Z$ split loses almost no dimension on either side and costs the factor $2\theta\approx1.17$, and an $X$ split keeps $d_+=d$. Two-letter qubits are handled by the frames of [[S44460]]. The open core is qubits with three letters that are dependent and rare, the same obstacle that the HF attempts on product lists hit.
+
 ## Log
 
-- Run 108: claim opened.
+- Run 108: claim opened (PR 212). Two adversaries ran (section 02). There is no SYN failure among product lists ($\min(C_{\rm split},C_{\rm frame})\le2.47$), and capture is at most $0.47d$. I noted the T-weighted single-qubit split, with weights $(\theta,\theta)$ for $Z$ and $(1,\kappa)$ for $X$ and $Y$. Next: an induction for CAP_poly on product spans, combining weighted splits with the two-letter frames of S44460 as leaves. The case to handle is qubits with three dependent letters of which two are rare.
