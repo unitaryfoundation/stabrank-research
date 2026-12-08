@@ -55,7 +55,7 @@ $$B(\mathcal L)=\min\Big(\mathrm{leaf}(\mathcal L),\ \min_{j,P}\big(w_+B(\mathca
 By section 02 and $W\subseteq\mathrm{span}(\text{rewritten list})$, $c(W)\le B(\mathcal L)$ always (NORM-BASED). So $B\le Ad^C$ for all product lists would give CAP_poly on product spans.
 
 **Numerics.**
-- Random lists over three letters ($0,+,+i$), over rare letters, or over all six, at $n\le7$, $R\le20$: $\log B/\log d\le0.42$, and $B$ is within $10\%$ of the true $c$.
+- Random lists over three letters ($0,+,+i$), over rare letters, or over all six, at $n\le7$, $R\le20$: $\log B/\log d\le0.42$, and $B$ is within $10\%$ of the true $c$. (Wrong for lists over all six letters; corrected in section 05.)
 - Hill-climbed adversary seeded with disjoint heavy sets, stars and random lists, at $n\le8$, $R\le16$: $\log B/\log d\le0.52$ and $B/c\le1.32$.
 
 The recursion is close to exact wherever it was tested. On a full $\{+,+i\}$ subcube, $Z$ splits alone give $(2\theta)^m=F^{-m}$, the exact capture.
@@ -92,8 +92,36 @@ Both are superpolynomial when $k\gg\log R$, so $B$ need not be polynomial here. 
 
 **Next.** Add gluing as a third move in the certificate. Test the obstruction family at $n\approx16$ to $20$ with $R=4$ or $5$. Then try to prove that the three moves close.
 
+## 05 Gluing, and frame leaves by the Schur product theorem (run 111, notes)
+
+**Gluing (proved, NORM-BASED).** Let $W_1,W_2$ be subspaces with $\gamma=\|P_{W_1}P_{W_2}\|<1$. Then $c(W_1+W_2)\le\big(c(W_1)+c(W_2)\big)/(1-\gamma)$.
+
+*Proof.* For $u=u_1+u_2$ with $u_i\in W_i$, $\|u\|^2\ge(1-\gamma)(\|u_1\|^2+\|u_2\|^2)$. So $\langle u,T\rangle\le\|P_1T\|\|u_1\|+\|P_2T\|\|u_2\|$, and Cauchy–Schwarz gives the claim. $\square$
+
+For spanning lists of $W_1$ and $W_2$ with cross Gram $X$, $\gamma\le\|X\|_F/\sqrt{\lambda_1\lambda_2}$.
+
+**Gluing tested** (`glue_cert.py`, scratchpad). The test family is the obstruction family of section 04, with $R=3,4,5$, $k=2,3,4$ and $n\le18$.
+- $B$ of section 03 grows like $0.67\cdot2^{R/2}$: it is $1.9$, $2.7$ and $3.8$ for $R=3,4,5$, while $c\le1.6$. The cost comes from the $Z$ splits of section 03, a factor $\sqrt2$ per word, not from the rewrite and $X$ costs that section 04 predicted.
+- Gluing a rewritten low-rare part $L_1$ to the words $H$ with at least $t$ rare letters never lowers $B$. On this family the partition is degenerate, because every word has $k$ rare letters. In general the move is circular: words below the threshold cost $2^t$ in the rewrite, while $\gamma<1$ needs $t\ge(1+g_0)\log_2\tilde R_1$, and $\log_2\tilde R_1$ can be as large as $t$.
+
+**Frame leaf, with $\lambda_{\min}$ bounded by Schur (proved).** The Gram matrix of a product list is the entrywise product over qubits of rank-at-most-$2$ PSD matrices. So for any set $S$ of qubits, $G=G_S\circ G_{S^c}$, and $G_{S^c}$ has unit diagonal. By the Schur product theorem, $\lambda_{\min}(G)\ge\lambda_{\min}(G_S)$. The frame leaf is $c\le\sum_u|\langle u,T\rangle|^2F^{-n}/\lambda_{\min}(G)$.
+
+On the obstruction family, take $S$ to be the rare qubits. Then $|G_S(u,h)|\le2^{-k}$, so $\lambda_{\min}\ge1-R2^{-k}$ and
+$$c\le R\theta^k/(1-R2^{-k}),$$
+which is linear in $R$ for $k>\log_2R$. Numerically, for $R\le8$ and $n\le23$, the frame leaf is within a factor $1.3$ of $c$, and the Schur bound is within $1.6$.
+
+**Correction to section 03.** On lists over all six letters ($n=6,7$, $R\le20$), $B$ without the frame leaf reaches about $7c$. Two independent computations of $c$ agree: the SVD of the $2^n$ vectors and $g^*G^+g$. With the frame leaf, $B/c\le2.7$ on these lists, $\le1.45$ on rare-letter lists, and $\le1.13$ on three-letter lists.
+
+**What remains.** The certificate now has three moves:
+- weighted splits;
+- rewrite leaves ([[S44460]]);
+- frame leaves, with $\lambda_{\min}$ bounded on a set of qubits by Schur.
+
+A proof of CAP_poly on product spans would need $\lambda_{\min}(G_S)\ge R^{-C}$ for some $S$ whenever no split certifies. The structure lemma of section 04 makes the rare letters sparse. The hard case is when some pairs of words have rare supports with small symmetric difference, the intermediate words of the S43742 attempts.
+
 ## Log
 
 - Run 108: claim opened (PR 212). Two adversaries ran (section 02). There is no SYN failure among product lists ($\min(C_{\rm split},C_{\rm frame})\le2.47$), and capture is at most $0.47d$. I noted the T-weighted single-qubit split, with weights $(\theta,\theta)$ for $Z$ and $(1,\kappa)$ for $X$ and $Y$. Next: an induction for CAP_poly on product spans, combining weighted splits with the two-letter frames of S44460 as leaves. The case to handle is qubits with three dependent letters of which two are rare.
 - Run 109: defined the recursive certificate $B$, which combines weighted splits with rewrite leaves (section 03). It is within a factor $1.32$ of the true capture on random and adversarial lists ($n\le8$). Neither part alone is uniform in $n$. No proof yet.
 - Run 110: structure lemma (section 04). Without a certifying single-qubit split, $+$ and $+i$ carry all but $1.07R/C$ of the words at every qubit. There is an obstruction family for $B$, with many private rare letters per word, where gluing by near-orthogonality ([[S46381]]) is the missing move. Next: add gluing and test at $n\approx20$.
+- Run 111: gluing lemma and Schur frame leaf (section 05). On the obstruction family, $B$ of section 03 is exponential ($\sqrt2$ per word). Gluing by rewrite does not help. The frame leaf, with $\lambda_{\min}$ bounded by Schur on the rare qubits, gives $c\le R\theta^k/(1-R2^{-k})$. I corrected run 109's figure: on six-letter lists $B$ was up to $7c$. Next: an adversary against the three-move certificate, measuring $\log B/\log d$.
