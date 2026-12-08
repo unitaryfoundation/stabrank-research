@@ -23,4 +23,6 @@ Mechanism towards the goal: a robust capture exponent $a<k/2$ at some fixed $k\g
 
 ## Log
 
-- 2026-12-08 claim opened, after the owner closed PR 209 (S43110) following a safeguards stop.
+- 2026-12-08 claim opened, after the owner closed PR 209 (S43110) following a safeguards stop. Draft PR 213.
+- 2026-12-08 agent 01 started (`01-agent-robust.md`): catalogue the exact steps of the superlinear $k=2$ proofs and try to make them robust at error $n^{-C}$.
+- 2026-12-08 agent 01 was stopped by an API safeguards flag (`[reasoning_extraction]`, request id req_011Chosn6VxT3Zesx1fWW96e) after writing only its skeleton. Under the owner's rule I did not retry it or redo its work, and I stopped the run. The skeleton is kept uncommitted as `01-agent-robust.md.partial`, and nothing rests on it. No mathematics was obtained, and the claim stays a draft.
