@@ -3,7 +3,7 @@ id: S47420
 aliases: [S47420]
 kind: theorem
 title: Friedrichs floor for lists mixing concentration bases - if a stabilizer list splits into groups L_X, L_Y, L_Z with total sigma-support dimension at most delta n in group sigma, the group spans are nearly orthogonal and the gap to U_r is at least 2^(-delta n) - 6(kappa^2 + sqrt(theta) + theta) - 2 kappa - 2 eps_0
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-09
 round: attacks/auto-S46463-mixed-concentration
@@ -11,8 +11,8 @@ uses: [S2303, S46460, S46461, S46462, S46466, S47380]
 assumes: []
 concludes: []
 related: [S46463, S46465, S44260, S47381]
-proofs: [attacks/auto-S46463-mixed-concentration/02-proof-mixed-concentration.md]
-referees: []
+proofs: [attacks/auto-S46463-mixed-concentration/README.md#02-proof-mixed-concentration]
+referees: [attacks/auto-S46463-mixed-concentration/referees.md#03-referee-s47420-s47421]
 superseded_by:
 tags: [capture, T-state, lower-bound, uncertainty-principle, conditioning, NORM-BASED]
 lean:
@@ -28,7 +28,9 @@ $$\mu(U_r,V_2)\ \ge\ \varphi-\eta-2\kappa-2\epsilon_0 .$$
 
 ## Description
 
-Toward Conj FF ([[S46463]]). This extends [[S47380]](2), which is the case of one nonempty group (with slightly better constants), to lists whose terms are concentrated in different Pauli bases.
+Toward Conj FF ([[S46463]]). This extends [[S47380]](2), which is the case of one nonempty group (with $\theta$ in place of $\sqrt\theta$), to lists whose terms are concentrated in different Pauli bases.
+
+*Conventions.* The sums written $\oplus$ in the Statement are direct but not orthogonal. For the empty list, put $\mathcal B(0):=1$; then $V_2=0$ and the claim is trivial.
 
 **Proof** (`02-proof-mixed-concentration.md`).
 - *Spread across groups.* Support uncertainty ([[S46462]], proof, Lemma 3.2) gives $c_\sigma(s)\le\ell_\tau(s)$ for $s\in L_\tau$, $\tau\ne\sigma$. So in the $\sigma$-basis every $v\in V_\tau$ is a combination of at most $w$ full-support $\mathbb Z_4$-quadratic phases (Lemma B of [[S47380]]), and S2303(2) bounds its peak by $\mathcal B(w)2^{-n}\|v\|^2$.
@@ -43,3 +45,4 @@ Not covered: lists with spread terms as well (the spread case is a separate pull
 ## History
 
 - 2026-12-09 created by the S46463 mixed-concentration claim, run 133 (PR 218, stacked on PR 217).
+- 2026-12-09 refereed: Correct with minor fixes (fresh-context referee, `03-referee-s47420-s47421.md`). Wording fixes applied: the empty list, direct (not orthogonal) sums, normalisation in step 4, the conclusion $V_2=\bigoplus V_\sigma$ in the proof file. Status set to refereed.
