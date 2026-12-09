@@ -3509,6 +3509,22 @@ graph LR
   S47063["S47063 Inheritance and covering for SYN_C - syndrome-split certificates survive tensor products with stabilizer spans and Clifford conjugation, and every span inside d^C vectors of one stabilizer basis, or inside an orthonormal stabilizer family of d + e common eigenstates, has one"]:::stated
   S47064["S47064 Decision-tree block spans - spans of the all-ones vector and the indicators of all but one group of leaves of a decision-tree partition of F_2^n into subcubes satisfy SYN_C for every C ≥ 2 through one coordinate split of defect at most 1, are closed under it, and capture at most 14 d F^n of T^n"]:::stated
   S47140["S47140 Spans of {0,+} product words - capture of T^n equals F^n times the squared projection of l(S)=(i tau)^|S| onto the span of principal-ideal indicators of the Boolean lattice; Fourier bound, exact on down-sets; tree families capture at most F^n(1+g(2)(R-1)), tight"]:::refereed
+  S47300["S47300 Robust group R5 move on W products - a cluster of terms with a common stabilizer group of block X-dimension D ≥ 2 is removed with two coordinates at relative-error cost b/(b-2) times 1/(1-(D+1)2^(-D))"]:::refereed
+  S47301["S47301 Robust Lemma Q - a Fourier-sparse sum stays far from every combination of few unaligned stabilizer pieces, ||f+g||^2 ≥ (1-2^(-kappa/2))(||f||^2+||g||^2) at threshold Lambda(N)-4+log2(r+1)+kappa"]:::refereed
+  S47340["S47340 Spread stabilizer lists are almost orthogonal to the three-basis container - ||P_(U_r) g||^2 ≤ 3 |K_r| B(w) 2^(-n) ||g||^2 / (1 - 2 |K_r| 2^(-n/2)), where w is the largest sum of 2^(support codimension) over the list in the X, Y or Z basis"]:::refereed
+  S47341["S47341 Mixed LOWCAP for spread lists - a span of near-symmetric stabilizer states of any length plus a list of weight w with 12 sqrt(w log2 2w) ≤ (beta - eta) n captures at most 2^6 2^(-min(0.1023, eta) n) of T^n"]:::refereed
+  S47380["S47380 Three-ball form of the Friedrichs floor - ||P_(U_r) g||^2 is the sum of the three Hamming-ball projections up to a factor 1 +- 2 eps_0; a stabilizer span with total Z-support dimension at most delta n and sum of 2^(Z-support dimension) equal to w has gap at least 2^(-delta n) - 2 theta - 2 eps_0 against U_r"]:::refereed
+  S47381["S47381 Mixed LOWCAP for a tail concentrated in one Pauli basis - a span of near-symmetric stabilizer states of any length plus a list with total Z-support dimension at most delta n ‹ 0.1023 n and 12 sqrt(w log2 2w) ≤ (beta - delta - eta) n captures at most 2^6 2^(-min(0.1023 - delta, eta) n) of T^n"]:::refereed
+  S47420["S47420 Friedrichs floor for lists mixing concentration bases - if a stabilizer list splits into groups L_X, L_Y, L_Z with total sigma-support dimension at most delta n in group sigma, the group spans are nearly orthogonal and the gap to U_r is at least 2^(-delta n) - 6(kappa^2 + sqrt(theta) + theta) - 2 kappa - 2 eps_0"]:::refereed
+  S47421["S47421 Mixed LOWCAP for tails mixing concentration bases - a span of near-symmetric stabilizer states of any length plus a list split into X-, Y- and Z-concentrated groups of total support dimension at most delta n ‹ 0.1023 n each, with 12 sqrt(w log2 2w) ≤ (beta - delta - eta) n, captures at most 2^6 2^(-min(0.1023 - delta, eta) n) of T^n"]:::refereed
+  S47500["S47500 block-local lists with varying partitions - a span of k stabilizer states, each a product over its own partition into blocks of at most b qubits, captures at most min(2^|R|, (|R|+1)^((2^(b'+1)+2) ln k)) F^|R| of T^n for every R on which the block graph has components of at most b' qubits; in particular (alpha+1)^(6 ln k) F^alpha with alpha the independence number, so LOWCAP holds when alpha ≥ cn"]:::refereed
+  S47540["S47540 Friedrichs floor for lists mixing spread terms with concentrated groups - adding a spread group L_S to X-, Y- and Z-concentrated groups keeps the gap of S47420 up to the cosine kappa' ~ 2^(-n/2) between the spread span and the concentrated span and the container mass eps_S of S47340"]:::refereed
+  S47580["S47580 Peak uncertainty on flats - a combination of N stabilizer functions supported on flats of dimension at least d has max |g|^2 ‹ 2^(Lambda(N)+6-d) ||g||^2, the peak form of S39402"]:::refereed
+  S47581["S47581 Friedrichs floor for intermediate lists - k stabilizer states whose support has dimension at least m in each of the X, Y and Z bases span a space V with ||P_U a||^2 ≤ theta_I ||a||^2, theta_I = 3|K_r| 2^(Lambda(k)+6-m)/(1-2 eps_0), so U_r meets V trivially and mu(U_r,V) ≥ 1 - theta_I"]:::refereed
+  S47620["S47620 Friedrichs floor counted on the supports - for k stabilizer states, ||P_U a||^2 ≤ theta_W ||a||^2 on their span with theta_W = sum_sigma min(|K_r|, 2 sum_j binom(l_sigma(s_j), ≤ r)) 2^(Lambda(k)+6-m_sigma)/(1-2 eps_0); equal support dimensions above n/15 give a floor 1 - 2^(-Omega(n)) at r = n/30"]:::refereed
+  S47660["S47660 multi-scale Friedrichs floor - split a stabilizer list into groups by support dimension in each basis; off the supports of the earlier groups a vector of the span equals the sum of the later groups, whose norm the peak bound S47580 controls, so lists mixing small and large support dimensions in one basis get a floor 1 - 2^(-Omega(n))"]:::refereed
+  S47700["S47700 Theorem R with expected radicals - cancelling a nonzero constant on the weight-2 part of a flat by N stabilizer pieces of invariance codimension at least G forces G ≤ 8 + 72 sqrt(N log2(72N))"]:::deprecated
+  S47701["S47701 Peak uncertainty on flats with Lambda_P(N) = 8 + 144 sqrt(N log2(288N)), and the Friedrichs floor for intermediate stabilizer lists up to k = o(n^2/log n)"]:::refereed
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -36320,6 +36336,160 @@ graph LR
   S42940 -.-> S47140
   S46340 -.-> S47140
   S47064 -.-> S47140
+  S0001 --> S47300
+  S0004 --> S47300
+  S0062 --> S47300
+  S35821 --> S47300
+  S0046 -.-> S47300
+  S37381 -.-> S47300
+  S37384 -.-> S47300
+  S37385 -.-> S47300
+  S37021 -.-> S47300
+  S2303 --> S47301
+  S35820 --> S47301
+  S36820 --> S47301
+  S37571 --> S47301
+  S0046 -.-> S47301
+  S37570 -.-> S47301
+  S37383 -.-> S47301
+  S36660 -.-> S47301
+  S47300 -.-> S47301
+  S0001 --> S47340
+  S2303 --> S47340
+  S35820 --> S47340
+  S36820 --> S47340
+  S46460 --> S47340
+  S46461 --> S47340
+  S46463 -.-> S47340
+  S46465 -.-> S47340
+  S46466 -.-> S47340
+  S46462 -.-> S47340
+  S37570 -.-> S47340
+  S46460 --> S47341
+  S46464 --> S47341
+  S47340 --> S47341
+  S44260 -.-> S47341
+  S46465 -.-> S47341
+  S46463 -.-> S47341
+  S46462 -.-> S47341
+  S43380 -.-> S47341
+  S0001 --> S47380
+  S2303 --> S47380
+  S35820 --> S47380
+  S36820 --> S47380
+  S46460 --> S47380
+  S46461 --> S47380
+  S46462 --> S47380
+  S46466 --> S47380
+  S46463 -.-> S47380
+  S46465 -.-> S47380
+  S44260 -.-> S47380
+  S37570 -.-> S47380
+  S46460 --> S47381
+  S46464 --> S47381
+  S47380 --> S47381
+  S46465 -.-> S47381
+  S46466 -.-> S47381
+  S44260 -.-> S47381
+  S46462 -.-> S47381
+  S46463 -.-> S47381
+  S2303 --> S47420
+  S46460 --> S47420
+  S46461 --> S47420
+  S46462 --> S47420
+  S46466 --> S47420
+  S47380 --> S47420
+  S46463 -.-> S47420
+  S46465 -.-> S47420
+  S44260 -.-> S47420
+  S47381 -.-> S47420
+  S46460 --> S47421
+  S46464 --> S47421
+  S47420 --> S47421
+  S46465 -.-> S47421
+  S47381 -.-> S47421
+  S44260 -.-> S47421
+  S46463 -.-> S47421
+  S0001 --> S47500
+  S0040 --> S47500
+  S4550 --> S47500
+  S43860 --> S47500
+  S44260 -.-> S47500
+  S43861 -.-> S47500
+  S41800 -.-> S47500
+  S44061 -.-> S47500
+  S2303 --> S47540
+  S46460 --> S47540
+  S46461 --> S47540
+  S47340 --> S47540
+  S47420 --> S47540
+  S46463 -.-> S47540
+  S46464 -.-> S47540
+  S46465 -.-> S47540
+  S47380 -.-> S47540
+  S47421 -.-> S47540
+  S2303 --> S47580
+  S35820 --> S47580
+  S36660 --> S47580
+  S39402 -.-> S47580
+  S39401 -.-> S47580
+  S46463 -.-> S47580
+  S47340 -.-> S47580
+  S37570 -.-> S47580
+  S36660 --> S47581
+  S46460 --> S47581
+  S46461 --> S47581
+  S47580 --> S47581
+  S46463 -.-> S47581
+  S46464 -.-> S47581
+  S46465 -.-> S47581
+  S47340 -.-> S47581
+  S47380 -.-> S47581
+  S47420 -.-> S47581
+  S36660 --> S47620
+  S46460 --> S47620
+  S46461 --> S47620
+  S47580 --> S47620
+  S47581 --> S47620
+  S46463 -.-> S47620
+  S47340 -.-> S47620
+  S47380 -.-> S47620
+  S47420 -.-> S47620
+  S47540 -.-> S47620
+  S46465 -.-> S47620
+  S36660 --> S47660
+  S46460 --> S47660
+  S46461 --> S47660
+  S47580 --> S47660
+  S47581 --> S47660
+  S46463 -.-> S47660
+  S47340 -.-> S47660
+  S47380 -.-> S47660
+  S47420 -.-> S47660
+  S47540 -.-> S47660
+  S46465 -.-> S47660
+  S0001 --> S47700
+  S2303 --> S47700
+  S35820 --> S47700
+  S36473 --> S47700
+  S36660 --> S47700
+  S46463 -.-> S47700
+  S47580 -.-> S47700
+  S47581 -.-> S47700
+  S36475 -.-> S47700
+  S36750 -.-> S47700
+  S36900 -.-> S47700
+  S2303 --> S47701
+  S35820 --> S47701
+  S36660 --> S47701
+  S46460 --> S47701
+  S46461 --> S47701
+  S47580 --> S47701
+  S47581 --> S47701
+  S46463 -.-> S47701
+  S36750 -.-> S47701
+  S36900 -.-> S47701
+  S47340 -.-> S47701
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000

@@ -81,6 +81,6 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 276 cards; by this card's tags: [[object-S0040--fidelity|fidelity]] (35), [[object-S0040--norm-based|norm-based]] (37)
-- [[object-S0001]] stabilizer rank chi and the T state: 2561 cards; by this card's tags: [[object-S0001--fidelity|fidelity]] (58), [[object-S0001--rank-extent|rank-extent]] (75)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 286 cards; by this card's tags: [[object-S0040--fidelity|fidelity]] (35), [[object-S0040--norm-based|norm-based]] (47)
+- [[object-S0001]] stabilizer rank chi and the T state: 2577 cards; by this card's tags: [[object-S0001--fidelity|fidelity]] (58), [[object-S0001--rank-extent|rank-extent]] (75)
 

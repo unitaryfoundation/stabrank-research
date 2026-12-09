@@ -16,6 +16,8 @@ For some $\epsilon>0$ and $\delta=n^{-O(1)}$: $\chi_\delta(D^n_5)\ge n^{2+\epsil
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
+- 2026-12-09 **stalled** `attacks/auto-S0046-robust-layer-capture/README.md#07-direct-capture-fidelity-form-of-s47301-run-126-notes`: tried to bound $\mathrm{cap}_M(D^n_5)$ directly, with no descent. The near-orthogonality of S47301 needs a flat on which the target vanishes. For $D^n_5$ such faces exist only in the full frame of one term, which brings back Theorem AC and its drops. S47301 also does not bound $\|P_S\psi\|$ without a Gram estimate, which is the conditioning wall of S41668. S41443's code-capture splitting needs $k_*\gtrsim\log N$, so it gives nothing at $k=5$.
+- 2026-12-08 **stalled** `attacks/auto-S0046-robust-layer-capture/README.md#06-additive-drops-fail-the-robust-closure-method-stalls-run-125-notes`: made the exact layer-2 engine of S37385 robust. The R5 move is robust (S47300), Lemma Q is robust (S47301), and Theorem AC becomes a dichotomy: either the annulus is occupied or the near sum has $\|S\|\le2\pi_u\|v\|$. A small nonzero near sum can only be dropped at a multiplicative error cost $(1+4\pi_u^2)^{1/2}$, even in the least-squares normal form. Drops in the descent are bounded only by $K$, so this gives $\delta\le m^{-2K}$, against $2^{-nK}$ already known from S41579. Even repaired, the engine gives exponent $6/5$ at layer 2, not superquadratic at layer 5.
 - 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/27-code-capture-MVPR-and-FSQP.md`: Direct Gilbert-Varshamov Shell-E_infinity + Perturbed Code-Capture proves unconditional constant-delta approximate and exact pure-Dicke rank chi_delta(D^N_k) >= c_delta N k_* log2(2N/k_*)/log2(2N) ([[S41443]]), hitting Omega(N^(1+beta)) with zero log loss across beta in [1/3, 1) (beating S40447, S2442, and S41320) and giving the first superlinear chi_delta(D^N_k) down to k_* = Theta_delta(log N), while fixed k = O(1) stays linear in N under code-capture splitting.
 
 ### On cards one reduction away
@@ -87,6 +89,8 @@ _no live card lists it in `uses`_
 - [[S4577-class-exponent-of-constant-weight-tensors|S4577]] **refereed** Tensor products of constant-weight maps have exact-spanning exponent h/log2(s) below 2.22, so they cannot push the universal capture exponent to 5/2 (proposition, priority archived)
 - [[S4580-Q-tau-subexponential-in-root-s|S4580]] **open** Q - is the conditioning number tau(V) of a span of s full-support phases at most 2^(s^c) for some c < 1/2 (question, priority high)
 - [[S41443-unconditional-constant-delta-approximate-and-exact-pure-Dicke-N-k-star-breakthrough|S41443]] **refereed** Unconditional constant-delta approximate and exact pure-Dicke breakthrough chi_delta(D^N_k) >= c N k_* log(2N/k_*)/log(2N) via Gilbert-Varshamov Shell-E_infinity (NORM-BASED) (theorem, priority high)
+- [[S47300-robust-group-R5-move-on-W-products|S47300]] **refereed** Robust group R5 move on W products - a cluster of terms with a common stabilizer group of block X-dimension D >= 2 is removed with two coordinates at relative-error cost b/(b-2) times 1/(1-(D+1)2^(-D)) (theorem)
+- [[S47301-robust-lemma-Q-fourier-sparse-sums-stay-far-from-few-unaligned-pieces|S47301]] **refereed** Robust Lemma Q - a Fourier-sparse sum stays far from every combination of few unaligned stabilizer pieces, ||f+g||^2 >= (1-2^(-kappa/2))(||f||^2+||g||^2) at threshold Lambda(N)-4+log2(r+1)+kappa (theorem)
 
 ## Dead ends nearby
 
@@ -98,6 +102,6 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 276 cards; by this card's tags: [[object-S0040--dicke|dicke]] (94), [[object-S0040--capture|capture]] (67), [[object-S0040--lower-bound|lower-bound]] (43)
-- [[object-S0004]] W_n and Dicke states D^n_k: 1131 cards; by this card's tags: [[object-S0004--lower-bound|lower-bound]] (159)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 286 cards; by this card's tags: [[object-S0040--dicke|dicke]] (94), [[object-S0040--capture|capture]] (76), [[object-S0040--lower-bound|lower-bound]] (52)
+- [[object-S0004]] W_n and Dicke states D^n_k: 1132 cards; by this card's tags: [[object-S0004--lower-bound|lower-bound]] (160)
 

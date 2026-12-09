@@ -109,7 +109,7 @@ Methods already tried on this card that did not settle it. Read the notes before
 - [[S42132-Conj-FLR-low-rank-vectors-keep-fidelity-above-the-T-rate|S42132]]: 2026-12-02 **reduced** `attacks/auto-S42132-fidelity-descent/README.md#01-flr-to-esr`: carded what FLR gives toward the goal. FLR implies superquadratic approximate rank of $T^{\otimes m}$ at error $2^{-cm/2-1}$ (ESR, S43620; reduction S43621), using FLR only on vectors $2^{-cm/2}$-close to $T^{\otimes m}$. The goal S41800 also implies ESR (S43622). FLR itself is not settled.
 - [[S42132-Conj-FLR-low-rank-vectors-keep-fidelity-above-the-T-rate|S42132]]: 2026-12-02 **stalled** `attacks/auto-S42132-fidelity-descent/README.md#02-descent`: Pauli descent with a fidelity dichotomy (enter the common code of a cluster if it holds a $2^{-\theta'h}$ share of the vector, else one Pauli of that code kills the cluster at a factor about 2). It proves FLR if every kill step removes about $n^{1+\epsilon}$ terms, but the S40641 list ($n^{2+\epsilon}$ terms, every Pauli fixes at most $4n+1$) leaves only the trivial $2^{-n}$, although its span has polynomial extent (S42820). A proof must use the vector, not only the cluster structure of the list.
 - [[S42216-Conj-EXT-lin-linear-exponent-extent-at-superquadratic-rank|S42216]]: 2026-12-02 **barrier** `attacks/auto-S42216-ill-conditioned-cluster/README.md#01-connected-chain`: the open case of the induction on $n$ (a large close-graph cluster, ill-conditioned, no heavy Pauli) exists. The compressed chain with one generic connector $\psi_{k-1}i^{r_k}$ per step is one cluster at threshold $2^{-3/2}$, independent, with $\lambda_{\min}<2^{-L}$ and no Pauli fixing more than $8n+4$ of its $2L+1$ states ([[S43740]]); its span has extent at most $2(2L+1)$, so the third case must be a statement about spans, not lists.
-- and 16 more
+- and 20 more
 
 ## Chains to the goal and to milestones
 
@@ -222,5 +222,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2561 cards; by this card's tags: [[object-S0001--extent|extent]] (134), [[object-S0001--rank-extent|rank-extent]] (75), [[object-S0001--sinha-lovitz|sinha-lovitz]] (51)
+- [[object-S0001]] stabilizer rank chi and the T state: 2577 cards; by this card's tags: [[object-S0001--extent|extent]] (134), [[object-S0001--rank-extent|rank-extent]] (75), [[object-S0001--sinha-lovitz|sinha-lovitz]] (51)
 

@@ -114,5 +114,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S39400]] phase count ph_D, support deficit def_D, AND function A(s), uncertainty function U(s), effective count K_eff^D of a stabilizer family on an affine domain: 14 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2561 cards; by this card's tags: [[object-S0001--uncertainty-principle|uncertainty-principle]] (49), [[object-S0001--and|and]] (42), [[object-S0001--full-support|full-support]] (170), [[object-S0001--exponent|exponent]] (48)
+- [[object-S0001]] stabilizer rank chi and the T state: 2577 cards; by this card's tags: [[object-S0001--uncertainty-principle|uncertainty-principle]] (63), [[object-S0001--and|and]] (42), [[object-S0001--full-support|full-support]] (170), [[object-S0001--exponent|exponent]] (48)
 
