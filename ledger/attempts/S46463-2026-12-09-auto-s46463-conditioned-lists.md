@@ -1,0 +1,3 @@
+- 2026-12-09 `attacks/auto-S46463-conditioned-lists/README.md#02-proof-conditioned-floor` **partial**: coefficient bound through the least Gram eigenvalue $\lambda$, with pointwise Cauchy–Schwarz in each Pauli basis (card S47780, refereed).
+  - FF holds for any list, or any span inside a stabilizer frame, whose states all have support dimension at least $(2+c)r$ in every basis and $N/\lambda\le2^{(\kappa-\gamma)n}$. Dense support profiles are allowed, and no peak bound is used.
+  - Open: ill-conditioned lists without a well-conditioned frame of large support dimension. HF [[S43742]] and HF_qp [[S44101]] give frames but do not control the frame's support dimensions; a support-controlled HF would close FF above $(2+c)r$. Dimensions below $2r$ remain open as before.
