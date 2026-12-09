@@ -3,7 +3,7 @@ id: S47500
 aliases: [S47500]
 kind: theorem
 title: block-local lists with varying partitions - a span of k stabilizer states, each a product over its own partition into blocks of at most b qubits, captures at most min(2^|R|, (|R|+1)^((2^(b'+1)+2) ln k)) F^|R| of T^n for every R on which the block graph has components of at most b' qubits; in particular (alpha+1)^(6 ln k) F^alpha with alpha the independence number, so LOWCAP holds when alpha >= cn
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-09
 round: attacks/auto-S44260-two-local-lists
@@ -11,8 +11,8 @@ uses: [S0001, S0040, S4550, S43860]
 assumes: []
 concludes: []
 related: [S44260, S43861, S41800, S44061]
-proofs: [attacks/auto-S44260-two-local-lists/03-proof-independent-set.md]
-referees: []
+proofs: [attacks/auto-S44260-two-local-lists/README.md#03-proof-independent-set]
+referees: [attacks/auto-S44260-two-local-lists/referees.md#04-referee-s47500]
 superseded_by:
 tags: [T-state, capture, lower-bound, restricted-model, block-product, approximate-rank, NORM-BASED]
 lean:
@@ -42,8 +42,9 @@ Limits:
 
 ## Evidence
 
-Proof in `attacks/auto-S44260-two-local-lists/03-proof-independent-set.md`. It has three steps: the measurement split (orthogonal syndrome projectors, weights $2^{-|J|}$), the block-product structure on $R$ (cliques meet $R$ inside one component), and [[S43860]] with [[S4550]]. NORM-BASED.
+Proof in `attacks/auto-S44260-two-local-lists/README.md#03-proof-independent-set`. It has three steps: the measurement split (orthogonal syndrome projectors, weights $2^{-|J|}$), the block-product structure on $R$ (cliques meet $R$ inside one component), and [[S43860]] with [[S4550]]. NORM-BASED.
 
 ## History
 
 - 2026-12-09 stated and proved by agent E (run 141, claim PR 220).
+- 2026-12-09 refereed Correct by a fresh-context referee (`04-referee-S47500.md`): measurement step, contraction of stabilizer states, cliques meeting $R$ in one component, the use of [[S43860]] (including $k'\le k$ and $k'=0$), the fidelity from [[S4550]], and the edge cases. Its two optional remarks were applied to the proof: the residual factor after contraction is a stabilizer state, and normalising does not change $V_\sigma$. Statement unchanged.
