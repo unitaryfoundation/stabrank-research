@@ -16,3 +16,6 @@
 ## Log
 
 - Run 147: claimed.
+- Run 147: proved S47660 (`02-proof-multiscale.md`), with the counting lemma re-proved inline. A fresh referee is checking it.
+  - Example: products of the two types above, in one list (support dimensions $0.1n$ and $\frac23n$ in $Z$).
+  - Limit: groups need a gap of $\gamma n$ between consecutive dimension windows.
