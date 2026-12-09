@@ -36,7 +36,7 @@ Over $m/4$ stages this gives $K\ge m^{6/5-o(1)}$.
 
 **Next.** Read [[S37384]] and [[S36372]]. Check whether the terms fixed by the block Pauli share a larger common group, and whether block reach has a capture analogue: a capture statement in place of "some term has a large block projection".
 
-## 03 Gap (G1) closes: a robust group R5 move (run 121, notes; carded as [[S47300]] in run 122, full proof in `02-proof-S47300.md`)
+## 03 Gap (G1) closes: a robust group R5 move (run 121, notes; carded as [[S47300]] in run 122, full proof in `README.md#02-proof-s47300`)
 
 Notation: blocks $B_1,B_2$ of sizes $a,b$; $\psi_{a,b}=\mathbf 1_{E_a}\otimes\mathbf 1_{E_b}$ (unnormalised $W_a\otimes W_b$, $\|\psi_{a,b}\|^2=ab$); $\Pi_g=\frac12(I-g)$.
 
@@ -92,7 +92,7 @@ So the uncertainty step is robust at no cost in the threshold. The exact stateme
 - Check step 3 of S37383 in norm form.
 - Decide whether drop moves can be charged so that the squared errors add, for example via $v\perp\mathrm{span}\,T$ and the orthogonality of the face restrictions.
 
-## 05 Robust Theorem AC, and what a drop move costs (run 124, notes; Lemma $Q_\eta$ carded as [[S47301]], proof in `04-proof-S47301.md`)
+## 05 Robust Theorem AC, and what a drop move costs (run 124, notes; Lemma $Q_\eta$ carded as [[S47301]], proof in `README.md#04-proof-s47301`)
 
 **Robust Theorem AC (SKETCH, NORM-BASED).** Setting of Theorem AC ([[S37383]], `attacks/round56-milestone/04-many-centres.md` §1.3), but with an approximant instead of an identity: $\sum_Tc_ww=\phi-v$, where $\phi=0$ on $Y_B$ and $T$ need not be zero-sum free. Let $u\in T$, $N=B(u,\rho)$, $n=|N|$, $\mathrm{cd}_u(N)\le\pi_u-2$. Put $H'_n=H_n+1$. Then either some $w\in T$ has $\rho<\delta(u,w)\le\rho+H'_n$, or the near sum $S=\sum_Nc_ww$ satisfies
 $$\|S\|\ \le\ 2\pi_u\,\|v\| .$$
@@ -139,8 +139,87 @@ Plan: bound $\mathrm{cap}_M(D^n_5)$ ([[S0040]], [[S0044]]) directly, using the n
 
 - Run 120: claim opened (draft PR 215). Section 02 compares the exact superlinear engine at $k=2$ with the robust linear engine of S0062. Isotropic averaging extends from one term's group to any common stabilizer group of a cluster ("group kill"). Two gaps remain: (G1) one Pauli versus a group, and (G2) optimality. Next: S37384 and S36372.
 - Run 121: (G1) closes (section 03). Lemma R, a robust R5 move averaged over the common stabilizer group of a cluster, costs relative error $\frac b{b-2}(1-\beta)^{-1}$ per stage, $\beta=(D+1)2^{-D}$. By [[S37381]] the exact clusters already have $D\ge\pi_u-\mathrm{cd}_u$, so asking $D\ge2\log_2m+2$ costs only an additive $2\log_2m$. What is left is (G2), a robust closure lemma replacing [[S37383]], with normal form $v\perp\mathrm{span}\,T$. Next: card Lemma R and its descent corollary as one proved card plus a reduction, send them to a referee, and start on (G2).
-- Run 122: carded Lemma R as [[S47300]] (proof `02-proof-S47300.md`), and a fresh referee confirmed it (`03-referee-S47300.md`, Correct). There was no duplicate: no card states a robust or approximate R5 move. S47300 does not move the frontier on its own; it is the robust half of the descent. Next: (G2), the robust closure lemma, in the normal form $v\perp\mathrm{span}\,T$.
+- Run 122: carded Lemma R as [[S47300]] (proof `README.md#02-proof-s47300`), and a fresh referee confirmed it (`referees.md#03-referee-s47300`, Correct). There was no duplicate: no card states a robust or approximate R5 move. S47300 does not move the frontier on its own; it is the robust half of the descent. Next: (G2), the robust closure lemma, in the normal form $v\perp\mathrm{span}\,T$.
 - Run 123: section 04. Lemma Q ([[S36820]]) is robust at no cost in the threshold, because the uncertainty step in [[S2303]](2) is an $\ell^2/\ell^\infty$ statement: Lemma $Q_\eta$ gives $\|f+\sum c_jg_j\|^2\ge(1-\theta)\|f\|^2$. In the closure this bounds the near sum by $C\|v\|$ instead of forcing it to vanish. What remains is to turn a small near sum into progress: a drop move with squared errors adding, or conditioning, which is the rank-extent wall. Next: card $Q_\eta$, check step 3 of [[S37383]] in norm form.
-- Run 124: carded Lemma $Q_\eta$ as [[S47301]] (proof `04-proof-S47301.md`; it also bounds the far pieces) and a fresh referee confirmed it (`05-referee-S47301.md`, Correct; its bookkeeping point, the phase expansion in step 2(ii), is now written into the proof). No duplicate: no card states a norm form of Lemma Q. Section 05: Theorem AC is robust as a dichotomy, annulus occupied or $\|S\|\le2\pi_u\|v\|$. Steps 3 and 4 of S37383 cost only $\binom{\pi_u}2$ face overlaps and a factor 4 from the coset fibres. A drop move costs a factor $1+2\pi_u$ in error. Pigeonhole over error levels then gives robustness only at $\delta=\exp(-m^{\Omega(1)})$. Next: decide whether drops can be charged additively; otherwise close the claim as attempts.
+- Run 124: carded Lemma $Q_\eta$ as [[S47301]] (proof `README.md#04-proof-s47301`; it also bounds the far pieces) and a fresh referee confirmed it (`referees.md#05-referee-s47301`, Correct; its bookkeeping point, the phase expansion in step 2(ii), is now written into the proof). No duplicate: no card states a norm form of Lemma Q. Section 05: Theorem AC is robust as a dichotomy, annulus occupied or $\|S\|\le2\pi_u\|v\|$. Steps 3 and 4 of S37383 cost only $\binom{\pi_u}2$ face overlaps and a factor 4 from the coset fibres. A drop move costs a factor $1+2\pi_u$ in error. Pigeonhole over error levels then gives robustness only at $\delta=\exp(-m^{\Omega(1)})$. Next: decide whether drops can be charged additively; otherwise close the claim as attempts.
 - Run 125: section 06. Additive drops fail: least squares kills the cross term, but $\|S\|\le2\pi_u\|v\|$ is relative, so each drop still multiplies the error by $(1+4\pi_u^2)^{1/2}$. In the descent, drops are bounded only by $K$, giving $\delta\le m^{-2K}$, against $2^{-nK}$ already known ([[S41579]]). The robust-exact-engine method has stalled; attempt line written. Two refereed cards (S47300, S47301), so the claim stays open. Next: a direct capture method (fidelity form of S47301, or S41443's splitting).
 - Run 126: section 07. S41443's splitting needs $k_*\gtrsim\log N$, so it does not apply at $k=5$. S47301 has no descent-free use for capture: vanishing faces of $D^n_5$ exist only in a term's frame, which is Theorem AC again. And S47301 does not bound $\|P_S\psi\|$ without a Gram estimate, which is the conditioning wall. No card. I asked the supervisor whether to close before the six-run rule applies (run 130).
+- Run 127: closed as `[attempts] S0046` on the coordinator's instruction. S47300 and S47301 are kept, with their proofs and referee reports; this departs from step 2 of "Closing a claim" (see the PR description). The round directory is folded.
+
+# 02-proof-s47300
+
+## Proof of S47300 (robust group R5 move)
+
+**Setting.** We work on $n=a+b$ qubits with blocks $B_1$ ($|B_1|=a$) and $B_2$ ($|B_2|=b\ge3$). Let $E_c$ be the $c$ unit vectors of a block. Put $\psi_{a,b}=\mathbf 1_{E_a}\otimes\mathbf 1_{E_b}$, the unnormalised $W_a\otimes W_b$, with $\|\psi_{a,b}\|^2=ab$ and support $\{x:|x_{B_1}|=|x_{B_2}|=1\}$.
+
+A Hermitian Pauli $g=\pm i^{\alpha\cdot\beta}X^\alpha Z^\beta$ has $X$-part $x_g=\alpha$. Put $\Pi_g=\frac12(I-g)$.
+
+Let $H$ be a group of pairwise commuting Hermitian Paulis with $-I\notin H$, and $\phi:H\to\mathbb F_2^{B_2}$, $g\mapsto(x_g)_{B_2}$. Then $\phi$ is a group homomorphism, since $X$-parts add under multiplication up to phase. Put $D=\dim\phi(H)$ and $\beta=(D+1)2^{-D}$.
+
+**Step 1 (averaging).** $H$ is an abelian group of unitaries with $-I\notin H$. So $P_H=|H|^{-1}\sum_{g\in H}g$ is the orthogonal projector onto the common $+1$ eigenspace. For every $v$,
+$$\sum_{g\in H}\|\Pi_gv\|^2=\sum_{g\in H}\langle v,\Pi_gv\rangle=\frac{|H|}2\|v\|^2-\frac{|H|}2\langle v,P_Hv\rangle\le\frac{|H|}2\|v\|^2 .$$
+The first equality holds because each $\Pi_g$ is an orthogonal projection: $g$ is Hermitian with $g^2=I$.
+
+**Step 2 (bad elements).** Call $g$ *bad* if $|\phi(g)|\le1$. A subspace $U\le\mathbb F_2^{B_2}$ of dimension $D$ contains $0$ and at most $D$ vectors of weight one, since distinct unit vectors are linearly independent. Every fibre of $\phi$ has $|H|2^{-D}$ elements. So at most $(D+1)|H|2^{-D}=\beta|H|$ elements are bad.
+
+If $D\ge2$ then $\beta\le\frac34<1$, so good elements exist. All terms in Step 1 are nonnegative, so the average of $\|\Pi_gv\|^2$ over the good $g$ is at most $\frac{|H|\|v\|^2/2}{(1-\beta)|H|}$. Some good $g$ has
+$$\|\Pi_gv\|^2\le\frac{\|v\|^2}{2(1-\beta)} .$$
+
+**Step 3 (the move).** Fix such a good $g$ and $p\ne q\in B_2$ with $(x_g)_p=(x_g)_q=1$. Let $R$ restrict a function to $\{x_p=x_q=0\}$ and delete coordinates $p,q$; this is a contraction.
+- For $w\in N$: $gw=w$, so $\Pi_gw=0$.
+- For a stabilizer state $t$, $\Pi_gt=\frac12(t-gt)$ is $0$ or a nonzero multiple of a stabilizer state. This is Lemma 2.1(i) of `attacks/round23-capture/08-k1-calibration.md` (proof of [[S0062]]): if $gt=\pm t$ it is $0$ or $t$; otherwise $t$ and $gt$ are orthogonal stabilizer states with $g$ anticommuting with some stabilizer of $t$, and $\frac12(I-g)t$ is the projection onto the $-1$ eigenspace of $g$, which is a stabilizer state.
+- Restricting a stabilizer state to a coordinate subcube gives $0$ or a multiple of a stabilizer state.
+
+Put $T'=\{R\Pi_gt/\|R\Pi_gt\|:t\in T\setminus N,\ R\Pi_gt\ne0\}$, so $|T'|\le|T|-|N|$. If $u=\sum_{t\in T}c_tt$, then $u'=2R\Pi_gu=\sum_{t\notin N}2c_tR\Pi_gt\in\mathrm{span}\,T'$.
+
+**Step 4 (target).** $g\psi_{a,b}$ is supported on $\mathrm{supp}\,\psi_{a,b}+x_g$. If $x\in\mathrm{supp}\,\psi_{a,b}+x_g$ had $x_p=x_q=0$, then $y=x+x_g\in\mathrm{supp}\,\psi_{a,b}$ would have $y_p=y_q=1$, contradicting $|y_{B_2}|=1$. So $R(g\psi_{a,b})=0$. Also $R\psi_{a,b}=\mathbf 1_{E_a}\otimes\mathbf 1_{E_b\setminus\{e_p,e_q\}}=\psi_{a,b-2}$ on the remaining blocks. Hence $2R\Pi_g\psi_{a,b}=\psi_{a,b-2}$.
+
+**Step 5 (error).** Let $v=\psi_{a,b}-u$ and $w=\Pi_gv$. Then $gw=-w$. Since $g$ acts as $(gf)(x)=\zeta(x)f(x+x_g)$ with $|\zeta(x)|=1$, we get $|w(x)|=|w(x+x_g)|$. Translation by $x_g$ is a bijection between $\{x_p=0\}$ and $\{x_p=1\}$ because $(x_g)_p=1$. So $\|w\mathbf 1_{x_p=0}\|^2=\frac12\|w\|^2$; this is Lemma 2.2 there. Restricting further to $x_q=0$ does not increase the norm. Therefore
+$$\|\psi_{a,b-2}-u'\|^2=\|2Rw\|^2\le4\|w\mathbf 1_{x_p=0}\|^2=2\|w\|^2\le\frac{\|v\|^2}{1-\beta} .$$
+This is item 1 of S47300. Item 2 follows by dividing by $\|\psi_{a,b-2}\|^2=a(b-2)$. $\square$
+
+**Remarks.**
+- Coefficients never enter; the proof is NORM-BASED only through the error norm.
+- The case $|H|=2$ ($H=\{I,g\}$) has $D\le1$ and gives nothing. Robust killing of a cluster needs a common group with $D\ge2$, and $D\gg\log m$ for the losses to stay summable over $m$ stages.
+- The roles of $B_1$ and $B_2$ are symmetric.
+
+# 04-proof-s47301
+
+## Proof of S47301 (robust Lemma Q)
+
+Claim [[S0046]], run 124. NORM-BASED. Notation of [[S36820]] (`attacks/round55-beyond-linear/11-polynomial-gap.md`, section 1.2): $\Lambda(N)=8+\log_2N+12\sqrt{s_N\log_2(2s_N)}$ with $s_N=N2^{1+\sqrt{2\log_2(16N)}}$, and $\mathcal B(s)=2^{12\sqrt{s\log_2(2s)}}$ ([[S2303]]). All norms are $\ell^2$ sums (not averages) over the set named.
+
+### Statement (as carded)
+
+Let $W$ be a flat of dimension $D$, let $\tau\ge0$, $r\ge0$, $N\ge1$, $G\ge1$ be integers and $\kappa>0$ real. Let $f=\sum_{i=0}^rh_i$ on $W$, each $h_i$ invariant under a subspace $L_i\le V_W$ of codimension $\le\tau$. For $j\le N$ let $g_j=\psi_j\mathbf 1_{P_j}$ with $P_j\subseteq W$ a nonempty flat and $\psi_j$ a stabilizer phase function on $P_j$ with $\dim\mathrm{Inv}\,\psi_j\le D-\tau-G$. If $G\ge\Lambda(N)-4+\log_2(r+1)+\kappa$, then for every $c\in\mathbb C^N$, with $g=\sum_jc_jg_j$,
+$$\|f+g\|^2_W\ \ge\ (1-2^{-\kappa/2})\big(\|f\|_W^2+\|g\|_W^2\big)\qquad\text{and}\qquad \|f+g\|_W^2\ \ge\ (1-2^{-\kappa})\|f\|_W^2 .$$
+
+### Step 1. The random subspace (as in S36820, without the identity)
+
+Let $R_j=\mathrm{rad}\,\psi_j\le V_j:=V_{P_j}$ and $\beta_j$ the bilinear form of $\psi_j$ ([[S35820]]). By S35820(b), $\dim R_j\le\dim\mathrm{Inv}\,\psi_j+1\le D-\tau-G+1$, so $D\ge\tau+G-1$. Put $\rho=\lceil\sqrt{2\log_2(16N)}\rceil+1$, so $\binom\rho2\ge\log_2(16N)$, and $x=\tau+G-3-\lceil\log_2N\rceil$. Then $x\le D-2$, and, since $\lceil\log_2N\rceil\le\log_2N+1$,
+$$x\ \ge\ \tau+G-4-\log_2N\ \ge\ \tau+\log_2(r+1)+12\sqrt{s_N\log_2(2s_N)}+\kappa\ >\ 0 .\qquad(\ast)$$
+Let $V_X\le V_W$ be uniformly random of dimension $x$. By [[S37571]](i) (Lemma R1(i) of S36660), $\Pr[V_X\cap R_j\ne0]\le2^{\dim R_j+x-D}\le2^{-2-\lceil\log_2N\rceil}\le\frac1{4N}$. By [[S37571]](ii) with $V_P=V_j$, $\Pr[V_X\cap R_j=0,\ \dim\mathrm{rad}(\beta_j|_{V_j\cap V_X})\ge\rho]\le3.47\cdot2^{-\binom\rho2}\le\frac1{4N}$. A union bound over $j$ leaves probability $\ge\frac12$; fix such a $V_X$. Then $\dim\mathrm{rad}(\beta_j|_{V_j\cap V_X})\le\rho-1$ for every $j$. Nothing here uses $f$, $g$ or the $c_j$.
+
+### Step 2. One coset
+
+Let $X=w+V_X$ be any coset of $V_X$ in $W$, identified with $\mathbb F_2^x$ via $w$. Let $\mathcal F$ be the unitary Walsh transform on $\ell^2(\mathbb F_2^x)$, $\mathcal F u(\xi)=2^{-x/2}\sum_vu(v)(-1)^{\xi\cdot v}$. Put $a=\mathcal F(f|_X)$ and $b=\mathcal F(g|_X)$, so $\|f+g\|_X=\|a+b\|$, $\|f\|_X=\|a\|$, $\|g\|_X=\|b\|$.
+
+(i) *Aligned side.* As in S36820 (i): $h_i|_X$ is invariant under $L_i\cap V_X$, of codimension $\le\tau$ in $V_X$, so $\mathcal F(h_i|_X)$ vanishes off $(L_i\cap V_X)^\perp$, a set of size $\le2^\tau$. Hence $a$ is supported on a set $\Sigma$ with $|\Sigma|\le(r+1)2^\tau$.
+
+(ii) *Unaligned side.* As in S36820 (ii): if $P_j\cap X\ne\emptyset$, then $\psi_j$ restricted to the flat $P_j\cap X$ has form $\beta_j|_{V_j\cap V_X}$, radical of dimension $\le\rho-1$. By S35820(c), $\mathcal F(g_j|_X)$ is a stabilizer function supported on a flat $U_j$ of codimension $c_j\le\rho-1$. Write $\mathbf 1_{U_j}=2^{-c_j}\sum_{\chi\in V_{U_j}^\perp}\chi(u_0)\chi$, and extend the phase on $U_j$ to a full-support $\mathbb Z_4$-quadratic phase $\tilde\phi_j$ (same formula in coordinates adapted to $U_j$). Then $\mathcal F(g_j|_X)$ is a combination of the $\le2^{\rho-1}$ full-support $\mathbb Z_4$-quadratic phases $\tilde\phi_j\chi$; this is the expansion in the refereed proof of S36820, step (ii) (also [[S37570]](c)). (Added after the referee, at its request; the referee re-derived it.) If $P_j\cap X=\emptyset$, then $g_j|_X=0$. So $b$ is a linear combination of $s\le N2^{\rho-1}\le s_N$ full-support $\mathbb Z_4$-quadratic phases on $\mathbb F_2^x$ (using $\rho-1\le1+\sqrt{2\log_2(16N)}$).
+
+(iii) *Uncertainty in $\ell^\infty$ form.* If $b\ne0$, [[S2303]](2) and the monotonicity of $\mathcal B$ give $\|b\|_\infty^2\le\mathcal B(s)\,\mathbb E_\xi|b(\xi)|^2\le\mathcal B(s_N)2^{-x}\|b\|^2$; this holds trivially if $b=0$. Put $\theta=(r+1)2^\tau\mathcal B(s_N)2^{-x}$. By $(\ast)$, $\theta\le2^{-\kappa}<1$. Then, by Cauchy-Schwarz on $\Sigma$,
+$$|\langle a,b\rangle|\le\sum_{\xi\in\Sigma}|a(\xi)||b(\xi)|\le\|a\|\,|\Sigma|^{1/2}\|b\|_\infty\le\theta^{1/2}\|a\|\|b\| .$$
+
+(iv) *The two inequalities on $X$.* $\|a+b\|^2=\|a\|^2+\|b\|^2+2\,\mathrm{Re}\langle a,b\rangle\ge\|a\|^2+\|b\|^2-2\theta^{1/2}\|a\|\|b\|$. First, $2\|a\|\|b\|\le\|a\|^2+\|b\|^2$ gives $\|a+b\|^2\ge(1-\theta^{1/2})(\|a\|^2+\|b\|^2)$. Second, minimising $t^2-2\theta^{1/2}\|a\|t$ over $t=\|b\|\ge0$ (minimum at $t=\theta^{1/2}\|a\|$) gives $\|a+b\|^2\ge(1-\theta)\|a\|^2$.
+
+### Step 3. Sum over the cosets
+
+The cosets of the fixed $V_X$ partition $W$, and $\theta$ does not depend on the coset. So $\ell^2(W)=\bigoplus_X\ell^2(X)$, and summing (iv) over $X$ gives both inequalities with $\theta^{1/2}\le2^{-\kappa/2}$ and $\theta\le2^{-\kappa}$. $\square$
+
+### Remarks
+
+1. *Exact case.* If $f+g\equiv0$, the second inequality gives $f\equiv0$; this is S36820 under its hypothesis $G>\Lambda(N)-4+\log_2(r+1)$, taking $\kappa=G-\Lambda(N)+4-\log_2(r+1)>0$. So no threshold is lost; any $\kappa>0$ suffices for an inequality, and $\kappa=1$ gives $\|f\|^2\le2\|f+g\|^2$.
+2. *Far pieces bounded too.* The first inequality also bounds the unaligned sum: $\|g\|^2\le\|f+g\|^2/(1-2^{-\kappa/2})$. In the closure ([[S37383]]) this bounds both the near sum and the far pieces on a face by the local error.
+3. *What is used from S2303.* Only (2), the $\max|g|^2\le\mathcal B(s)\,\mathbb E|g|^2$ half, which is how S2303(2) is stated. The support form used in S36820 is its corollary.
+4. *Coefficient-free?* No: the conclusion is a norm inequality, so the card is NORM-BASED, like S36820.

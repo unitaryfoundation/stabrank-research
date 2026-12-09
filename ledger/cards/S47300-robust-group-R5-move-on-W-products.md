@@ -11,8 +11,8 @@ uses: [S0001, S0004, S0062, S35821]
 assumes: []
 concludes: []
 related: [S0046, S37381, S37384, S37385, S37021]
-proofs: [attacks/auto-S0046-robust-layer-capture/02-proof-S47300.md]
-referees: [attacks/auto-S0046-robust-layer-capture/03-referee-S47300.md]
+proofs: [attacks/auto-S0046-robust-layer-capture/README.md#02-proof-s47300]
+referees: [attacks/auto-S0046-robust-layer-capture/referees.md#03-referee-s47300]
 superseded_by:
 tags: [W-state, Dicke, capture, lower-bound, robust, NORM-BASED]
 lean:
@@ -46,7 +46,7 @@ NORM-BASED.
 
 ## Evidence
 
-`attacks/auto-S0046-robust-layer-capture/02-proof-S47300.md` (Steps 1 to 5).
+`attacks/auto-S0046-robust-layer-capture/README.md#02-proof-s47300` (Steps 1 to 5).
 
 ## History
 

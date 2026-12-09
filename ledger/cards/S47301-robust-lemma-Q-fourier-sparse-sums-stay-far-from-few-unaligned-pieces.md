@@ -11,8 +11,8 @@ uses: [S2303, S35820, S36820, S37571]
 assumes: []
 concludes: []
 related: [S0046, S37570, S37383, S36660, S47300]
-proofs: [attacks/auto-S0046-robust-layer-capture/04-proof-S47301.md]
-referees: [attacks/auto-S0046-robust-layer-capture/05-referee-S47301.md]
+proofs: [attacks/auto-S0046-robust-layer-capture/README.md#04-proof-s47301]
+referees: [attacks/auto-S0046-robust-layer-capture/referees.md#05-referee-s47301]
 superseded_by:
 tags: [uncertainty-principle, capture, lower-bound, robust, NORM-BASED]
 lean:
