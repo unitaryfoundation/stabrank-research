@@ -1,0 +1,4 @@
+- 2026-12-09 `attacks/auto-S46463-dimension-windows/README.md#02-proof-dimension-windows` **partial**: count only the container points on the supports. A flat of dimension $\ell$ meets $K_r$ in at most $2\binom{\ell}{\le r}$ points (information set), so the factor $|K_r|$ of [[S47581]] becomes $2\sum_j\binom{\ell_\sigma(s_j)}{\le r}$. With the peak bound [[S47580]] at the least dimension this gives FF with floor $1-2^{-\Omega(n)}$ for $k\le n^{2-\epsilon}$ when each basis has equal support dimensions above $n/15$ (card S47620, refereed), against $h(1/30)n=0.21084\ldots n$ before. Example: lists of products of one type. Open:
+  - lists with small and large support dimensions in the same basis: the count pays for the largest dimension and the peak bound only for the smallest;
+  - support dimensions below $n/15$ that are too large for the concentrated cases [[S47380]], [[S47420]];
+  - $k$ near $n^2/\log n$, as for [[S47581]].
