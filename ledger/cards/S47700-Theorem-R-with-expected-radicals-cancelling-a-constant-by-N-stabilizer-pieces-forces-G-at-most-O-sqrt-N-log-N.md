@@ -11,8 +11,8 @@ uses: [S0001, S2303, S35820, S36473, S36660]
 assumes: []
 concludes: []
 related: [S46463, S47580, S47581, S36475, S36750, S36900]
-proofs: [attacks/auto-S46463-expected-radicals/02-proof-theorem-R-star.md]
-referees: [attacks/auto-S46463-expected-radicals/03-referee-S47700.md]
+proofs: [attacks/auto-S46463-expected-radicals/README.md#02-proof-theorem-r-star]
+referees: [attacks/auto-S46463-expected-radicals/referees.md#03-referee-s47700]
 superseded_by: S36750
 tags: [uncertainty-principle, random-restriction, NORM-BASED, Friedrichs-floor]
 lean:
