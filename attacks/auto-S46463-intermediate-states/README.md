@@ -22,6 +22,10 @@ with $\Lambda$ as in [[S36660]].
 
 - Run 143: chose the card and opened the claim (PR 222). Read the proof of [[S36660]] (Theorem R in `attacks/round55-beyond-linear/06-referee-01.md`, section 1.6) and of [[S39402]] (`attacks/round60-skeleton-uncertainty/01-formulation.md`, section 1.3). Sketch in 02 below. Next run: check [[S35820]](a)-(d) for the radical bounds on pieces without a face, and [[S46460]] for the step from the three peaks to $U_r$. Then write the proof and the card.
 
+- Run 144: wrote the full proofs and carded them; a fresh referee is checking both cards.
+  - S47580 (peak uncertainty on flats, `02-proof-peak-uncertainty.md`): $\max|g|^2<2^{\Lambda(N)+6-d}\|g\|^2$. Without the face of Theorem R the radical bound is $\ell-G+1$ ([[S35820]](b)), so $x=G-3-\lceil\log_2N\rceil$ suffices.
+  - S47581 (Friedrichs floor for intermediate lists, `03-proof-intermediate-floor.md`): $\|P_{U_r}a\|^2\le\theta_I\|a\|^2$ with $\theta_I=3|K_r|2^{\Lambda(k)+6-m}/(1-2\epsilon_0)$.
+
 ## 02 Sketch: peak form of S39402 (run 143)
 
 **Target (FPU).** Let $g=\sum_{j\le N}c_jg_j$ on $\mathbb F_2^n$, where $g_j=\psi_j\mathbf 1_{A_j}$ is a stabilizer function on a flat $A_j$ of dimension at least $d$. Then $\max_x|g(x)|^2\le2^{\Lambda(N)+c_0-d}\|g\|^2$ for an absolute constant $c_0$.
