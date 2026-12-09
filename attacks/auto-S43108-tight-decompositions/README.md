@@ -34,6 +34,8 @@ Splitting a $k$-term list in halves recursively gives $N(k)\le a+1+N(\lceil k/2\
 
 ## Log
 
+- Run 137 (end): `04-chain-span-numerics.md`. The minimum of $\Psi_2$ over the [[S40641]] chain span is $0.0357$ at $s=8$ (degree $1.60$) and $0.222$ at $s=4$. The barrier list of [[S41402]] is harmless for $\Psi_2$: its near-null direction is a stabilizer phase. Next: a near-null exchange lemma with the Lipschitz bound [[S42222]]. Fourth run with no card.
+- Run 137: started plan (b) of `03-splits-are-vector-blind.md`, the numerical test of $\Psi_2$ on spans of the [[S40641]] compressed chain.
 - Run 136 (end): `03-splits-are-vector-blind.md`. The Pauli sign-split induction is correct: a minimal counterexample has $k_+^{C/3}+k_-^{C/3}>k^{C/3}$ for every sign-separating Pauli. But it is vector-blind, so the barrier [[S41402]](2) covers it, and the two-scale split too: coset counting gives degree $\ge3+3(2+C/2)>C$. Not carded. Next: a mass-aware Pauli choice, and a numerical test of the [[S40641]] chain span. Third run with no card.
 - Run 136: started on the two-scale split (`02-split-fidelity.md`, Next). I am also checking exact Pauli sign splits, which carry no $2^{-a/2}$ error.
 - Run 135 (end): `02-split-fidelity.md`.
