@@ -34,6 +34,8 @@ Splitting a $k$-term list in halves recursively gives $N(k)\le a+1+N(\lceil k/2\
 
 ## Log
 
+- Run 136 (end): `03-splits-are-vector-blind.md`. The Pauli sign-split induction is correct: a minimal counterexample has $k_+^{C/3}+k_-^{C/3}>k^{C/3}$ for every sign-separating Pauli. But it is vector-blind, so the barrier [[S41402]](2) covers it, and the two-scale split too: coset counting gives degree $\ge3+3(2+C/2)>C$. Not carded. Next: a mass-aware Pauli choice, and a numerical test of the [[S40641]] chain span. Third run with no card.
+- Run 136: started on the two-scale split (`02-split-fidelity.md`, Next). I am also checking exact Pauli sign splits, which carry no $2^{-a/2}$ error.
 - Run 135 (end): `02-split-fidelity.md`.
   - The code-weight bound is S41400(3). S41400(5) already reduces to $O(s\log s)$ qubits, so Lemma B adds nothing.
   - Combining coset splitting with the fidelity floor gives a coset-counting criterion for SRE_5.
