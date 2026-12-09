@@ -3,7 +3,7 @@ id: S47340
 aliases: [S47340]
 kind: theorem
 title: Spread stabilizer lists are almost orthogonal to the three-basis container - ||P_(U_r) g||^2 <= 3 |K_r| B(w) 2^(-n) ||g||^2 / (1 - 2 |K_r| 2^(-n/2)), where w is the largest sum of 2^(support codimension) over the list in the X, Y or Z basis
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-09
 round: attacks/auto-S46463-three-basis-uncertainty
@@ -11,8 +11,8 @@ uses: [S0001, S2303, S35820, S36820, S46460, S46461]
 assumes: []
 concludes: []
 related: [S46463, S46465, S46466, S46462, S37570]
-proofs: [attacks/auto-S46463-three-basis-uncertainty/02-proof-spread-floor.md]
-referees: []
+proofs: [attacks/auto-S46463-three-basis-uncertainty/README.md#02-proof-spread-floor]
+referees: [attacks/auto-S46463-three-basis-uncertainty/referees.md#03-referee-s47340-s47341]
 superseded_by:
 tags: [capture, T-state, lower-bound, uncertainty-principle, NORM-BASED]
 lean:
@@ -36,3 +36,4 @@ Not covered: lists with states of large support codimension in every basis, such
 ## History
 
 - 2026-12-09 created by the S46463 claim, run 129 (PR 216).
+- 2026-12-09 refereed Correct by a fresh-context referee (`03-referee-S47340-S47341.md`). Its numeric remark ($\epsilon<\frac14$ holds from $n\ge11$, not $n\ge10$) concerns the proof file's numbers section, not the Statement, and is fixed there.
