@@ -15,6 +15,12 @@
 
 ## Log
 
+- Run 132: PR 217 is back to draft for method step 3, mixing *concentration* bases. That part needs only [[S47380]], from this PR. Spread terms (PR 216) stay out until it merges.
+  - Draft `04-proof-mixed-concentration.md`, Theorem M. Partition the list into groups $L_X,L_Y,L_Z$ by the basis in which each term has small support, with $\sum_{L_\sigma}\ell_\sigma\le\delta n$ in each group.
+  - *Near-orthogonality.* A $\sigma$-concentrated span lives on at most $w_\sigma$ points of the $\sigma$-basis, and a $\tau$-concentrated span is spread in the $\sigma$-basis. So the group spans are pairwise nearly orthogonal (cosine $\kappa$).
+  - *Result.* $U_r\cap V_2=\bigoplus_\sigma(H^\sigma_r\cap V_\sigma)$ and $\mu\ge2^{-\delta n}-6(\kappa^2+\sqrt\theta+\theta)-2\kappa-2\epsilon_0$. This generalizes [[S47380]](2).
+
+  Next: card it (S47382, and S47383 for the mixed LOWCAP corollary) and referee.
 - Run 131 (end): the fresh referee found both cards Correct (`referees.md#03-referee-s47380-s47381`). Its three wording fixes are applied: the phase in Lemma B, a modulus in Lemma A, and the value of $D$ cited directly. The cards are set to refereed and the attempt line is written. Method step 3 (mixing concentration bases, and spread terms with concentrated ones) needs S47340 from PR 216, which is unmerged. So PR 217 is marked ready as a result now, and step 3 waits for both to merge.
 - Run 131: duplicate check. The lower half of Lemma A is the frame inequality in the proof of [[S46460]] (Lemma 1.1 of the mixed-lists notes). The upper half and the two-sided three-ball form are new, so Lemma A is carded as part 1 of [[S47380]], not alone. Theorem C is [[S47380]](2) and Corollary D is [[S47381]], valid from $n\ge300$ (the margin $2\theta+2\epsilon_0\le2^{-\delta n-1}$ needs only $n\ge22$). Both sent to a fresh referee.
 - Run 130: draft `README.md#02-proof-one-basis-concentrated`, covering method steps 1-2.
