@@ -34,4 +34,5 @@ Splitting a $k$-term list in halves recursively gives $N(k)\le a+1+N(\lceil k/2\
 
 ## Log
 
+- Run 134: duplicate check. Lemma B is the mechanism of the greedy merge bound in [[S46660]]: merging classes across pairing rank below $\tau$ gives codimension at most $(m-1)(\tau-1)$. So Lemma B is not carded alone. A card is worth writing only if step 2 turns the hierarchical budget into a weighted one, which [[S46660]] does not do.
 - Run 134: claim opened. Lemma B is drafted. Before carding it, search the ledger for an existing hull or qubit-budget lemma. Step 2 is next.
