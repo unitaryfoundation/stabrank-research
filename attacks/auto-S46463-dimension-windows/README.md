@@ -15,3 +15,5 @@
 ## Log
 
 - Run 146: claimed. The $k^{1.415}$ check asked by the supervisor came first: the bound is already S43191 part 3 (refereed), so nothing was carded for it.
+- Run 146: proved S47620 (`02-proof-dimension-windows.md`). In place of S47581's $|K_r|$, the bound counts only the container points on the supports, $2\sum_jV(\ell_\sigma(s_j),r)$, so equal support dimensions above $n/15$ suffice at $r=n/30$. It contains S47581. A fresh referee is checking it.
+- The first commit on this branch has a stale message from run 144; it contains only this README.
