@@ -15,3 +15,9 @@
 ## Log
 
 - Run 151: claimed.
+- Run 151: proved S47740 (`02-proof-separated-mixed-lowcap.md`).
+  - (a) S47620 and S47660 hold with $\Lambda_P$.
+  - (b) A floor $1-\theta$ for $(\gamma,r)$-separated lists, with $\theta=(n+1)k2^{\Lambda_P(k)+9-\gamma n}/(1-2\epsilon_0)$. Consecutive windows need gaps of only $\Lambda_P(k)+\log_2k+8=o(n)$.
+  - (c) Mixed LOWCAP with $\eta=\frac1{10}$ when $V_2$ is spanned by such a list of $k=o(n^2/\log n)$ states.
+
+  A fresh referee is checking it.
