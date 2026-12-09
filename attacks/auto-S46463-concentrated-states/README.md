@@ -15,6 +15,7 @@
 
 ## Log
 
+- Run 131: duplicate check. The lower half of Lemma A is the frame inequality in the proof of [[S46460]] (Lemma 1.1 of the mixed-lists notes). The upper half and the two-sided three-ball form are new, so Lemma A is carded as part 1 of [[S47380]], not alone. Theorem C is [[S47380]](2) and Corollary D is [[S47381]], valid from $n\ge300$ (the margin $2\theta+2\epsilon_0\le2^{-\delta n-1}$ needs only $n\ge22$). Both sent to a fresh referee.
 - Run 130: draft `02-proof-one-basis-concentrated.md`, covering method steps 1-2.
   - *Lemma A (three-ball form).* $(1-2\epsilon)\|P_{U_r}g\|^2\le\sum_\sigma\|P_{H^\sigma_r}g\|^2\le(1+2\epsilon)\|P_{U_r}g\|^2$.
   - *Theorem C.* Lists with $\sum_j\ell_Z(s_j)\le\delta n$ and $w=\sum_j2^{\ell_Z(s_j)}$ small have $U_r\cap V_2=H^Z_r\cap V_2$ and $\mu\ge2^{-\delta n}-2\theta-2\epsilon$.

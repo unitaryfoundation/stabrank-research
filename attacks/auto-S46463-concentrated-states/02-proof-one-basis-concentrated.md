@@ -29,10 +29,10 @@ So no nonzero element of $V_2\ominus I$ lies in $U_r$. If $v\in U_r\cap V_2$, wr
 
 ## Numbers, and the corollary through [[S46464]]
 
-At $r\le n/30$: $|K_r|\le2^{1+0.2109n}$, so $\epsilon\le2^{1-0.289n}$, and $\theta\le2^{1-0.289n}$ once $\mathcal B(w)\le2^{0.5n}$. For $\delta\le0.28$ and $n\ge450$ this gives $\mu\ge2^{-\delta n}-2^{3-0.289n}\ge2^{-\delta n-1}$.
+At $r\le n/30$: $|K_r|=2\binom n{\le r}\le2^{1+h(1/30)n}$ with $h(1/30)<0.2109$. So $\epsilon\le2^{1-0.289n}$ (this $\epsilon$ is the $\epsilon_0$ of [[S46460]]), and $\theta\le2^{1-0.289n}$ once $\mathcal B(w)\le2^{0.5n}$. Hence $2\theta+2\epsilon\le2^{3-0.289n}$. For $\delta<0.1023$ and $n\ge22$, $3-0.289n\le-0.1023n-1$, so $\mu\ge2^{-\delta n}-2^{3-0.289n}\ge2^{-\delta n-1}$.
 
-*Corollary D (mixed LOWCAP, $Z$-concentrated tail).* Let $n\ge450$, $0<\delta<0.1023$, $\eta>0$, $J=\lfloor n/240\rfloor$, $r=8J$. Let $V_1$ be spanned by any number of stabilizer states of defect $\le J$, and $V_2$ as in Theorem C with $12\sqrt{w\log_2(2w)}\le(\beta-\delta-\eta)n$. Then $\mathrm{cap}_{V_1+V_2}\le2^6\cdot2^{-\min(0.1023-\delta,\,\eta)n}$.
+*Corollary D (mixed LOWCAP, $Z$-concentrated tail).* Let $n\ge300$, $0<\delta<0.1023$, $\eta>0$, $J=\lfloor n/240\rfloor$, $r=8J$. Let $V_1$ be spanned by any number of stabilizer states of defect $\le J$, and $V_2$ as in Theorem C with $12\sqrt{w\log_2(2w)}\le(\beta-\delta-\eta)n$. Then $\mathrm{cap}_{V_1+V_2}\le2^6\cdot2^{-\min(0.1023-\delta,\,\eta)n}$.
 
-*Proof.* The hypotheses of S46464 at these $J$, $r$, $n$ hold as in the PR 216 check: $\rho\le\frac1{30}<1-F$, $\epsilon_0\le\frac18$, and $D(\frac1{30}\|1-F)>0.1023$. We have $k\le w$, so $\mathcal S(k)\le\mathcal B(w)\le2^{(\beta-\delta-\eta)n}$. With $\mu\ge2^{-\delta n-1}$: $\mathrm{cap}\le2^{\delta n+1}\big(2^4\cdot2^{-0.1023n}+2\cdot2^{-(\delta+\eta)n}\big)\le2^5\cdot2^{-(0.1023-\delta)n}+2^2\cdot2^{-\eta n}$. $\square$
+*Proof.* The hypotheses of S46464 at these $J$, $r$, $n$ hold as in the PR 216 check: $\rho\le\frac1{30}<1-F$, $\epsilon_0\le\frac18$, and $D(\frac1{30}\|1-F)>0.1023$. Here $\mathcal S$ of S46464 is the same function as $\mathcal B$. We have $k\le w$, so $\mathcal S(k)\le\mathcal B(w)\le2^{(\beta-\delta-\eta)n}\le2^{0.5n}$, and the numbers above give $\mu\ge2^{-\delta n-1}$. So by S46464, $\mathrm{cap}\le2^{\delta n+1}\big(2^4\cdot2^{-0.1023n}+2\cdot2^{-(\delta+\eta)n}\big)\le2^5\cdot2^{-(0.1023-\delta)n}+2^2\cdot2^{-\eta n}$. $\square$
 
 Compared with [[S46466]](3), $V_1$ is now any near-symmetric span, not one inside $H^Z_r$. By symmetry the same holds with $Z$ replaced by $X$ or $Y$. Lists mixing concentration bases are open (method step 3).
