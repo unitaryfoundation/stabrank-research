@@ -1,0 +1,4 @@
+- 2026-12-09 `attacks/auto-S46463-multiscale-dimensions/README.md#02-proof-multiscale` **partial**: multi-scale splitting by support dimension in each basis. Off the supports of the lower groups, the amplitudes equal the tail of the higher groups. The peak bound [[S47580]] keeps the tail from hiding its mass there, so its norm is at most $\|a\|/\sqrt{1-\tau_i}$. Each container point is then charged at its own group's peak level, with points counted on the supports. This gives FF with floor $1-2^{-\Omega(n)}$ for $k\le n^{2-\epsilon}$ when the dimensions in each basis form windows separated by gaps of $\gamma n$ (card S47660, refereed). Example: lists mixing products with $Z$-support dimension $0.1n$ and $\frac23n$. Open:
+  - dimensions that fill an interval densely, where no gap separates the groups;
+  - dimensions below $2r$, where a flat can lie inside the ball;
+  - $k$ near $n^2/\log n$.

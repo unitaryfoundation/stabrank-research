@@ -3,7 +3,7 @@ id: S47660
 aliases: [S47660]
 kind: theorem
 title: multi-scale Friedrichs floor - split a stabilizer list into groups by support dimension in each basis; off the supports of the earlier groups a vector of the span equals the sum of the later groups, whose norm the peak bound S47580 controls, so lists mixing small and large support dimensions in one basis get a floor 1 - 2^(-Omega(n))
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-09
 round: attacks/auto-S46463-multiscale-dimensions
@@ -11,8 +11,8 @@ uses: [S36660, S46460, S46461, S47580, S47581]
 assumes: []
 concludes: []
 related: [S46463, S47340, S47380, S47420, S47540, S46465]
-proofs: [attacks/auto-S46463-multiscale-dimensions/02-proof-multiscale.md]
-referees: []
+proofs: [attacks/auto-S46463-multiscale-dimensions/README.md#02-proof-multiscale]
+referees: [attacks/auto-S46463-multiscale-dimensions/referees.md#03-referee-s47660]
 superseded_by:
 tags: [capture, T-state, lower-bound, uncertainty-principle, NORM-BASED]
 lean:
@@ -45,7 +45,9 @@ Size: let $r\le n/30$, $k\le n^{2-\epsilon}$ and $\gamma>0$. Two scales in a bas
 - the small dimensions lie in a window $[m_1,L_1]$ with $L_1\ge2r$ and $L_1h(r/L_1)\le m_1-\gamma n$;
 - the others are at least $\max\{L_1,h(1/30)n\}+\gamma n$.
 
-Then $\theta_M=2^{-\gamma n+o(n)}$. Example: any list of products of the two types $|0\rangle^{0.9n}|{+}\rangle^{0.05n}|{+i}\rangle^{0.05n}$ and $|0\rangle^{n/3}|{+}\rangle^{n/3}|{+i}\rangle^{n/3}$, with any placement and eigenstates. In $Z$ their support dimensions are $0.1n$ and $\frac23n$.
+Then $\theta_M\le2^{-\gamma n+o(n)}$. A single group in such a window works too.
+
+Example: any list of products of the two types $|0\rangle^{0.9n}|{+}\rangle^{0.05n}|{+i}\rangle^{0.05n}$ and $|0\rangle^{n/3}|{+}\rangle^{n/3}|{+i}\rangle^{n/3}$, with any placement and eigenstates. In $Z$ their support dimensions are $0.1n$ and $\frac23n$. At $r=n/30$, a list containing both types is covered neither by [[S47581]] nor by a single-window count.
 
 Limits:
 - Groups need a gap of $\gamma n$ between the largest dimension of one group and the least of the next. A list whose dimensions fill an interval densely is not covered beyond a single window.
@@ -54,8 +56,23 @@ Limits:
 
 ## Evidence
 
-Proof in `attacks/auto-S46463-multiscale-dimensions/02-proof-multiscale.md`: Lemma, Steps 1 to 4, then the Size paragraph and the Example. NORM-BASED.
+Proof in `attacks/auto-S46463-multiscale-dimensions/README.md#02-proof-multiscale`: Lemma, Steps 1 to 4, then the Size paragraph and the Example. NORM-BASED.
 
 ## History
 
 - 2026-12-09 stated and proved by agent E (run 147, claim PR 224).
+- 2026-12-09 refereed Correct with minor fixes by a fresh-context referee (`03-referee-S47660.md`). It checked:
+  - the notation of the Statement against the proof;
+  - the Lemma;
+  - padding with zero-coefficient repeats in Step 1;
+  - the tail bound of Step 2;
+  - the partition and charge of Step 3;
+  - Step 4 and the Remark;
+  - the Example's numbers ($h(1/3)=0.918296$, $\frac23h(\frac1{20})=0.19093$).
+
+  Fixes applied, Statement unchanged:
+  - $\theta_M\le$ in place of $=$, and $m_{\ge1}\ge m_1$;
+  - a one-group window case added to the Size paragraph, so that lists of only the small-dimension type are covered;
+  - the non-coverage claim of the Example restricted to $r=n/30$.
+
+  The S47580 Statement the referee assumed was confirmed against the card.
