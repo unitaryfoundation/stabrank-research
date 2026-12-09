@@ -1,0 +1,3 @@
+- 2026-12-09 `attacks/auto-S46463-sum-gap-windows/README.md#02-proof-sum-gap` **partial**: glue windows of minimal support dimension one at a time with a gap-of-a-sum lemma, [[S47822]]: if $A,V_1\subseteq W$ and $V_2$ is $\theta$-far from $W$, then $\mu(A,V_1+V_2)\ge\mu(A,V_1)(1-\theta)/16$.
+  - Each window is far from the container enlarged by the lower supports, by a Gram coefficient bound. This gives FF when each window is conditioned on its own, with gaps $\log_2(k^2/\lambda_i)+5$ and up to $\delta n/4.5$ windows (card S47821, refereed).
+  - Open: windows that are ill-conditioned internally. Their coefficients are not controlled, and the peak-bound route ([[S47660]]) needs gaps of order $\sqrt{k\log k}$. Also open: support dimensions below $2r$.

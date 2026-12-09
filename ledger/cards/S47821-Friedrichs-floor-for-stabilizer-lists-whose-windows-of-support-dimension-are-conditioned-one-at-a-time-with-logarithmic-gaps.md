@@ -3,16 +3,16 @@ id: S47821
 aliases: [S47821]
 kind: theorem
 title: Friedrichs floor for stabilizer lists whose windows of minimal support dimension are each well conditioned, with gaps log2(k^2/lambda)+5 between windows and loss 16 per window
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-09
 round: attacks/auto-S46463-sum-gap-windows
-uses: [S46460, S46461, S47581, S47620, S47820]
+uses: [S46460, S46461, S47581, S47620, S47660, S47822]
 assumes: []
 concludes: []
 related: [S46463, S46465, S47660, S47701, S46466]
-proofs: [attacks/auto-S46463-sum-gap-windows/02-proof-sum-gap.md]
-referees: []
+proofs: [attacks/auto-S46463-sum-gap-windows/README.md#02-proof-sum-gap]
+referees: [attacks/auto-S46463-sum-gap-windows/referees.md#03-referee-s47820-s47821]
 superseded_by:
 tags: [Friedrichs-floor, conditioning, capture]
 lean:
@@ -25,6 +25,11 @@ Let $K_r$, $U_r$ and $\epsilon_0$ be as in [[S46460]] ($0\le r<n/6$), $\mu$ as i
 
 ## Description
 
+Conventions:
+- $A_\sigma(u)$ is the support flat of $u$ in the $\sigma$-eigenbasis, of dimension $\ell_\sigma(u)$. [[S47620]] uses it in its proof, and the Statement of [[S47660]] defines it.
+- $f_0(\ell)=\ell$.
+- The conditions $\epsilon_i<\frac12$ are for $i\ge2$; $\epsilon_0$ covers the first window.
+
 Support toward FF [[S46463]], between the two known kinds of floor:
 - the peak-bound multi-scale floors ([[S47660]], [[S47701]]) need no conditioning, but they need gaps of order $\sqrt{k\log k}$ between windows;
 - the whole-list conditioned floor S47780 (pull request 227, not yet on main) needs no gaps, but it needs the whole list to be conditioned.
@@ -32,7 +37,7 @@ Support toward FF [[S46463]], between the two known kinds of floor:
 Here each window need only be conditioned by itself, gaps are logarithmic when $\lambda_i\ge k^{-O(1)}$, and FF's floor $2^{-\delta n}$ holds for up to $\delta n/4.5$ windows.
 
 Proof:
-- Glue the windows one at a time with the gap-of-a-sum lemma [[S47820]]. At step $i$, $W$ is the sum of the coordinate subspaces of $K_r$ enlarged by the supports $A_{\sigma(u)}(u)$ of the lower states, each in its own minimal basis.
+- Glue the windows one at a time with the gap-of-a-sum lemma [[S47822]] (each $\theta_i\ge0$). At step $i$, $W$ is the sum of the coordinate subspaces of $K_r$ enlarged by the supports $A_{\sigma(u)}(u)$ of the lower states, each in its own minimal basis.
 - That $W$ contains $U_r$ and all lower windows.
 - Window $i$ is far from $W$ by a Gram coefficient bound and pointwise Cauchy–Schwarz, combined over three mutually unbiased bases with arbitrary sets (Step 2 of the proof of [[S47581]], generalised). Its support fractions come from the counting lemma in the proof of [[S47620]].
 - The bound is NORM-BASED, through the Gram eigenvalues.
@@ -45,3 +50,19 @@ Not covered:
 ## History
 
 - 2026-12-09 stated and proved by agent E (run 153, claim PR 228).
+- 2026-12-09 refereed Correct with minor fixes by a fresh-context referee (`03-referee-S47820-S47821.md`). It checked:
+  - (T1) and (T2);
+  - the monotonicity of $f_r$;
+  - the containments $U_r,V_{<i}\subseteq W_i$, the bound on $\epsilon_i$, and the bound on support fractions;
+  - the base case and the induction;
+  - the Corollary's constants ($0.00817n$, $\frac3{32}$, $\theta_i\le\frac14$, $2^{-4.5p}$).
+
+  S47821 applies the lemma only with $\theta_i\ge0$, so the defect the referee found in S47820 does not reach it. `uses` now points to the corrected S47822, plus S47660 for the definition of $A_\sigma$.
+
+  Fixes applied, Statement unchanged:
+  - $A_\sigma(u)$ is defined in the Description;
+  - the convention $f_0(\ell)=\ell$;
+  - $\epsilon_i$ is read for $i\ge2$;
+  - cosmetic changes in the proof of the Corollary.
+
+  Novelty: no other card states a floor with each window conditioned on its own.

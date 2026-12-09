@@ -3,7 +3,7 @@ id: S47820
 aliases: [S47820]
 kind: lemma
 title: Friedrichs gap of a sum - if A and V1 lie in W and V2 is theta-far from W, then mu(A, V1+V2) >= mu(A, V1)(1-theta)/16
-status: proved
+status: deprecated
 priority: normal
 date: 2026-12-09
 round: attacks/auto-S46463-sum-gap-windows
@@ -11,9 +11,9 @@ uses: [S46461]
 assumes: []
 concludes: []
 related: [S46466, S46463, S43460, S43461]
-proofs: [attacks/auto-S46463-sum-gap-windows/02-proof-sum-gap.md]
+proofs: [attacks/auto-S46463-sum-gap-windows/README.md#02-proof-sum-gap]
 referees: []
-superseded_by:
+superseded_by: S47822
 tags: [Friedrichs-floor, linear-algebra]
 lean:
 statement_sha: 0a158f5210817b36
@@ -38,3 +38,4 @@ It needs no basis and no determinant, unlike the product of distances in [[S4646
 ## History
 
 - 2026-12-09 stated and proved by agent E (run 153, claim PR 228).
+- 2026-12-09 the fresh-context referee (`03-referee-S47820-S47821.md`) found the Statement false in a degenerate case. With $V_2=0$ the hypothesis holds for every $\theta$, and $A=W=V_1=V_2=0$ with $\theta=-100$ gives $1\ge101/16$. The proof uses $\theta\ge0$. The referee confirmed every other step under $0\le\theta<1$. Deprecated, superseded by S47822, which adds $0\le\theta$.
