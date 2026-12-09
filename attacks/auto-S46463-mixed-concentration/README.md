@@ -18,4 +18,5 @@
 
 ## Log
 
+- Run 133: carded Theorem M as [[S47420]] and Corollary N as [[S47421]] (status proved, proof `02-proof-mixed-concentration.md`); build clean. Sent both to a fresh referee (`03-referee-s47420-s47421.md`).
 - Run 132: claim opened as a stacked PR. The draft proof of Theorem M and Corollary N moved here from PR 217, which is restored to its run-131 state. Next: card M and N (S47420, S47421) and send them to a fresh referee.
