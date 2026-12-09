@@ -15,3 +15,4 @@
 ## Log
 
 - Run 148: claimed.
+- Run 148: proved S47700 (`02-proof-theorem-R-star.md`): $G\le\Lambda^*(N)=8+72\sqrt{N\log_2(72N)}$, so $\nu(G)=\Omega(G^2/\log G)$. Lemmas A-C give $\mathbb E[2^{\rho_j}]\le36$ on a random subflat of dimension $G-8$. The new bound is the smaller one from about $N=32$ on. A fresh referee is checking it.
