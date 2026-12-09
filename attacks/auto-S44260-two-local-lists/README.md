@@ -22,4 +22,9 @@ A second lever is the target itself. An entangled two-qubit stabilizer state has
 
 ## Log
 
+- Run 140 (end): `02-split-recursion.md`.
+  - Single-qubit splits keep the class and break pairs.
+  - With the weights $\|P_\pm T\|^2$, a heavy split is free and an unproductive split costs $1/F$, so $c(L)\le(m+1)^{\ln k/\alpha}F^{m-D}$, where $D$ counts unproductive splits on a path.
+  - Within a segment where $k$ does not shrink, $D\lesssim m/2$, which would suffice.
+  - Obstacle: shrinking $k$ can reset the pair potential. Next run: find a potential that survives term removal.
 - Run 140: claim opened. Read the dossier of [[S44260]] and the cards [[S43860]] and [[S43861]]. Next: the split recursion with the pair potential, and checking that no existing card covers varying partitions (only the subcube lists of S46380/S46381 come close, a different class).
