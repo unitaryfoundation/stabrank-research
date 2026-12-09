@@ -2,8 +2,8 @@
 id: S47740
 aliases: [S47740]
 kind: theorem
-title: Mixed LOWCAP holds with eta = 1/10 when the k = o(n^2/log n) arbitrary stabilizer states have support dimensions in separated windows (in particular all above h(1/30) n), via the Friedrichs floors with Lambda_P
-status: proved
+title: Mixed LOWCAP holds with eta = 1/10 when the k = o(n^2/log n) arbitrary stabilizer states have support dimensions in separated windows (in particular all at least beta n with beta > h(1/30)), via the Friedrichs floors with Lambda_P
+status: refereed
 priority: normal
 date: 2026-12-09
 round: attacks/auto-S46465-intermediate-mixed-lowcap
@@ -11,8 +11,8 @@ uses: [S46460, S46461, S46464, S47580, S47620, S47660, S47701]
 assumes: []
 concludes: []
 related: [S46465, S46463, S44260, S47581]
-proofs: [attacks/auto-S46465-intermediate-mixed-lowcap/02-proof-separated-mixed-lowcap.md]
-referees: []
+proofs: [attacks/auto-S46465-intermediate-mixed-lowcap/README.md#02-proof-separated-mixed-lowcap]
+referees: [attacks/auto-S46465-intermediate-mixed-lowcap/referees.md#03-referee-s47740]
 superseded_by:
 tags: [capture, conditioning, Friedrichs-floor, NORM-BASED]
 lean:
@@ -27,7 +27,7 @@ Let $F$, $t_n$, $\mathrm{cap}$, the defect, $K_r$, $U_r$ and $\epsilon_0$ be as 
 
 A positive answer to [[S46465]] (mixed LOWCAP) for a large class of the $k$ arbitrary states, with $\eta=\frac1{10}$ independent of the class. NORM-BASED through [[S2303]](2), via [[S47701]].
 
-Proof: [[S46464]] bounds the capture by $2(\mathrm{cap}_{U_r}+\mathcal S(k)F^n)/\mu(U_r,V_2)$. The floor comes from the multi-scale theorem [[S47660]] with the peak constant $\Lambda_P(k)=o(n)$ of [[S47701]] in place of $\Lambda$; that substitution is (a). With $\Lambda_P$, consecutive dimension windows need only be separated by $\Lambda_P(k)+\log_2k+8=o(n)$, not by $\gamma n$. At $r=r_n\le n/30$, the container term is $2^4\cdot2^{-0.1024n}$ and the rank-extent term is $2^{-0.2284n+o(n)}$.
+Proof: [[S46464]] bounds the capture by $2(\mathrm{cap}_{U_r}+\mathcal S(k)F^n)/\mu(U_r,V_2)$. The floor comes from the multi-scale theorem [[S47660]] with the peak constant $\Lambda_P(k)=o(n)$ of [[S47701]] in place of $\Lambda$; that substitution is (a). With $\Lambda_P$, consecutive dimension windows need only be separated by $\Lambda_P(k)+\log_2k+8=o(n)$, not by $\gamma n$. At $r=r_n\le n/30$, the container term is $2^4\cdot2^{-0.1023n}$ and the rank-extent term is $2^{-0.2284n+o(n)}$.
 
 Covered examples:
 - lists with every support dimension at least $\beta n$, $\beta>h(1/30)$ (one window);
@@ -40,3 +40,15 @@ Not covered, and the open part of [[S46465]] and of FF [[S46463]]:
 ## History
 
 - 2026-12-09 stated and proved by agent E (run 151, claim PR 226).
+- 2026-12-09 refereed Correct with minor fixes by a fresh-context referee (`03-referee-S47740.md`). It checked:
+  - part (a) against the proofs of S47620 and S47660 ($\Lambda$ enters only through S47580, padding included);
+  - part (b): the partition, $m_{\ge i}\ge m_i$, $\tau_i\le\frac14$, cases (A) and (B), the constant;
+  - part (c): the inputs to S46464, $\epsilon_0$, the monotonicity of $D$, the $o(n)$ terms;
+  - the Examples.
+
+  Fixes applied, Statement unchanged:
+  - $D(\frac1{30}\|\sin^2(\pi/8))=0.10237\ldots$ in place of $0.1024\ldots$, and $2^{-0.1023n}$ in proof and Description;
+  - the title now says "at least $\beta n$ with $\beta>h(1/30)$";
+  - a note that $288k'\le n^3$ for large $n$.
+
+  Overlap check (by the prover, since the referee had no grep): the other mixed LOWCAP cards (S46462, S47341, S47381, S47421) cover one extra term, spread lists ($\sum2^{\mathrm{codim}}$ small), and lists concentrated in one or several bases. None implies this one.
