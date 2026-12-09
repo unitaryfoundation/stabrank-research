@@ -3,17 +3,17 @@ id: S47700
 aliases: [S47700]
 kind: theorem
 title: Theorem R with expected radicals - cancelling a nonzero constant on the weight-2 part of a flat by N stabilizer pieces of invariance codimension at least G forces G <= 8 + 72 sqrt(N log2(72N))
-status: proved
+status: deprecated
 priority: high
 date: 2026-12-09
 round: attacks/auto-S46463-expected-radicals
 uses: [S0001, S2303, S35820, S36473, S36660]
 assumes: []
 concludes: []
-related: [S46463, S47580, S47581, S36475]
+related: [S46463, S47580, S47581, S36475, S36750, S36900]
 proofs: [attacks/auto-S46463-expected-radicals/02-proof-theorem-R-star.md]
-referees: []
-superseded_by:
+referees: [attacks/auto-S46463-expected-radicals/03-referee-S47700.md]
+superseded_by: S36750
 tags: [uncertainty-principle, random-restriction, NORM-BASED, Friedrichs-floor]
 lean:
 statement_sha: e27fb6345783d3f2
@@ -38,3 +38,4 @@ The new bound is the smaller one from about $N=32$ on; both hold. Use: the peak 
 ## History
 
 - 2026-12-09 stated and proved by agent E (run 148, claim PR 225).
+- 2026-12-09 refereed by a fresh-context referee (`03-referee-S47700.md`): Correct with minor fixes, and a duplicate. Part (a) is implied by the refereed [[S36750]], whose bound $8+\log_2N+12\sqrt{28N\log_2(56N)}$ is smaller than $\Lambda^*(N)$ for every $N\ge1$ and which uses the same expected-phase idea. Part (b) follows from [[S36750]] by the argument of Corollary R2 in the proof of [[S36660]]. Deprecated in favour of [[S36750]]; status not raised to refereed. The proof's Lemmas A-C (no missed-radical event needed, subflat of dimension $G-8$ with no $\log_2N$ loss) are reused for the peak form S47701, which is not covered by S36750. The miscitation "S35820(d)" was replaced by the explicit expansion.

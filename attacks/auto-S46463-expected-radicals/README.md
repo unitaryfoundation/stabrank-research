@@ -16,3 +16,5 @@
 
 - Run 148: claimed.
 - Run 148: proved S47700 (`02-proof-theorem-R-star.md`): $G\le\Lambda^*(N)=8+72\sqrt{N\log_2(72N)}$, so $\nu(G)=\Omega(G^2/\log G)$. Lemmas A-C give $\mathbb E[2^{\rho_j}]\le36$ on a random subflat of dimension $G-8$. The new bound is the smaller one from about $N=32$ on. A fresh referee is checking it.
+- Referee (`03-referee-S47700.md`): Correct with minor fixes, but part (a) is implied by the refereed S36750 (bound $8+\log_2N+12\sqrt{28N\log_2(56N)}$, the same expected-phase idea), which I had missed. S47700 is deprecated, superseded by S36750; the miscitation S35820(d) is fixed in 02.
+- Run 148: pivot to what S36750 does not give, the peak form. S47701 (`04-proof-peak-star.md`): [[S47580]] with $\Lambda_P(N)=8+144\sqrt{N\log_2(288N)}$, and the floor [[S47581]] with $\Lambda_P$. So FF holds for intermediate lists ($\ell_\sigma\ge\beta n$, $\beta>h(1/30)$) up to $k=o(n^2/\log n)$, the full range of S46463. A second fresh referee is checking it.

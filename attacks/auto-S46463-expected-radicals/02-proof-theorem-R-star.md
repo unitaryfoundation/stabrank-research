@@ -41,7 +41,7 @@ Notation as in Theorem R of [[S36660]] (proof file `attacks/round55-beyond-linea
 - For $P_j\cap X\ne\emptyset$, $\psi_j|_{P_j\cap X}$ has direction space $V_j\cap V_X$ and bilinear form $\beta_j|_{V_j\cap V_X}$, which is base-point free. So its radical has dimension $\rho_j$, as in the proof of Theorem R.
 - *Uncertainty.* On $X\cong\mathbb F_2^x$ we have $\lambda\mathbf 1_X=-\sum_jc_j\psi_j\mathbf 1_{P_j\cap X}$. Walsh-transform both sides:
   - $\lambda2^x\delta_0$ equals a combination of the transforms;
-  - the transform of piece $j$ is a stabilizer function on a flat of codimension at most $\rho_j$ ([[S35820]](c)), hence a combination of at most $2^{\rho_j}$ full-support $\mathbb Z_4$-phases ([[S35820]](d)).
+  - the transform of piece $j$ is a stabilizer function on a flat of codimension at most $\rho_j$ ([[S35820]](c)), hence a combination of at most $2^{\rho_j}$ full-support $\mathbb Z_4$-phases (the indicator of a flat of codimension $c$ is $2^{-c}$ times a sum of $2^c$ characters, and each character times the extended phase is a full-support phase; written out in Step 4 of the proof of [[S47580]]).
 - So $\delta_0$ is a nonzero combination of at most $s\le36N$ such phases, and [[S2303]](2) gives $2^x\le\mathcal B(s)$, that is, $x\le12\sqrt{s\log_2(2s)}\le12\sqrt{36N\log_2(72N)}$.
 - So $G=x+8\le8+72\sqrt{N\log_2(72N)}=\Lambda^*(N)$. $\square$
 
