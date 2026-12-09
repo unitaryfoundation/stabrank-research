@@ -34,5 +34,13 @@ Splitting a $k$-term list in halves recursively gives $N(k)\le a+1+N(\lceil k/2\
 
 ## Log
 
+- Run 135 (end): `02-split-fidelity.md`.
+  - The code-weight bound is S41400(3). S41400(5) already reduces to $O(s\log s)$ qubits, so Lemma B adds nothing.
+  - Combining coset splitting with the fidelity floor gives a coset-counting criterion for SRE_5.
+  - Model chains $|{+}^i0^{k-i}\rangle$ pass through the list witness ($\lambda_{\min}\ge0.17$, degree 4).
+  - What is left is tight lists that are ill-conditioned at every scale. Next: a one-shot two-scale split, where the power-mean loss is paid once.
+
+  No card yet.
+- Run 135: started step 2. The tool is the *code-weight bound* $\Psi_2(f)\ge2^{-N}\|\Pi_{\mathcal C}f\|^8$ for any code $\mathcal C$ of dimension $2^N$ (power mean over its stabilizer group). Searching the ledger for it first.
 - Run 134: duplicate check. Lemma B is the mechanism of the greedy merge bound in [[S46660]]: merging classes across pairing rank below $\tau$ gives codimension at most $(m-1)(\tau-1)$. So Lemma B is not carded alone. A card is worth writing only if step 2 turns the hierarchical budget into a weighted one, which [[S46660]] does not do.
 - Run 134: claim opened. Lemma B is drafted. Before carding it, search the ledger for an existing hull or qubit-budget lemma. Step 2 is next.
