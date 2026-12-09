@@ -18,3 +18,6 @@
 ## Log
 
 - Run 153: claimed.
+- Run 153: proved S47820 and S47821 (`02-proof-sum-gap.md`).
+  - S47820: if $A,V_1\subseteq W$ and $V_2$ is $\theta$-far from $W$, then $\mu(A,V_1+V_2)\ge\mu(A,V_1)(1-\theta)/16$.
+  - S47821: windows of minimal support dimension $m(u)$, each conditioned on its own with floor $\lambda_i$, are glued by S47820. $W$ is the coordinate subspace of $K_r$ enlarged by the lower supports, each in its own minimal basis. Gaps of $\log_2(k^2/\lambda_i)+5$ suffice, and the loss is $2^{-4.5}$ per window. A fresh referee is checking both.
