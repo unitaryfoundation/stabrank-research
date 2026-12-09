@@ -15,3 +15,4 @@
 ## Log
 
 - Run 152: claimed.
+- Run 152: proved S47780 (`02-proof-conditioned-floor.md`). By Gram, a vector in the span has coefficient norm at most $\|a\|^2/\lambda$. Pointwise Cauchy–Schwarz then bounds its container mass by $\theta_C$, the summed support fractions in $K_r$ divided by $\lambda(1-2\epsilon_0)$. Each fraction is at most $2\cdot2^{-\ell(1-h(r/\ell))}$ once $\ell\ge2r$. Dense profiles are fine, with no peak bound and no limit on $k$ beyond $\log k$. The price is $\lambda$. Frames: HF/HF_qp frames with support dimensions $\ge(2+c)r$ would give FF. A fresh referee is checking it.
