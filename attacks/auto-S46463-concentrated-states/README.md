@@ -15,4 +15,10 @@
 
 ## Log
 
+- Run 130: draft `02-proof-one-basis-concentrated.md`, covering method steps 1-2.
+  - *Lemma A (three-ball form).* $(1-2\epsilon)\|P_{U_r}g\|^2\le\sum_\sigma\|P_{H^\sigma_r}g\|^2\le(1+2\epsilon)\|P_{U_r}g\|^2$.
+  - *Theorem C.* Lists with $\sum_j\ell_Z(s_j)\le\delta n$ and $w=\sum_j2^{\ell_Z(s_j)}$ small have $U_r\cap V_2=H^Z_r\cap V_2$ and $\mu\ge2^{-\delta n}-2\theta-2\epsilon$.
+  - *Corollary D.* Mixed LOWCAP for such tails with any near-symmetric $V_1$, extending [[S46466]](3), which needed $V_1\subseteq H^Z_r$.
+
+  Next run: duplicate check of Lemma A against the frame inequality of [[S46460]]. Then card C and D, and possibly A. Then step 3 (mixing).
 - Run 130: claim opened. Wrote steps 1-3 of the method.
