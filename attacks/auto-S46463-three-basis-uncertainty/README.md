@@ -16,4 +16,5 @@
 
 ## Log
 
+- Run 128: Theorem SF drafted (`02-proof-spread-floor.md`), method steps 1-3. Lists that are spread in all three bases, $w(\mathcal L)=\max_\sigma\sum_j2^{c_\sigma(s_j)}=o(n^2/\log n)$, have $\mu(U_r,V_2)\ge1-2^{-\Omega(n)}$. With [[S46464]] this gives mixed LOWCAP for spread lists. Duplicate check: the mixed-lists notes (`attacks/auto-S44260-mixed-lists/README.md`) use the frame inequality and $\ell_\sigma+\ell_\tau\ge n$, but not the $\ell^\infty$ uncertainty against combinations. Next: check the S46464 hypotheses at $r=n/30$, card SF and its corollary, referee them, then start on step 4 (lists with concentrated states).
 - Run 128: claim opened. Chosen after reading Weights; MC/LOWCAP is the live line, and FF is its sharpest open subquestion.
