@@ -22,4 +22,8 @@ Agent E, claim opened 2026-12-09 (run 142). Reserved ids S47540-S47579.
 
 ## Log
 
-- Run 142: claim opened; the proof is being written in `02-proof-spread-plus-concentrated.md`.
+- Run 142: the claim was opened and S47540 carded (proved, proof `02-proof-spread-plus-concentrated.md`).
+  - The spread span is flat in every basis, so its cosine with the concentrated span is $\kappa'\approx2^{-n/2}$.
+  - Its container mass is $\epsilon_S$ ([[S47340]]).
+  - The gap of [[S47420]] survives: $\mu\ge(\mu_B-\kappa'-\epsilon_S)/(\sqrt{1+\kappa'}+\sqrt{\epsilon_S})^2$.
+  - A fresh referee has been launched.
