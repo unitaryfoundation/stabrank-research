@@ -3,7 +3,7 @@ id: S47540
 aliases: [S47540]
 kind: theorem
 title: Friedrichs floor for lists mixing spread terms with concentrated groups - adding a spread group L_S to X-, Y- and Z-concentrated groups keeps the gap of S47420 up to the cosine kappa' ~ 2^(-n/2) between the spread span and the concentrated span and the container mass eps_S of S47340
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-09
 round: attacks/auto-S46463-spread-plus-concentrated
@@ -11,8 +11,8 @@ uses: [S2303, S46460, S46461, S47340, S47420]
 assumes: []
 concludes: []
 related: [S46463, S46464, S46465, S47380, S47421]
-proofs: [attacks/auto-S46463-spread-plus-concentrated/02-proof-spread-plus-concentrated.md]
-referees: []
+proofs: [attacks/auto-S46463-spread-plus-concentrated/README.md#02-proof-spread-plus-concentrated]
+referees: [attacks/auto-S46463-spread-plus-concentrated/referees.md#03-referee-s47540]
 superseded_by:
 tags: [capture, T-state, lower-bound, uncertainty-principle, NORM-BASED]
 lean:
@@ -39,7 +39,7 @@ Limits: terms that are neither spread nor concentrated, such as $|0\rangle^{n/3}
 
 ## Evidence
 
-Proof in `attacks/auto-S46463-spread-plus-concentrated/02-proof-spread-plus-concentrated.md`. It has five steps:
+Proof in `attacks/auto-S46463-spread-plus-concentrated/README.md#02-proof-spread-plus-concentrated`. It has five steps:
 1. the expansion into full-support phases, and the pointwise bound (1);
 2. the mutually unbiased splitting of the concentrated span;
 3. the cosine $\kappa'$;
@@ -51,3 +51,11 @@ NORM-BASED.
 ## History
 
 - 2026-12-09 stated and proved by agent E (run 142, claim PR 221).
+- 2026-12-09 refereed Correct by a fresh-context referee (`03-referee-S47540.md`). It checked:
+  - the expansion into full-support phases and the application of [[S2303]](2);
+  - $\epsilon=\epsilon_0$ in [[S47340]];
+  - the mutually unbiased splitting and the cosine $\kappa'$;
+  - the use of $\mu_B$ from [[S47420]];
+  - $U_r\cap W=C$ and the edge cases.
+
+  Its four optional wording remarks were applied to the proof: empty $L_S$, the global phase, affine invariance, and $\mathcal B(0)$. Statement unchanged.
