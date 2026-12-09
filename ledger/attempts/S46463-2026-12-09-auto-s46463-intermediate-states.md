@@ -1,0 +1,4 @@
+- 2026-12-09 `attacks/auto-S46463-intermediate-states/README.md#02-proof-peak-uncertainty` **partial**: intermediate lists, i.e. support dimension at least $m$ in every Pauli basis. A peak form of the flat-relative uncertainty [[S39402]] (card S47580, refereed) was obtained by making Theorem R of [[S36660]] robust: restrict to a random flat through the peak, then apply the [[S2303]](2) peak bound. It bounds every amplitude of the span in every basis by $2^{\Lambda(k)+6-m}$ (card S47581, refereed). This gives FF with floor $1-o(1)$ for $k\le n^{2-\epsilon}$ and $m\ge\beta n$, $\beta>h(1/30)$; the example $|0\rangle^{n/3}|{+}\rangle^{n/3}|{+i}\rangle^{n/3}$ is covered. Open:
+  - $k$ near $n^2/\log n$, where $\Lambda(k)>n$ because of the factor $2^{\sqrt{2\log_2(16N)}}$ in $s_N$;
+  - states with some support dimension between about $0.1n$ and $h(1/30)n$;
+  - lists mixing intermediate states with concentrated groups.
