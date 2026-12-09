@@ -3,7 +3,7 @@ id: S47381
 aliases: [S47381]
 kind: theorem
 title: Mixed LOWCAP for a tail concentrated in one Pauli basis - a span of near-symmetric stabilizer states of any length plus a list with total Z-support dimension at most delta n < 0.1023 n and 12 sqrt(w log2 2w) <= (beta - delta - eta) n captures at most 2^6 2^(-min(0.1023 - delta, eta) n) of T^n
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-09
 round: attacks/auto-S46463-concentrated-states
@@ -11,8 +11,8 @@ uses: [S46460, S46464, S47380]
 assumes: []
 concludes: []
 related: [S46465, S46466, S44260, S46462, S46463]
-proofs: [attacks/auto-S46463-concentrated-states/02-proof-one-basis-concentrated.md]
-referees: []
+proofs: [attacks/auto-S46463-concentrated-states/README.md#02-proof-one-basis-concentrated]
+referees: [attacks/auto-S46463-concentrated-states/referees.md#03-referee-s47380-s47381]
 superseded_by:
 tags: [capture, T-state, lower-bound, uncertainty-principle, NORM-BASED]
 lean:
@@ -34,3 +34,4 @@ Proof: [[S46464]] at $J=\lfloor n/240\rfloor$, $r=8J\le n/30$. Its hypotheses ho
 ## History
 
 - 2026-12-09 created by the S46463 concentrated-states claim, run 131 (PR 217).
+- 2026-12-09 refereed Correct by a fresh-context referee (`03-referee-S47380-S47381.md`). The referee recomputed $h(1/30)=0.210843$ and $D(\frac1{30}\|1-F)=0.102375$, checked the S46464 hypotheses at $n\ge300$, and found the constant $36\le2^6$. Its wording fix (cite the value of $D$ directly, not another PR's check) is applied in the proof file.

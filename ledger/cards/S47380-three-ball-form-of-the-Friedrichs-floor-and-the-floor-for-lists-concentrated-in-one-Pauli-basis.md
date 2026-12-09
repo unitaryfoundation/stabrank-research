@@ -3,7 +3,7 @@ id: S47380
 aliases: [S47380]
 kind: theorem
 title: Three-ball form of the Friedrichs floor - ||P_(U_r) g||^2 is the sum of the three Hamming-ball projections up to a factor 1 +- 2 eps_0; a stabilizer span with total Z-support dimension at most delta n and sum of 2^(Z-support dimension) equal to w has gap at least 2^(-delta n) - 2 theta - 2 eps_0 against U_r
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-09
 round: attacks/auto-S46463-concentrated-states
@@ -11,8 +11,8 @@ uses: [S0001, S2303, S35820, S36820, S46460, S46461, S46462, S46466]
 assumes: []
 concludes: []
 related: [S46463, S46465, S44260, S37570]
-proofs: [attacks/auto-S46463-concentrated-states/02-proof-one-basis-concentrated.md]
-referees: []
+proofs: [attacks/auto-S46463-concentrated-states/README.md#02-proof-one-basis-concentrated]
+referees: [attacks/auto-S46463-concentrated-states/referees.md#03-referee-s47380-s47381]
 superseded_by:
 tags: [capture, T-state, lower-bound, uncertainty-principle, conditioning, NORM-BASED]
 lean:
@@ -43,3 +43,4 @@ Part 1 then turns these three bounds into the gap. [[S46466]](3) needs $V_1\subs
 ## History
 
 - 2026-12-09 created by the S46463 concentrated-states claim, run 131 (PR 217).
+- 2026-12-09 refereed Correct by a fresh-context referee (`03-referee-S47380-S47381.md`). Its two wording fixes to the proof file are applied: the phase in Lemma B is written $i^{m\cdot v+2q(v)}$, and the lower-bound line of Lemma A has a modulus. The referee notes that only the lower half of part 1 needs $\epsilon_0<\frac12$.
