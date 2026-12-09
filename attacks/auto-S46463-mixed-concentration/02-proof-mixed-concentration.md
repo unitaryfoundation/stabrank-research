@@ -1,6 +1,6 @@
 # Lists that mix concentration bases (run 132; draft)
 
-NORM-BASED. Notation of [[S47380]] and its proof (README section 02): $K_r$, $H^\sigma_r$, $U_r$, $\epsilon_0$ as in [[S46460]]; $P_\sigma=P_{H^\sigma_r}$; $\Sigma(g)=\sum_\sigma\|P_\sigma g\|^2$; $\mathcal B(s)=2^{12\sqrt{s\log_2(2s)}}$. For a stabilizer state $s$, $\ell_\sigma(s)$ is its support dimension in the $\sigma$-basis and $c_\sigma=n-\ell_\sigma$.
+NORM-BASED. Notation of [[S47380]] and its proof (`attacks/auto-S46463-concentrated-states/README.md#02-proof-one-basis-concentrated`, PR 217): $K_r$, $H^\sigma_r$, $U_r$, $\epsilon_0$ as in [[S46460]]; $P_\sigma=P_{H^\sigma_r}$; $\Sigma(g)=\sum_\sigma\|P_\sigma g\|^2$; $\mathcal B(s)=2^{12\sqrt{s\log_2(2s)}}$. For a stabilizer state $s$, $\ell_\sigma(s)$ is its support dimension in the $\sigma$-basis and $c_\sigma=n-\ell_\sigma$.
 
 ## Theorem M
 
