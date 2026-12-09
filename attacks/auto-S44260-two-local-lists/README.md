@@ -22,6 +22,12 @@ A second lever is the target itself. An entangled two-qubit stabilizer state has
 
 ## Log
 
+- Run 141: the reset obstacle of section 02 is avoided by measuring *all* the qubits outside a set $R$ at once.
+  - If every connected component of the block graph $G$ restricted to $R$ has at most $b'$ qubits, every term becomes block-product on $R$ for one common partition.
+  - [[S43860]] and [[S4550]] then give capture at most $(|R|+1)^{(2^{b'+1}+2)\ln k}F^{|R|}$, and $(\alpha(G)+1)^{6\ln k}F^{\alpha(G)}$ with an independent set.
+  - Carded as S47500 (proved, proof `03-proof-independent-set.md`). It is LOWCAP for block-local lists with $\alpha(G)\ge cn$, for example few distinct partitions.
+  - A fresh referee has been launched.
+  - Open: lists that mix many partitions, where $G$ is dense.
 - Run 140 (end): `02-split-recursion.md`.
   - Single-qubit splits keep the class and break pairs.
   - With the weights $\|P_\pm T\|^2$, a heavy split is free and an unproductive split costs $1/F$, so $c(L)\le(m+1)^{\ln k/\alpha}F^{m-D}$, where $D$ counts unproductive splits on a path.
