@@ -1,0 +1,15 @@
+lambda = 0.661678 (< 1: True)
+L_x(u) = 0.061931, L_x(b) = 0.007180, W_u = 2.765173
+1 - log2(1+2^-lambda) - 4 L_x(u)/W_u = 0.203646 (> 0.2036)
+((1-b) 0.2035 - 2 L_x(b))/(1+b) = 0.058260 (> 0.0582)
+(9/4) log2 255 - 22356/6000 = 14.261295 (> 13.2275)
+130*0.0582/22356 = 0.000338433 (> 1/3000 = 0.000333333)
+tower parameters r=130u, t=9u/2: identities hold for u = 16..16^5
+seven-T identity and four-T temporary-AND identity hold on all inputs
+T_b = C X^b C acts on Z^e c_1 by (-1)^(b.e) for all b, e
+tr S_d = 2^(2k-|d|) for k = 3
+GF(256) mod 0x11B is a field; lambda(e_i e_j e_k) = [i=j=k] for (1,12,120,122)
+x*y = sum of 27 products of binary linear forms (checked on all 65536 pairs)
+lambda(xyz) has a 27-term decomposition (checked on all basis triples)
+ALL CHECKS PASSED
+[run_capped] done, peak RSS 0.00 GiB, exit 0

@@ -1,0 +1,1 @@
+- 2026-12-13 `attacks/auto-S41800-projector-chain/projector-paper.tex` **reduced**: S47911 reduces it to the quantitative planar stability question S47901 (rank $2^{m/3000}$ at every error with $1-\delta^2\ge2^{-m/3000}$).

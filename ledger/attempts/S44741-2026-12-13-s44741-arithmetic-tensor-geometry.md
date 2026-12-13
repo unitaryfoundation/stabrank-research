@@ -1,0 +1,1 @@
+- 2026-12-13 `attacks/S44741-arithmetic-tensor-geometry/README.md` **reduced**: S47825 reduces the exponential bound at error 2^(-m), hence the requested error, to the five-site stability input S47823 by reconstructing the identity from a compressed partial-swap sector.

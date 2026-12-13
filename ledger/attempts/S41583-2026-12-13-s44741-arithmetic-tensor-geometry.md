@@ -1,0 +1,1 @@
+- 2026-12-13 `attacks/S44741-arithmetic-tensor-geometry/README.md` **reduced**: S47825 reduces the every-length bound with B = 2 to S47823 via CCZ and the stabilizer fidelity bound for the finite prefix.

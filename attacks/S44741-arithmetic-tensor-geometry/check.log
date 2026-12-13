@@ -1,0 +1,7 @@
+k=2, r=1, all 2 projectors exact, 6 decoded columns, 3 collision buckets discarded
+  complex perturbation: U error 0.0250446, identity error 0.0999232
+k=3, r=2, all 4 projectors exact, 12 decoded columns, 12 collision buckets discarded
+  complex perturbation: U error 0.00307381, identity error 0.0245913
+k=4, r=3, all 8 projectors exact, 18 decoded columns, 19 collision buckets discarded
+k=5, r=3, all 8 projectors exact, 36 decoded columns, 30 collision buckets discarded
+[run_capped] done, peak RSS 0.00 GiB, exit 0
