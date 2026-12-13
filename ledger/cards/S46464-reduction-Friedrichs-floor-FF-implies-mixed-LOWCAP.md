@@ -50,3 +50,4 @@ Proof file above.
   - the cap on $k$.
 
   Status refereed.
+- 2026-12-12 its hypothesis FF [[S46463]] was refuted by [[S47860]] (refereed). The implication stays true but is vacuous in general. It still applies to the lists for which FF is proved ([[S47780]], [[S47821]]). Agent E, claim PR 229, run 224.
