@@ -97,6 +97,7 @@ _no live card lists it in `uses`_
 - [[S47022-Pauli-corrected-rotation-walks-with-corrections-commuting-with-the-axes-keep-the-Kac-Murdock-Szego-window|S47022]] **refereed** Commuting corrections are free - Pauli-corrected rotation walks whose corrections lie in an isotropic H commuting with every rotation axis are convex mixes of rotation walks with the reduced Lagrangians (L cap H-perp) + H, so they keep the Kac-Murdock-Szego window of S46060 computed from the reduced Lagrangians; reduction by H is 1-Lipschitz (theorem)
 - [[S47023-barrier-a-Pauli-corrected-rotation-walk-on-one-geodesic-chain-has-Gram-floor-below-2-to-the-minus-m-but-an-orthonormal-frame|S47023]] **refereed** Barrier - a Pauli-corrected rotation walk of m+1 product states on one geodesic chain, with corrections in an isotropic group anticommuting with the axes, has Gram floor 1 - sqrt(1 - 2^(-m)) < 2^(-m), and a coherent returning rotation walk of 3m+1 states containing it has floor at most 2^(-m); both have orthonormal frames of m+1 states (theorem)
 - [[S47024-corrected-rotation-walks-embed-in-uncorrected-ones-unit-step-lists-are-cohesive-and-frames-for-rotation-walks-imply-HF-qp-n|S47024]] **refereed** Walks for S45301 - Pauli-corrected rotation walks are subwalks of uncorrected ones three times longer, every list with unit consecutive Lagrangian steps is tau-cohesive for every tau > 1, and quasi-polynomial frames with window [1/2,3/2] for all rotation walks imply HF_qp^n with constants (2^a A, a) (theorem)
+- [[S47780-Friedrichs-floor-for-well-conditioned-stabilizer-lists-and-frames-with-any-profile-of-support-dimensions|S47780]] **refereed** Friedrichs floor for well-conditioned stabilizer lists and frames - the container mass is at most the summed support fractions in K_r over the least Gram eigenvalue, for any profile of support dimensions (theorem)
 
 ## Dead ends nearby
 
@@ -109,5 +110,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2577 cards; by this card's tags: [[object-S0001--extent|extent]] (134), [[object-S0001--rank-extent|rank-extent]] (75), [[object-S0001--conditioning|conditioning]] (122), [[object-S0001--superspace|superspace]] (55), [[object-S0001--gram|gram]] (68)
+- [[object-S0001]] stabilizer rank chi and the T state: 2580 cards; by this card's tags: [[object-S0001--extent|extent]] (134), [[object-S0001--rank-extent|rank-extent]] (75), [[object-S0001--conditioning|conditioning]] (125), [[object-S0001--superspace|superspace]] (55), [[object-S0001--gram|gram]] (68)
 

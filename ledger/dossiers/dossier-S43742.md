@@ -120,6 +120,7 @@ _no live card lists it in `uses`_
 - [[S46381-multi-alphabet-frames-for-subcube-lists-corrected-splits-keep-the-letters-fixed-by-each-piece|S46381]] **refereed** multi-alphabet frames for subcube lists (corrected S46380) - expanding each word toward its own alphabet gives two-letter blocks that glue by Weyl when every word meets each earlier alphabet in Delta >= 6 log2 N + 2 more qubits; frames of at most k 2^(D') states with Gram spectrum in [N^(-2)/2, N], uniformly in n, also after splitting into subcubes whose fixed letters the alphabets keep; the cube with its 2n half-cubes gets n+1 states where Z-split frames with two-letter leaves need 2^n (theorem)
 - [[S46501-separated-stabilizer-clusters-have-frames-of-size-k-2-to-the-R-with-Gram-floor-one-half|S46501]] **refereed** separated clusters - stabilizer lists in clusters of Lagrangian radius R whose centres are D apart with 2^(D/2) >= 2k 2^R have a frame of at most k 2^R stabilizer states with Gram floor 1/2, so fidelity >= 1/(2k 2^R) and extent <= 2k 2^R on the span (lemma)
 - [[S46822-parallel-sum-bound-the-stabilizer-fidelity-of-a-sum-of-separated-stabilizer-clusters-is-at-least-the-parallel-sum-of-the-cluster-fidelities-up-to-an-explicit-error|S46822]] **refereed** parallel-sum bound - a sum of separated stabilizer clusters has stabilizer fidelity at least h (1 - eps/h)^2 / (1 + eps), with h the parallel sum of the cluster fidelities and eps = k 2^R 2^(-D/2); near-orthogonality with the sharp constant 1/k, transfer of polynomial fidelity from clusters to separated sums, and F >= 1/(132k) for separated clusters of at most three terms (theorem)
+- [[S47780-Friedrichs-floor-for-well-conditioned-stabilizer-lists-and-frames-with-any-profile-of-support-dimensions|S47780]] **refereed** Friedrichs floor for well-conditioned stabilizer lists and frames - the container mass is at most the summed support fractions in K_r over the least Gram eigenvalue, for any profile of support dimensions (theorem)
 
 ## Dead ends nearby
 
@@ -133,5 +134,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2577 cards; by this card's tags: [[object-S0001--extent|extent]] (134), [[object-S0001--rank-extent|rank-extent]] (75), [[object-S0001--conditioning|conditioning]] (122), [[object-S0001--gram|gram]] (68)
+- [[object-S0001]] stabilizer rank chi and the T state: 2580 cards; by this card's tags: [[object-S0001--extent|extent]] (134), [[object-S0001--rank-extent|rank-extent]] (75), [[object-S0001--conditioning|conditioning]] (125), [[object-S0001--gram|gram]] (68)
 

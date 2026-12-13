@@ -92,6 +92,7 @@ _no live card lists it in `uses`_
 - [[S47420-Friedrichs-floor-for-stabilizer-lists-mixing-concentration-bases|S47420]] **refereed** Friedrichs floor for lists mixing concentration bases - if a stabilizer list splits into groups L_X, L_Y, L_Z with total sigma-support dimension at most delta n in group sigma, the group spans are nearly orthogonal and the gap to U_r is at least 2^(-delta n) - 6(kappa^2 + sqrt(theta) + theta) - 2 kappa - 2 eps_0 (theorem)
 - [[S47421-mixed-LOWCAP-for-near-symmetric-spans-plus-a-list-mixing-concentration-bases|S47421]] **refereed** Mixed LOWCAP for tails mixing concentration bases - a span of near-symmetric stabilizer states of any length plus a list split into X-, Y- and Z-concentrated groups of total support dimension at most delta n < 0.1023 n each, with 12 sqrt(w log2 2w) <= (beta - delta - eta) n, captures at most 2^6 2^(-min(0.1023 - delta, eta) n) of T^n (theorem)
 - [[S47500-capture-of-T-powers-by-block-local-lists-with-varying-partitions-is-at-most-a-frame-factor-times-F-to-the-independence-number-of-the-block-graph|S47500]] **refereed** block-local lists with varying partitions - a span of k stabilizer states, each a product over its own partition into blocks of at most b qubits, captures at most min(2^|R|, (|R|+1)^((2^(b'+1)+2) ln k)) F^|R| of T^n for every R on which the block graph has components of at most b' qubits; in particular (alpha+1)^(6 ln k) F^alpha with alpha the independence number, so LOWCAP holds when alpha >= cn (theorem)
+- [[S47740-mixed-LOWCAP-holds-when-the-arbitrary-stabilizer-states-have-separated-support-dimensions|S47740]] **refereed** Mixed LOWCAP holds with eta = 1/10 when the k = o(n^2/log n) arbitrary stabilizer states have support dimensions in separated windows (in particular all at least beta n with beta > h(1/30)), via the Friedrichs floors with Lambda_P (theorem)
 
 ## Dead ends nearby
 
@@ -103,5 +104,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 286 cards; by this card's tags: [[object-S0040--capture|capture]] (76), [[object-S0040--lower-bound|lower-bound]] (52), [[object-S0040--t-state|t-state]] (108)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 289 cards; by this card's tags: [[object-S0040--capture|capture]] (79), [[object-S0040--lower-bound|lower-bound]] (52), [[object-S0040--t-state|t-state]] (108)
 

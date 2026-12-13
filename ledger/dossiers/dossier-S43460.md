@@ -96,16 +96,18 @@ _no live card lists it in `uses`_
 - [[S44101-Conj-HF-qp-every-stabilizer-span-has-a-quasi-polynomial-well-conditioned-stabilizer-frame|S44101]] **open** Conj HF_qp - every span of t stabilizer states lies in the span of at most 2^(A log2^a(2t)) unit stabilizer states whose Gram matrix has smallest eigenvalue at least 2^(-A log2^a(2t)), constants independent of n (conjecture)
 - [[S44220-closed-stabilizer-lists-are-closed-under-sublists-and-tensor-products-and-IN-SPAN-needs-exponent-at-least-one|S44220]] **refereed** closed stabilizer lists are closed under sublists and tensor products; IN-SPAN holds with A=1 if at all, and needs exponent C at least 1 (theorem)
 - [[S45380-max-determinant-in-span-stabilizer-basis-is-within-dim-W-of-the-in-span-fidelity|S45380]] **refereed** max-determinant in-span stabilizer bases - for every stabilizer span W of dimension d, the in-span extent ratio is exactly 1/F(W), and the basis from the stabilizer states of W with largest Gram determinant has F(W)/d <= lambda_min <= lambda_in(W) <= d F(W) (theorem)
+- [[S47822-Friedrichs-gap-of-a-sum-with-theta-in-0-1-a-subspace-far-from-a-superspace-of-A-plus-V1-costs-a-factor-16|S47822]] **refereed** Friedrichs gap of a sum (corrected) - if A and V1 lie in W and V2 is theta-far from W with 0 <= theta < 1, then mu(A, V1+V2) >= mu(A, V1)(1-theta)/16 (lemma)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
 - [[S43822-Q-IN-SPAN-well-conditioned-stabilizer-basis-inside-every-stabilizer-span|S43822]] **refuted** Q IN-SPAN - does every span of k stabilizer states have a basis of stabilizer states lying in the span with least Gram eigenvalue at least A^(-1) k^(-C) (question)
+- [[S47820-Friedrichs-gap-of-a-sum-a-subspace-far-from-a-superspace-of-A-plus-V1-costs-a-factor-16|S47820]] **deprecated** Friedrichs gap of a sum - if A and V1 lie in W and V2 is theta-far from W, then mu(A, V1+V2) >= mu(A, V1)(1-theta)/16 (lemma), superseded by [[S47822-Friedrichs-gap-of-a-sum-with-theta-in-0-1-a-subspace-far-from-a-superspace-of-A-plus-V1-costs-a-factor-16|S47822]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2577 cards; by this card's tags: [[object-S0001--extent|extent]] (134), [[object-S0001--rank-extent|rank-extent]] (75), [[object-S0001--conditioning|conditioning]] (122), [[object-S0001--superspace|superspace]] (55)
+- [[object-S0001]] stabilizer rank chi and the T state: 2580 cards; by this card's tags: [[object-S0001--extent|extent]] (134), [[object-S0001--rank-extent|rank-extent]] (75), [[object-S0001--conditioning|conditioning]] (125), [[object-S0001--superspace|superspace]] (55)
 

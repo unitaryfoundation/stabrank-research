@@ -102,6 +102,6 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 286 cards; by this card's tags: [[object-S0040--dicke|dicke]] (94), [[object-S0040--capture|capture]] (76), [[object-S0040--lower-bound|lower-bound]] (52)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 289 cards; by this card's tags: [[object-S0040--dicke|dicke]] (94), [[object-S0040--capture|capture]] (79), [[object-S0040--lower-bound|lower-bound]] (52)
 - [[object-S0004]] W_n and Dicke states D^n_k: 1132 cards; by this card's tags: [[object-S0004--lower-bound|lower-bound]] (160)
 
