@@ -3443,7 +3443,7 @@ digraph ledger {
   S46460 [label="S46460\na fixed three-basis container U_r holds every stabilizer state of defect at most r/8 and captures at most 6/(1-2 eps_0) 2^(-D(r/n||1-F) n); near-symmetric lists of any length capture at most 7 2^(-0.1023n)", fillcolor="#b7e4b7", color="#2e7d32"];
   S46461 [label="S46461\nFriedrichs capture lemma - cap(A+B) <= 2(cap A + cap B)/mu(A,B), mu the squared sine of the Friedrichs angle", fillcolor="#b7e4b7", color="#2e7d32"];
   S46462 [label="S46462\none arbitrary term - a stabilizer state outside the container U_r has squared distance at least 2^(-2r-2) from it, so a near-symmetric span plus one arbitrary stabilizer state captures at most 2^(-0.0356n+7)", fillcolor="#b7e4b7", color="#2e7d32"];
-  S46463 [label="S46463\nConj FF (Friedrichs floor) - for r <= n/30 the Friedrichs gap between the container U_r and any span of k = o(n^2/log n) stabilizer states is at least 2^(-delta n), some delta < 0.1023", fillcolor="#ffffff", color="#616161"];
+  S46463 [label="S46463\nConj FF (Friedrichs floor) - for r <= n/30 the Friedrichs gap between the container U_r and any span of k = o(n^2/log n) stabilizer states is at least 2^(-delta n), some delta < 0.1023", fillcolor="#f5b7b1", color="#b71c1c"];
   S46464 [label="S46464\nreduction - cap(V_1+V_2) <= 2(cap U_r + S(k) F^n)/mu(U_r,V_2) for near-symmetric V_1 and a k-term span V_2, hence Conj FF (S46463) gives mixed LOWCAP (S46465)", fillcolor="#b7e4b7", color="#2e7d32"];
   S46465 [label="S46465\nQ mixed LOWCAP - does a span of any number of stabilizer states of defect <= n/240 plus k = o(n^2/log n) arbitrary stabilizer states capture 2^(-Omega(n)) of T^n", fillcolor="#ffffff", color="#616161"];
   S46466 [label="S46466\nFriedrichs gap as a product of distances; for a one-basis container H^sigma_r the gap to a stabilizer span is at least 2^(-sum of sigma-support dimensions), so mixed LOWCAP holds when V_1 lies in H^sigma_r and the extra terms have small total support", fillcolor="#b7e4b7", color="#2e7d32"];
@@ -3524,6 +3524,7 @@ digraph ledger {
   S47820 [label="S47820\nFriedrichs gap of a sum - if A and V1 lie in W and V2 is theta-far from W, then mu(A, V1+V2) >= mu(A, V1)(1-theta)/16", fillcolor="#f5b7b1", color="#b71c1c"];
   S47821 [label="S47821\nFriedrichs floor for stabilizer lists whose windows of minimal support dimension are each well conditioned, with gaps log2(k^2/lambda)+5 between windows and loss 16 per window", fillcolor="#b7e4b7", color="#2e7d32"];
   S47822 [label="S47822\nFriedrichs gap of a sum (corrected) - if A and V1 lie in W and V2 is theta-far from W with 0 <= theta < 1, then mu(A, V1+V2) >= mu(A, V1)(1-theta)/16", fillcolor="#b7e4b7", color="#2e7d32"];
+  S47860 [label="S47860\nLadder spans - for r >= 2 and n >= 6r+6 there are 2T+2 <= n-r stabilizer states, T = floor((n-r-2)/2), whose span V meets U_r only in 0 and has Friedrichs gap mu(U_r, V) <= 2^(-2T) <= 2^(-(n-r-3)); FF is false", fillcolor="#b7e4b7", color="#2e7d32"];
   S0001 -> S0002;
   S0001 -> S0003;
   S0001 -> S0004;
@@ -35892,6 +35893,7 @@ digraph ledger {
   S46464 -> S46463 [style=dotted, arrowhead=none];
   S46465 -> S46463 [style=dotted, arrowhead=none];
   S46466 -> S46463 [style=dotted, arrowhead=none];
+  S47860 -> S46463 [style=dotted, arrowhead=none];
   S46460 -> S46464;
   S46461 -> S46464;
   S2305 -> S46464;
@@ -36532,4 +36534,13 @@ digraph ledger {
   S46463 -> S47822 [style=dotted, arrowhead=none];
   S43460 -> S47822 [style=dotted, arrowhead=none];
   S43461 -> S47822 [style=dotted, arrowhead=none];
+  S46460 -> S47860;
+  S46461 -> S47860;
+  S46463 -> S47860 [style=dotted, arrowhead=none];
+  S46464 -> S47860 [style=dotted, arrowhead=none];
+  S46465 -> S47860 [style=dotted, arrowhead=none];
+  S41605 -> S47860 [style=dotted, arrowhead=none];
+  S41668 -> S47860 [style=dotted, arrowhead=none];
+  S47780 -> S47860 [style=dotted, arrowhead=none];
+  S47821 -> S47860 [style=dotted, arrowhead=none];
 }

@@ -81,7 +81,6 @@ _no live card lists it in `uses`_
 - [[S46460-a-fixed-three-basis-container-holds-every-near-symmetric-stabilizer-state-and-captures-2-to-the-minus-0.1023n|S46460]] **refereed** a fixed three-basis container U_r holds every stabilizer state of defect at most r/8 and captures at most 6/(1-2 eps_0) 2^(-D(r/n||1-F) n); near-symmetric lists of any length capture at most 7 2^(-0.1023n) (theorem)
 - [[S46461-Friedrichs-capture-lemma-the-capture-of-A-plus-B-is-at-most-twice-the-sum-over-the-Friedrichs-gap|S46461]] **refereed** Friedrichs capture lemma - cap(A+B) <= 2(cap A + cap B)/mu(A,B), mu the squared sine of the Friedrichs angle (lemma)
 - [[S46462-one-arbitrary-term-every-stabilizer-state-outside-the-container-is-2-to-the-minus-2r-2-away-and-mixed-LOWCAP-holds-for-one-extra-term|S46462]] **refereed** one arbitrary term - a stabilizer state outside the container U_r has squared distance at least 2^(-2r-2) from it, so a near-symmetric span plus one arbitrary stabilizer state captures at most 2^(-0.0356n+7) (theorem)
-- [[S46463-Conj-FF-Friedrichs-floor-between-the-container-and-spans-of-k-stabilizer-states|S46463]] **open** Conj FF (Friedrichs floor) - for r <= n/30 the Friedrichs gap between the container U_r and any span of k = o(n^2/log n) stabilizer states is at least 2^(-delta n), some delta < 0.1023 (conjecture)
 - [[S46464-reduction-Friedrichs-floor-FF-implies-mixed-LOWCAP|S46464]] **refereed** reduction - cap(V_1+V_2) <= 2(cap U_r + S(k) F^n)/mu(U_r,V_2) for near-symmetric V_1 and a k-term span V_2, hence Conj FF (S46463) gives mixed LOWCAP (S46465) (theorem)
 - [[S46465-Q-mixed-LOWCAP-near-symmetric-spans-plus-few-arbitrary-stabilizer-states|S46465]] **open** Q mixed LOWCAP - does a span of any number of stabilizer states of defect <= n/240 plus k = o(n^2/log n) arbitrary stabilizer states capture 2^(-Omega(n)) of T^n (question)
 - [[S46466-Friedrichs-gap-as-a-product-of-distances-and-a-Cauchy-Binet-floor-for-one-basis-containers|S46466]] **refereed** Friedrichs gap as a product of distances; for a one-basis container H^sigma_r the gap to a stabilizer span is at least 2^(-sum of sigma-support dimensions), so mixed LOWCAP holds when V_1 lies in H^sigma_r and the extra terms have small total support (theorem)
@@ -98,11 +97,11 @@ _no live card lists it in `uses`_
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S46463-Conj-FF-Friedrichs-floor-between-the-container-and-spans-of-k-stabilizer-states|S46463]] **refuted** Conj FF (Friedrichs floor) - for r <= n/30 the Friedrichs gap between the container U_r and any span of k = o(n^2/log n) stabilizer states is at least 2^(-delta n), some delta < 0.1023 (conjecture)
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 289 cards; by this card's tags: [[object-S0040--capture|capture]] (79), [[object-S0040--lower-bound|lower-bound]] (52), [[object-S0040--t-state|t-state]] (108)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 290 cards; by this card's tags: [[object-S0040--capture|capture]] (79), [[object-S0040--lower-bound|lower-bound]] (52), [[object-S0040--t-state|t-state]] (108)
 

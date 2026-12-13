@@ -3449,7 +3449,7 @@ graph LR
   S46460["S46460 a fixed three-basis container U_r holds every stabilizer state of defect at most r/8 and captures at most 6/(1-2 eps_0) 2^(-D(r/n||1-F) n); near-symmetric lists of any length capture at most 7 2^(-0.1023n)"]:::refereed
   S46461["S46461 Friedrichs capture lemma - cap(A+B) ≤ 2(cap A + cap B)/mu(A,B), mu the squared sine of the Friedrichs angle"]:::refereed
   S46462["S46462 one arbitrary term - a stabilizer state outside the container U_r has squared distance at least 2^(-2r-2) from it, so a near-symmetric span plus one arbitrary stabilizer state captures at most 2^(-0.0356n+7)"]:::refereed
-  S46463["S46463 Conj FF (Friedrichs floor) - for r ≤ n/30 the Friedrichs gap between the container U_r and any span of k = o(n^2/log n) stabilizer states is at least 2^(-delta n), some delta ‹ 0.1023"]:::open
+  S46463["S46463 Conj FF (Friedrichs floor) - for r ≤ n/30 the Friedrichs gap between the container U_r and any span of k = o(n^2/log n) stabilizer states is at least 2^(-delta n), some delta ‹ 0.1023"]:::refuted
   S46464["S46464 reduction - cap(V_1+V_2) ≤ 2(cap U_r + S(k) F^n)/mu(U_r,V_2) for near-symmetric V_1 and a k-term span V_2, hence Conj FF (S46463) gives mixed LOWCAP (S46465)"]:::refereed
   S46465["S46465 Q mixed LOWCAP - does a span of any number of stabilizer states of defect ≤ n/240 plus k = o(n^2/log n) arbitrary stabilizer states capture 2^(-Omega(n)) of T^n"]:::open
   S46466["S46466 Friedrichs gap as a product of distances; for a one-basis container H^sigma_r the gap to a stabilizer span is at least 2^(-sum of sigma-support dimensions), so mixed LOWCAP holds when V_1 lies in H^sigma_r and the extra terms have small total support"]:::refereed
@@ -3530,6 +3530,7 @@ graph LR
   S47820["S47820 Friedrichs gap of a sum - if A and V1 lie in W and V2 is theta-far from W, then mu(A, V1+V2) ≥ mu(A, V1)(1-theta)/16"]:::deprecated
   S47821["S47821 Friedrichs floor for stabilizer lists whose windows of minimal support dimension are each well conditioned, with gaps log2(k^2/lambda)+5 between windows and loss 16 per window"]:::refereed
   S47822["S47822 Friedrichs gap of a sum (corrected) - if A and V1 lie in W and V2 is theta-far from W with 0 ≤ theta ‹ 1, then mu(A, V1+V2) ≥ mu(A, V1)(1-theta)/16"]:::refereed
+  S47860["S47860 Ladder spans - for r ≥ 2 and n ≥ 6r+6 there are 2T+2 ≤ n-r stabilizer states, T = floor((n-r-2)/2), whose span V meets U_r only in 0 and has Friedrichs gap mu(U_r, V) ≤ 2^(-2T) ≤ 2^(-(n-r-3)); FF is false"]:::refereed
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -35898,6 +35899,7 @@ graph LR
   S46464 -.-> S46463
   S46465 -.-> S46463
   S46466 -.-> S46463
+  S47860 -.-> S46463
   S46460 --> S46464
   S46461 --> S46464
   S2305 --> S46464
@@ -36538,6 +36540,15 @@ graph LR
   S46463 -.-> S47822
   S43460 -.-> S47822
   S43461 -.-> S47822
+  S46460 --> S47860
+  S46461 --> S47860
+  S46463 -.-> S47860
+  S46464 -.-> S47860
+  S46465 -.-> S47860
+  S41605 -.-> S47860
+  S41668 -.-> S47860
+  S47780 -.-> S47860
+  S47821 -.-> S47860
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000
