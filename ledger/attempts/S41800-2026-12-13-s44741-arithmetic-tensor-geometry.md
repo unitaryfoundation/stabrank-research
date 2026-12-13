@@ -1,0 +1,1 @@
+- 2026-12-13 `attacks/S44741-arithmetic-tensor-geometry/README.md` **reduced**: S47825 reduces superpolynomial fixed-error rank to S47823 by S41584. With the additional Liu import S47826, S47827 gives exponential rank at every fixed error below one.

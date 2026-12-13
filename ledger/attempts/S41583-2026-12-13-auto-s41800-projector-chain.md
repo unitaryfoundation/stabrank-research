@@ -1,0 +1,1 @@
+- 2026-12-13 `attacks/auto-S41800-projector-chain/projector-paper.tex` **reduced**: S47908 reduces TE to the quantitative planar stability question S47901: rate $0.01455$ at every error $o(2^{-0.0254375m}/m)$, with the finite prefix from S4550 at $B=2$.

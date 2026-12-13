@@ -1,0 +1,1 @@
+- 2026-12-13 `attacks/auto-S41800-projector-chain/projector-paper.tex` **reduced**: S47908 reduces it to the quantitative planar stability question S47901 (exponential rank at error $2^{-m}$, hence at $2^{-m^2}$).

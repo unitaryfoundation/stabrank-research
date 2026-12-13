@@ -1,0 +1,1 @@
+- 2026-12-13 `attacks/S44741-arithmetic-tensor-geometry/README.md` **reduced**: S47825 reduces the target to S47823 by transferring the CCZ bound to fixed error and using monotonicity.
