@@ -3,18 +3,18 @@ id: S47901
 aliases: [S47901]
 kind: question
 title: "Quantitative planar stability of two crossing identity wires - deficit at most W_x h_2(alpha)/(1-alpha) at relative Frobenius error alpha"
-status: stated
-priority: high
+status: deprecated
+priority: normal
 date: 2026-12-13
 round: attacks/auto-S41800-projector-chain
 uses: [S47900]
 assumes: []
 concludes: []
-related: [S47823, S41801, S41575, S47906, S47911]
+related: [S47823, S41801, S41575, S47906, S47911, S47912]
 proofs: []
 referees: []
-superseded_by:
-tags: [approximate-rank, asymptotic-spectrum, T-state, planar-stability, unchecked-import, open]
+superseded_by: S47912
+tags: [approximate-rank, asymptotic-spectrum, T-state, planar-stability, unchecked-import]
 statement_sha: 93775af812e4b96d
 ---
 
@@ -40,3 +40,4 @@ A robust gap at a single spectral point ([[S41575]]) is not needed: the supremum
 ## History
 
 - 2026-12-13 stated as the open input of the projector version. Not a theorem of this ledger: its source is an unrefereed preprint.
+- 2026-12-14 answered: yes, by [[S47912]], which cards the same statement as a theorem from the preprint, at the owner's request and by the convention of [[S43101]]. The preprint's proof is still unchecked here; the sentence in the Description that the card stays open until Theorems 5.8 and 8.1 are refereed describes the state before this decision, and what it asks for is now the way to move S47912 from `proved` to `refereed`. The builder does not allow a question card to be proved, so, as for [[S41810]], the question is closed as `deprecated` with `superseded_by: S47912`: it is answered, not withdrawn. The reductions that assume it ([[S47902]], [[S47908]], [[S47911]]) are unchanged; their unconditional forms are [[S47913]] and [[S47914]].

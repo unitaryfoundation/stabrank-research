@@ -3,18 +3,18 @@ id: S44741
 aliases: [S44741]
 kind: conjecture
 title: Conj E_2 - superquadratic approximate rank of T powers at error 2^(-m^2), the first rung of the error ladder that is not known
-status: stated
+status: deprecated
 priority: normal
 date: 2026-12-03
 round: attacks/auto-S41800-error-ladder
 uses: [S0001, S0040]
 assumes: []
 concludes: []
-related: [S41800, S43620, S44740, S44744, S44743, S4552, S41585, S41583, S42080]
+related: [S41800, S43620, S44740, S44744, S44743, S4552, S41585, S41583, S42080, S47908, S47914]
 proofs: []
 referees: []
-superseded_by:
-tags: [T-state, lower-bound, approximate-rank, error-ladder, open]
+superseded_by: S47914
+tags: [T-state, lower-bound, approximate-rank, error-ladder]
 lean:
 statement_sha: 36aef9d7c1ca65dc
 ---
@@ -43,3 +43,4 @@ The family. Write E$_B$ for the statement with error $2^{-m^B}$. E$_B$ implies E
 
 - 2026-12-03 stated in the owner's session (claim S41800, pull request 142; ids S44540 to S44579 at the time). It is rung R2 of the chain-card audit (`attacks/audit-2026-12-03-chain-cards/README.md`, pull request 138).
 - 2026-12-03 renumbered from S44541 to S44741 by the coordinator. Pull requests 141 and 142 were merged with the same four ids S44540 to S44543, and the build rejected the duplicates; pull request 141 has the lower number and keeps them. The Statement is unchanged. The reduction from ESR is now [[S44744]].
+- 2026-12-14 settled: true, by [[S47914]], which is [[S47908]] (refereed twice, both referees confirming that this card follows) combined with the import [[S47912]] from the preprint *Arithmetic tensor geometry*, whose proof is unchecked here. Closed with [[S41800]] at the owner's request, as `deprecated` with `superseded_by: S47914` by the convention of [[S41810]]: it is settled, not withdrawn.

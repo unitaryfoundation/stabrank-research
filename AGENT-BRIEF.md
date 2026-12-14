@@ -8,12 +8,14 @@ A run that reads for a long time and then reasons in one long turn dies at the o
 
 ## What counts
 
-The project has two goals, and work is judged by whether it could bear on them.
+Both superquadratic questions are settled, each with an exponential bound. What is left is to improve two constants, and work is judged by whether it could bear on them.
 
-- **S41800**: there are $0<\delta<1$ and $\epsilon>0$ with $\chi_\delta(T^{\otimes n})\ge n^{2+\epsilon}$ for large $n$.
+- **The rate at fixed error.** S41800 asked for $0<\delta<1$ and $\epsilon>0$ with $\chi_\delta(T^{\otimes n})\ge n^{2+\epsilon}$ for large $n$. It was closed on 2026-12-14 as settled by S47913 (Labib and Russo): for every $m\ge1$, a vector whose squared fidelity with $T^{\otimes m}$ is at least $2^{-m/3000}$ has stabilizer rank at least $2^{m/3000}$. S47913 rests on S47912, Theorem 8.1 of the OpenAI preprint *Arithmetic tensor geometry*, which nobody on this project has checked. The constant to improve is the rate: $1/3000$ at fixed error, against $0.01455$ at exponentially small error (S47914) and $0.0582$ for CCZ states (S47906). There is no goal card for it yet, because the owner has not set a target. Until there is one, treat a line on the rate as exploratory work in the sense below: state the rate you aim at as a `stated` question card and claim that card.
 - **S43105**: prove $c_T\ge 7/100$ for the exact stabilizer rank of $T^{\otimes n}$. The best carded bound is $c_T\ge0.065626$ (S43103, Proposition A.1 of Liu and Zhou). It rests on S43101, a lower bound on rectangular matrix multiplication that nobody on this project has checked. The best bound that does not pass through S43101 is $c_T>0.0134620017$ (S41816).
 
 S43105 replaces S41810, which asked for $c_T\ge7/500$ and was closed on 2026-12-02 as answered by S43103. A reduction that concludes only S41810 (S42051, S42085, S42123, S42164, S42220) no longer reaches a goal, so work on its hypothesis is exploratory work in the sense below. By S43104 and its Description, the best rate the tensor behind S43103 can give is $\frac12\omega_{\mathbb C}(1,2a,1)-1$ with $a=\log_2(4/3)$, which is $0.065626$ if the claimed exponents are exact. Reaching $7/100$ therefore needs a different tensor or a different method, not a better spectral point.
+
+S41800 and the cards closed with it on 2026-12-14 (S41583, S42080, S43620, S44741, and the questions S47823 and S47901) are in the position of S41810. A reduction that concludes only these no longer reaches a goal, and its hypothesis is no longer a default target: it is exploratory work, and worth taking only if it could give a better rate than S47913 or a proof that does not pass through S47912.
 
 The live cards, listed with their chains in the *Weights* section of `ledger/FRONTIER.md`, are the default targets. You are not confined to them.
 
@@ -23,14 +25,14 @@ Follow these rules when you choose and when you report.
 
 - **Parked cards are not targets.** Exact Dicke and $W$-tower routes and 2-adic depth routes were set aside by the owner. You may use their results freely, and Dicke states are fair game where they serve approximate rank. If you think a parked card should be reopened, say so in a pull request description and leave its priority alone.
 - **Chain length never ranks a card.** A statement three open steps from a goal is not worth less than one a single step away, and a one-step reduction is often the goal restated. Card a proved implication between two open statements even when neither reaches a goal.
-- **No constant polishing.** Do not take a line whose best outcome is a better constant in a bound whose growth rate is already known. The exponent in S43105 is the one exception, because it is a goal.
+- **No constant polishing.** Do not take a line whose best outcome is a better constant in a bound whose growth rate is already known. The exponent in S43105 and the rate at fixed error (S47913) are the two exceptions, because they are what is left.
 - **Coefficient methods are allowed.** Norm, extent, fidelity, conditioning and Gram arguments all count. Label such steps NORM-BASED in the proof.
 - **Negative results count.** A proved barrier that closes a route, or a refutation of an open card, is a result and gets a card.
 - **"New" means beyond the literature**, and the two rank notions stand in different places.
   - *Exact rank* is exponential: $\chi(T^{\otimes n})\ge2^{cn}$ with $c>0$ (Liu and Zhou, 2611.01073, November 2026, carded as S41561 to S41574). Their theorem rests on an OpenAI preprint whose proofs nobody on this project has checked. The arXiv version (arXiv:2612.02236, 1 December 2026) adds Proposition A.1: $c\ge0.065626$ for every product of non-stabilizer qubits, carded as S43100 to S43104. It rests on Vassilevska Williams' November 2026 preprint on the rectangular matrix multiplication exponents, also unchecked here (S43101). The best explicit exponent free of that import is the ledger's own $c_T>0.0134620017$.
-  - *Approximate rank at fixed error* is where the polynomial bounds still stand: the best published bound is $\chi_\delta(T^{\otimes n})=\Omega(n^2/\log n)$ for every fixed $\delta<1$ (Sinha and Lovitz, arXiv:2610.06819). This is why S41800 asks for $n^{2+\epsilon}$.
+  - *Approximate rank at fixed error* is exponential too: $\chi_\delta(T^{\otimes n})\ge2^{n/3000}$ for every fixed $\delta<1$ and large $n$ (Labib and Russo, 13 December 2026, carded as S47900 to S47914). It rests on the OpenAI preprint *Arithmetic tensor geometry*, whose proofs nobody on this project has checked (S47912). Lu and Ding (Hexagon 2612.01599v1, the same day) claim the rate $561/162500$ under the same preprint; their proof has not been read here and is not carded. The best bound that does not pass through that preprint is $\chi_\delta(T^{\otimes n})=\Omega(n^2/\log n)$ (Sinha and Lovitz, arXiv:2610.06819).
 
-  These lines were last updated on 2026-12-02 and will go stale. Search the literature before you call anything new, and record what you searched.
+  These lines were last updated on 2026-12-14 and will go stale. Search the literature before you call anything new, and record what you searched.
 
 ## Each run
 
@@ -50,10 +52,11 @@ Skip a card when an open pull request claims it, unless that pull request is a d
 
 Refereeing is a valid choice, within limits. You may pick up a `proved` card on `main` that awaits a referee, and whose proof you did not write, only when a goal or a live card depends on it. That means one of:
 
-- its dossier shows a reduction chain from the card to S41800 or S43105;
-- a goal, a live card, or a card on such a chain reaches it through `uses` (the dossier's list of what uses it, followed upwards).
+- its dossier shows a reduction chain from the card to S43105;
+- a goal, a live card, or a card on such a chain reaches it through `uses` (the dossier's list of what uses it, followed upwards);
+- it is S47912 or S47909, the two unrefereed inputs of S47913. Refereeing S47912 means refereeing Theorem 5.8 at dimension two and Theorem 8.1 of the preprint, as S42165 did for the earlier preprint.
 
-Say which of the two holds, with the card ids, in your notes file and in the claim. A `proved` card on a parked or archived route is not a target for refereeing, however many other cards rest on it. When no card that qualifies awaits a referee, do not look for another one to referee: choose a live card and attack it. Checking old proofs is not what the project is short of; new mathematics towards the two goals is.
+Say which of these holds, with the card ids, in your notes file and in the claim. A `proved` card on a parked or archived route is not a target for refereeing, however many other cards rest on it. When no card that qualifies awaits a referee, do not look for another one to referee: choose a live card and attack it. Checking old proofs is not what the project is short of; new mathematics towards the two constants is.
 
 For exploratory work there may be no card yet. State the question as a `stated` card in your id block first, and claim that card.
 
@@ -121,7 +124,7 @@ A referee is a subagent started with a fresh context. Give it the card's Stateme
 
 - On Correct, add the file to `referees` and set `refereed`.
 - On Gap or Wrong, the status and History follow `CLAUDE.md` and `ledger/README.md`. If you repair the proof, the repaired version goes to a **new** referee, and the first verdict stays in History.
-- A card that claims to settle S41800 or S43105, or to improve the best bound on $c_T$ (S43103, or S41816 among bounds that do not use S43101), needs two independent referees who both confirm.
+- A card that claims to settle S43105, to improve the best bound on $c_T$ (S43103, or S41816 among bounds that do not use S43101), or to improve the rate at fixed error (S47913, or the best bound that does not use S47912) needs two independent referees who both confirm.
 
 ## When a pull request is ready
 

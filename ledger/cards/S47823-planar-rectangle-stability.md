@@ -3,16 +3,17 @@ id: S47823
 aliases: [S47823]
 kind: question
 title: "Planar stability for two crossing identity wires from arithmetic tensor geometry"
-status: stated
-priority: high
+status: deprecated
+priority: normal
 date: 2026-12-13
 round: attacks/S44741-arithmetic-tensor-geometry
 uses: [S41561]
 assumes: []
 concludes: []
-related: [S41801, S41802, S41575, S47824, S47901, S47902]
+related: [S41801, S41802, S41575, S47824, S47901, S47902, S47912]
 proofs: []
 referees: []
+superseded_by: S47912
 tags: [approximate-rank, asymptotic-spectrum, T-state, unchecked-import]
 statement_sha: 8238f3c1a0d41ddb
 ---
@@ -33,3 +34,4 @@ This is a request to verify the precise input of [[S47824]]. It follows from the
 
 - 2026-12-13 Isolated the input for independent review. See the pinned source links and alternative routes in the source audit.
 - 2026-12-13 still open. Statement-level audit against the preprint's LaTeX (through a fetch agent's restatement, no proof checked): `attacks/auto-S41800-projector-chain/README.md`, Section 2. The card follows from the quantitative question [[S47901]] by [[S47902]]. Both referees of [[S47824]] read the Statement as follows, and whoever verifies it should verify it in this form: "compatibility under adjoining trivial sites" is equality of raw values $H$ when one-dimensional factors are adjoined or deleted, and the row register at $A$ is paired with the column register at $A'$, the one at $B$ with $B'$ (the other pairing would give $Y_k$ the value $16k/5$). A second route through the absolute-error theorem of the preprint, written by the session that produced the chain and not independent of it, is `attacks/S44741-arithmetic-tensor-geometry/referees.md#referee-wire-check`.
+- 2026-12-14 answered: yes. The stronger question [[S47901]] was carded as the theorem [[S47912]] from the preprint, at the owner's request, and [[S47902]] (refereed twice) deduces this card from it. The preprint's proof is still unchecked here. As for [[S41810]], the question is closed as `deprecated` with `superseded_by: S47912`: it is answered, not withdrawn. The reductions that assume it ([[S47825]], [[S47827]]) are unchanged.
