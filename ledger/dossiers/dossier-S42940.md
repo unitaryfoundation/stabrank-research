@@ -64,11 +64,9 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 ## Chains to the goal and to milestones
 
-- to the goal, 2 hops: [[S42943-reduction-CAP-poly-implies-TE|S42943]] (refereed) -> [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]]; [[S41584-reduction-TE-implies-superpolynomial-approximate-rank-at-constant-delta|S41584]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
-- to the goal, 3 hops: [[S42943-reduction-CAP-poly-implies-TE|S42943]] (refereed) -> [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]]; [[S42083-reduction-TE-implies-WTE|S42083]] (refereed) -> [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]]; [[S42081-reduction-WTE-implies-fixed-error-goal-forward-exponent-dictionary|S42081]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
-- to the goal, 3 hops: [[S44263-reduction-CAP-poly-implies-LOWCAP|S44263]] (refereed) -> [[S44260-Conj-LOWCAP-superquadratic-lists-capture-exponentially-little-of-T-powers|S44260]]; [[S44262-reduction-LOWCAP-implies-MC|S44262]] (refereed) -> [[S43380-conjecture-MC-S4581-at-exponentially-small-mass|S43380]]; [[S43381-reduction-MC-implies-fixed-error-superquadratic-rank|S43381]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]] [[S43380-conjecture-MC-S4581-at-exponentially-small-mass|S43380]] [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] [[S44260-Conj-LOWCAP-superquadratic-lists-capture-exponentially-little-of-T-powers|S44260]] [[S44741-Conj-E2-superquadratic-approximate-rank-of-T-powers-at-error-2-to-the-minus-m-squared|S44741]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S43380-conjecture-MC-S4581-at-exponentially-small-mass|S43380]] [[S44260-Conj-LOWCAP-superquadratic-lists-capture-exponentially-little-of-T-powers|S44260]] (`*`: only through a reduction that is not proved).
 
 Open cards that would settle it: [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] [[S42120-Q-polynomial-rank-extent|S42120]] [[S42122-Conj-rank-extent-degree-16|S42122]] [[S42941-Conj-CAP-16-capture-of-T-powers-polynomial-of-degree-16|S42941]] [[S43742-Conj-HF-every-stabilizer-span-has-a-polynomial-well-conditioned-stabilizer-frame|S43742]] [[S44060-Conj-SYN-16-every-large-stabilizer-span-has-a-frame-hull-or-syndrome-split-certificate|S44060]] [[S45100-Conj-BWX-Barnes-Wall-lattice-vectors-have-extent-polynomial-in-their-norm|S45100]] [[S45581-Conj-BWX-poly-Barnes-Wall-vectors-have-extent-polynomial-in-norm-and-qubit-number|S45581]] [[S45620-Conj-BWX-flat-flat-Barnes-Wall-vectors-have-extent-polynomial-in-their-norm|S45620]].
 
@@ -100,7 +98,6 @@ For a unit vector $\psi$ and $M\ge1$, $\mathrm{cap}_M(\psi)=\max_S\|P_S\psi\|^2$
 - [[S42941-Conj-CAP-16-capture-of-T-powers-polynomial-of-degree-16|S42941]] **open** Conj CAP_16 - a d-dimensional stabilizer span captures at most A d^16 F^n of T^n (capture exponent at most 16) (conjecture)
 - [[S42942-capture-exponent-of-T-powers-supermultiplicativity-and-constant-removal|S42942]] **refereed** capture exponent of T powers - f* is nondecreasing and supermultiplicative, polynomial bounds lose their constant, and chi_delta(T^m)^(a*) >= (1-delta^2) F^(-m) (theorem)
 - [[S42943-reduction-CAP-poly-implies-TE|S42943]] **refereed** reduction - CAP_poly (S42940) implies TE (S41583), with B = 2 and c' = beta/(2C) (theorem)
-- [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] **open** Conj TE - tiny-error exponential bound - chi_(2^(-Bm))(T^m) >= 2^(c' m) for some constants B and c' > 0 (conjecture, priority high)
 - [[S41819-SA-T-holds-for-all-2D-spans-and-all-n-le-6|S41819]] **refereed** Subadditive capture SA_T holds for all 2-dimensional stabilizer spans (all n) and all spans at n <= 6 (theorem)
 - [[S2305-uniform-span-capture-and-robust-rank-fidelity-bound|S2305]] **refereed** uniform stabilizer-span capture cap_k(phi) <= S(k) F_S(phi), resolution of the MT rank-fidelity conjecture, and Omega(n^2 / log n) approximate rank for magic-state powers (theorem, priority high)
 - [[S42946-reduction-rank-extent-degree-16-implies-CAP-16|S42946]] **refereed** reduction - rank-extent of degree 16 (S42122) implies CAP_16 (S42941), since f*(d) <= S_opt(d) (theorem)
@@ -120,12 +117,13 @@ For a unit vector $\psi$ and $M\ge1$, $\mathrm{cap}_M(\psi)=\max_S\|P_S\psi\|^2$
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
+- [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] **deprecated** Conj TE - tiny-error exponential bound - chi_(2^(-Bm))(T^m) >= 2^(c' m) for some constants B and c' > 0 (conjecture), superseded by [[S47914-T-rate-0.01455-at-exponentially-small-error|S47914]]
 - [[S43702-orbit-weight-inequality-fails-at-n-4|S43702]] **deprecated** Orbit census n <= 5 - SA_T holds on every permutation-orbit span, but the orbit weight d ||Pi_sym s||^2 >= 1 fails at n = 4 (value 7/8) (computation), superseded by [[S43703-orbit-census-n-le-5-orbit-weight-below-one-at-n-4|S43703]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 299 cards; by this card's tags: [[object-S0040--t-state|t-state]] (116), [[object-S0040--capture|capture]] (79), [[object-S0040--approximate-rank|approximate-rank]] (102)
-- [[object-S0001]] stabilizer rank chi and the T state: 2591 cards; by this card's tags: [[object-S0001--capture|capture]] (66), [[object-S0001--approximate-rank|approximate-rank]] (108)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 301 cards; by this card's tags: [[object-S0040--t-state|t-state]] (118), [[object-S0040--capture|capture]] (79), [[object-S0040--approximate-rank|approximate-rank]] (104)
+- [[object-S0001]] stabilizer rank chi and the T state: 2593 cards; by this card's tags: [[object-S0001--capture|capture]] (66), [[object-S0001--approximate-rank|approximate-rank]] (110)
 

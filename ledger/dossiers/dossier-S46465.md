@@ -92,5 +92,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 299 cards; by this card's tags: [[object-S0040--t-state|t-state]] (116), [[object-S0040--capture|capture]] (79), [[object-S0040--approximate-rank|approximate-rank]] (102), [[object-S0040--lower-bound|lower-bound]] (58)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 301 cards; by this card's tags: [[object-S0040--t-state|t-state]] (118), [[object-S0040--capture|capture]] (79), [[object-S0040--approximate-rank|approximate-rank]] (104), [[object-S0040--lower-bound|lower-bound]] (60)
 

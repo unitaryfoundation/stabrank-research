@@ -47,7 +47,7 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S42132-Conj-FLR-low-rank-vectors-keep-fidelity-above-the-T-rate|S42132]] [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] [[S44741-Conj-E2-superquadratic-approximate-rank-of-T-powers-at-error-2-to-the-minus-m-squared|S44741]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S42132-Conj-FLR-low-rank-vectors-keep-fidelity-above-the-T-rate|S42132]] (`*`: only through a reduction that is not proved).
 
 Open cards that would settle it: [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S42120-Q-polynomial-rank-extent|S42120]] [[S42125-Conj-MESO-square-rank-extent-below-trivial|S42125]] [[S43460-Q-SPLIT-balanced-splits-of-stabilizer-spans-with-subexponential-angle-loss|S43460]] [[S43742-Conj-HF-every-stabilizer-span-has-a-polynomial-well-conditioned-stabilizer-frame|S43742]] [[S44101-Conj-HF-qp-every-stabilizer-span-has-a-quasi-polynomial-well-conditioned-stabilizer-frame|S44101]] [[S45100-Conj-BWX-Barnes-Wall-lattice-vectors-have-extent-polynomial-in-their-norm|S45100]] [[S45301-Conj-HF-qp-coh-cohesive-stabilizer-lists-have-quasi-polynomial-frames-with-window-one-half-three-halves|S45301]] [[S45580-Conj-BWX-qp-Barnes-Wall-vectors-have-extent-quasi-polynomial-in-norm-and-qubit-number|S45580]] [[S45581-Conj-BWX-poly-Barnes-Wall-vectors-have-extent-polynomial-in-norm-and-qubit-number|S45581]] [[S45620-Conj-BWX-flat-flat-Barnes-Wall-vectors-have-extent-polynomial-in-their-norm|S45620]] [[S45700-Conj-HF-qp-n-quasi-polynomial-stabilizer-frames-in-n-and-k|S45700]] [[S4580-Q-tau-subexponential-in-root-s|S4580]].
 
@@ -133,5 +133,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2591 cards; by this card's tags: [[object-S0001--exponent|exponent]] (48)
+- [[object-S0001]] stabilizer rank chi and the T state: 2593 cards; by this card's tags: [[object-S0001--exponent|exponent]] (50)
 

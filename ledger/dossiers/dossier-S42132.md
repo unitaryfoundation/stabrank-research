@@ -59,8 +59,6 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] [[S44741-Conj-E2-superquadratic-approximate-rank-of-T-powers-at-error-2-to-the-minus-m-squared|S44741]] (`*`: only through a reduction that is not proved).
-
 Open cards that would settle it: [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] [[S42120-Q-polynomial-rank-extent|S42120]] [[S42122-Conj-rank-extent-degree-16|S42122]] [[S42125-Conj-MESO-square-rank-extent-below-trivial|S42125]] [[S42205-Conj-DD-prime-spectral-gap-of-the-stabilizer-fat-point-frame|S42205]] [[S42221-Q-polynomial-stabilizer-renyi-moment-in-rank|S42221]] [[S43021-Q-FID-poly-stabilizer-fidelity-polynomial-in-the-rank|S43021]] [[S43060-Conj-FID-16-stabilizer-fidelity-at-least-rank-to-the-minus-16|S43060]] [[S43460-Q-SPLIT-balanced-splits-of-stabilizer-spans-with-subexponential-angle-loss|S43460]] [[S43742-Conj-HF-every-stabilizer-span-has-a-polynomial-well-conditioned-stabilizer-frame|S43742]] [[S44101-Conj-HF-qp-every-stabilizer-span-has-a-quasi-polynomial-well-conditioned-stabilizer-frame|S44101]] [[S45100-Conj-BWX-Barnes-Wall-lattice-vectors-have-extent-polynomial-in-their-norm|S45100]] [[S45301-Conj-HF-qp-coh-cohesive-stabilizer-lists-have-quasi-polynomial-frames-with-window-one-half-three-halves|S45301]] [[S45580-Conj-BWX-qp-Barnes-Wall-vectors-have-extent-quasi-polynomial-in-norm-and-qubit-number|S45580]] [[S45581-Conj-BWX-poly-Barnes-Wall-vectors-have-extent-polynomial-in-norm-and-qubit-number|S45581]] [[S45620-Conj-BWX-flat-flat-Barnes-Wall-vectors-have-extent-polynomial-in-their-norm|S45620]] [[S45700-Conj-HF-qp-n-quasi-polynomial-stabilizer-frames-in-n-and-k|S45700]] [[S4580-Q-tau-subexponential-in-root-s|S4580]].
 
 ## What it rests on (2 cards in the `uses` cone)
@@ -98,7 +96,6 @@ _no live card lists it in `uses`_
 - [[S43060-Conj-FID-16-stabilizer-fidelity-at-least-rank-to-the-minus-16|S43060]] **open** Conj FID_16 - stabilizer fidelity of degree 16, F(v) >= A^(-1) chi(v)^(-16) for every unit vector v (conjecture)
 - [[S43106-Conj-FID-3-stabilizer-fidelity-at-least-rank-to-the-minus-3|S43106]] **open** Conj FID_3 - stabilizer fidelity of degree 3, F(v) >= A^(-1) chi(v)^(-3) for every unit vector v (conjecture)
 - [[S43542-DD-prime-is-a-symmetrization-constant|S43542]] **refereed** DD' is a symmetrization constant - for t = d+1 >= 2n+10, (1-R_t) kappa <= lambda_(k,d) <= (1+R_t) binom(k,t) kappa, where kappa is the least nonzero eigenvalue of P_k (P_(V_t) x I) P_k, the inverse square of the cost of symmetrizing V_t x Sym^(k-t) onto J_(k,d) (proposition)
-- [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] **open** Conj ESR - superquadratic approximate rank of T powers at error 2^(-cm/2-1), chi_(delta_m)(T^m) > m^(2+eps) for some c < log2(1/cos^2(pi/8)) (conjecture)
 - [[S43622-reduction-the-goal-S41800-implies-ESR|S43622]] **refereed** reduction - the goal S41800 implies ESR (S43620) for every c in (0, theta), because chi_delta is non-increasing in delta (theorem)
 - [[S44300-Conj-NEAR1-heavy-Pauli-for-lists-nearly-containing-a-Pauli-projected-T-power|S44300]] **open** Conj NEAR1 - lists of m^(2+eps) stabilizer states capturing 3/4 of a Pauli-projected T^m have a Pauli fixing m^(1+eps) terms at mass cost 1/4 (conjecture)
 
@@ -106,12 +103,12 @@ _no live card lists it in `uses`_
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] **deprecated** Conj ESR - superquadratic approximate rank of T powers at error 2^(-cm/2-1), chi_(delta_m)(T^m) > m^(2+eps) for some c < log2(1/cos^2(pi/8)) (conjecture), superseded by [[S47913-exponential-approximate-rank-of-T-powers-at-every-fixed-error|S47913]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 299 cards; by this card's tags: [[object-S0040--fidelity|fidelity]] (36), [[object-S0040--norm-based|norm-based]] (48)
-- [[object-S0001]] stabilizer rank chi and the T state: 2591 cards; by this card's tags: [[object-S0001--fidelity|fidelity]] (59), [[object-S0001--rank-extent|rank-extent]] (75)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 301 cards; by this card's tags: [[object-S0040--fidelity|fidelity]] (37), [[object-S0040--norm-based|norm-based]] (48)
+- [[object-S0001]] stabilizer rank chi and the T state: 2593 cards; by this card's tags: [[object-S0001--fidelity|fidelity]] (60), [[object-S0001--rank-extent|rank-extent]] (75)
 

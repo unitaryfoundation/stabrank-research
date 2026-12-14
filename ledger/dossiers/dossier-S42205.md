@@ -38,10 +38,9 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 ## Chains to the goal and to milestones
 
-- to the goal, 2 hops: [[S42206-reduction-DD-prime-implies-DD|S42206]] (refereed) -> [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]]; [[S42203-reduction-DD-implies-fixed-error-superquadratic-rank|S42203]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
-- to the goal, 3 hops: [[S42206-reduction-DD-prime-implies-DD|S42206]] (refereed) -> [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]]; [[S42213-reduction-DD-implies-DD-qp|S42213]] (refereed) -> [[S42207-Conj-DD-qp-quasi-polynomially-small-distance-from-J|S42207]]; [[S42208-reduction-DD-qp-implies-fixed-error-superquadratic-rank|S42208]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S42132-Conj-FLR-low-rank-vectors-keep-fidelity-above-the-T-rate|S42132]] [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]] [[S42207-Conj-DD-qp-quasi-polynomially-small-distance-from-J|S42207]] [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] [[S44741-Conj-E2-superquadratic-approximate-rank-of-T-powers-at-error-2-to-the-minus-m-squared|S44741]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S42132-Conj-FLR-low-rank-vectors-keep-fidelity-above-the-T-rate|S42132]] [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]] [[S42207-Conj-DD-qp-quasi-polynomially-small-distance-from-J|S42207]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (3 cards in the `uses` cone)
 
@@ -98,5 +97,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2591 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2593 cards
 

@@ -3070,7 +3070,7 @@ graph LR
   S41580["S41580 one level of distillation error reduction - from v on 15k qubits a vector w on k qubits with chi(w) ≤ chi(v), the same in-plane coefficients, and off-plane error at most sqrt(56)/n times that of v"]:::refereed
   S41581["S41581 error reduction for T powers - chi_(delta_l)(T^m) ≤ 2 chi_delta(T^(15^l m)) with delta_l = O(delta n^(-l)), so constant delta and delta = n^(-C) have the same polynomial exponent"]:::refereed
   S41582["S41582 reduction - a robust fixed-layer Dicke bound at delta = n^(-C) gives chi_delta(T^M) = Omega((M / log M)^beta) at every constant delta ≤ 1/4, so S0046 implies the approximate form of S0023"]:::refereed
-  S41583["S41583 Conj TE - tiny-error exponential bound - chi_(2^(-Bm))(T^m) ≥ 2^(c' m) for some constants B and c' › 0"]:::open
+  S41583["S41583 Conj TE - tiny-error exponential bound - chi_(2^(-Bm))(T^m) ≥ 2^(c' m) for some constants B and c' › 0"]:::deprecated
   S41584["S41584 reduction - TE (S41583) implies chi_delta(T^n) ≥ n^K for every K at every constant delta ≤ 1/4, hence the approximate form of S0023"]:::refereed
   S41585["S41585 integer dual certificates for zeta^|x| - a Gaussian-integer functional killing R stabilizer functions and not zeta^|x| forces sup error ≥ 1/norm^2; Cramer gives norm ≤ (R+1) R^(R/2), independent of m"]:::refereed
   S41600["S41600 TE for restricted classes - spans of fewer than exponentially many stabilizer functions with small supports, low diagonal-free phase rank, many disjoint local stabilizers or many tensor factors stay at sup distance sin(pi/8)^m from tau_m"]:::refereed
@@ -3092,7 +3092,7 @@ graph LR
   S41670["S41670 product dictionary - R product states with factors plus and plus-i capture at most min(1, R F^m) of T^m, so any combination of them within delta needs at least (1 - delta^2) xi^m terms"]:::refereed
   S41671["S41671 approximate rank of T^m at constant error is the capture-normalised rank - (1 - delta^2) rho_m ≤ chi_delta(T^m) ≤ 2 delta^(-2) rho_m with rho_m = min over stabilizer spans of dim W / cap_W, and rho is submultiplicative"]:::refereed
   S41673["S41673 Question SA_T - is cap_W(T^n) ≤ F^n dim W for every stabilizer span W (subadditive capture, sparsification optimal)"]:::open
-  S41800["S41800 Superquadratic stabilizer rank of T powers at fixed error"]:::open
+  S41800["S41800 Superquadratic stabilizer rank of T powers at fixed error"]:::deprecated
   S41801["S41801 Compatible Euclidean tensor prices in the plane, with wire costs and scaling"]:::refereed
   S41802["S41802 A sparse price sum for partial swaps lower-bounds every character projector"]:::refereed
   S41803["S41803 Random outer linear codes suppress the total weight of competing partial swaps"]:::refereed
@@ -3138,7 +3138,7 @@ graph LR
   S42051["S42051 Q RATES (S42050) implies c_T ≥ 0.014"]:::refereed
   S42052["S42052 amortised T-rate of (|0›+lambda|1›)^l is at least max(1, log2 H(lambda)) for non-stabilizer lambda, H the Weil height over all places (corrected)"]:::refereed
   S42053["S42053 two copies of (|0›+lambda|1›) need at least four T states for every lambda outside the 5 stabilizer and 12 T-type values; single-copy census for up to three T states"]:::refereed
-  S42080["S42080 Conj WTE - square-root rate at exponentially small error - chi_(2^(-Ak))(T^k) ≥ 2^(C sqrt k) with C › 2 sqrt(2 A log2 15)"]:::open
+  S42080["S42080 Conj WTE - square-root rate at exponentially small error - chi_(2^(-Ak))(T^k) ≥ 2^(C sqrt k) with C › 2 sqrt(2 A log2 15)"]:::deprecated
   S42081["S42081 reduction - a square-root rate kappa at error 2^(-Ak) gives chi_delta(T^n) ≥ n^gamma for every gamma ‹ kappa / sqrt(2 A log2 15), so WTE (S42080) implies S41800"]:::refereed
   S42082["S42082 converse dictionary - chi_delta(T^n) ≤ n^beta for large n gives chi_(2^(-Ak))(T^k) ≤ 2^(kappa sqrt k) for every kappa › beta sqrt(2 A log2 15)"]:::refereed
   S42083["S42083 reduction - TE (S41583) implies WTE (S42080) with A = B"]:::refereed
@@ -3293,7 +3293,7 @@ graph LR
   S43540["S43540 the fat-point frame is a bosonic moment operator - Sigma_(k,d) ≤ sum_s binom(n_s,d+1) = binom(k,d+1) P_k (Q_(d+1) x I) P_k ≤ binom(k,d+1) Sigma_(k,d), so mu ≤ lambda_(k,d) ≤ binom(k,d+1) mu"]:::refereed
   S43541["S43541 stabilizer tensor powers are nearly orthonormal - for t ≥ 2n+10 the Gram matrix of {s^(tensor t)} is within 0.224 of the identity, so Q_t lies between (1-R_t) and (1+R_t) times the projector onto V_t, dim V_t = |S_n|"]:::refereed
   S43542["S43542 DD' is a symmetrization constant - for t = d+1 ≥ 2n+10, (1-R_t) kappa ≤ lambda_(k,d) ≤ (1+R_t) binom(k,t) kappa, where kappa is the least nonzero eigenvalue of P_k (P_(V_t) x I) P_k, the inverse square of the cost of symmetrizing V_t x Sym^(k-t) onto J_(k,d)"]:::refereed
-  S43620["S43620 Conj ESR - superquadratic approximate rank of T powers at error 2^(-cm/2-1), chi_(delta_m)(T^m) › m^(2+eps) for some c ‹ log2(1/cos^2(pi/8))"]:::open
+  S43620["S43620 Conj ESR - superquadratic approximate rank of T powers at error 2^(-cm/2-1), chi_(delta_m)(T^m) › m^(2+eps) for some c ‹ log2(1/cos^2(pi/8))"]:::deprecated
   S43621["S43621 reduction - FLR (S42132) implies ESR (S43620) with the same eps and any c' in (0,theta) with c' ≥ c, since the normalised projection of T^m onto a near-capturing span has fidelity below 2^(-cm)"]:::refereed
   S43622["S43622 reduction - the goal S41800 implies ESR (S43620) for every c in (0, theta), because chi_delta is non-increasing in delta"]:::refereed
   S43700["S43700 Near-symmetric stabilizer states - total spin at least n/2-J forces a Pauli-basis GHZ block on all but 8J qubits"]:::refereed
@@ -3354,7 +3354,7 @@ graph LR
   S44621["S44621 every linearly independent list of k stabilizer states has Gram lambda_min ≥ c(k) = 2^(-O(k log k (2k)^(k(k-1)))), independent of n; so IN-SPAN holds with an n-independent doubly exponential function"]:::refereed
   S44660["S44660 Word lists over letter pairs of overlap at most 1/2 have least Gram eigenvalue at least 1/k - so WORD_poly (S44221) holds with A = C = 1, and C = 1 is optimal"]:::refereed
   S44740["S44740 approximate rank of T powers at error 2^(-m^B) - a span of R ‹ chi(T^m) stabilizer states is at distance at least 2^(-m/2) (R+1)^(-2) R^(-R) from T^m, so chi at error 2^(-m^B) is at least m^B / (2B log2 m) for B › 1, superquadratic for B › 2"]:::refereed
-  S44741["S44741 Conj E_2 - superquadratic approximate rank of T powers at error 2^(-m^2), the first rung of the error ladder that is not known"]:::open
+  S44741["S44741 Conj E_2 - superquadratic approximate rank of T powers at error 2^(-m^2), the first rung of the error ladder that is not known"]:::deprecated
   S44742["S44742 reduction - ESR (S43620) implies E_2 (S44741), superquadratic approximate rank of T powers at error 2^(-m^2)"]:::deprecated
   S44743["S44743 quasi-polynomial error is goal strength - rank m^K of T^m at error 2^(-(log2 m)^a), a ‹ 2, gives chi_delta(T^n) ≥ n^gamma for every gamma ‹ K at constant delta; at error 2^(-A (log2 m)^2) the degree drops by the factor 1 + A log2 15; so S41800 is equivalent to superquadratic rank at any such error with a ‹ 2"]:::refereed
   S44744["S44744 reduction - ESR (S43620) implies E_2 (S44741), superquadratic approximate rank of T powers at error 2^(-m^2)"]:::refereed
@@ -3530,14 +3530,14 @@ graph LR
   S47820["S47820 Friedrichs gap of a sum - if A and V1 lie in W and V2 is theta-far from W, then mu(A, V1+V2) ≥ mu(A, V1)(1-theta)/16"]:::deprecated
   S47821["S47821 Friedrichs floor for stabilizer lists whose windows of minimal support dimension are each well conditioned, with gaps log2(k^2/lambda)+5 between windows and loss 16 per window"]:::refereed
   S47822["S47822 Friedrichs gap of a sum (corrected) - if A and V1 lie in W and V2 is theta-far from W with 0 ≤ theta ‹ 1, then mu(A, V1+V2) ≥ mu(A, V1)(1-theta)/16"]:::refereed
-  S47823["S47823 Planar stability for two crossing identity wires from arithmetic tensor geometry"]:::open
+  S47823["S47823 Planar stability for two crossing identity wires from arithmetic tensor geometry"]:::deprecated
   S47824["S47824 Planar rectangle stability implies exponential approximate CCZ rank"]:::refereed
   S47825["S47825 Planar stability gives exponential T rank at error 2^(-m) and superpolynomial fixed-error rank"]:::refereed
   S47826["S47826 Liu error reduction from fixed-error T states to exponential-accuracy CCZ states"]:::proved
   S47827["S47827 Planar stability with Liu error reduction gives exponential fixed-error T rank"]:::proved
   S47860["S47860 Ladder spans - for r ≥ 2 and n ≥ 6r+6 there are 2T+2 ≤ n-r stabilizer states, T = floor((n-r-2)/2), whose span V meets U_r only in 0 and has Friedrichs gap mu(U_r, V) ≤ 2^(-2T) ≤ 2^(-(n-r-3)); FF is false"]:::refereed
   S47900["S47900 Compatible planar system - spectral points on all finite planar sets with a common raw value H and binary labels at hull semiperimeter"]:::refereed
-  S47901["S47901 Quantitative planar stability of two crossing identity wires - deficit at most W_x h_2(alpha)/(1-alpha) at relative Frobenius error alpha"]:::open
+  S47901["S47901 Quantitative planar stability of two crossing identity wires - deficit at most W_x h_2(alpha)/(1-alpha) at relative Frobenius error alpha"]:::deprecated
   S47902["S47902 Reduction - quantitative stability of crossing wires (S47901) implies the five-site stability question S47823"]:::refereed
   S47903["S47903 Transport between rectangles in every compatible planar system - moving four legs from eta S_b to S_x costs w sqrt(1 - 2 eta c + eta^2)"]:::refereed
   S47904["S47904 Triangle cap in every compatible planar system - a stabilizer state on registers n_A, n_B, l at eta(b, y_b), eta(-b, y_b), O has value at most eta[b(n_A+n_B) + (1-b)l]"]:::refereed
@@ -3548,6 +3548,9 @@ graph LR
   S47909["S47909 Garcia-Stichtenoth tower over F_256 - at u = 16^(i-1) a function field of genus at most 16(u-1) with at least 240u+1 rational places"]:::proved
   S47910["S47910 Rank-preserving error reduction by random multipliers in an algebraic-geometry code - chi at error a_delta 255^(-t/2) on CCZ^r is at most chi_delta(T^(108P))"]:::refereed
   S47911["S47911 Quantitative planar stability gives chi(v) ≥ 2^(m/3000) for every m-qubit v with squared fidelity at least 2^(-m/3000) with T^m, hence exponential rank at every fixed error below one"]:::proved
+  S47912["S47912 ATG Theorem 8.1 for two crossing identity wires - deficit at most W_x h_2(alpha)/(1-alpha) at relative Frobenius error alpha (answers S47901)"]:::proved
+  S47913["S47913 Exponential approximate stabilizer rank of T powers at every fixed error - rank at least 2^(m/3000) at squared fidelity at least 2^(-m/3000) (settles S41800)"]:::proved
+  S47914["S47914 Approximate stabilizer rank of T powers at exponentially small error - rate 0.01455 at error o(2^(-0.0254375 m)/m) (settles S41583, S44741, S42080)"]:::proved
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -33183,6 +33186,8 @@ graph LR
   S41579 -.-> S41583
   S41581 -.-> S41583
   S41585 -.-> S41583
+  S47908 -.-> S41583
+  S47914 -.-> S41583
   S0001 --> S41584
   S0040 --> S41584
   S41577 --> S41584
@@ -33367,6 +33372,9 @@ graph LR
   S41671 -.-> S41800
   S41673 -.-> S41800
   S41811 -.-> S41800
+  S47911 -.-> S41800
+  S47912 -.-> S41800
+  S47913 -.-> S41800
   S41561 --> S41801
   S41563 --> S41801
   S41564 --> S41801
@@ -33690,6 +33698,7 @@ graph LR
   S42081 -.-> S42080
   S42082 -.-> S42080
   S42083 -.-> S42080
+  S47914 -.-> S42080
   S0001 --> S42081
   S0040 --> S42081
   S41577 --> S42081
@@ -34789,6 +34798,8 @@ graph LR
   S41579 -.-> S43620
   S41581 -.-> S43620
   S2305 -.-> S43620
+  S47911 -.-> S43620
+  S47913 -.-> S43620
   S0001 --> S43621
   S0040 --> S43621
   S4550 --> S43621
@@ -35227,6 +35238,8 @@ graph LR
   S41585 -.-> S44741
   S41583 -.-> S44741
   S42080 -.-> S44741
+  S47908 -.-> S44741
+  S47914 -.-> S44741
   S0001 --> S44742
   S0040 --> S44742
   S41800 -.-> S44742
@@ -36564,6 +36577,7 @@ graph LR
   S47824 -.-> S47823
   S47901 -.-> S47823
   S47902 -.-> S47823
+  S47912 -.-> S47823
   S0001 --> S47824
   S0040 --> S47824
   S41561 --> S47824
@@ -36627,6 +36641,7 @@ graph LR
   S41575 -.-> S47901
   S47906 -.-> S47901
   S47911 -.-> S47901
+  S47912 -.-> S47901
   S41561 --> S47902
   S47900 --> S47902
   S47824 -.-> S47902
@@ -36702,6 +36717,39 @@ graph LR
   S47901 ==> S47911
   S47911 ==> S41800
   S47911 ==> S43620
+  S47900 --> S47912
+  S47901 -.-> S47912
+  S47823 -.-> S47912
+  S47902 -.-> S47912
+  S47906 -.-> S47912
+  S47908 -.-> S47912
+  S47911 -.-> S47912
+  S47913 -.-> S47912
+  S47914 -.-> S47912
+  S43101 -.-> S47912
+  S42165 -.-> S47912
+  S41562 -.-> S47912
+  S0001 --> S47913
+  S0040 --> S47913
+  S47911 --> S47913
+  S47912 --> S47913
+  S41800 -.-> S47913
+  S43620 -.-> S47913
+  S47914 -.-> S47913
+  S47827 -.-> S47913
+  S4552 -.-> S47913
+  S41570 -.-> S47913
+  S43103 -.-> S47913
+  S0001 --> S47914
+  S0040 --> S47914
+  S47908 --> S47914
+  S47912 --> S47914
+  S41583 -.-> S47914
+  S44741 -.-> S47914
+  S42080 -.-> S47914
+  S42083 -.-> S47914
+  S47913 -.-> S47914
+  S47825 -.-> S47914
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000

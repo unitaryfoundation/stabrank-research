@@ -31,8 +31,6 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] [[S44741-Conj-E2-superquadratic-approximate-rank-of-T-powers-at-error-2-to-the-minus-m-squared|S44741]] (`*`: only through a reduction that is not proved).
-
 ## What it rests on (2 cards in the `uses` cone)
 
 ### [[S0040-capture-and-approximate-rank|S0040]] **refereed** capture cap_M, approximate rank chi_delta, fidelity F (definition)
@@ -53,7 +51,6 @@ _no live card lists it in `uses`_
 
 ## Related
 
-- [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] **open** Conj ESR - superquadratic approximate rank of T powers at error 2^(-cm/2-1), chi_(delta_m)(T^m) > m^(2+eps) for some c < log2(1/cos^2(pi/8)) (conjecture)
 - [[S43380-conjecture-MC-S4581-at-exponentially-small-mass|S43380]] **open** Conjecture MC - every list of n^(2+eps) stabilizer states capturing 2^(-eta n) of T^n has a signed Pauli fixing n^(1+eps) terms at constant mass cost (conjecture, priority high)
 - [[S43381-reduction-MC-implies-fixed-error-superquadratic-rank|S43381]] **refereed** reduction - Conjecture MC (S43380) implies S41800, chi_delta(T^n) >= min(1, eta/2C) n^(2+eps) for every delta < 1 (theorem, priority high)
 - [[S42132-Conj-FLR-low-rank-vectors-keep-fidelity-above-the-T-rate|S42132]] **open** Conj FLR - unit vectors of stabilizer rank at most n^(2+eps) on n qubits have stabilizer fidelity at least 2^(-c n) with c < log2(1/cos^2(pi/8)) (conjecture)
@@ -63,11 +60,11 @@ _no live card lists it in `uses`_
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] **deprecated** Conj ESR - superquadratic approximate rank of T powers at error 2^(-cm/2-1), chi_(delta_m)(T^m) > m^(2+eps) for some c < log2(1/cos^2(pi/8)) (conjecture), superseded by [[S47913-exponential-approximate-rank-of-T-powers-at-every-fixed-error|S47913]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 299 cards; by this card's tags: [[object-S0040--capture|capture]] (79), [[object-S0040--approximate-rank|approximate-rank]] (102), [[object-S0040--t-state|t-state]] (116)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 301 cards; by this card's tags: [[object-S0040--capture|capture]] (79), [[object-S0040--approximate-rank|approximate-rank]] (104), [[object-S0040--t-state|t-state]] (118)
 

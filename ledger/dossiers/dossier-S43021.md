@@ -36,11 +36,9 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 ## Chains to the goal and to milestones
 
-- to the goal, 3 hops: [[S43023-reduction-FID-poly-implies-SRE-poly|S43023]] (refereed) -> [[S42221-Q-polynomial-stabilizer-renyi-moment-in-rank|S42221]]; [[S42223-reduction-SRE-poly-implies-TE|S42223]] (refereed) -> [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]]; [[S41584-reduction-TE-implies-superpolynomial-approximate-rank-at-constant-delta|S41584]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
-- to the goal, 4 hops: [[S43023-reduction-FID-poly-implies-SRE-poly|S43023]] (refereed) -> [[S42221-Q-polynomial-stabilizer-renyi-moment-in-rank|S42221]]; [[S42223-reduction-SRE-poly-implies-TE|S42223]] (refereed) -> [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]]; [[S42083-reduction-TE-implies-WTE|S42083]] (refereed) -> [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]]; [[S42081-reduction-WTE-implies-fixed-error-goal-forward-exponent-dictionary|S42081]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
-- to the goal, 4 hops: [[S43023-reduction-FID-poly-implies-SRE-poly|S43023]] (refereed) -> [[S42221-Q-polynomial-stabilizer-renyi-moment-in-rank|S42221]]; [[S42228-reduction-SRE-poly-implies-SRE-qp|S42228]] (refereed) -> [[S42226-Q-quasi-polynomial-stabilizer-renyi-moment-in-rank|S42226]]; [[S42227-reduction-SRE-qp-implies-WTE|S42227]] (refereed) -> [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]]; [[S42081-reduction-WTE-implies-fixed-error-goal-forward-exponent-dictionary|S42081]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]] [[S42132-Conj-FLR-low-rank-vectors-keep-fidelity-above-the-T-rate|S42132]] [[S42221-Q-polynomial-stabilizer-renyi-moment-in-rank|S42221]] [[S42226-Q-quasi-polynomial-stabilizer-renyi-moment-in-rank|S42226]] [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] [[S44741-Conj-E2-superquadratic-approximate-rank-of-T-powers-at-error-2-to-the-minus-m-squared|S44741]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S42132-Conj-FLR-low-rank-vectors-keep-fidelity-above-the-T-rate|S42132]] [[S42221-Q-polynomial-stabilizer-renyi-moment-in-rank|S42221]] [[S42226-Q-quasi-polynomial-stabilizer-renyi-moment-in-rank|S42226]] (`*`: only through a reduction that is not proved).
 
 Open cards that would settle it: [[S42120-Q-polynomial-rank-extent|S42120]] [[S42122-Conj-rank-extent-degree-16|S42122]] [[S42221-Q-polynomial-stabilizer-renyi-moment-in-rank|S42221]] [[S43060-Conj-FID-16-stabilizer-fidelity-at-least-rank-to-the-minus-16|S43060]] [[S43742-Conj-HF-every-stabilizer-span-has-a-polynomial-well-conditioned-stabilizer-frame|S43742]] [[S45100-Conj-BWX-Barnes-Wall-lattice-vectors-have-extent-polynomial-in-their-norm|S45100]] [[S45581-Conj-BWX-poly-Barnes-Wall-vectors-have-extent-polynomial-in-norm-and-qubit-number|S45581]] [[S45620-Conj-BWX-flat-flat-Barnes-Wall-vectors-have-extent-polynomial-in-their-norm|S45620]].
 
@@ -93,6 +91,6 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 299 cards; by this card's tags: [[object-S0040--fidelity|fidelity]] (36)
-- [[object-S0001]] stabilizer rank chi and the T state: 2591 cards; by this card's tags: [[object-S0001--fidelity|fidelity]] (59), [[object-S0001--rank-extent|rank-extent]] (75)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 301 cards; by this card's tags: [[object-S0040--fidelity|fidelity]] (37)
+- [[object-S0001]] stabilizer rank chi and the T state: 2593 cards; by this card's tags: [[object-S0001--fidelity|fidelity]] (60), [[object-S0001--rank-extent|rank-extent]] (75)
 

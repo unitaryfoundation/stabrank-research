@@ -51,9 +51,7 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S42208-reduction-DD-qp-implies-fixed-error-superquadratic-rank|S42208]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
-
-Proving it would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] [[S44741-Conj-E2-superquadratic-approximate-rank-of-T-powers-at-error-2-to-the-minus-m-squared|S44741]] (`*`: only through a reduction that is not proved).
+No chain of reduction cards leads from this card to a goal or a milestone.
 
 Open cards that would settle it: [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]] [[S42205-Conj-DD-prime-spectral-gap-of-the-stabilizer-fat-point-frame|S42205]].
 
@@ -88,7 +86,6 @@ _no live card lists it in `uses`_
 
 - [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]] **open** Conj DD - for k = n^C and d = k / n^(2+eps), the k-th power of T^n is at distance at least n^(-l) from J_(k,d) (conjecture)
 - [[S42208-reduction-DD-qp-implies-fixed-error-superquadratic-rank|S42208]] **refereed** reduction - Conjecture DD-qp (S42207) implies S41800, via the directional-degree certificate and error reduction at depth growing like log m (theorem)
-- [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] **open** Superquadratic stabilizer rank of T powers at fixed error (conjecture, priority goal)
 - [[S43340-sign-witnesses-of-the-sextic-symmetry-stop-at-six-copies|S43340]] **refereed** sign witnesses of the sextic symmetry stop at six copies - no symmetric tensor of order k >= 7 is anti-fixed by R(T_b) with 0 < |b| < k, so the R(O) relaxation of J_(k,5) is all of Sym^k (proposition)
 - [[S43420-commutant-permutations-fix-stabilizer-powers-and-contain-J|S43420]] **refereed** commutant permutations fix stabilizer tensor powers - R(O) s^(t) = s^(t) for every orthogonal weight-mod-4 O, so J_(k,d) lies in W_(d+1) Sym^(k-d-1) (proposition)
 - [[S43421-commutant-relaxation-of-J-is-exact-at-small-n|S43421]] **refereed** the commutant relaxation of J_(k,d) is exact at small n - stabilizer tensor powers span exactly the transvection-fixed symmetric tensors for n <= 2, 6 <= t <= 10 and n = 3, t = 6, 7 (computation)
@@ -98,11 +95,11 @@ _no live card lists it in `uses`_
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] **deprecated** Superquadratic stabilizer rank of T powers at fixed error (conjecture), superseded by [[S47913-exponential-approximate-rank-of-T-powers-at-every-fixed-error|S47913]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2591 cards; by this card's tags: [[object-S0001--approximate-rank|approximate-rank]] (108)
+- [[object-S0001]] stabilizer rank chi and the T state: 2593 cards; by this card's tags: [[object-S0001--approximate-rank|approximate-rank]] (110)
 

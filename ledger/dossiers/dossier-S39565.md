@@ -113,11 +113,9 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
-- to the goal, 2 hops: [[S42218-reduction-EXT-gamma-implies-EXT-lin|S42218]] (refereed) -> [[S42216-Conj-EXT-lin-linear-exponent-extent-at-superquadratic-rank|S42216]]; [[S42217-reduction-EXT-lin-implies-fixed-error-superquadratic-rank|S42217]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
-- to the goal, 2 hops: [[S42902-reduction-EXT-gamma-implies-CAP-gamma|S42902]] (refereed) -> [[S42900-Conj-CAP-gamma-capture-of-T-powers-by-d-dimensional-stabilizer-spans|S42900]]; [[S42901-reduction-CAP-gamma-implies-fixed-error-superquadratic-rank|S42901]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S42125-Conj-MESO-square-rank-extent-below-trivial|S42125]] [[S42132-Conj-FLR-low-rank-vectors-keep-fidelity-above-the-T-rate|S42132]] [[S42216-Conj-EXT-lin-linear-exponent-extent-at-superquadratic-rank|S42216]] [[S42900-Conj-CAP-gamma-capture-of-T-powers-by-d-dimensional-stabilizer-spans|S42900]] [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] [[S44741-Conj-E2-superquadratic-approximate-rank-of-T-powers-at-error-2-to-the-minus-m-squared|S44741]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] [[S42125-Conj-MESO-square-rank-extent-below-trivial|S42125]] [[S42132-Conj-FLR-low-rank-vectors-keep-fidelity-above-the-T-rate|S42132]] [[S42216-Conj-EXT-lin-linear-exponent-extent-at-superquadratic-rank|S42216]] [[S42900-Conj-CAP-gamma-capture-of-T-powers-by-d-dimensional-stabilizer-spans|S42900]] (`*`: only through a reduction that is not proved).
 
 Open cards that would settle it: [[S42120-Q-polynomial-rank-extent|S42120]] [[S42125-Conj-MESO-square-rank-extent-below-trivial|S42125]] [[S43460-Q-SPLIT-balanced-splits-of-stabilizer-spans-with-subexponential-angle-loss|S43460]] [[S43742-Conj-HF-every-stabilizer-span-has-a-polynomial-well-conditioned-stabilizer-frame|S43742]] [[S44101-Conj-HF-qp-every-stabilizer-span-has-a-quasi-polynomial-well-conditioned-stabilizer-frame|S44101]] [[S45100-Conj-BWX-Barnes-Wall-lattice-vectors-have-extent-polynomial-in-their-norm|S45100]] [[S45301-Conj-HF-qp-coh-cohesive-stabilizer-lists-have-quasi-polynomial-frames-with-window-one-half-three-halves|S45301]] [[S45580-Conj-BWX-qp-Barnes-Wall-vectors-have-extent-quasi-polynomial-in-norm-and-qubit-number|S45580]] [[S45581-Conj-BWX-poly-Barnes-Wall-vectors-have-extent-polynomial-in-norm-and-qubit-number|S45581]] [[S45620-Conj-BWX-flat-flat-Barnes-Wall-vectors-have-extent-polynomial-in-their-norm|S45620]] [[S45700-Conj-HF-qp-n-quasi-polynomial-stabilizer-frames-in-n-and-k|S45700]] [[S4580-Q-tau-subexponential-in-root-s|S4580]].
 
@@ -222,5 +220,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2591 cards; by this card's tags: [[object-S0001--extent|extent]] (134), [[object-S0001--rank-extent|rank-extent]] (75), [[object-S0001--sinha-lovitz|sinha-lovitz]] (51)
+- [[object-S0001]] stabilizer rank chi and the T state: 2593 cards; by this card's tags: [[object-S0001--extent|extent]] (134), [[object-S0001--rank-extent|rank-extent]] (75), [[object-S0001--sinha-lovitz|sinha-lovitz]] (51)
 

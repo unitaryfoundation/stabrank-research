@@ -54,9 +54,9 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S43381-reduction-MC-implies-fixed-error-superquadratic-rank|S43381]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] [[S44260-Conj-LOWCAP-superquadratic-lists-capture-exponentially-little-of-T-powers|S44260]] [[S44741-Conj-E2-superquadratic-approximate-rank-of-T-powers-at-error-2-to-the-minus-m-squared|S44741]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S44260-Conj-LOWCAP-superquadratic-lists-capture-exponentially-little-of-T-powers|S44260]] (`*`: only through a reduction that is not proved).
 
 Open cards that would settle it: [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] [[S42120-Q-polynomial-rank-extent|S42120]] [[S42122-Conj-rank-extent-degree-16|S42122]] [[S42940-Conj-CAP-poly-polynomial-capture-of-T-powers-by-stabilizer-spans|S42940]] [[S42941-Conj-CAP-16-capture-of-T-powers-polynomial-of-degree-16|S42941]] [[S43742-Conj-HF-every-stabilizer-span-has-a-polynomial-well-conditioned-stabilizer-frame|S43742]] [[S44060-Conj-SYN-16-every-large-stabilizer-span-has-a-frame-hull-or-syndrome-split-certificate|S44060]] [[S44260-Conj-LOWCAP-superquadratic-lists-capture-exponentially-little-of-T-powers|S44260]] [[S45100-Conj-BWX-Barnes-Wall-lattice-vectors-have-extent-polynomial-in-their-norm|S45100]] [[S45581-Conj-BWX-poly-Barnes-Wall-vectors-have-extent-polynomial-in-norm-and-qubit-number|S45581]] [[S45620-Conj-BWX-flat-flat-Barnes-Wall-vectors-have-extent-polynomial-in-their-norm|S45620]].
 
@@ -111,5 +111,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 299 cards; by this card's tags: [[object-S0040--capture|capture]] (79), [[object-S0040--lower-bound|lower-bound]] (58), [[object-S0040--t-state|t-state]] (116)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 301 cards; by this card's tags: [[object-S0040--capture|capture]] (79), [[object-S0040--lower-bound|lower-bound]] (60), [[object-S0040--t-state|t-state]] (118)
 

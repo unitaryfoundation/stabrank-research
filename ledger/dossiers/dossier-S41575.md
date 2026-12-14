@@ -49,10 +49,7 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S41576-reduction-RG-implies-exponential-approximate-stabilizer-rank-of-T-powers|S41576]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
-- to the goal, 1 hop: [[S42004-reduction-RG-implies-superpolynomial-fixed-error-rank-for-a-general-witness|S42004]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
-
-Proving it would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] [[S44741-Conj-E2-superquadratic-approximate-rank-of-T-powers-at-error-2-to-the-minus-m-squared|S44741]] (`*`: only through a reduction that is not proved).
+No chain of reduction cards leads from this card to a goal or a milestone.
 
 ## What it rests on (1 cards in the `uses` cone)
 
@@ -77,22 +74,21 @@ _no live card lists it in `uses`_
 - [[S0023-Conj-superquadratic|S0023]] **refereed** Superquadratic exact stabilizer rank of T powers (theorem)
 - [[S0040-capture-and-approximate-rank|S0040]] **refereed** capture cap_M, approximate rank chi_delta, fidelity F (definition)
 - [[S41579-liouville-transfer-exact-rank-above-r-gives-approximate-rank-above-r-at-tiny-delta|S41579]] **refereed** Liouville transfer - if chi(T^n) > r then every span of r stabilizer states is at distance >= 2^(-n(r+1)) from T^n, so chi_delta(T^n) >= min(chi(T^n), ceil(log2(1/delta)/n) - 1) (proposition)
-- [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] **open** Conj TE - tiny-error exponential bound - chi_(2^(-Bm))(T^m) >= 2^(c' m) for some constants B and c' > 0 (conjecture, priority high)
 - [[S41640-robust-regularisations-phi-flat-and-chi-flat-and-the-tiny-radius-targets|S41640]] **refereed** robust regularisations phi^flat and chi~^flat (largest level that stays excluded on balls of radius 2^(-BN) around tensor powers) and the tiny-radius targets TR_phi, TR_chi (definition)
 - [[S41643-phi-flat-is-monotone-normalised-submultiplicative-power-multiplicative-and-subadditive|S41643]] **refereed** the robust regularisation phi^flat of a spectral point is monotone under local maps, normalised, submultiplicative, power-multiplicative and subadditive, with 1 <= phi^flat <= phi (proposition)
 - [[S41647-chi-flat-properties-TE-is-chi-flat-of-T-above-one-and-postselection-is-free|S41647]] **refereed** properties of the robust regularised stabilizer rank chi~^flat - TR_chi iff chi~^flat > 1 (TE is chi~^flat(T) > 1), subadditive, power-multiplicative, monotone under rank-nonincreasing contractions, bounded below by 2^(-j) phi^flat (proposition)
 - [[S41648-two-party-model-exact-distance-to-low-rank-and-sharp-threshold-B-star|S41648]] **refereed** two-party model at exponentially small radius - distance from psi_lambda^N to rank at most sum_(k<=K) binom(N,k) is Pr[Bin(N,lambda) > K]^(1/2), and rank c^N is reached at radius 2^(-BN) exactly for B below B* = half the relative entropy D(kappa_c, lambda) (theorem)
 - [[S41650-quantum-functionals-are-exponentially-lower-semicontinuous-with-explicit-radius|S41650]] **refereed** quantum functionals are exponentially lower semicontinuous - within tau (norm of g Psi / norm of g)^N of Psi^N, log F^theta is at least N (E^theta(g Psi normalised) - 2 tau log d) - 1, hence (F^theta)^flat = F^theta (given the literature inputs) (theorem, priority archived)
 - [[S41658-zariski-dichotomy-for-the-tiny-radius-gap-TE-iff-TR-chi-at-one-state|S41658]] **refereed** Zariski dichotomy at exponentially small radius - sublevel sets of phi^flat and chi~^flat are Zariski closed, so TR_phi is generic or empty in V_j, TR_chi at one state of any kind is equivalent to TE, and TR_phi at one tensor implies TE (theorem)
-- [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] **open** Superquadratic stabilizer rank of T powers at fixed error (conjecture, priority goal)
-- [[S47823-planar-rectangle-stability|S47823]] **open** Planar stability for two crossing identity wires from arithmetic tensor geometry (question, priority high)
-- [[S47901-quantitative-stability-of-two-crossing-wires|S47901]] **open** Quantitative planar stability of two crossing identity wires - deficit at most W_x h_2(alpha)/(1-alpha) at relative Frobenius error alpha (question, priority high)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] **deprecated** Conj TE - tiny-error exponential bound - chi_(2^(-Bm))(T^m) >= 2^(c' m) for some constants B and c' > 0 (conjecture), superseded by [[S47914-T-rate-0.01455-at-exponentially-small-error|S47914]]
+- [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] **deprecated** Superquadratic stabilizer rank of T powers at fixed error (conjecture), superseded by [[S47913-exponential-approximate-rank-of-T-powers-at-every-fixed-error|S47913]]
+- [[S47823-planar-rectangle-stability|S47823]] **deprecated** Planar stability for two crossing identity wires from arithmetic tensor geometry (question), superseded by [[S47912-ATG-quantitative-stability-of-two-crossing-wires|S47912]]
+- [[S47901-quantitative-stability-of-two-crossing-wires|S47901]] **deprecated** Quantitative planar stability of two crossing identity wires - deficit at most W_x h_2(alpha)/(1-alpha) at relative Frobenius error alpha (question), superseded by [[S47912-ATG-quantitative-stability-of-two-crossing-wires|S47912]]
 
 ## Object indexes
 

@@ -55,10 +55,9 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S42203-reduction-DD-implies-fixed-error-superquadratic-rank|S42203]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
-- to the goal, 2 hops: [[S42213-reduction-DD-implies-DD-qp|S42213]] (refereed) -> [[S42207-Conj-DD-qp-quasi-polynomially-small-distance-from-J|S42207]]; [[S42208-reduction-DD-qp-implies-fixed-error-superquadratic-rank|S42208]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S42207-Conj-DD-qp-quasi-polynomially-small-distance-from-J|S42207]] [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] [[S44741-Conj-E2-superquadratic-approximate-rank-of-T-powers-at-error-2-to-the-minus-m-squared|S44741]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S42207-Conj-DD-qp-quasi-polynomially-small-distance-from-J|S42207]] (`*`: only through a reduction that is not proved).
 
 Open cards that would settle it: [[S42205-Conj-DD-prime-spectral-gap-of-the-stabilizer-fat-point-frame|S42205]].
 
@@ -92,7 +91,6 @@ _no live card lists it in `uses`_
 
 ## Related
 
-- [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] **open** Superquadratic stabilizer rank of T powers at fixed error (conjecture, priority goal)
 - [[S42204-directional-degree-method-has-no-uniform-ceiling|S42204]] **refereed** the directional-degree certificate has no constant ceiling - J_(k,d) is a proper subspace whenever (d+1) log(1+(N-1)/k) > log |Stab_n|, so nonzero certificates exist with k/d up to (1-o(1)) (N-1)/ln|Stab_n| (proposition)
 - [[S42205-Conj-DD-prime-spectral-gap-of-the-stabilizer-fat-point-frame|S42205]] **open** Conj DD' - the least nonzero eigenvalue of the stabilizer fat-point frame sum_s Pi_(s^(d+1) Sym^(k-d-1)) is at least 2^(-c n (d+1)) with c < log2(1/cos^2(pi/8)), at k = n^C, d = k / n^(2+eps) (conjecture)
 - [[S42133-reduction-DD-prime-implies-FLR|S42133]] **refereed** reduction - Conjecture DD' (S42205) implies Conjecture FLR (S42132), so DD' needs vectors of rank n^(2+eps) to keep stabilizer fidelity 2^(-c n) with c < theta (theorem)
@@ -114,11 +112,11 @@ _no live card lists it in `uses`_
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] **deprecated** Superquadratic stabilizer rank of T powers at fixed error (conjecture), superseded by [[S47913-exponential-approximate-rank-of-T-powers-at-every-fixed-error|S47913]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2591 cards; by this card's tags: [[object-S0001--approximate-rank|approximate-rank]] (108)
+- [[object-S0001]] stabilizer rank chi and the T state: 2593 cards; by this card's tags: [[object-S0001--approximate-rank|approximate-rank]] (110)
 

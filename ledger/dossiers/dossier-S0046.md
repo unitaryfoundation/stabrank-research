@@ -48,9 +48,7 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S41582-reduction-robust-D5-implies-approximate-goal-at-constant-delta|S41582]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
-
-Proving it would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] [[S44741-Conj-E2-superquadratic-approximate-rank-of-T-powers-at-error-2-to-the-minus-m-squared|S44741]] (`*`: only through a reduction that is not proved).
+No chain of reduction cards leads from this card to a goal or a milestone.
 
 ## What it rests on (5 cards in the `uses` cone)
 
@@ -104,6 +102,6 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 299 cards; by this card's tags: [[object-S0040--dicke|dicke]] (94), [[object-S0040--capture|capture]] (79), [[object-S0040--lower-bound|lower-bound]] (58)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 301 cards; by this card's tags: [[object-S0040--dicke|dicke]] (94), [[object-S0040--capture|capture]] (79), [[object-S0040--lower-bound|lower-bound]] (60)
 - [[object-S0004]] W_n and Dicke states D^n_k: 1132 cards; by this card's tags: [[object-S0004--lower-bound|lower-bound]] (160)
 

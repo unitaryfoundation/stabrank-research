@@ -39,9 +39,7 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S42233-reduction-PDR-implies-fixed-error-superquadratic-rank|S42233]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
-
-Proving it would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] [[S44741-Conj-E2-superquadratic-approximate-rank-of-T-powers-at-error-2-to-the-minus-m-squared|S44741]] (`*`: only through a reduction that is not proved).
+No chain of reduction cards leads from this card to a goal or a milestone.
 
 ## What it rests on (3 cards in the `uses` cone)
 
@@ -69,7 +67,6 @@ _no live card lists it in `uses`_
 
 ## Related
 
-- [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] **open** Superquadratic stabilizer rank of T powers at fixed error (conjecture, priority goal)
 - [[S41581-error-reduction-theorem-for-approximate-rank-of-T-powers|S41581]] **refereed** error reduction for T powers - chi_(delta_l)(T^m) <= 2 chi_delta(T^(15^l m)) with delta_l = O(delta n^(-l)), so constant delta and delta = n^(-C) have the same polynomial exponent (theorem, priority high)
 - [[S41577-delta-preserving-transfer-from-T-powers-to-any-state-via-T-count|S41577]] **refereed** delta-preserving transfer - chi_(delta_1)(T^m) >= chi_(delta_1 + eps)(psi) for every unit psi and m >= tau_eps(psi), the eps-approximate T-count (lemma)
 - [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] **open** Conj SRE_gamma - every unit vector of stabilizer rank at most s obeys the degree-4 Bell-projector / Gowers-U3 bound Psi_2(|f>) >= 2^(-C s^gamma) for some gamma < 1/2 (conjecture, priority high)
@@ -79,12 +76,12 @@ _no live card lists it in `uses`_
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] **deprecated** Superquadratic stabilizer rank of T powers at fixed error (conjecture), superseded by [[S47913-exponential-approximate-rank-of-T-powers-at-every-fixed-error|S47913]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 299 cards; by this card's tags: [[object-S0040--approximate-rank|approximate-rank]] (102), [[object-S0040--t-state|t-state]] (116)
-- [[object-S0001]] stabilizer rank chi and the T state: 2591 cards; by this card's tags: [[object-S0001--approximate-rank|approximate-rank]] (108)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 301 cards; by this card's tags: [[object-S0040--approximate-rank|approximate-rank]] (104), [[object-S0040--t-state|t-state]] (118)
+- [[object-S0001]] stabilizer rank chi and the T state: 2593 cards; by this card's tags: [[object-S0001--approximate-rank|approximate-rank]] (110)
 

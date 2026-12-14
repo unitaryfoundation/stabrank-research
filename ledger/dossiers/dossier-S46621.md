@@ -33,9 +33,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 3 hops: [[S46622-reduction-WALK-qp-implies-SRE-qp-with-the-constant-multiplied-by-four|S46622]] (refereed) -> [[S42226-Q-quasi-polynomial-stabilizer-renyi-moment-in-rank|S42226]]; [[S42227-reduction-SRE-qp-implies-WTE|S42227]] (refereed) -> [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]]; [[S42081-reduction-WTE-implies-fixed-error-goal-forward-exponent-dictionary|S42081]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]] [[S42226-Q-quasi-polynomial-stabilizer-renyi-moment-in-rank|S42226]] [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] [[S44741-Conj-E2-superquadratic-approximate-rank-of-T-powers-at-error-2-to-the-minus-m-squared|S44741]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S42226-Q-quasi-polynomial-stabilizer-renyi-moment-in-rank|S42226]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (25 cards in the `uses` cone)
 
@@ -121,5 +121,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S3611]] the face-centre magic state F (Bloch vector (1,1,1)/sqrt3, eigenvector of the order-3 Clifford SH) and its exponent c_F: 17 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2591 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2593 cards
 

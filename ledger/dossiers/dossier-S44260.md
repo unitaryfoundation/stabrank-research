@@ -42,9 +42,9 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 ## Chains to the goal and to milestones
 
-- to the goal, 2 hops: [[S44262-reduction-LOWCAP-implies-MC|S44262]] (refereed) -> [[S43380-conjecture-MC-S4581-at-exponentially-small-mass|S43380]]; [[S43381-reduction-MC-implies-fixed-error-superquadratic-rank|S43381]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S43380-conjecture-MC-S4581-at-exponentially-small-mass|S43380]] [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]] [[S44741-Conj-E2-superquadratic-approximate-rank-of-T-powers-at-error-2-to-the-minus-m-squared|S44741]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S43380-conjecture-MC-S4581-at-exponentially-small-mass|S43380]] (`*`: only through a reduction that is not proved).
 
 Open cards that would settle it: [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] [[S42120-Q-polynomial-rank-extent|S42120]] [[S42122-Conj-rank-extent-degree-16|S42122]] [[S42940-Conj-CAP-poly-polynomial-capture-of-T-powers-by-stabilizer-spans|S42940]] [[S42941-Conj-CAP-16-capture-of-T-powers-polynomial-of-degree-16|S42941]] [[S43380-conjecture-MC-S4581-at-exponentially-small-mass|S43380]] [[S43742-Conj-HF-every-stabilizer-span-has-a-polynomial-well-conditioned-stabilizer-frame|S43742]] [[S44060-Conj-SYN-16-every-large-stabilizer-span-has-a-frame-hull-or-syndrome-split-certificate|S44060]] [[S45100-Conj-BWX-Barnes-Wall-lattice-vectors-have-extent-polynomial-in-their-norm|S45100]] [[S45581-Conj-BWX-poly-Barnes-Wall-vectors-have-extent-polynomial-in-norm-and-qubit-number|S45581]] [[S45620-Conj-BWX-flat-flat-Barnes-Wall-vectors-have-extent-polynomial-in-their-norm|S45620]].
 
@@ -74,8 +74,6 @@ _no live card lists it in `uses`_
 - [[S43381-reduction-MC-implies-fixed-error-superquadratic-rank|S43381]] **refereed** reduction - Conjecture MC (S43380) implies S41800, chi_delta(T^n) >= min(1, eta/2C) n^(2+eps) for every delta < 1 (theorem, priority high)
 - [[S42940-Conj-CAP-poly-polynomial-capture-of-T-powers-by-stabilizer-spans|S42940]] **open** Conj CAP_poly - a d-dimensional stabilizer span captures at most A d^C F^n of T^n, independent of n (finite capture exponent) (conjecture)
 - [[S4552-chain-theorem-for-T|S4552]] **refereed** Chain theorem for T - t log2(2t) >= (beta/8 - o(1)) n^2, exact and robust, a factor 1/beta = 4.38 above the universal rank-extent bound (theorem, priority high)
-- [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] **open** Superquadratic stabilizer rank of T powers at fixed error (conjecture, priority goal)
-- [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] **open** Conj TE - tiny-error exponential bound - chi_(2^(-Bm))(T^m) >= 2^(c' m) for some constants B and c' > 0 (conjecture, priority high)
 - [[S46260-LOWCAP-holds-for-near-symmetric-stabilizer-lists-of-any-length-and-CAP-poly-for-permutation-invariant-spans|S46260]] **refereed** LOWCAP holds for near-symmetric stabilizer lists of any length, and CAP_poly with exponent 9 holds for every permutation-invariant stabilizer span (theorem)
 - [[S46300-CAP-poly-holds-on-Young-invariant-stabilizer-spans-with-logarithmic-blocks|S46300]] **refereed** CAP_poly holds on stabilizer spans invariant under a Young subgroup whose blocks have at least max(300, 6 log2 n) qubits - capture at most 6 D^353 F^n, and a list bound charging each term to its block defects (theorem)
 - [[S46460-a-fixed-three-basis-container-holds-every-near-symmetric-stabilizer-state-and-captures-2-to-the-minus-0.1023n|S46460]] **refereed** a fixed three-basis container U_r holds every stabilizer state of defect at most r/8 and captures at most 6/(1-2 eps_0) 2^(-D(r/n||1-F) n); near-symmetric lists of any length capture at most 7 2^(-0.1023n) (theorem)
@@ -97,11 +95,13 @@ _no live card lists it in `uses`_
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
+- [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] **deprecated** Superquadratic stabilizer rank of T powers at fixed error (conjecture), superseded by [[S47913-exponential-approximate-rank-of-T-powers-at-every-fixed-error|S47913]]
+- [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] **deprecated** Conj TE - tiny-error exponential bound - chi_(2^(-Bm))(T^m) >= 2^(c' m) for some constants B and c' > 0 (conjecture), superseded by [[S47914-T-rate-0.01455-at-exponentially-small-error|S47914]]
 - [[S46463-Conj-FF-Friedrichs-floor-between-the-container-and-spans-of-k-stabilizer-states|S46463]] **refuted** Conj FF (Friedrichs floor) - for r <= n/30 the Friedrichs gap between the container U_r and any span of k = o(n^2/log n) stabilizer states is at least 2^(-delta n), some delta < 0.1023 (conjecture)
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 299 cards; by this card's tags: [[object-S0040--capture|capture]] (79), [[object-S0040--lower-bound|lower-bound]] (58), [[object-S0040--t-state|t-state]] (116)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 301 cards; by this card's tags: [[object-S0040--capture|capture]] (79), [[object-S0040--lower-bound|lower-bound]] (60), [[object-S0040--t-state|t-state]] (118)
 
