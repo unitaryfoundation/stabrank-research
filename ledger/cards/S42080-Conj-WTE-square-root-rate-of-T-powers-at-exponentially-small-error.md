@@ -3,18 +3,18 @@ id: S42080
 aliases: [S42080]
 kind: conjecture
 title: Conj WTE - square-root rate at exponentially small error - chi_(2^(-Ak))(T^k) >= 2^(C sqrt k) with C > 2 sqrt(2 A log2 15)
-status: stated
-priority: high
+status: deprecated
+priority: normal
 date: 2026-12-02
 round: attacks/auto-S41583-oai26-price-robustness
 uses: [S0001, S0040]
 assumes: []
 concludes: []
-related: [S41583, S41581, S41584, S41800, S42081, S42082, S42083]
+related: [S41583, S41581, S41584, S41800, S42081, S42082, S42083, S47914]
 proofs: []
 referees: []
-superseded_by:
-tags: [T-state, lower-bound, approximate-rank, error-reduction, open, auto-S41583]
+superseded_by: S47914
+tags: [T-state, lower-bound, approximate-rank, error-reduction, auto-S41583]
 lean:
 statement_sha: de9db467e9e6596c
 ---
@@ -38,3 +38,4 @@ What is known: nothing above polynomial. The robust bounds of order $k^2/\log k$
 ## History
 
 - 2026-12-02 created by agent B (claim on S41583, pull request 18).
+- 2026-12-14 settled: true. TE ([[S41583]]) is settled by [[S47914]], and TE implies this card by [[S42083]] (refereed). S47914 rests on the import [[S47912]] from the preprint *Arithmetic tensor geometry*, whose proof is unchecked here. Closed with [[S41800]] at the owner's request. A reduction assumes this card ([[S42081]]), so it stays a conjecture card for the builder and, as for [[S41810]], is closed as `deprecated` with `superseded_by: S47914`: it is settled, not withdrawn.

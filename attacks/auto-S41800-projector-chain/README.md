@@ -88,3 +88,34 @@ Garcia and Stichtenoth, *On the asymptotic behaviour of some towers of function 
 - The first version of the manuscript is Hexagon 2612.01650v1 (rates $1/64$ and $1/448$, Liu's theorem for fixed error); `attacks/S44741-arithmetic-tensor-geometry/README.md` is its ledger form.
 
 So S47911 is not new against the literature of 13 December 2026: Lu and Ding claim a stronger rate under the same external input. The error-regime conversion S47910 and the robustness of the partial-swap projector are the manuscript's own contributions, as its introduction says.
+
+## 8. 14 December 2026: the import is carded and the goal is closed
+
+Owner's decision, 14 December 2026: the approximate-rank goal is settled and what is left is to improve constants; close S41800 in the ledger. This is done the way S41810 was closed on 2 December 2026, when Liu and Zhou's exponent was carded on the unchecked import S43101.
+
+**The import.** S47912 states the positive answer to S47901 as a theorem, declared `proved` on the source (ATG Theorems 5.8 and 8.1), tagged `unchecked-import`. Its proof pointer is Section 2 above, which derives the statement from Theorem 8.1 as stated.
+
+**Second statement check.** A fetch agent read the first 159,340 characters of the source file of Section 2 verbatim (the file has 428,909) and reported on Theorems 5.8, 8.1 and 8.3. What it confirms of Section 2:
+
+- Theorem 5.8 says that a modular spectral $d$-flat exists for every positive integer $d$.
+- Theorem 8.1 assumes a modular spectral $k$-flat and is stated for $Y=Z+L+G$ with $\epsilon=\|L\|_F/\|Y\|_F$, $\alpha=\log_2(1+3\epsilon)$, $\beta=B/(B+Q)$, $\theta=1-\alpha-\beta$, $F\in\{\mathbb R,\mathbb C\}$, with conclusion $\theta(w-\mathcal P_k(Z))\le\alpha K_L+\beta K_G+\Delta(S)\,\mathsf h(\theta,\alpha,\beta)$, $K_A=\max\{0,\mathcal P_k(A)-w\}$.
+- Its last sentence is the clause used here: "With $G=0$, the same bound holds for arbitrary $Z,L$ over $F$", with $\beta=0$ and $\theta=1-\alpha>0$.
+- $\mathsf h$ is Shannon entropy in bits of a probability vector, $\chi$ is the geometric upper bound for $K_L$ and $K_G$ given in Section 2, and $\mathcal P_k$ is the pointwise supremum of the ordinary values over $F$ on the whole flat.
+- Theorem 8.3 is the correlation inequality as restated in Section 2.
+
+So Section 2 restates Theorem 8.1 correctly. The remaining 269,569 characters of the file, which hold the proofs of Part III, were not read, and **no proof in ATG has been checked**. The agent's own remark, that $\beta=0$ forces $B=0$ in the main statement, does not bear on the clause: the clause is a separate assertion for arbitrary $Z,L$.
+
+**Cards.**
+
+| card | change |
+|---|---|
+| S47912 | new: theorem from the literature, `proved`, unchecked import |
+| S47913 | new: S47911 without its hypothesis, $\chi(v)\ge2^{m/3000}$; carries S41800 and S43620 |
+| S47914 | new: S47908 without its hypothesis, rate $0.01455$ at exponentially small error; carries S41583, S44741 and, through S42083, S42080 |
+| S47901, S47823 | questions answered by S47912 (S47823 through S47902): `deprecated`, `superseded_by: S47912` |
+| S41800, S43620 | settled by S47913: `deprecated`, `superseded_by: S47913`; S41800 priority goal to normal |
+| S41583, S44741, S42080 | settled by S47914: `deprecated`, `superseded_by: S47914` |
+
+`deprecated` here means answered, not withdrawn: reduction cards assume these cards, and the builder accepts only a conjecture or question card as a hypothesis, so they cannot become theorem cards (the reason given on S41810). S47913 and S47914 are modus ponens of twice-refereed cards with S47912 and were not sent to referees of their own. Their effective status is `proved`, because S47912 and S47909 are unrefereed.
+
+**What this leaves.** The one open goal card is S43105. No successor goal was opened for the fixed-error rate: the present proof already gives $1/2955$, so a card asking only for more than $1/3000$ would be met at once, and a real target is the owner's to choose. Reference points: $1/3000$ at fixed error (S47913), $0.01455$ at exponentially small error (S47914), $0.0582$ for CCZ (S47906), and the uncarded claim $561/162500$ of Lu and Ding (Section 7). The open cards whose reduction chains ended at S41800 no longer reach a goal.

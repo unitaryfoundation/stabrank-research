@@ -3,12 +3,13 @@ id: S41800
 aliases: [S41800]
 kind: conjecture
 title: Superquadratic stabilizer rank of T powers at fixed error
-status: stated
-priority: goal
+status: deprecated
+priority: normal
 date: 2026-11-27
 round: attacks/round65-exponent
 uses: [S0001, S0040]
-related: [S0023, S4552, S41570, S41575, S41583, S41671, S41673, S41811]
+related: [S0023, S4552, S41570, S41575, S41583, S41671, S41673, S41811, S47911, S47912, S47913]
+superseded_by: S47913
 tags: [T-state, approximate-rank, lower-bound, goal]
 statement_sha: 8f1afd60cd4a0c85
 ---
@@ -41,3 +42,4 @@ This is the fixed-error question originally posed in [[S0023]]. The exponential 
 ## History
 
 - 2026-11-27 Split the fixed-error question from the settled exact assertion of [[S0023]]. The four Round 64 entries above retain their original dates and sources.
+- 2026-12-14 settled: true, by [[S47913]], which gives $\chi_\delta(T^{\otimes m})\ge2^{m/3000}$ whenever $1-\delta^2\ge2^{-m/3000}$ (Labib and Russo). Closed at the owner's request. S47913 is [[S47911]], refereed twice with both referees confirming that this card follows, combined with [[S47912]], the positive answer to [[S47901]] carded from the OpenAI preprint *Arithmetic tensor geometry*. That import is declared proved on the source and its proof is unchecked here, so the effective status of S47913 is `proved`, not `refereed`. A reduction that assumes this card ([[S43622]]) must keep it a conjecture card for the builder, so, as for [[S41810]], it is closed as `deprecated` with `superseded_by: S47913`: it is not withdrawn as wrong, it is settled, and the theorem card carries the result. Priority changed from goal to normal. No successor goal card was opened: the rate at fixed error is the constant left to improve, and its target is the owner's to set. The reductions that conclude this card keep doing so.

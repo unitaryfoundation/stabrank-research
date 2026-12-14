@@ -3,16 +3,16 @@ id: S41583
 aliases: [S41583]
 kind: conjecture
 title: Conj TE - tiny-error exponential bound - chi_(2^(-Bm))(T^m) >= 2^(c' m) for some constants B and c' > 0
-status: stated
-priority: high
+status: deprecated
+priority: normal
 date: 2026-11-26
 round: attacks/round64-spectral-point
 uses: [S0001, S0040]
-related: [S0023, S41570, S41575, S41579, S41581, S41585]
+related: [S0023, S41570, S41575, S41579, S41581, S41585, S47908, S47914]
 proofs: []
 referees: []
-superseded_by:
-tags: [T-state, lower-bound, approximate-rank, open, round64]
+superseded_by: S47914
+tags: [T-state, lower-bound, approximate-rank, round64]
 lean:
 statement_sha: 5ba61eafff0b1413
 ---
@@ -53,3 +53,4 @@ Status of evidence: none either way. The contrapositive of [[S41581]] says that 
 ## History
 
 - 2026-11-26 created as the reduced target for the approximate goal.
+- 2026-12-14 settled: true, by [[S47914]] (rate $0.01455$ at error $o(2^{-0.0254375m}/m)$), which is [[S47908]], refereed twice with both referees confirming that this card follows, combined with the import [[S47912]] from the preprint *Arithmetic tensor geometry*, whose proof is unchecked here. Closed with [[S41800]] at the owner's request. Reductions assume this card ([[S41584]], [[S42083]]), so it stays a conjecture card for the builder and, as for [[S41810]], is closed as `deprecated` with `superseded_by: S47914`: it is settled, not withdrawn.
