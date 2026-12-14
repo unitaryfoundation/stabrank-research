@@ -121,5 +121,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S3611]] the face-centre magic state F (Bloch vector (1,1,1)/sqrt3, eigenvector of the order-3 Clifford SH) and its exponent c_F: 17 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2580 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2591 cards
 

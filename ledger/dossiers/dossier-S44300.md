@@ -24,6 +24,8 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 - [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]]: 2026-12-03 **stalled** `attacks/auto-S43620-symmetric-esr/README.md`: averaging over the symmetries of $T^{\otimes m}$ (qubit permutations and the one-qubit Clifford fixing $|T\rangle$). Averaging a close vector loses its rank. The symmetric projection certifies only $m+1$. The averaged projector certifies nothing, because $|T\rangle\langle T|^{\otimes m}$ is itself an invariant positive operator.
 - [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]]: 2026-12-03 **reduced** `attacks/auto-S43620-symmetric-esr/README.md`: the descent of S43381 with a moving Pauli-projected target keeps the absolute error fixed, so about $cm/2$ halvings fit at error $2^{-cm/2-1}$. ESR then follows from NEAR1 (S44300, heavy Paulis in lists that capture $\frac34$ of a projected target), by S44301. NEAR1 is open.
+- [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]]: 2026-12-13 **reduced** `attacks/auto-S41800-projector-chain/projector-paper.tex`: S47911 reduces it to the quantitative planar stability question S47901 (rank $2^{m/3000}$ at every error with $1-\delta^2\ge2^{-m/3000}$).
+- [[S43620-Conj-ESR-superquadratic-approximate-rank-of-T-powers-at-error-just-above-the-fidelity-scale|S43620]]: 2026-12-13 **reduced** `attacks/S44741-arithmetic-tensor-geometry/README.md`: S47825 reduces the target to S47823 by transferring the CCZ bound to fixed error and using monotonicity.
 
 ## Chains to the goal and to milestones
 
@@ -67,5 +69,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 290 cards; by this card's tags: [[object-S0040--capture|capture]] (79), [[object-S0040--approximate-rank|approximate-rank]] (93), [[object-S0040--t-state|t-state]] (108)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 299 cards; by this card's tags: [[object-S0040--capture|capture]] (79), [[object-S0040--approximate-rank|approximate-rank]] (102), [[object-S0040--t-state|t-state]] (116)
 
