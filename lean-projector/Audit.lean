@@ -1,5 +1,24 @@
 import Projector
 open Projector
+
+-- Current manuscript. Print the entire external interface in addition
+-- to logical dependencies, as hypotheses do not show up in #print axioms.
+#print Current.Spectrum
+#check Current.decoder
+#print axioms Current.decoder
+#print axioms Current.half_cost
+#print axioms Current.paired_rate
+#check Current.paired_rate
+#print axioms Current.t_linear
+#check Current.t_linear
+#print axioms Current.ccz_linear
+#check Current.ccz_linear
+#print axioms Current.finite_error
+#check Current.finite_error
+#print axioms Current.fixed_error
+#check Current.fixed_error
+
+-- Earlier high-precision and tower development.
 #print axioms theorem_one
 #print axioms theorem_one_refined
 #print axioms theorem_two

@@ -1,14 +1,86 @@
 # Approximate stabilizer rank in Lean
 
-This Lean 4.29.1 project follows the independent projector manuscript in
-[PR 15, revision a0ec625](https://github.com/unitaryfoundation/genesis-publications/pull/15).
-It proves the rank bounds **conditional on the mathematical inputs below**.
-It also includes two extensions suggested by the review. The TeX draft
-is unchanged.
+This Lean 4.29.1 project formalizes the bounds in Theorem 1 of the
+[December 14 projector manuscript](https://github.com/unitaryfoundation/genesis-publications/blob/ab8a493f746e7bb078d5e53085b85bb47a82c814/approximate-stabilizer-rank/main.tex).
+Start with [Current.lean](Projector/Current.lean). The results are conditional
+on the geometric input described below. The earlier high-precision and
+function-field proofs remain available in the [legacy development](Legacy.md).
+
+## Statements
+
+The following declarations are in the `Projector.Current` namespace.
+The exponents per copy are **0.003403 for T** and **0.013612 for CCZ**.
+
+| Declaration | Conclusion |
+| --- | --- |
+| `decoder` | Finite reconstruction of the crossing identity from an error-1/2 CCZ approximation. No geometric hypothesis. |
+| `paired_rate` | Eventually the base-two logarithm of the rank at error 1/2 on 2k CCZ states is at least 0.027225 k. |
+| `t_linear`, `ccz_linear` | At every positive length m, exact rank of a nonzero v is at least 2^(cm) times its squared fidelity with the target. |
+| `finite_error` | At every positive length m, approximate rank is at least (1 − δ²) 2^(cm). |
+| `fixed_error` | For each fixed δ with δ² < 1, both ranks are eventually at least 2^(cm). |
+
+[Rank.lean](Projector/Rank.lean) defines `chi` by minimizing the number
+of scaled stabilizer rays in a sum with squared Euclidean error at most
+δ². The target is a unit vector. The approximant can have arbitrary
+norm. The definition of `Ray` uses affine support and a quadratic phase
+modulo four. Its equivalence to the Clifford-orbit definition is an
+external fact.
+
+## What remains external
+
+The geometric input to the rank theorems is `sp : ∀ k, Current.Spectrum k`.
+Inspect [Costs.lean](Projector/Costs.lean) for its full definition. It
+specifies cost functions at the relevant placements, folding, wire
+prices, local decoding with the tripartite stabilizer normal form,
+transport and contraction inequalities, and a specialization of the
+ATG comparison inequality with a bounded remainder. The proof in
+[Rate.lean](Projector/Rate.lean) eliminates the remainder.
+
+Constructing these functions and proving the interface from the
+abstract planar systems and theorems in *Arithmetic tensor geometry*
+remain outside the formalization. In particular, this is a stronger
+input than citing the comparison inequality alone. The interface contains
+no assumed rank bound, reconstruction theorem or error-reduction theorem.
+The new results do not require a function field or a tower hypothesis.
+
+## Proof map and differences from the manuscript
+
+1. [Parameters](Projector/Parameters.lean) checks rational bounds on the
+   square roots and exponential series and selects a binary code. The
+   proof rounds the dimension down to the even integer
+   2 floor(0.107535 k). [Costs](Projector/Costs.lean) prices the exact
+   swaps and the decoded stabilizer sum at the new placements.
+2. [Matching](Projector/Matching.lean) fixes the first half and permutes
+   the second. For each fixed first shift, the second is uniform on its
+   weight class. This gives the reciprocal class-size bound even for
+   correlated faults. [ProductTest](Projector/ProductTest.lean) evaluates
+   the paired Clifford postselection in Fourier coordinates.
+3. [Noise](Projector/Noise.lean) and [HashStep](Projector/HashStep.lean)
+   use finite sums to choose a permutation, twirl and linear hash with
+   total error at most the conditional mean. The proof charges each
+   collision with a protected label the previous column error. The zero
+   syndrome suffices because every sector has size at most twice the
+   average. The hash has 2k − t + ceil(log₂(k+1)) + 24 bits, with t
+   half the code dimension.
+4. [Projection](Projector/Projection.lean) applies orthogonal projection
+   in Bell coordinates. [Joint](Projector/Joint.lean) iterates the
+   contraction for 4k trials and proves that a single list of stabilizer
+   terms suffices for all columns. [Contraction](Projector/Contraction.lean)
+   bounds the Frobenius error after contraction. [Rebuild](Projector/Rebuild.lean)
+   proves the finite decoder estimate. A relative squared error at most
+   1/100 suffices for comparison. [Rate](Projector/Rate.lean) uses a
+   transport scale of 10^(-8) and the conservative cutoff k ≥ 10^24.
+5. [Mean](Projector/Mean.lean) implements Clifford averaging by choosing
+   each summand with nonpositive real cross term. For T inputs, the
+   [four-T conversion](Projector/Four.lean) comes before averaging so the
+   CCZ twirl works for both targets. [LinearFidelity](Projector/LinearFidelity.lean)
+   uses tensor powers to remove the constant overhead and retains the
+   strict margin needed for fixed error. See the manuscript, Section 5.3,
+   for attribution of the averaging argument.
 
 ## Reproduce the checks
 
-Run these commands from this directory, with elan installed.
+From this directory with elan installed, run
 
 ```sh
 lake exe cache get
@@ -16,77 +88,7 @@ lake build
 lake env lean Audit.lean
 ```
 
-[Audit.lean](Audit.lean) prints the result types and their logical axioms.
-Check both. Ordinary hypothesis parameters and structure fields never
-appear as axioms in Lean's `#print axioms` report. The finite computations
-use the kernel. The project requires no local copy of the paper or ATG.
-
-## Entry points
-
-All names are in the `Projector` namespace. [Consequences](Projector/Consequences.lean) also covers length zero for T
-in `fidelity_all` and `fixed_all`. The asymptotic statements use `Filter.atTop`.
-
-| Declaration | Result |
-| --- | --- |
-| [paper_precision](Projector/Paper.lean) | Theorem 1 with the two little-o error sequences from the draft. The CCZ and T lower rates are 0.0582 and 0.01455. |
-| [precision_bounds](Projector/Comparison.lean) | The same rates for errors O(2^(-0.10175 k)) and O(2^(-0.0254375 m)). The code dimension uses 0.2034. |
-| [squared_exponent](Projector/Consequences.lean) | The T rate 0.01455 for error 2^(-m²). |
-| [error_reduction](Projector/Tower.lean) | Both inequalities through 27P CCZ and 108P T resources. Independent of tensor comparison. |
-| [paper_fidelity and paper_fixed](Projector/Paper.lean) | Theorem 2 with exponent 1/3000 and the stated fidelity threshold. |
-| [ccz_fidelity and ccz_fixed](Projector/Paper.lean) | Corresponding CCZ bounds with exponent 1/750. |
-| [fixed_asymptotic](Projector/Consequences.lean) | Both lower bounds eventually for any fixed error with squared error below 1. |
-
-## Assumptions to review
-
-1. [Rank.lean](Projector/Rank.lean) defines `Ray` by affine support with
-   a quadratic phase in Z/4, allowing zero and arbitrary scaling. The
-   identification with the Clifford-orbit definition is standard
-   stabilizer theory and lies outside this development. `Budget` bounds
-   squared Euclidean error by the square of the supplied tolerance.
-   `chi` minimizes the number of rays. All uses as an error tolerance
-   in the paper have nonnegative input.
-2. [Spectrum.lean](Projector/Spectrum.lean) gives the precise assumed
-   costs. `Spectrum k` packages specialized compatible-system laws for
-   this format, including folded sums, permutation wire prices, the BFG
-   normal form with local decoding, and wire transport for a rectangle
-   and for two contracted triangles. Its `comparison` field uses the
-   specialized ATG Theorem 8.1 inequality with a bounded remainder.
-   [Comparison.lean](Projector/Comparison.lean) proves that the remainder
-   vanishes and derives the bounds for the actual source and correction.
-   It uses a fixed transport scale of 1/100000. The construction of
-   these cost envelopes from abstract compatible systems, the flat
-   and their identification with ATG's definitions are **not verified**.
-   In particular the theorem parameter is stronger than just the
-   displayed stability inequality in the paper.
-3. [Tower.lean](Projector/Tower.lean) specifies the extra inputs for
-   fixed error. `FieldData` gives the two standard presentations of
-   the same 256-element field. `FunctionFieldInput` supplies the usual
-   Riemann–Roch evaluation consequences under degree and point-count
-   conditions, including evaluation of triple products in the larger
-   space. `TowerInput` supplies levels with the Garcia–Stichtenoth
-   bounds and those evaluation facts. The field and tower existence
-   theorems are external. Neither hypothesis specifies a fault bound,
-   a phase circuit or a rank inequality.
-
-## Proof map
-
-* [Reconstruction](Projector/Reconstruction.lean) combines the Bell
-  sector, random hashes, conditional bucket estimates, covariance and
-  independent sampling. [Preparation](Projector/Preparation.lean)
-  supplies the input to reconstruction from a stabilizer expansion.
-* [Four](Projector/Four.lean) proves conversion of four T resources
-  per CCZ, including postselection and normalization.
-  [Power](Projector/Power.lean) proves the tensor-power and projection
-  statements used for fixed error.
-* [Moments](Projector/Moments.lean) verifies all 64 entries for the four
-  packed elements in the polynomial basis. [Karatsuba](Projector/Karatsuba.lean)
-  constructs 27 products by iterating the quadratic extension formula.
-  [Lift](Projector/Lift.lean) builds the linear encoders from the
-  evaluation spaces. [Registers](Projector/Registers.lean) and
-  [Circuit](Projector/Circuit.lean) handle character cancellation and
-  the dependent multiplier draws. [Amplification](Projector/Amplification.lean)
-  selects and rescales a pure branch without assuming independent errors.
-* [Geometry](Projector/Geometry.lean), [Bounds](Projector/Bounds.lean),
-  [Refinement](Projector/Refinement.lean) and [Fixed](Projector/Fixed.lean)
-  contain the numerical estimates and limiting arguments. The proof
-  specializes the transport calculation to the parameters in use.
+[Audit.lean](Audit.lean) prints the current geometric input, checks the
+theorem types and prints their logical dependencies. Read the types as
+well as the axiom reports. Ordinary hypotheses never appear in
+`#print axioms`. The latter part of the audit covers the legacy results.
