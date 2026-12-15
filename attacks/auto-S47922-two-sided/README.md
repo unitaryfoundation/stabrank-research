@@ -1,7 +1,224 @@
-# Two-sided reconstruction for fixed-error stabilizer rank
+# Two-sided reconstruction for approximate stabilizer rank
 
-**15 December 2026.** The question is how much one can improve the fixed-error exponents of S47921 using the same planar comparison (S47912). This round reserves S47922 through S47961, the next block after S47921. It is independent of the exact-rank goal S43105.
+**Proposed proof, 15 December 2026.** This is a direct modification of [Labib–Russo, arXiv:2612.22763](https://arxiv.org/abs/2612.22763) (LR). It uses the same planar stability input from *Arithmetic tensor geometry*. In particular the conclusion is conditional on the external results used for the planar comparison in LR. The argument requires neither the rectangular matrix multiplication formula nor a stability assertion about arbitrary spectral points.
 
-The proposed estimates per copy are 0.008519 for T and 0.027226 for CCZ. The proof uses two independent reconstructions. A local Pauli average makes the expected error Gram matrix diagonal. The resulting product of errors allows each reconstruction to use a single approximant. A direct three-T encoding handles the T case.
+## Result
 
-The proof and finite checks are being prepared for independent review. S47912 remains an unchecked input.
+Let $\psi_m$ consist of $m$ copies of $T$ or $m$ copies of CCZ. For every nonzero vector $v$ on the same registers we obtain
+$$
+ \chi(v) \ \ge\ 2^{cm}\frac{|\langle\psi_m,v\rangle|^2}{\|v\|_2^2}.
+$$
+Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\le\delta<1$. The following rounded-down constants also work without the prefactor for all sufficiently large $m$ at fixed $\delta$.
+
+| target | LR | proposed |
+|---|---:|---:|
+| T | 0.003403 | **0.008519** |
+| CCZ | 0.013612 | **0.027226** |
+
+For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.00345230769\ldots$. Ordinary unpunctured $\mathrm{RM}(2,7)$ already gives **0.008465**. The CCZ argument alone and the four-T conversion in LR give **0.006806** for T, without any Reed–Muller code.
+
+**What changes.** We keep LR's Bell sectors, partial swaps, triangles and Clifford averaging. We can dispense with the test comparing the two halves, the permutation of triples and the list of protected shifts. We use two independent random reconstructions $W_1,W_2$ from the same approximating vector. Use
+$$
+  W_1U^*+(U-W_1)W_2^*
+  = UU^*-(U-W_1)(U-W_2)^*. \tag{A}
+$$
+Each summand on the left needs just **one** reduced-width preparation. The other matrix can be arbitrary because it acts on the central index and then sends its two outputs along full wires. The residual is a product of errors. Independent random local Pauli operators make its expected squared Frobenius norm small. We use arbitrary local maps only for spectral pricing.
+
+## 1. The same sectors and placements
+
+Let $T=(|0\rangle+e^{i\pi/4}|1\rangle)/\sqrt{2}$ and $|CCZ\rangle=CCZ|+++\rangle$. Put $d=2^{2k}$ and $M=2^{2k-r}$. All logarithms are binary. As in LR put
+$$
+ y_a=\sqrt{1-a^2},\quad W_a=2(a+y_a),\quad
+ L_x(a)=1-xa-y_x y_a,\quad \lambda=\frac{4(1-y_u)}{W_u}.
+$$
+Use a code $D\le\mathbb F_2^k$ of dimension $r=\lfloor\rho k\rfloor$ with generator $G$ and
+$$
+ 0<\lambda<1,\quad
+ \sum_{z\in D\setminus\{0\}}2^{-\lambda|z|}
+ \le 2^{-(I_*-\rho)k+O(\log k)},\quad I_*-\rho>4L_x(u)/W_u . \tag{1}
+$$
+For direct preparation from T also require the triple condition
+$\sum_i z_i z_i' z_i''=0\bmod 2$ for all $z,z',z''\in D$, including repetitions.
+
+For $a=(v,w)\in\mathbb F_2^{2k}$ define
+$$
+ B_a=2^{-k/2}\sum_j(-1)^{w\cdot j}|j,j+v\rangle,\quad
+ p(a)=v*w,\quad \mathcal S_s=\{a:Gp(a)=s\}.
+$$
+Here $v*w$ means coordinatewise product. Fix a smallest sector $\mathcal S_s$. It has size at most $M$. Every sector has size at most $2M$ for large $k$ by S47915, using the character expansion and $\operatorname{tr} S_z=d\,2^{-|z|}$, using (1) and $\lambda<1$. Let $U$ be the $d\times d$ matrix with column $B_a$ on this sector and zero elsewhere. Then
+$$
+ 2^r UU^*=I+R_0,\qquad
+ R_0=\sum_{h\ne0}(-1)^{s\cdot h}S_{G^{\mathsf T}h}. \tag{2}
+$$
+The partial swap $S_z$ has eigenvalue $(-1)^{z\cdot p(a)}$ on $B_a$.
+
+We use the following consequence of the LR planar comparison (S47912). An approximation $X$ to $I$ with $\|X-I\|_F^2=o(d)$ cannot satisfy $H_x(X)\le 4k-\Omega(k)$ uniformly over compatible planar systems. Here $H_x$ is the price on the four sites $(x,y_x),(-x,y_x)$ and their respective antipodes, and $I$ joins antipodes. In fact the comparison gives $\sup_H H_x(X)\ge 4k-o(1)$. It applies to arbitrary complex matrices, including non-Hermitian ones.
+
+As in LR, (1) gives $H_x(R_0)\le4k-\Omega(k)$ uniformly. On the rectangle scaled by $\eta$ at parameter $u$ the price is at most $\eta[4k-W_u(I_*-\rho)k+O(\log k)]$ by folding the swaps. Connecting the four corresponding terminals adds $4k[1-\eta(1-L_x(u))+O(\eta^2)]$. The strict inequality in (1) lets one fix a sufficiently small constant $\eta>0$.
+
+## 2. A cost bound with just one short side
+
+Call $W$ a sum of $N$ preparations if $W=\sum_i V_i K_i$, where each $V_i$ is a scaled stabilizer tensor on $(k,k,\ell)$ qubits and each $K_i$ is an arbitrary column map. For **every** $d\times d$ matrix $Y$, each of $WY^*$ and $YW^*$ has price at most $4k-\Omega(k)$ uniformly whenever for some $\epsilon>0$
+$$
+ (1+b)\log N\le (1-b)(2k-\ell)-2kL_x(b)-\epsilon k. \tag{3}
+$$
+To see this for $WY^*$, place the two outer legs of $W$ at $\eta(b,y_b)$ and $\eta(-b,y_b)$, and its third leg at the origin. The tripartite stabilizer bound (S47904) and folding on this triangle give
+$$
+ H(W)\le \eta[2k-(1-b)(2k-\ell)+(1+b)\log N].
+$$
+Maps $K_i$ are local at the origin. Apply the map with coefficients $\overline{Y_{j,a}}$ from column $a$ to a pair of indices $j$. Send these along two $k$-qubit wires to the two final input sites, paying $2k$ in total. Send the two outer legs of $W$ to the two final output sites, paying
+$$
+ 2k\sqrt{1-2\eta(1-L_x(b))+\eta^2}
+ =2k[1-\eta(1-L_x(b))+O(\eta^2)].
+$$
+The resulting price is at most $4k-\eta\epsilon k+O(\eta^2 k)$, so choose a small fixed $\eta$. For $YW^*$ put the conjugate preparation on the opposite triangle and apply the map $Y$ at the origin. Complex conjugation preserves stabilizers. All steps use the same compatible system, so no symmetry of that system is needed. Only the two outer legs of the preparation incur a transport loss.
+
+## 3. One trial from a single noisy state
+
+Let $f$ be a rank-$R$ approximation at distance at most $1/2$ to $k$ CCZ states or $3k$ T states. Write the target as $\psi$. Expand $f-\psi=\sum_e c_e Z^e\psi$ in its orthonormal fault basis. Thus $\sum_e|c_e|^2\le1/4$. Write $\psi=L|+\rangle^{\otimes 3k}$, where $L$ is the diagonal product of CCZ gates or T gates. The unitary $LX^\xi L^*$ is Clifford since conjugation by T sends $X$ to $(X+Y)/\sqrt 2$ and conjugation by CCZ sends $X_i$ to $X_i$ times a CZ on the other two qubits. It fixes $\psi$ and multiplies each fault by $(-1)^{\xi\cdot e}$ for uniform $\xi$.
+
+Choose a uniform binary linear hash $h$ independently with output length
+$$
+ \ell=\big\lceil 2k-r/2+2\log(k+1)\big\rceil .
+$$
+The trial on a fault word, with the twirl sign omitted and a single common normalization suppressed, gives
+$$
+ V_e=\sum_{a\in\mathcal S_{s+\Delta_e}}\tau_a\,\epsilon_e(a)\,
+ B_a\langle h(a)|,\qquad |\tau_a|=1,\quad \epsilon_e(a)\in\{\pm1\}. \tag{4}
+$$
+For $e=0$, $\Delta_0=0$ and $\epsilon_0(a)=1$. The trial matrix
+$V=V_0+\sum_e(-1)^{\xi\cdot e}c_e V_e$ has at most $R$ stabilizer terms on $(k,k,\ell)$ qubits.
+
+* **CCZ.** Use the first half of the LR product circuit alone. Hadamards on the third register yield product bits $p(a)+e_3$. Project their syndrome onto $s$, erase the product register by plus postselection, append the hash and turn $a$ into $B_a$. Then $\Delta_e=Ge_3$, $\tau_a=1$, and $\epsilon_e(a)=(-1)^{e_1\cdot v+e_2\cdot w}$.
+* **T.** Decode each raw triple $(v_i+z_i,w_i+z_i,v_i+w_i+z_i)$ to $(v_i,w_i,z_i)$. Project $z$ into $D$ and decode $z=G^{\mathsf T}q$. With $\zeta=e^{i\pi/4}$, the phase before faults is
+$$
+ \tau_a \zeta^{3|z|}(-1)^{z\cdot(v+w+p(a))},\qquad
+ \tau_a=\zeta^{|v|+|w|+|v+w|}.
+$$
+Indeed $z_i$ complements a triple of weight zero or two. Controlled Z gates remove $z\cdot(v+w)$. In $|G^{\mathsf T}q|\bmod8$ the triple condition makes the linear coefficients even and the quadratic ones divisible by four, and kills the higher ones. Hence the second factor is a removable Clifford phase. A raw fault $(e_1,e_2,e_3)$ contributes
+$$
+ (-1)^{(e_1+e_3)\cdot v+(e_2+e_3)\cdot w+(e_1+e_2+e_3)\cdot z}.
+$$
+Hadamards on $q$ followed by projection onto $s$ give $\Delta_e=G(e_1+e_2+e_3)$ with common scalar $2^{(r-3k)/2}$. Append the hash and turn $a$ into $B_a$. The surviving sign is $\epsilon_e(a)$. The phase $\tau_a$ will be removed only as a scalar when estimating individual columns.
+
+No normalization depends on the fault. In particular a possibly tiny postselection probability has not been used as an error estimate.
+
+## 4. A bound for each column
+
+Fix $a\in\mathcal S_s$. Write $\tau_a^{-1}V|h(a)\rangle=\beta_aB_a+e_a$, with $e_a\perp B_a$. In the ideal contribution $\beta_a=1$, whether or not the hash collides. Distinct faults are orthogonal under the twirl, including orthogonality to the constant for every nonzero fault. Thus
+$$
+ \mathbb E|1-\beta_a|^2\le1/4,\qquad
+ \mathbb E\|e_a\|^2\le 4M2^{-\ell}. \tag{5}
+$$
+For the second bound, each sector has at most $2M$ labels, and each label other than $a$ collides with probability $2^{-\ell}$. For a fixed fault the other Bell vectors are orthogonal. The total squared coefficient weight including the ideal word is at most $\|\psi+(f-\psi)\|^2\le9/4$. More precisely the zero word contributes at most $(9/4)M$ using the smallest sector, and the nonzero words contribute at most $(1/4)2M$. This gives the stated constant. The fault $e=0$ in $f-\psi$ must be combined with the ideal coefficient for this calculation.
+
+Let $P_j$ be the orthogonal projector onto all columns of the first $j$ independent trials and put $P_0=0$. With $D_j=\|(1-P_j)B_a\|^2$, subtracting the new trial column and projecting off the old space gives
+$$
+ D_j\le 2|1-\beta_a|^2D_{j-1}+2\|e_a\|^2.
+$$
+Thus $\mathbb E D_j\le \tfrac12\mathbb E D_{j-1}+8M2^{-\ell}$, by independence from the past. Take $J=2k$, $W=P_JU$, $E=U-W$. Every column of $W$ lies in the joint span, so $W$ uses $N=JR$ preparations. We have
+$$
+ \max_{a\in\mathcal S_s}\mathbb E\|E|a\rangle\|^2
+ \le 2^{-2k}+16M2^{-\ell}=:\theta_k=o(2^{-r/2}). \tag{6}
+$$
+Columns outside $\mathcal S_s$ are zero. No simultaneous high-probability guarantee over columns is needed.
+
+## 5. Multiplying errors
+
+Let $Q$ be a uniform product of the commuting Paulis $Z_i Z_i'$ and $X_i X_i'$ on the two outer legs. These are local across the two sites. They multiply $B_{v,w}$ by all binary characters $(-1)^{p\cdot v+q\cdot w}$ uniformly. Write $D_Q$ for the diagonal matrix of these signs on the column space. Then $QUD_Q=U$. Replacing $W$ by $QWD_Q$ preserves its preparation bound, and $E$ becomes $QED_Q$. Consequently $\mathbb E(E^*E)$ is diagonal, supported on $\mathcal S_s$, with entries at most $\theta_k$. This is a separate randomization from the input twirl.
+
+Take two independent draws $W_1,W_2$ with errors $E_i=U-W_i$. Independence and cyclicity of trace give
+$$
+ \mathbb E\|E_1E_2^*\|_F^2
+ =\operatorname{tr}\big((\mathbb E E_1^*E_1)(\mathbb E E_2^*E_2)\big)
+ \le M\theta_k^2.
+$$
+Set $X=2^r[W_1U^*+(U-W_1)W_2^*]-R_0$. By (A) and (2),
+$$
+ \mathbb E\frac{\|I-X\|_F^2}{d}\le\frac{2^{2r}}d M\theta_k^2=2^r\theta_k^2=o(1).
+$$
+Choose a realization attaining at most the mean. If (3) held on a subsequence, both products in brackets would have a linear saving by Section 2, as would $R_0$. Folding the three terms costs only $O(1)$. This contradicts the planar comparison. We conclude for $m=k$ in the CCZ case and $m=3k$ in the T case that
+$$
+ \liminf\frac{\log\chi_{1/2}(\psi_m)}{m}\ \ge\
+ \frac{(1-b)\rho/2-2L_x(b)}{(m/k)(1+b)}. \tag{7}
+$$
+
+## 6. Arithmetic and finite lengths
+
+Use the following pairs $(a,y_a)$ and parameters. The constants are rational and (1) is strict.
+
+| parameter | CCZ | direct T |
+|---|---:|---:|
+| $x,y_x$ | $(3959,5040)/6409$ | $(836,1323)/1565$ |
+| $u,y_u$ | $(299,180)/349$ | $(663,616)/905$ |
+| $b,y_b$ | $(1679,2400)/2929$ | $(612,1075)/1237$ |
+| $\lambda$ | $338/479$ | $578/1279$ |
+| $I_*$ | $218/703$ | $0.20665$ |
+| $\rho$ | $0.215112$ | $0.159598$ |
+| right side of (7) | $53603867/1968844800$ | $7888789/925979200$ |
+
+For CCZ take the random binary code of LR. The average moment per bit is $(1+2^{-\lambda})/2<(1+0.6131719)/2<2^{-218/703}$. For T use the code constructed in Section 7 below, which depends only on $\lambda$ and the rate of the final random subcode. Take $k$ through multiples of 120. For the simpler direct T bound take multiples of 128, $I_*=0.20570$, $\rho=0.15864$, and use independent $\mathrm{RM}(2,7)$ blocks without punctures. Its moment is checked from the same weight table, and (7) gives $587911/69448440>0.008465$.
+
+In each case a random linear map from $r$ bits into the ambient code sends nonzero inputs to uniform words. The expected sum in (1) is below one for large $k$, so a map attaining at most its mean is injective. The construction of the matched ambient code in the exact note gives the polynomial factor in (1).
+
+For normalized $v$ of positive squared fidelity $F$, average $\lceil4 F^{-j}\rceil$ independent Clifford twirls of $v^{\otimes j}$ divided by $\langle\psi_m,v\rangle^j$ as in LR (S47920). The expected squared error is at most $1/4$ and the rank is at most $\lceil4 F^{-j}\rceil\chi(v)^j$. Taking $j$ to infinity through multiples of the input block length in (7) proves $\log\chi(v)-\log F\ge cm$ with $c$ equal to the exact fraction in the table. Projecting the target onto the line of an approximant at error $\delta<1$ gives $F\ge1-\delta^2$. The strict margins over the rounded exponents absorb the prefactor at fixed error.
+
+## 7. The matched code
+
+The following variant of the punctured construction in S41814 uses an average over all marked sets. Here $m$ denotes the number of inner blocks, $k=120m$, $I_*=0.20665$ and $\lambda=578/1279$.
+
+Let $C=\mathrm{RM}(2,7)$, the evaluations of multilinear polynomials of degree at most two on $\mathbb F_2^7$. Its dimension is $1+7+21=29$. The triple condition holds because a product of three such polynomials has degree at most six, and every monomial of degree at most six has even weight on the seven-dimensional cube.
+
+Take $m$ independent blocks of $C$. In each choose eight positions uniformly without replacement. Pair the $8m$ marked positions by one uniform perfect matching across all blocks. Impose equality within each of the $4m$ pairs, then delete all marked coordinates. The resulting code $H$ has length $120m$. The constrained space before deletion has dimension at least $25m$. Its uniform distribution pushes forward to the uniform distribution on $H$ since deletion is linear. Every deleted pair contributes twice the same bit to a triple overlap. Thus $H$ satisfies the triple condition. No independence or full rank of the punctured columns is required.
+
+Use $q=731072/10^6>2^{-\lambda}$, where $\lambda=578/1279$. Let $A_w$ be the number of words of weight $w$ in $C$, and put
+
+$
+ F(t)=2^{-29}\sum_{w=0}^{128} A_w
+ \sum_{j=0}^8\frac{\binom wj\binom{128-w}{8-j}}{\binom{128}8}\,q^{w-j}t^j.
+$
+
+A term with an impossible $j$ is zero. The coefficient of $t^j$ is the expected weight $q^{\text{retained ones}}$ of a uniform word with the indicator of $j$ marked ones included. The finite certificate below gives
+
+$
+ \frac{16 F(t)}{(1+t^2)^4}< B=\frac{3428}{10^{11}}<2^{-120 I_*}\qquad(t\ge0). \tag{8}
+$
+
+To see how this yields (1), let $N=8m$ and $a_j=[t^j]F(t)^m$. Given $j$ marked ones, the probability that they are a union of matched pairs is zero for odd $j$, and $\binom{N/2}{j/2}/\binom Nj$ for even $j$. Consequently
+
+$
+ \mathbb E_{\rm marks,matching}\mathbb E_{h\in H} q^{|h|}
+ \le 2^{4m}\sum_{j\ {\rm even}}a_j\frac{\binom{N/2}{j/2}}{\binom Nj}.
+$
+
+Indeed, on each fixed realization the uniform average over the constrained space is at most $2^{4m}$ times the average over $C^m$ with the constraint indicator inserted. The bound follows by averaging. For $p=j/N$, the binomial ratio is at most $(N+1)2^{-Nh_2(p)/2}$, by the elementary type bounds for binomial coefficients. Meanwhile $a_j\le F(t)^m/t^j$ for $t>0$. Take $t=\sqrt{p/(1-p)}$, with endpoints interpreted by limits. Then $t^{-j}2^{-Nh_2(p)/2}=(1+t^2)^{-N/2}$. Equation (8) gives an upper bound of $(N+1)^2B^m$ for the double expectation.
+
+Fix an $H$ attaining at most this bound. For a uniform linear map $A:\mathbb F_2^r\to H$, each nonzero input has uniform image. The expectation of $\sum_{v\ne0}2^{-\lambda |Av|}$ is at most $2^r(N+1)^2 B^m$. Choose a map attaining at most the expectation. For large $m$ this is below one, so a nonzero kernel vector is impossible. Its image $D$ has dimension $r$ and satisfies (1).
+
+### Checking the finite inequality
+
+The weight distribution of $C$ is
+
+| $w$ | 0 | 32 | 48 | 56 | 64 | 72 | 80 | 96 | 128 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| $A_w$ | 1 | 10668 | 5291328 | 112881664 | 300503590 | 112881664 | 5291328 | 10668 | 1 |
+
+For a quadratic with alternating polar matrix of rank $h$, squaring its Walsh sum and summing over differences shows that each sum is zero or has magnitude $2^{7-h/2}$. Indeed the inner character sum vanishes off the radical. On the radical the remaining phase is linear, so exactly $2^h$ linear terms contribute a nonzero sum. The two constants give opposite signs. Bordering a $d$-dimensional alternating matrix of rank $h$ by a column and its transpose gives $2^h$ choices preserving rank and $2^d-2^h$ raising it by two, by reduction to symplectic normal form. This gives the table without enumerating $2^{29}$ words.
+
+The accompanying [verify.py](verify.py) checks the table, all rational parameters and (8). For the latter, put $P(t)=B(1+t^2)^4-16F(t)$ and substitute $t=z/(1-z)$. The Bernstein coefficients of $(1-z)^8P(z/(1-z))$ on $[0,1]$ are $[t^j]P(t)/\binom8j$. Exact bisection gives five intervals with strictly positive Bernstein coefficients. Bernstein basis functions are nonnegative and sum to one. The comparisons with fractional powers of two use integer powers only.
+
+## Reproduction
+
+From the research repository root run
+
+~~~sh
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47922-two-sided/verify.py
+~~~
+
+The verifier checks all finite numerical inequalities, the binary phase calculation on every three-bit fault, a small compressed syndrome example, and the character identity for error Gram matrices. The finite checks do not verify the asymptotic proof or S47912.
+
+## Scope and provenance
+
+This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7 and S47925 in Section 6. S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
+
+For comparison I checked [Liu–Zhou on approximate rank](https://hexagonmath.org/pdf/2612.01733v1), [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1), [Labib–Russo](https://arxiv.org/abs/2612.22763) and the ledger through S47921 for fixed-error rank. The exact-rank lower exponent in the [Liu–Zhou appendix](https://arxiv.org/abs/2612.02236) remains stronger at zero error.

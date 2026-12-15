@@ -1,0 +1,215 @@
+"""Exact checks for two-sided reconstruction and the exponent certificates.
+
+Call from the repository root via scripts/run_capped.py. No dependencies.
+"""
+from fractions import Fraction as Q
+from itertools import product
+from collections import Counter
+from math import comb
+
+
+def require(ok, message):
+    if not ok:
+        raise ArithmeticError(message)
+
+
+def rm27():
+    """Enumerate binary alternating forms by rank, then their affine shifts."""
+    counts = {0: 1}
+    for d in range(7):
+        new = Counter()
+        for r, n in counts.items():
+            new[r] += n * (1 << r)
+            new[r + 2] += n * ((1 << d) - (1 << r))
+        counts = {r: n for r, n in new.items() if n}
+    weights = Counter()
+    for r, n in counts.items():
+        bias = 1 << (7 - r // 2)
+        for sign in (-1, 1):
+            weights[(128 + sign*bias)//2] += n * (1 << r)
+        weights[64] += 2 * n * (128 - (1 << r))
+    require(sum(weights.values()) == 2**29, "RM dimension")
+    require(all(w % 8 == 0 for w in weights), "8-divisibility")
+    require(min(w for w in weights if w) == 32, "minimum distance")
+    return weights
+
+
+def enumerator(weights, q):
+    # j = number of ones among the 8 uniformly punctured coordinates.
+    return [sum(n * comb(w, j) * comb(128-w, 8-j) * q**(w-j)
+                for w, n in weights.items() if j <= w <= 120+j)
+            / (2**29 * comb(128, 8)) for j in range(9)]
+
+
+def positive_unit_interval(coeff, depth=0):
+    """Bernstein subdivision at 1/2. Input is in the Bernstein basis."""
+    if min(coeff) > 0:
+        return 1
+    require(depth < 20, "failed positivity certificate")
+    left, right = [], []
+    while coeff:
+        left.append(coeff[0])
+        right.append(coeff[-1])
+        coeff = [(a+b)/2 for a,b in zip(coeff, coeff[1:])]
+    return (positive_unit_interval(left, depth+1)
+            + positive_unit_interval(right[::-1], depth+1))
+
+
+def verify_matching():
+    q = Q(731072, 10**6)
+    require(q**1279 * 2**578 > 1, "q upper bound")
+    weights = rm27()
+    require(weights == {0: 1, 32: 10668, 48: 5291328, 56: 112881664,
+                        64: 300503590, 72: 112881664, 80: 5291328,
+                        96: 10668, 128: 1}, "weight table")
+    print("Weight counts", sorted(weights.items()))
+    f = enumerator(weights, q)
+    # Certify 16 F(t)/(1+t^2)^4 < B for every t >= 0.
+    B = Q(3428,10**11)
+    # Coefficients of B(1+t^2)^4 - 16 F(t) in the power basis.
+    p = [(B*comb(4,j//2) if j%2 == 0 else 0) - 16*f[j] for j in range(9)]
+    # t = z/(1-z). Multiply by (1-z)^8 and express in Bernstein form.
+    leaves = positive_unit_interval([p[j]/comb(8,j) for j in range(9)])
+    print("Positive Bernstein intervals", leaves)
+    I = Q(20665,100000)
+    c = 120*I
+    require(B**c.denominator * 2**c.numerator < 1, "moment bound")
+
+
+def check_encoding():
+    # Equations are tested as integer exponents modulo 8. Each of the eight
+    # Z faults on a single triple must produce exactly the stated sign.
+    triples = list(product(range(2), repeat=3))
+    for x,y,z in triples:
+        p = (x,y,x^y)
+        a = tuple(u^z for u in p)
+        require(sum(a)%2 == z, "decode z")
+        for f,g,h in triples:
+            raw = sum(a) + 4*(f*a[0]+g*a[1]+h*a[2])
+            after_cz = raw - 4*z*(x+y)
+            shift = (f^h)*x + (g^h)*y + (f^g^h)*z
+            require((after_cz - sum(p) - 3*z - 4*x*y*z - 4*shift)%8 == 0,
+                    "phase with fault")
+    # Direct unnormalized Fourier sum for all compressed shifts, including
+    # unequal physical bit patterns with equal syndromes, and all data.
+    rows = (0b111100, 0b001111)
+    words = [0, rows[0], rows[1], rows[0]^rows[1]]
+    require(all((d&e&f).bit_count()%2 == 0
+                for d,e,f in product(words,repeat=3)), "triple condition")
+    for mask,word in enumerate(words):
+        phase = (12*(mask&1)+12*(mask>>1)-12*(mask&1)*(mask>>1))
+        require((3*word.bit_count() - phase)%8 == 0, "Clifford correction")
+    def syndrome(a):
+        return sum(((a&g).bit_count()%2)<<i for i,g in enumerate(rows))
+    for a in range(64):
+        for s in range(4):
+            acc = sum((-1)**((z&a).bit_count()+(s&v).bit_count())
+                      for v,z in enumerate(words))
+            require(acc == 4*(syndrome(a) == s), "Fourier filter")
+    print("All single-triple fault phases and a six-pair syndrome circuit passed")
+
+
+def params(name, x, u, b, I, rho, per_pair, bound):
+    for a, y in [x,u,b]:
+        require(0<a<1 and y>0 and a*a+y*y==1, "circle")
+    x,yx = x
+    u,yu = u
+    b,yb = b
+    lam = 2*(1-yu)/(u+yu)
+    require(0 < lam < 1, "decay range")
+    slack = I-rho-2*(1-x*u-yx*yu)/(u+yu)
+    require(rho>0 and slack>0, "transport margin")
+    c = ((1-b)*rho/2-2*(1-x*b-yx*yb))/(per_pair*(1+b))
+    require(c > bound, "exponent")
+    expected = {"CCZ": Q(53603867,1968844800), "T, ordinary RM": Q(587911,69448440),
+                "T, matched RM": Q(7888789,925979200)}
+    require(c == expected[name], "exact exponent")
+    print(name, "lambda", lam, "slack", slack, "c", c, float(c))
+    return lam
+
+
+def moment(lam, q, counts, n, I):
+    require(q**lam.denominator * 2**lam.numerator > 1, "q > 2^-lambda")
+    raw = sum(num*q**w for w,num in counts.items())/sum(counts.values())
+    p = n*I
+    require(raw**p.denominator * 2**p.numerator < 1, "moment")
+
+
+def certificate():
+    verify_matching()
+    check_encoding()
+    x = Q(3959,6409), Q(5040,6409)
+    u = Q(299,349), Q(180,349)
+    b = Q(1679,2929), Q(2400,2929)
+    I = Q(218,703)
+    lam = params("CCZ",x,u,b,I,Q(215112,10**6),1,Q(27226,10**6))
+    require(lam == Q(338,479), "CCZ lambda")
+    moment(lam,Q(6131719,10**7),{0:1,1:1},1,I)
+    x = Q(836,1565), Q(1323,1565)
+    u = Q(663,905), Q(616,905)
+    b = Q(612,1237), Q(1075,1237)
+    I = Q(2057,10000)
+    lam = params("T, ordinary RM",x,u,b,I,Q(15864,10**5),3,Q(8465,10**6))
+    require(lam == Q(578,1279), "ordinary RM lambda")
+    moment(lam,Q(731072,10**6),rm27(),128,I)
+    lam = params("T, matched RM",x,u,b,Q(20665,10**5),Q(159598,10**6),3,Q(8519,10**6))
+    require(lam == Q(578,1279), "matched RM lambda")
+    require(Q(8519,10**6) > Q(561,162500), "comparison")
+
+
+def multiply(a,b):
+    return [[sum(x*y for x,y in zip(row,col)) for col in zip(*b)] for row in a]
+
+
+def dagger(x):
+    return [[z.conjugate() for z in c] for c in zip(*x)]
+
+
+def subtract(a,b):
+    return [[x-y for x,y in zip(r,s)] for r,s in zip(a,b)]
+
+
+def norm2(x):
+    return sum(a.real*a.real+a.imag*a.imag for row in x for a in row)
+
+
+def sign(z):
+    return (-1)**z.bit_count()
+
+
+def test_twirl():
+    # Complex Gaussian integer matrices, small enough for all arithmetic
+    # in Python's double-precision complex representation to be exact.
+    for k in (1,2,3):
+        n = 4**k
+        S = [a for a in range(n) if ((a>>k)&a).bit_count()%2 == 1]
+        assert S
+        a = [[complex((i+3*j)%5-2, (i*j+4)%7-3)
+              for j in S] for i in range(n)]
+        b = [[complex((3*i+j)%9-4, (i+j)%3-1)
+              for j in S] for i in range(n)]
+        # Work with the error Gram matrices to reduce the runtime.
+        ga,gb = multiply(dagger(a),a), multiply(dagger(b),b)
+        want = sum(ga[i][i]*gb[i][i] for i in range(len(S)))
+        got = sum(sign(c&(i^j))*ga[s][t]*gb[t][s]
+                  for s,i in enumerate(S) for t,j in enumerate(S)
+                  for c in range(n))
+        require(got == n*want, "Gram expectation")
+        if k <= 2:
+            total = 0
+            for c in range(n):
+                ac = [[z*sign(c&j) for z,j in zip(r,S)] for r in a]
+                total += norm2(multiply(ac, dagger(b)))
+            require(total == n*want, "Frobenius expectation")
+    # The Bell sign realization must be local on the two output legs.
+    for v,w,p,q,j in product(range(4),repeat=5):
+        # Z^p X^q on both legs maps |j,j+v> to |j+q,j+q+v>
+        out = sign(w&j)*sign(p&(j^q))*sign(p&(j^q^v))
+        require(out == sign(p&v)*sign(q&w)*sign(w&(j^q)), "Bell sign")
+    print("Two-sided complex Gram identity and local Bell signs passed")
+
+
+if __name__ == "__main__":
+    certificate()
+    test_twirl()
+    print("PASS")
