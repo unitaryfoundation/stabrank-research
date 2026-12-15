@@ -488,6 +488,74 @@ def rotated():
     print("Exponent for display only",log2(cost)/96)
 
 
+
+# The two-block certificate. Pairs in this table are 8*z and 8*f(z).
+TWO_BLOCK_RULE = {
+    (-16, 0): (24, 0), (-8, -8): (0, 0), (-8, 0): (0, 16),
+    (-8, 8): (8, 0), (-4, 0): (12, -12), (-2, 0): (10, -10),
+    (0, -16): (48, 0), (0, -8): (16, 0), (0, -4): (0, 0),
+    (0, -2): (-8, 0), (0, 2): (-6, 6), (0, 4): (4, 0),
+    (0, 16): (-8, 0), (0, 32): (-24, 0), (1, -1): (-10, 0),
+    (2, -2): (-12, 0), (2, 0): (-12, 0), (4, -4): (8, 0),
+    (4, 0): (0, 4), (16, 0): (0, -8), (16, 16): (-24, 0),
+    (32, 0): (0, -48), (32, 32): (-80, 0),
+}
+
+
+def rule16(x, y):
+    # Input and output scaled by 16, so every pair is integral.
+    a = 16-x-y
+    if x % 2 == y % 2 == 0 and (x//2, y//2) in TWO_BLOCK_RULE:
+        u, v = TWO_BLOCK_RULE[x//2, y//2]
+        return 2*u, 2*v
+    return a, (a if y == 0 else -a)
+
+
+def block_histogram():
+    # Start at 256. Multipliers 1 and (1 +/- i)/2.
+    hist = Counter({(4096, 0): 1})
+    for _ in range(24):
+        nxt = Counter()
+        for (x, y), n in hist.items():
+            check((x+y) % 2 == 0, "exact integer update")
+            nxt[x, y] += n
+            nxt[(x-y)//2, (y+x)//2] += n
+            nxt[(x+y)//2, (y-x)//2] += n
+        hist = nxt
+    check(sum(hist.values()) == 3**24, "all first-block words")
+    check(all((2*r, 2*s) in hist for r, s in TWO_BLOCK_RULE), "rule support")
+    return hist
+
+
+def branch_cost(k):
+    a, b = 1, 0
+    for _ in range(k):
+        a, b = 2*a+b, a+b
+    return a+b
+
+
+def coupled():
+    hist = block_histogram()
+    nonzero = zeros = 0
+    for (x, y), n in hist.items():
+        p, q = rule16(x, y)
+        check(p*q == 0 or abs(p) == abs(q), "fourth-root pairing")
+        if p or q:
+            nonzero += n
+        for (u, v), m in hist.items():
+            a, b = rule16(u, v)
+            if x*(u+v) + y*(u-v) + p*u+q*v + x*a+y*b == 16**2:
+                zeros += n*m
+    check(nonzero == 227401769313, "nonzero corrections per side")
+    check(zeros == 21066482063432995112704, "two-block cancellations")
+    check(branch_cost(48) == 135301852344706746049, "long correction")
+    cost = 3**48 - zeros + 2*nonzero*branch_cost(24) + branch_cost(48)
+    check(cost == 64559542556453036356356, "C194 cost")
+    check(cost**156250 < 2**11839539, "exponent < 0.3946513")
+    print("Coupled blocks, groups", len(hist), "cancelled words", zeros)
+    print("C194 <=", cost, "exponent for display only", log2(cost)/192)
+
+
 if __name__ == "__main__":
     local()
     small_example()
@@ -499,4 +567,5 @@ if __name__ == "__main__":
     adaptive()
     masked()
     rotated()
+    coupled()
     print("PASS")

@@ -1,6 +1,6 @@
 # A smaller exact upper bound from a magic cat decomposition
 
-**Proposed proof, 15 December 2026.** **$c_T<0.3949505$** follows from [Section 11](#11-eight-sets-and-their-rotations). For the shortest route, read the first two identities in Section 1, then go straight to Sections 8–11. Section 9 already gives $c_T<0.394965$ without a mask search. The earlier constructions give weaker bounds and explain how the cancellation was found.
+**Proposed proof, 15 December 2026.** **$c_T<0.3946513$** follows from [Section 12](#12-coupling-two-paths). For the shortest route read the first two identities in Section 1, then Sections 8, 9 and 12. Section 9 already gives $c_T<0.394965$ without a search. The earlier constructions give weaker bounds and explain how the cancellation was found.
 
 The construction uses the six-qubit decomposition of [Qassim, Pashayan and Gosset](https://arxiv.org/abs/2106.07740) (QPG). It saves 682,417,152 terms out of $3^{27}$ in their expansion of the magic cat on 110 qubits. In particular,
 $$
@@ -493,3 +493,70 @@ $$
  \end{aligned} \tag{16}
 $$
 For the strict bound one has $R_*^{62500}<2^{3\cdot789901}$.
+
+## 12. Coupling two paths
+
+Use a path with 48 sites and split its words into two blocks of 24. A single correction for a whole block cancels about one word in eight. We can do better by choosing the correction on each block according to the word on the other block. Counting the resulting cancellations gives
+$$
+ \chi(C_{194})\le 64559542556453036356356=:R_{48},\qquad
+ c_T\le\frac{\log_2 R_{48}}{192}=0.39465129397814\ldots<0.3946513.
+$$
+This construction starts from Sections 8 and 9. It uses no masks.
+
+### 12.1. The coefficient of a word
+
+For $n$ sites let $H^{(n)}=H_+\otimes H_-\otimes H_+\otimes\cdots$. Denote the cost from Section 9 by $P_n=f_n+g_n$. The contribution from
+$$
+ \mu H^{(n)}+\bar\mu J_nH^{(n)}
+$$
+after the internal joins costs at most $P_n$ whenever $\mu\ne0$ and $\bar\mu/\mu\in\{1,-1,i,-i\}$. In the pairing argument, this ratio just multiplies the fourth root on the control. If $\mu=0$ the cost is zero.
+
+For each 24-letter word $t$, let $a_t$ and $h_t$ be its coefficients in the products of $C_6$ and $H^{(24)}$, respectively. Identify complex numbers with pairs of real coordinates and define
+$$
+ z(t)=2^{-16}h_t/a_t.
+$$
+Start at 256 and multiply for each letter by one of $1,(1+i)/2,(1-i)/2$. These are the normalized ratios, with the last two interchanged between orientations. A vector $(p,q)$ is allowed if $pq=0$ or $|p|=|q|$. With $\mu=2^{-17}(p-iq)$ the coefficient of the correction on $t$, divided by $a_t$, is
+$$
+ 2\operatorname{Re}(\mu h_t/a_t)=(p,q)\cdot z(t).
+$$
+The allowed directions are exactly the ones for which the pairing above works, including zero.
+
+### 12.2. Three kinds of correction
+
+Write $z=(x,y)=z(t)$ and $w=(u,v)=z(s)$ for the two words. Use a function $f$ taking values in the allowed directions. Subtract the following contributions. We describe each coefficient divided by $a_t a_s$.
+
+1. One correction on all 48 sites, with $\mu=2^{-33}(1-i)$, gives $\operatorname{Re}((1-i)zw)=x(u+v)+y(u-v)$. This costs $P_{48}$ because the first block has even length, so the concatenation is still alternating.
+2. For each fixed first word $t$, keep that product of stabilizers with coefficient $a_t$ and use the 24-site correction with direction $f(z)$ on the second block. This gives $f(z)\cdot w$ and costs $P_{24}$ per word with $f(z)\ne0$.
+3. Reverse the two blocks for $z\cdot f(w)$ at the same total cost as in item 2.
+
+All these coefficient comparisons take place in the formal word expansion before joining. In items 2 and 3 one may perform the internal joins of the corrected block before the joining bra at the cut. This is why Section 9 applies even with a fixed word on the other side. Each remaining original word costs at most one. No independence of the joined states is needed.
+
+### 12.3. The rule and the count
+
+Put $a=1-x-y$. The default is $f(x,y)=(a,a)$ for $y=0$ and $(a,-a)$ otherwise. The table lists all exceptions. Both the keys and the values in this table are multiplied by eight.
+
+| $8z$ | $8f(z)$ | $8z$ | $8f(z)$ | $8z$ | $8f(z)$ |
+|---|---|---|---|---|---|
+| $(-16,0)$ | $(24,0)$ | $(0,-4)$ | $(0,0)$ | $(2,0)$ | $(-12,0)$ |
+| $(-8,-8)$ | $(0,0)$ | $(0,-2)$ | $(-8,0)$ | $(4,-4)$ | $(8,0)$ |
+| $(-8,0)$ | $(0,16)$ | $(0,2)$ | $(-6,6)$ | $(4,0)$ | $(0,4)$ |
+| $(-8,8)$ | $(8,0)$ | $(0,4)$ | $(4,0)$ | $(16,0)$ | $(0,-8)$ |
+| $(-4,0)$ | $(12,-12)$ | $(0,16)$ | $(-8,0)$ | $(16,16)$ | $(-24,0)$ |
+| $(-2,0)$ | $(10,-10)$ | $(0,32)$ | $(-24,0)$ | $(32,0)$ | $(0,-48)$ |
+| $(0,-16)$ | $(48,0)$ | $(1,-1)$ | $(-10,0)$ | $(32,32)$ | $(-80,0)$ |
+| $(0,-8)$ | $(16,0)$ | $(2,-2)$ | $(-12,0)$ | | |
+
+For reproducibility, we found the table by alternating between the blocks. Holding the choices on one side fixed, each label on the other side can try all four directions. Each word pair either determines a scalar on that direction, works for every scalar or never works. Sum the multiplicities at each candidate scalar and charge $P_{24}$ for a nonzero choice. The proof uses only the displayed choices.
+
+Compute the multiplicities $m_z$ by the three multipliers in Section 12.1, counting equal labels together. Then
+$$
+ L=\sum_{f(z)\ne0}m_z=227401769313,\qquad
+ N=\sum_{z,w}m_zm_w\,\mathbf1[x(u+v)+y(u-v)+f(z)\cdot w+z\cdot f(w)=1]
+  =21066482063432995112704 .
+$$
+We obtain
+$$
+ R_{48}=3^{48}-N+2L P_{24}+P_{48},
+ \quad P_{24}=12586269025,\quad P_{48}=135301852344706746049 .
+$$
+The same joins as in Section 8.3 now give $C_{192m+2}$ at cost $R_{48}^m$. The verifier scales every label by 16 to use integer operations and checks $R_{48}^{156250}<2^{11839539}$.
