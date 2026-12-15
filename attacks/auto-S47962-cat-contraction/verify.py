@@ -6,6 +6,7 @@ of a coefficient moved to the other side of an equality. The small amplitude
 examples only use Gaussian dyadics with fewer than 53 bits of precision.
 """
 from collections import Counter
+from fractions import Fraction as Q
 from itertools import product
 from math import comb, log2, prod
 
@@ -239,10 +240,76 @@ def grouped():
     print("Grouped exponent for display only", log2(1458+H**0.2)/28)
 
 
+
+def square_cost(h):
+    # i^(r+s) = -1 + v_r + v_s + e_rs
+    u = (0, 1+1j, 0, 1-1j)
+    counts = histogram(h)
+    e_cost = 0
+    for r,s in product(range(4), repeat=2):
+        remainder = ROOTS[(r+s) % 4] + 1 - u[r] - u[s]
+        for c in (u[r],u[s],remainder):
+            check(not c or c.conjugate()/c in ROOTS, "fourth root")
+        if remainder:
+            e_cost += counts[r]*counts[s]
+    return 2**(2*h) + 2*(counts[1]+counts[3])*2**h + e_cost
+
+
+def path_count(k, p, diagonal):
+    # 2^k times the correction coefficient is 2^(p/2-1)(1+i) or 2^(p/2-1).
+    x = 2**(p//2)
+    products = Counter({(1,0): 1})
+    for _ in range(k):
+        new = Counter()
+        for (a,b), c in products.items():
+            new[a,b] += c
+            new[a-b,a+b] += c
+            new[a+b,b-a] += c
+        products = new
+    check(sum(products.values()) == 3**k, "path type count")
+    c1 = sum(v for (a,b), v in products.items()
+             if a*a+b*b == x*(a+diagonal*b))
+    wanted = [(p,0),(p,2),(p+1,1)] if diagonal else [(p,0),(p-1,1),(p-1,7)]
+    c2 = sum(comb(k,h)*comb(h,j) for h,d in wanted
+             for j in range(h+1) if (2*j-h) % 8 == d)
+    check(c1 == c2, "path zeros")
+    return c1
+
+
+def paths():
+    tables = {2*h:square_cost(h) for h in (4,5,6)}
+    check(tables == {8:4777,10:38235,12:316045}, "improved phase costs")
+    tables[36] = tables[12]**3
+    def price(k, n, p, diagonal):
+        count = path_count(k, p, diagonal)
+        correction = 2**(k//2+n)*tables[k//2]
+        return Q(3**k - count + correction, 3**k)
+    # The first entry is the empty run. Units are 10^-8.
+    a = [Q(t,10**8) for t in [100000000,99722729,96929755,94464679,
+                              90501707,88372682,88319051]]
+    beta = Q(98966930,10**8)
+    for j,n,p,d in [(1,18,48,1),(2,3,16,1),(3,2,16,1),
+                    (4,1,12,0),(5,1,14,0),(6,1,16,1)]:
+        check(price(4*j*n,n,p,d) <= a[j]**n, "path factor")
+    check(price(20,2,14,0) <= a[2]*a[3]*beta, "two and three")
+    a.extend([a[3]*a[4], a[4]*a[4]])
+    rate = Q(996115,10**6)
+    for t in (2,3):
+        v = [w*(beta if j==t else 1) for j,w in enumerate(a)]
+        z = 1/(3*rate)
+        series = 2*(sum(w*z**(j+1) for j,w in enumerate(v[:8]))
+                    + v[8]*z**9/(1-z))
+        print("Sum for discounted length", t, float(series))
+        check(series < 1, "path series")
+    check((3**5*rate)**1250 < 2**9899, "path exponent < 0.39596")
+    print("Path exponent for display only", log2(3**5*float(rate))/20)
+
+
 if __name__ == "__main__":
     local()
     small_example()
     certificate()
     conjugate_trick()
     grouped()
+    paths()
     print("PASS")

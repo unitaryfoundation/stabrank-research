@@ -1,6 +1,6 @@
 # A smaller exact upper bound from a magic cat decomposition
 
-**Proposed proof, 15 December 2026.** The strongest estimate in this note is in [Section 6](#6-a-stronger-bound-from-five-copies). It gives **$c_T<0.396$** by decomposing several 30-qubit cats together. The shorter argument below already gives a strict improvement.
+**Proposed proof, 15 December 2026.** The strongest estimate is **$c_T<0.39596$** in [Section 7](#7-a-path-of-centers). It uses a path of six-qubit cats, with four more cats attached at each vertex. [Section 6](#6-a-stronger-bound-from-five-copies) already gives $c_T<0.396$ with just one center per cat. The shorter argument below already gives a strict improvement.
 
 The construction uses the six-qubit decomposition of [Qassim, Pashayan and Gosset](https://arxiv.org/abs/2106.07740) (QPG). It saves 682,417,152 terms out of $3^{27}$ in their expansion of the magic cat on 110 qubits. In particular,
 $$
@@ -110,68 +110,68 @@ Iterate on each residue class modulo 108. Since $7\,624\,915\,067\,835<3^{27}$, 
 ## 6. A stronger bound from five copies
 
 We can make the saving larger by handling several copies of the same term together. We will prove
-$
+$$
  \boxed{\displaystyle c_T\le
  \frac{\log_2(1458+(191\,163\,085\,434\,553)^{1/5})}{28}
  =0.39598693759285\ldots < 0.396.}
-$
+$$
 Only the identities in Sections 1–3 are needed from the first argument.
 
 Take **one** $C_6$ in the center and attach six fresh $C_6$ leaves to get $C_{30}$. Expanding only the center gives three branches. The $B$ and $K$ branches cost at most $2\cdot3^6=1458$ terms together. By Section 2 the $A$ branch, up to a scalar and a Clifford isometry, is
-$
+$$
  F=|0\rangle g^{\otimes6}-i|1\rangle\bar g^{\otimes6}.
-$
+$$
 We claim $\chi(F^{\otimes5})\le H=191\,163\,085\,434\,553$. The following two steps give the saving.
 
 ### 6.1 Cancel three classes of words at once
 
 There are 30 leaf positions in five groups of six. Use $a,b,d,s_j$ from Sections 2–3. For a word $t$ of length 30 put
-$
+$$
  D_z(t)=\prod_{j=1}^5 \prod_{p\text{ in group }j} d_{t_p}^{z_j},\qquad
  R_t=\sum_{z\in\{0,1\}^5}(-i)^{|z|}D_z(t)|z\rangle .
-$
+$$
 Here $R_t$ is a product of five one-qubit stabilizers and $F^{\otimes5}=\sum_t a_t R_t\otimes s_t$. Let $d_t=D_{1^5}(t)$. In **each** group take coefficients $b$ on the first three positions and $b/d$ on the last three. Let $h_t$ be their product on $t$. Set
-$
+$$
  \mu=2^{-21}(1+i),\qquad
  f_t=\mu h_t+\bar\mu\,\bar h_t/d_t,\qquad
  Y=\sum_t f_t R_t\otimes s_t .
-$
+$$
 Then
-$
+$$
  F^{\otimes5}=Y+\sum_t(a_t-f_t)R_t\otimes s_t. \tag{5}
-$
+$$
 We count the vanishing coefficients before bounding the cost of $Y$.
 
 Let $Z=a_t/h_t$. Since $d_t=\bar a_t/a_t$, equality $a_t=f_t$ means
-$
+$$
  1=\frac{\mu}{Z}+\frac{\bar\mu}{\bar Z}.
-$
+$$
 As in Section 4, $2^{30} Z$ is a product of 30 choices from $1,1+i,1-i$, with every ordered choice occurring once. Write $p$ for the number of non-unit choices and $j$ for the number of $1+i$ choices. Put $D=2j-p\bmod 8$. Thus $Z=2^{p/2-30}\zeta^D$. Substitution shows that cancellation is equivalent to
-$
+$$
  2^{p/2-10}=\cos(D\pi/4)+\sin(D\pi/4).
-$
+$$
 The only possible pairs $(p,D)$ are $(20,0),(20,2),(21,1)$. Together they cancel
-$
+$$
  N=\sum_{(p,D)}\binom{30}p\sum_{\substack{0\le j\le p\\2j-p\equiv D\bmod 8}}\binom pj
  =23\,276\,016\,192\,000
-$
+$$
 words. The second term in (5) therefore costs at most $3^{30}-N$.
 
 ### 6.2 Pair the two corrections on complementary bit strings
 
 For a fixed $z$ write $P_z=\sum_t h_t D_z(t)s_t$. With $\bar z=1^5-z$ for the complementary bit string, the equality $\overline{D_{\bar z}(t)}=D_z(t)/d_t$ gives
-$
+$$
  Y=\sum_z\left(
  \mu(-i)^{|z|}|z\rangle P_z+
  \bar\mu(-i)^{|\bar z|}|\bar z\rangle \overline{P_z}
  \right). \tag{6}
-$
+$$
 This is a sum over all 32 choices of $z$. The second term in each pair comes from the second summand of $f_t$ after changing the index from $z$ to $\bar z$.
 
 We will use decompositions of $P_z$ into **real** stabilizers with coefficients $c$ satisfying $\bar c/c\in\{1,i,-1,-i\}$ for each nonzero $c$. Such a term and its conjugate cost just one stabilizer in (6). Indeed the relative phase on $|z\rangle,|\bar z\rangle$ is
-$
+$$
  \frac{\bar\mu}{\mu}(-i)^{|\bar z|-|z|}\frac{\bar c}{c},
-$
+$$
 a fourth root of unity. Two distinct bit strings with equal magnitudes and such a phase give a stabilizer by CNOTs, translations and a phase gate.
 
 In each group, three factors of $P_z$ equal $L(b)$ and the other three equal either $L(bd)$ or $L(b/d)$. Section 3 handles the fifteen $L(b)$ factors with $2^{15}$ real terms. For the other fifteen we give an explicit bound of $8\,151\,979$ terms with the required phases.
@@ -179,12 +179,12 @@ In each group, three factors of $P_z$ equal $L(b)$ and the other three equal eit
 ### 6.3 A fifteen-factor calculation
 
 Split the fifteen positions into seven and eight in any fixed order. After taking out the real factors $b_{t_p}$, each letter contributes one of $1,i,-i$, all three exactly once in some order. If their products in the two groups are $i^r$ and $i^s$, respectively, with $r,s\in\{0,1,2,3\}$, write
-$
+$$
  i^{r+s}=u_r+v_s+e_{rs},\qquad
  u=(-1,i,-1,-i),\quad v=(0,1+i,0,1-i).
-$
+$$
 By subtraction,
-$
+$$
  (e_{rs})=
  \begin{pmatrix}
  2&0&0&0\\
@@ -192,11 +192,11 @@ $
  0&-2i&2&2i\\
  0&0&2i&-2+2i
  \end{pmatrix}.
-$
+$$
 All nonzero entries of $u,v,e$ are real, imaginary, or on a diagonal of the complex plane. They have the required ratio to their conjugate. The numbers of words giving each product in the two groups are
-$
+$$
  M=(547,547,546,547),\qquad Q=(1641,1640,1640,1640),
-$
+$$
 by convolution modulo four of the exponents $0,1,3$.
 
 * For $u_r$, enumerate the first seven letters. Sum the other eight using $L(b)^{\otimes8}$, at cost $3^7 2^8=559\,872$.
@@ -204,25 +204,115 @@ by convolution modulo four of the exponents $0,1,3$.
 * For $e_{rs}$, enumerate the individual words with nonzero entry. This costs $\sum_{e_{rs}\ne0} M_r Q_s=7\,172\,267$.
 
 All omitted coefficients $b_{t_p}$ are real, as are the two terms of (3). The total is $8\,151\,979$. Equations (5) and (6) now give
-$
+$$
  \chi(F^{\otimes5})\le 3^{30}-N+2^5\,2^{15}\cdot8\,151\,979
  = 191\,163\,085\,434\,553=H . \tag{7}
-$
+$$
 
 ### 6.4 Passing to the exponent
 
 Expand $C_{30}^{\otimes n}$ by the choice of the central term in each copy. If the $A$ branch occurs $j$ times, handle it in groups of five by (7). Use the original $3^6$ terms for each of at most four remaining $A$ branches. Summing over the other two branches gives
-$
+$$
  \chi(C_{30}^{\otimes n})\le
  (3^6)^4\sum_{j=0}^n\binom nj1458^{n-j} H^{j/5}
  =(3^6)^4(1458+H^{1/5})^n .
-$
+$$
 One may contract these $n$ cats successively into one copy of $T$ as in Section 5. Even if a stabilizer in the joint decomposition is entangled across copies, all the contractions together take a stabilizer to a scaled stabilizer or zero. Hence $\chi(T^{\otimes(28n+1)})\le 2\chi(C_{30}^{\otimes n})$. Monotonicity by restriction of the extra bits to zero covers the other lengths. Taking the limit gives the claimed upper exponent. For a short rational comparison use
-$
+$$
  2^5 H < 1437^5,\qquad
  4353^{125}<2^{1511}.
-$
+$$
 These imply $1458+H^{1/5}<4353/2<2^{1386/125}=2^{28\cdot0.396}$.
+
+## 7. A path of centers
+
+In Section 6, one center controlled six leaves. A chain of centers allows long runs of the same summand to share a single bit. A run of two centers and a run of three centers also admit a cheaper joint expansion. The bound will be
+$$
+ c_T\le\frac{\log_2(3^5\lambda)}{20}
+ =0.39595983588152\ldots,\qquad \lambda=\frac{996115}{10^6}. \tag{8}
+$$
+
+### 7.1 Groups of different sizes
+
+Write $F_m=|0\rangle g^{\otimes m}-i|1\rangle\bar g^{\otimes m}$. Changing the relative phase $-i$ to any fourth root is a Clifford operation. Consider $n$ groups with even sizes $m_1,\ldots,m_n$ and $k=\sum m_j$. Use the same $R_t,D_z(t),h_t$ as in Section 6, with $n$ bits and $k$ letters. In each group use $b$ on the first half and $b/d$ on the second half. Again $2^k Z=2^k a_t/h_t$ runs through products of $k$ factors in $\{1,1+i,1-i\}$. Equations (5) and (6) apply unchanged.
+
+Let $p$ be even. We use two choices for $\mu$, specified by the second column. Write $2^k Z=2^{h/2}\zeta^D$.
+
+| choice | $2^k\mu$ | cancelled pairs $(h,D)$ |
+|---|---|---|
+| diagonal | $2^{p/2-1}(1+i)$ | $(p,0),(p,2),(p+1,1)$ |
+| real | $2^{p/2-1}$ | $(p,0),(p-1,1),(p-1,7)$ |
+
+Indeed cancellation requires $2^{(h-p)/2}=\cos(D\pi/4)+e\sin(D\pi/4)$ with $e=1,0$, respectively. For either row put
+$$
+ N=\sum_{(h,D)}\binom{k}{h}\sum_{\substack{0\le j\le h\\2j-h\equiv D\bmod8}}\binom hj.
+$$
+
+To improve Section 6.3, observe that $u_r=-1+v_r$. Thus
+$$
+ i^{r+s}=-1+v_r+v_s+e_{rs}.
+$$
+On two halves of size $a$ with histogram $M$ on each half, the cost is at most
+$$
+ R_{2a}=2^{2a}+2(M_1+M_3)2^a+
+ \sum_{e_{rs}\ne0}M_rM_s .
+$$
+The constant term uses (3) everywhere. In the two $v$ terms enumerate only odd classes on one half and use (3) on the other. The residual table is unchanged. The coefficients still satisfy the fourth-root condition. This gives
+$$
+ R_8=4777,\qquad R_{10}=38235,\qquad R_{12}=316045,\qquad R_{36}=316045^3,
+$$
+where the last entry takes three products of the twelve-factor construction. The same bounds hold for mixtures of $L(bd)$ and $L(b/d)$ since their multipliers have identical histograms. Section 6.2 now gives
+$$
+ \chi\left(\bigotimes_{i=1}^n F_{m_i}\right)
+ \le 3^k-N+2^{n+k/2}R_{k/2}. \tag{9}
+$$
+
+### 7.2 Run costs
+
+Join $M$ copies of $C_6$ in a path. Attach four additional $C_6$ leaves to each center, leaving the two ends of the path open. This is $C_{20M+2}$ by Section 1. Expand just the $M$ centers into $A,B,K$.
+
+Consider a maximal run of $j$ consecutive $A$ terms. The internal contractions require all $j$ bits to agree on $z$. The relative phase from the centers and the $j-1$ path joins is $(-i)^{2j-1}$. Each of the $4j$ leaves has the two slices from Section 2, with an even number of minus signs in total. **Before** connecting either end of the run to its neighbors, its tensor is thus a Clifford image of $F_{4j}$ up to scale. Keep the bit for one end leg, copy it to a fresh zero qubit for the other, add it to the five bits of each leaf and adjust its phase. This also applies at an open end of the path. A center of type $B$ or $K$ with four leaves costs at most $3^4$ for that choice. All later joins are stabilizer contractions.
+
+Measure cost relative to $3^k$ on $k$ leaves. The following rational factors $a_j$ upper-bound the cost per run when batching $n$ runs of length $j$. Specifically the right side of (9) divided by $3^k$ is at most $a_j^n$.
+
+| $j$ | $n$ | $k=4jn$ | $p$ | choice | $a_j$ |
+|---:|---:|---:|---:|---|---:|
+| 1 | 18 | 72 | 48 | diagonal | 0.99722729 |
+| 2 | 3 | 24 | 16 | diagonal | 0.96929755 |
+| 3 | 2 | 24 | 16 | diagonal | 0.94464679 |
+| 4 | 1 | 16 | 12 | real | 0.90501707 |
+| 5 | 1 | 20 | 14 | real | 0.88372682 |
+| 6 | 1 | 24 | 16 | diagonal | 0.88319051 |
+
+For $j=7$ use $a_7=a_3a_4$, and for every $j\ge8$ use $a_j=a_4^2$. To split a run, prepare the groups separately and project their bits onto equality with CNOTs and zero postselection. A phase gate fixes the relative phase. Additional leaves beyond 32 use three terms each as in (2). For $j=7$ keep the group of size 12 in a separate batch from the original length-three runs.
+
+Finally, one length-two run and one length-three run together have $n=2,k=20$. Take $p=14$ and the real choice in (9). Their relative cost is at most
+$$
+ a_2a_3\beta,\qquad \beta=0.98966930 .
+$$
+For a given center expansion with $N_j$ runs of length $j$, pair as many of the two kinds as possible. Use the table on what remains. Unfilled batches cost only a constant factor $C$ independent of $M$, since they have bounded total size and can use (2). The cost of this expansion is bounded by
+$$
+ C\,3^{4M}\left(\prod_{j\ge1}a_j^{N_j}\right)
+ \beta^{\min(N_2,N_3)} . \tag{10}
+$$
+A batch can involve distant parts of the path. This is allowed because we perform all joins between the chosen runs and the rest of the path after decomposing their joint tensor.
+
+### 7.3 Summing all paths
+
+For $t=2,3$ let $w_0=1$ and $w_j=a_j\beta^{[j=t]}$ for $j\ge1$. Write $Z_M^{(t)}$ for the mean of $\prod_j w_j^{N_j}$ over uniform words of length $M$ on $\{A,B,K\}$. Since $\beta^{\min(N_2,N_3)}$ is the larger of the two powers, summing (10) gives
+$$
+ \chi(C_{20M+2})\le C\,3^{5M}\bigl(Z_M^{(2)}+Z_M^{(3)}\bigr).
+$$
+Condition on the first non-$A$ letter or the absence of such a letter. For each $t$, suppressing the superscript,
+$$
+ Z_M=3^{-M}w_M+\sum_{j=0}^{M-1}2\cdot3^{-j-1}w_j Z_{M-j-1},\qquad Z_0=1 .
+$$
+Set $z=1/(3\lambda)$. For both choices, the verifier checks the strict rational inequality
+$$
+ S_t=2\left(\sum_{j=0}^{7} w_j z^{j+1}+
+ \frac{a_4^2 z^9}{1-z}\right)<1 .
+$$
+Induction gives $Z_M\le \lambda^M/(1-S_t)$ because $z^Mw_M\le1$. Thus the entire cat costs $O((3^5\lambda)^M)$. Joining it to a $T$ produces $T^{\otimes(20M+1)}$. The same restriction argument as before proves (8). Finally $(3^5\lambda)^{1250}<2^{9899}$ verifies the strict bound $c_T<0.39596$ using integers.
 
 ## Verification
 
@@ -232,6 +322,6 @@ Run from the repository root
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47962-cat-contraction/verify.py
 ~~~
 
-The verifier checks the six-bit expansion, the contraction phases, the two slices, (3), the two coefficient ratios, the cancellation count and the final integer inequality. It groups words by counts on each half, so it need not store $3^{22}$ terms. A separate calculation checks (4) on all inputs with two leaves. For Section 6 the verifier also checks the two correction formulas on small instances, the histogram calculation, the residual matrix, the phase condition and both integer comparisons.
+The verifier checks the six-bit expansion, the contraction phases, the two slices, (3), the two coefficient ratios, the cancellation count and the final integer inequality. It groups words by counts on each half, so it need not store $3^{22}$ terms. A separate calculation checks (4) on all inputs with two leaves. For Section 6 the verifier also checks the two correction formulas on small instances, the histogram calculation, the residual matrix, the phase condition and both integer comparisons. For Section 7 it checks the revised phase costs, all batches of runs, the mixed pair of runs, both infinite series via their geometric tails and the power comparison for (8).
 
 The baseline is [QPG, Quantum 5, 606 (2021)](https://arxiv.org/abs/2106.07740), S0006 and S0007. I checked the ledger through S47921 and searched for subsequent exact T upper exponents and magic cat decompositions on 15 December 2026. This round reserves S47962–S48001 after the separate fixed-error PR. Its proof is awaiting independent review.
