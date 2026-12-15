@@ -1,6 +1,6 @@
 # A smaller exact upper bound from a magic cat decomposition
 
-**Proposed proof, 15 December 2026.** **$c_T<0.3945875$** follows from [Section 14](#14-pairing-terms-across-copies). The main route consists of the two identities in Section 1 and Sections 8–14. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
+**Proposed proof, 15 December 2026.** **$c_T<0.39458716$ and $c_{\rm sym}<0.3955521$** follow from the two identities in Section 1 and Sections 8–15. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
 
 The construction uses the six-qubit decomposition of [Qassim, Pashayan and Gosset](https://arxiv.org/abs/2106.07740) (QPG). It saves 682,417,152 terms out of $3^{27}$ in their expansion of the magic cat on 110 qubits. In particular,
 $$
@@ -713,3 +713,99 @@ $$
   c_T\le \frac{\log_2 B'}{192}=0.3945872671543\ldots .
 $$
 Indeed, the path of $l$ blocks gives $C_{192l+2}$ at cost at most a fixed constant times $(B')^l$ by Section 14.1. Use the final contraction with $T$ as before. The verifier checks $(B')^{1250}<2^{94701}$ by integer arithmetic.
+
+## 15. A smaller upper bound for the whole symmetric subspace
+
+Let $S(n)$ be the least size of a set of stabilizers whose span contains $\mathrm{Sym}_n$, and put $c=\lim_{n\to\infty}n^{-1}\log_2 S(n)$ (S0300). The limit follows by submultiplicativity since $\mathrm{Sym}_{n+m}\subseteq\mathrm{Sym}_n\otimes\mathrm{Sym}_m$. We obtain
+$$
+ c<0.3955521,\qquad c_T<0.39458716 .
+$$
+The earlier bound for $c$ in S0362 is $(\log_2 3)/4=0.396240625\ldots$. The improvement applies to every symmetric vector, including every Dicke state. It leaves open whether $c_T<c$.
+
+There is a short proof of **$c<0.3957$** independent of the magic cat bounds. It uses just the five-output identity in Section 13.1 (S0330) and [Bevins's upper bound](https://arxiv.org/abs/2610.17500) $c_F\le3/8$ for the face state (S4315). We give that proof first.
+
+### 15.1. Interpolating at several qubit states
+
+For a line $[v]$ in $\mathbb C^2$, choose $w$ independent of $v$. Write $J_n(v,m)$ for the span of the coefficients of $s^0,\ldots,s^m$ in $(v+sw)^{\otimes n}$. This subspace is independent of $w$ because changing $w$ gives an invertible triangular change of coefficients. Rescaling $v$ also preserves it. We take $0\le m\le n$.
+
+For distinct lines $[v_i]$ the spaces $J_n(v_i,m_i)$ span $\mathrm{Sym}_n$ if
+$$
+                         \sum_i (m_i+1)>n . \tag{17}
+$$
+Indeed, a linear functional on $\mathrm{Sym}_n$ gives a homogeneous polynomial of degree $n$ on $\mathbb C^2$ by evaluation on tensor powers. A functional vanishing on the indicated coefficients gives a polynomial divisible by the linear form vanishing at each $[v_i]$ to power $m_i+1$. The degree forces the polynomial to vanish identically. Its coefficients are the values of the functional on the Dicke basis, so the functional is zero. This includes the line at infinity.
+
+A Clifford acting on every qubit maps the coefficient spaces to those for the transformed line. We will use the following disjoint sets of lines, described by their Bloch vectors.
+
+* Six stabilizer lines are the signed coordinate axes.
+* The eight lines in the face-state orbit are the directions $(\pm1,\pm1,\pm1)/\sqrt3$ (one line per direction).
+* The twelve lines in the T orbit have one zero coordinate and two coordinates $\pm1/\sqrt2$.
+
+These are individual orbits because the single-qubit Clifford gates give the orientation-preserving signed permutations of the three axes. In each case the count follows directly from the coordinates.
+
+### 15.2. Coefficients at a stabilizer line
+
+For a space $U$ write $S(U)$ for its stabilizer spanning number. Fix $\alpha>0$ and $0<r<1$. At a stabilizer line,
+$$
+ \limsup_{n\to\infty}\frac1n\log_2 S(J_n(v,\lfloor\alpha n\rfloor))
+ \ \le\ \tfrac14\log_2(1+2r)-\alpha\log_2 r . \tag{18}
+$$
+Here and below we use $\alpha<1$. Take $v=|0\rangle$, $w=|1\rangle$ and $n=4k+h$ with $1\le h\le4$. Use Section 13.1 to expand $(v+sw)^{\otimes n}$, each time replacing five tensor factors by a map on one input. After $k$ steps the three kinds of map have scalar factors
+$$
+ 1-s^4,\qquad s(1+s^2)/2,\qquad s(1-s^2)/2 .
+$$
+In particular every use of either of the last two costs at least one power of $s$. Terms using these more than $m=\lfloor\alpha n\rfloor$ times do not enter the first $m+1$ coefficients. For each surviving word the composite map is fixed and takes the at most $2^h$ basis states on its inputs to scaled stabilizers or zero. A single set suffices for **all** the coefficients, with size at most
+$$
+ 2^h\sum_{j\le m}\binom{k}{j}2^j\le 16\,r^{-m}(1+2r)^k .
+$$
+This proves (18).
+
+### 15.3. Coefficients at a state with a better exponent
+
+Suppose $c_v\le b<c$. Fix a positive integer $L$ and $0<\alpha<1/L$. Then
+$$
+ \limsup_{n\to\infty}\frac1n\log_2 S(J_n(v,\lfloor\alpha n\rfloor))
+ \ \le\ \frac1L+b+(c-b)L\alpha . \tag{19}
+$$
+Partition the qubits into $N=\lceil n/L\rceil$ blocks of size at most $L$. In each block $B$ write
+$$
+ (v+sw)^{\otimes |B|}=v^{\otimes |B|}+
+ \left[(v+sw)^{\otimes |B|}-v^{\otimes |B|}\right].
+$$
+The bracket is divisible by $s$. Discard products with more than $m=\lfloor\alpha n\rfloor$ brackets and expand all remaining brackets. After collecting identical terms, every product is a scalar multiple, up to permutation, of
+$$
+       (v+sw)^{\otimes p}\otimes v^{\otimes(n-p)}
+$$
+on some union of at most $m$ blocks with $p\le Lm$. The first register is symmetric across **all** its $p$ qubits because they have the same parameter. Thus the coefficients for each subset use at most $S(p)\chi(v^{\otimes(n-p)})$ stabilizers. We charge the subset only once since all its occurrences have identical dependence on $s$.
+
+There are at most $2^N$ subsets. For any $\epsilon>0$, the definitions of the limits bound the two costs by $C_\epsilon 2^{(c+\epsilon)p}$ and $C_\epsilon 2^{(b+\epsilon)(n-p)}$ uniformly, enlarging the constant to include small arguments and using cost one for zero qubits. Multiply, use $p\le L\alpha n$ and let $\epsilon$ tend to zero to obtain (19).
+
+### 15.4. Two applications of the count
+
+Assume first $c\ge0.3957$. Use (18) at the six stabilizer lines with $\alpha=0.16$, $r=8/9$. Its right side is below $0.3957$. At the eight face lines take $\alpha=0.0051$, $L=100$, $b=3/8$. Then
+$$
+              (1-L\alpha)(0.3957-b)>1/L ,
+$$
+so (19) is strictly below $c$ even when $c$ exceeds $0.3957$. The two sets give $6(0.16)+8(0.0051)=1.0008$. Since $\lfloor \alpha n\rfloor+1>\alpha n$, (17) applies. The union of finitely many spanning sets whose exponents are all strictly below $c$ spans $\mathrm{Sym}_n$, a contradiction.
+
+For the sharper result take $C=0.3955521$ and assume $c\ge C$. Use Section 14 for the T lines and the following parameters.
+
+| lines | $\alpha$ | $r$ in (18) | $L$ in (19) | $b$ |
+|---|---:|---:|---:|---:|
+| 6 stabilizers | $0.159334$ | $29/33$ | | |
+| 8 face states | $0.0051379$ | | $97$ | $3/8$ |
+| 12 T states | $0.0002411$ | | $2073$ | $0.3945875$ |
+
+The sum of the indicated fractions with their multiplicities is $1.0000004$. The verifier shows the right side of (18) is below $C$ and $(1-L\alpha)(C-b)>1/L$ in both other rows. Once again this contradicts (17). Hence $c<C$.
+
+### 15.5. Returning to the T exponent
+
+Section 13.1 may now charge any one-qubit control $q=13154461/10^7$ since $2^C<q$. Indeed $\chi(u^{\otimes m})\le S(m)\le K q^m$ with $K$ independent of $u,m$, and there are only finitely many different controls. The first use of Section 14 above used the old control price, so there is no circular dependence.
+
+Repeat Section 14 with this $q$ and the same tables. The sum of the fourteen savings rounded down individually in units of $3^{48}/10^{10}$ is $14567174$. Thus
+$$
+  B''=62100497942464676189443+1540529742949037530176 q
+    -14567174\cdot 3^{48}/10^{10},\qquad
+  c_T\le \log_2(B'')/192=0.3945871514595\ldots<0.39458716 .
+$$
+
+All logarithm comparisons in this section use rational bounds. For $x>1$ put $y=(x-1)/(x+1)$. The sum $2\sum_{j=1,3,\ldots,47}y^j/j$ lies below $\ln x$ and the remainder is bounded by $2y^{49}/[49(1-y^2)]$. The log of $B''$ is evaluated after dividing by $2^{75}$. The verifier also checks the collected coefficient counts through 24 blocks and evaluates the five-output recursion on all outputs through 13 qubits at one integer value of $s$.

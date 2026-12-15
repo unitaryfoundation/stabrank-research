@@ -861,9 +861,75 @@ COUPLINGS = [
 ]
 
 
-def across_copies():
-    q = Q(13160741,10**7)
-    check(q**4 > 3, "control bound")
+# Natural log by the positive atanh series at (x-1)/(x+1).
+def ln(x):
+    check(1 < x <= 3, "log range")
+    t = (x-1)/(x+1)
+    s = 2*sum(t**j/j for j in range(1,48,2))
+    return s, s+2*t**49/(49*(1-t*t))
+
+
+def taylor_bounds():
+    C = Q(3955521,10**7)
+    a, b, d = Q(159334,10**6), Q(51379,10**7), Q(2411,10**7)
+    check(6*a+8*b+12*d == 1+Q(4,10**7), "interpolation count")
+    r = Q(29,33)
+    ll, lu = ln(Q(2))
+    c0 = Q(3957,10000)
+    check(6*Q(4,25)+8*Q(51,10000)>1, "short proof count")
+    check(ln(Q(25,9))[1]/4+Q(4,25)*ln(Q(9,8))[1] < c0*ll,
+          "short proof at the stabilizer lines")
+    check(Q(49,100)*(c0-Q(3,8))>Q(1,100), "short proof at the face lines")
+    check(ln(1+2*r)[1]/4+a*ln(1/r)[1] < C*ll, "six stabilizer lines")
+    for alpha,L,v in [(b,97,Q(3,8)),(d,2073,Q(3945875,10**7))]:
+        check(0 < L*alpha < 1 and (1-L*alpha)*(C-v)>Q(1,L),
+              "grouping the other lines")
+    check(C*lu < ln(Q(13154461,10**7))[0], "updated control price")
+
+    # Exhaust the inclusion-exclusion on sets of blocks. A monomial
+    # involving exactly the blocks in T appears once if |T| <= m.
+    for n in range(1,25):
+        for m in range(n+1):
+            for h in range(m+1):
+                val = sum(comb(n-h,s-h)*sum((-1)**(i-s)*comb(n-s,i-s)
+                                            for i in range(s,m+1))
+                          for s in range(h,m+1))
+                check(val == 1, "coefficient at a subset of size h")
+
+    # Test the actual composed linear map on 4k+1 bits at t = 8.
+    def add(p,j,x):
+        if j in p:
+            p[j] += x
+        else:
+            p[j] = x
+
+    # A physical path specified by its k letters has a parity rule for
+    # its next qubit. Sum each path backwards for a fixed output.
+    for k in range(1,4):
+        n = 4*k+1
+        t = 8
+        coeff = (1-t**4,t*(1+t*t)//2,t*(1-t*t)//2)
+        for y in product((0,1),repeat=n):
+            w = {y[0]:1}
+            for j in range(k):
+                b = sum(y[1+4*j:5+4*j])
+                u = {}
+                for p,c in w.items():
+                    h = p+b
+                    if h in (0,5):
+                        add(u,p,c*coeff[0]*(-1)**p)
+                    e = 1-(h%2)
+                    add(u,e,c*(coeff[1]+coeff[2]*(-1)**(e+h*(h-1)//2)))
+                w = u
+            check(sum(c*t**j for j,c in w.items())==t**sum(y),
+                  "iterated five-output identity")
+    print("Symmetric spanning exponent below 0.3955521")
+
+
+def across_copies(revised=False):
+    q = Q(13154461 if revised else 13160741,10**7)
+    if not revised:
+        check(q**4 > 3, "control bound")
     price = (0,1,q)
     h = branch_cost(25)
 
@@ -919,6 +985,18 @@ def across_copies():
         savings.append((1-rate)*min(m[z]*single[z],m[t]*single[t]))
     check(len(used) == 28, "all 14 pairs")
     # Round each saving down before the last power test.
+    if revised:
+        floors = [int(s*10**10/3**48) for s in savings]
+        check(sum(floors) == 14567174, "new cross-copy saving")
+        ceiling = base - Q(sum(floors)*3**48,10**10)
+        print("Pair savings in units of 3^48/10^10", floors)
+        print("Updated T exponent for display only", log2(ceiling)/192)
+        # Compare the rational ceiling to 2^(192*0.39458716)
+        # using the same rational bounds for logs as in Section 15.
+        x = ceiling/2**75
+        check(ln(x)[1] < (192*Q(39458716,10**8)-75)*ln(Q(2))[0],
+              "updated exact upper exponent")
+        return
     floors = [int(s*10**8/3**48) for s in savings]
     check(sum(floors) == 145649, "total cross-copy saving")
     print("Pair savings in units of 3^48/10^8", floors)
@@ -941,4 +1019,6 @@ if __name__ == "__main__":
     coupled()
     weighted()
     across_copies()
+    taylor_bounds()
+    across_copies(True)
     print("PASS")
