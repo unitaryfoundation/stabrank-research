@@ -1,0 +1,831 @@
+% Standalone source. Compile twice with pdflatex, or use latexmk -pdf.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,top=25mm,bottom=25mm,headheight=15pt,headsep=13pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm,mathtools}
+\usepackage{newtxmath}
+\usepackage{microtype,graphicx,xcolor,tikz}
+\usepackage[font=small,labelfont=bf,labelsep=period]{caption}
+\usepackage{hyperref}
+\usepackage{bookmark}
+\definecolor{ink}{HTML}{143B57}
+\definecolor{sea}{HTML}{08746E}
+\definecolor{slate}{HTML}{526270}
+\hypersetup{colorlinks=true,linkcolor=ink,citecolor=sea,urlcolor=sea,
+ pdftitle={Exponential lower bounds on approximate stabilizer rank from planar tensor stability},
+ pdfauthor={Farrokh Labib, Vincent Russo},
+ pdfsubject={Exponential lower bounds for T and CCZ states}}
+\title{Exponential lower bounds on approximate stabilizer rank\\[2pt]
+from planar tensor stability}
+\author{Farrokh Labib\\[2pt]
+  \normalsize Unitary Foundation, San Francisco, CA, USA\\
+  \small\href{mailto:farrokh@unitary.foundation}{\texttt{farrokh@unitary.foundation}}
+  \and Vincent Russo\\[2pt]
+  \normalsize IonQ Inc.\\
+  \small\href{mailto:vincent.russo@ionq.co}{\texttt{vincent.russo@ionq.co}}}
+\date{14 December 2026}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\F}{\mathbb F_2}
+\newcommand{\C}{\mathbb C}
+\newcommand{\id}{\mathrm{Id}}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\CCZ}{\mathrm{CCZ}}
+\newcommand{\cS}{\mathcal S}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\hU}{\widehat U}
+\newcommand{\hV}{\widehat V}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\fnorm}[1]{\norm{#1}_{\mathrm F}}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\transpose}{\mathsf T}
+\newcommand{\set}[1]{\{#1\}}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\setlength{\parindent}{1.2em}
+\setlength{\emergencystretch}{1.4em}
+\renewcommand{\theequation}{\arabic{equation}}
+\raggedbottom
+\widowpenalty=10000 \clubpenalty=10000
+\begin{document}
+\maketitle
+\begin{abstract}
+The approximate stabilizer rank measures how many stabilizer states
+are needed in a linear combination approximating a given quantum state.
+For every fixed Euclidean error
+$0\le\delta<1$, we prove that $m$ copies of the $T$ state have
+approximate stabilizer rank at least $2^{0.003403m}$ for all sufficiently
+large $m$. The corresponding lower bound for CCZ states is $2^{0.013612m}$.
+At every input length we also bound the squared fidelity with either
+target in terms of the stabilizer rank.
+
+Given an approximation to a tensor power of the CCZ state,
+we randomly split the triples into two groups and test
+whether they give the same coordinatewise product on the same inputs.
+For any given number of product errors, either a match is unlikely
+or there are few matching patterns. In the latter case a random
+linear hash separates the desired Bell labels from competing labels.
+Projecting the desired Bell vectors onto the span of the resulting
+columns gives an approximation to a partial-swap projector. We combine
+it with exact permutations to reconstruct crossing identity wires and
+apply the planar comparison theorem of \emph{Arithmetic tensor geometry}.
+\end{abstract}
+
+\section{Introduction}
+
+A classical simulation of a Clifford+$T$ circuit can replace its $m$ non-Clifford
+gates by a supply of $m$ copies of the magic state
+$\ket T=(\ket0+e^{i\pi/4}\ket1)/\sqrt2$. The cost of simulating the resulting
+stabilizer operations depends on how economically one can express
+$\ket T^{\otimes m}$ as a linear combination of stabilizer states
+\cite{BSS,BG}. How much can one save by allowing a small error?
+
+Bravyi, Smith, and Smolin \cite{BSS} proved an $\Omega(\sqrt m)$ lower bound
+on the exact stabilizer rank of $\ket T^{\otimes m}$. Peleg, Shpilka, and
+Volk \cite{PSV} improved this to $\Omega(m)$. A linear bound for analogous
+magic states in every prime dimension follows from higher-order Fourier
+analysis \cite{Lab}. For qutrits, Labib and Russo \cite{LR} proved
+$\Omega(m/\log m)$ lower bounds for the Hadamard-eigenstate and Norrell
+orbits. For approximate decompositions, Mehraban and Tahmasbi
+\cite{MT} obtained a nearly quadratic lower bound at fixed error. Sinha and
+Lovitz \cite{SL} proved a bound of order $m^2/\log m$ for
+tensor powers of any fixed pure non-stabilizer qubit state.
+
+Yinchen Liu and Huanyi Zhou \cite{LZ} used the
+planar spectral functionals of \cite{EG} to obtain the exact lower bound
+$2^{m/384}$. With additional results on semidirect sums of tensors and
+rectangular matrix multiplication exponents, they obtained a bound
+exceeding $2^{m/16}$ for products
+of arbitrary pure non-stabilizer qubits \cite{LZ}.
+An exact bound excludes membership in a small stabilizer span but gives
+no quantitative estimate of the distance to that span.
+
+We address this distance question using the approximation theorem of
+\emph{Arithmetic tensor geometry} \cite{ATG}. It applies to
+products of shared indices. Our main observation is that two copies of a
+suitable approximation, together with a sum of explicitly known permutations,
+can approximate just such a product. The first version~\cite{Hex}
+used Yuchen Liu's rank-preserving error reduction~\cite{Liu}.
+Here we control errors directly in the columns of a partial-swap
+projector factor and keep all nonidentity swaps exact.
+
+\subsection{Main result}
+For a unit vector $\psi$ on $n$ qubits, write
+\[
+ \chi_\delta(\psi)=
+ \min\left\{R:\ \left\|\psi-\sum_{i=1}^{R}\alpha_i s_i\right\|_2\le\delta,\
+       \alpha_i\in\C,\ s_i\text{ an }n\text{-qubit stabilizer state}\right\}.
+\]
+A stabilizer state is a Clifford image of $\ket{0}^{\otimes n}$. The approximating
+vector may have arbitrary norm. The exact stabilizer rank is $\chi_0(\psi)$.
+Put $\zeta=e^{i\pi/4}$, $\ket{+}=(\ket0+\ket1)/\sqrt2$ and
+\[
+ t_m=\left(\frac{\ket0+\zeta\ket1}{\sqrt2}\right)^{\otimes m},
+ \qquad c_k=(\CCZ\ket{+++})^{\otimes k},
+ \qquad \CCZ\ket{abc}=(-1)^{abc}\ket{abc}.
+\]
+Logarithms are binary unless written $\ln$.
+Write $\chi(v)$ for the exact rank of an arbitrary vector $v$.
+Terminating decimals denote exact rationals.
+
+\begin{theorem}\label{thm:fixed}
+Let $(\psi_m,c)$ be either $(t_m,0.003403)$ or $(c_m,0.013612)$.
+For every fixed $0\le\delta<1$ and all sufficiently large $m$,
+\[
+ \chi_\delta(\psi_m)\ge 2^{cm}.
+\]
+For every $m\ge1$ and every nonzero vector $v$ on the
+same registers as $\psi_m$,
+\[
+ \chi(v)\ge 2^{cm}
+ \frac{|\langle\psi_m,v\rangle|^2}{\norm v_2^2}.
+\]
+In particular, $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for every
+$m\ge1$ and $0\le\delta<1$.
+\end{theorem}
+
+\subsection{Proof idea}
+A spectral functional is invariant under multiplication by a nonzero
+scalar. Consequently, a residual vector of arbitrarily small norm can
+have large spectral value. We avoid estimating the functional on this
+residual by changing the target of the approximation.
+
+The partial swaps of two registers commute and are diagonal in a common
+Bell basis. The construction in~\cite{PS} for exact rank selects a
+small simultaneous eigenspace and represents its projector as $UU^\transpose$.
+Solving the character formula for the identity gives
+\[
+ I=2^r UU^\transpose-\sum_{d\ne0}\sigma(d)S_d ,
+\]
+where the $S_d$ swap selected qubit pairs. We approximate $U$ by projecting
+a CCZ approximation and compressing its Bell labels. We keep every $S_d$
+exact. With a suitable planar placement the nonidentity swaps have small
+total spectral contribution, while the reconstructed tensor is close to
+the identity in Frobenius norm. The planar stability inequality therefore
+forces a large contribution from the two copies of the approximated $U$.
+The tripartite stabilizer normal form turns this into a rank lower bound.
+
+The two parts favor different rectangles. Narrowing the source triangle
+reduces the cost of a stabilizer term, while widening the rectangle
+increases the saving from each swap. We join both to the target by wires.
+
+We first work at error $1/2$. Randomly permute $2k$ CCZ triples and
+split them into two halves. We require both halves to give the same
+product on the same inputs. For a fixed fault word of total product
+weight $2w$, there are $\binom{k}{w}$ possible common shifts, but
+the probability of a match is at most $1/\binom{k}{w}$. We use extra
+hash bits to exclude collisions from small classes and the matching
+probability to control the rest.
+
+Each trial produces a matrix with a short column index. We project
+the desired Bell vectors onto the joint column space of all trials.
+Each new trial reduces the expected squared distance to this space
+by a constant factor up to a small additive error. Finally, averaging
+Clifford symmetries of the target turns the bound at error $1/2$ into
+a bound linear in squared fidelity at every input length.
+
+\subsection{Concurrent work}
+Ryan~\cite{Ryan} uses adelic comparison to obtain exponential lower
+bounds for $T$ and CCZ states at exponentially small error.
+Two concurrent works prove fidelity bounds of the
+form in Theorem~\ref{thm:fixed} for powers of the $T$ state.
+Lu and Ding~\cite{LD} obtain the exponent $561/162500\approx 0.003452$,
+slightly larger than our $0.003403$. Liu and Zhou~\cite{LZapprox}
+retain the exponent $1/384\approx 0.002604$ of their exact
+construction~\cite{LZ}.
+
+Both~\cite{LD} and~\cite{LZapprox} extend the controlled-swap construction of~\cite{LZ}.
+They contract two approximate states on
+reflected triangles and control the error by subtracting selected
+terms from the contraction. Lu and Ding use a $19$-qubit symplectic
+encoding, and Liu and Zhou use an eight-qubit Reed--Muller code.
+Our proof also uses reflected triangles, random permutations and
+Clifford symmetries. The difference lies in when we control the error.
+We test the two halves of a single CCZ approximation for agreement
+on the same inputs and project the desired Bell vectors onto the joint
+column space of the trials. Only then do we contract two copies of
+the reconstructed matrix. The projector identity fixes all the swaps
+we subtract, independently of the approximation.
+
+All three proofs obtain linear dependence on squared fidelity by
+combining Clifford averaging due to Kalra and Sinha~\cite{KS} with
+tensor powers. We apply this step to both $T$ and CCZ states.
+
+\section{Stability and changes of placement}\label{sec:plane}
+For $0<x<1$ put $y_x=\sqrt{1-x^2}$ and place
+$A=(x,y_x)$, $B=(-x,y_x)$, $A'=-A$, $B'=-B$, and $O=(0,0)$.
+Write $S_x=\{A,B,A',B'\}$. For a finite set $I$ of at least two points
+let $W(I)$ be half the perimeter of its convex hull, with the length
+convention for a segment. The triangles $ABO$ and $A'B'O$ have width
+$1+x$, and $W_x=W(S_x)=2(x+y_x)$. Figure~\ref{fig:geometry} shows $x=3/5$.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1.27cm,y=1.27cm,site/.style={circle,fill=ink,inner sep=1.65pt},
+ wire/.style={line width=1.4pt,line cap=round}]
+\foreach \x/\j in {0/1,3.55/2,7.1/3}{
+ \begin{scope}[xshift={\x*1.27cm}]
+ \coordinate (A) at (0.6,0.8); \coordinate (B) at (-0.6,0.8);
+ \coordinate (Ap) at (-0.6,-0.8); \coordinate (Bp) at (0.6,-0.8);
+ \coordinate (O) at (0,0);
+ \draw[slate!45,thin] (B) rectangle (Bp);
+ \ifnum\j=1
+   \draw[wire,sea] (B)--(Bp);
+   \draw[wire,ink,preaction={draw=white,line width=4pt}] (A)--(Ap);
+   \node[font=\small] at (0,-1.55) {Identity \quad $4$};
+ \fi
+ \ifnum\j=2
+   \draw[wire,ink] (A)--(Bp); \draw[wire,sea] (B)--(Ap);
+   \node[font=\small] at (0,-1.55) {Swap \quad $16/5$};
+ \fi
+ \ifnum\j=3
+   \filldraw[fill=sea!10,draw=sea,thick] (B)--(A)--(O)--cycle;
+   \filldraw[fill=ink!10,draw=ink,thick] (Ap)--(Bp)--(O)--cycle;
+   \node[site,label=right:{$O$}] at (O) {};
+   \node[font=\small] at (0,-1.55) {Contraction at $O$};
+ \fi
+ \node[site,label=above:$A$] at (A) {};
+ \node[site,label=above:$B$] at (B) {};
+ \node[site,label=below:$A'$] at (Ap) {};
+ \node[site,label=below:$B'$] at (Bp) {};
+ \end{scope}}
+\end{tikzpicture}
+\caption{The two wires for a single coordinate. Swapping the outputs saves $4/5$
+in total length. The crossing on the left has no tensor at its intersection.
+On the right the two label registers meet at a genuine fifth site.}
+\label{fig:geometry}
+\end{figure}
+
+\paragraph{Compatible systems.}
+A tensor on $I$ has one finite-dimensional complex vector space per site.
+Products group factors at equal sites. A system assigns each $I$ a nonnegative
+functional $F_I$, normalized to one on nonzero simple tensors and zero on zero.
+It is monotone under local linear maps, multiplicative on products, and additive
+on direct sums with separate blocks at every site. Put
+\[
+ H(Z)=W(I)\log F_I(Z),\qquad H(0)=-\infty .
+\]
+Require that adjoining a one-dimensional factor at an unused site preserves
+$H$, and that a common label $\sum_{b=1}^d\bigotimes_{i\in I}\ket b_i$
+has value $W(I)\log d$. Thus a wire of dimension $2^q$ between two sites has value
+$q$ times their distance. Nonzero rescaling preserves $H$ by applying the
+scalar and its inverse locally. Folding a direct sum onto a common format gives
+\begin{equation}\label{eq:sum}
+ 2^{H(\sum_j Z_j)/W(I)}\le \sum_j 2^{H(Z_j)/W(I)}.
+\end{equation}
+Compatibility concerns $H$. The normalization $W(I)$ in \eqref{eq:sum}
+must be chosen for the sites at which the sum is taken.
+We use compatible systems on the plane, so that a single $H$ can compare
+several placements. Write $H_{x,\eta}$ for cost at the rectangle $\eta S_x$,
+and $H_x=H_{x,1}$. These subscripts indicate the locations of the four factors.
+
+Let $I$ now denote the identity from $A'B'$ to $AB$, with $n_A,n_B$
+qubits in the respective bundles. It is the product of two shared labels.
+Put $w=2(n_A+n_B)$, so $H_x(I)=w$ and $\fnorm I^2=2^{w/2}$.
+Write $h_2$ for binary entropy.
+
+\begin{corollary}\label{cor:plane}
+For every $x,n_A,n_B$ as above, suppose $X$ is a complex tensor of the same
+format as $I$ and $\alpha=\log(1+3\fnorm{I-X}/\fnorm I)<1$. Then
+\[
+ (1-\alpha)\bigl(w-\sup_H H_x(X)\bigr)\le W_x h_2(\alpha),
+\]
+where the supremum is over compatible systems on the plane.
+\end{corollary}
+\begin{proof}
+Use the two-dimensional modular flat of~\cite{ATG}. Its flat diagonal law
+and spectral properties give ordinary complex systems on the plane
+satisfying all the conditions above. Every upper bound in this section
+and the next uses only those conditions and hence holds for every system
+in our class. Apply the final clause of the modular approximation theorem
+of~\cite{ATG} with $Y=I$, $Z=X$, $L=I-X$, and $G=0$. It allows arbitrary
+complex $Z,L$ and sets $\beta=0$. The geometric factor $\Delta(S_x)$ is
+the half-perimeter $W_x$. The only term besides entropy is $\alpha K_L$.
+Evaluating the geometric bound at $O$ gives
+$0\le K_L\le 2n_A+2n_B-w=0$, since all four corners are at unit distance
+from $O$. Enlarging the supremum can only decrease the left-hand side.
+\end{proof}
+
+\begin{lemma}\label{lem:transport}
+Put $L_x(b)=1-xb-y_xy_b$. Suppose $w=O(n)$ and for some fixed
+$\gamma>0$ and all sufficiently large $n$ a tensor $Z$ satisfies
+\[
+ H_{b,\eta}(Z)\le\eta\big[w-wL_x(b)-\gamma n\big]
+\]
+for every system and every $0<\eta<1$. Then $H_x(Z)\le w-\Omega(n)$
+uniformly over systems.
+\end{lemma}
+\begin{proof}
+Join each site of $\eta S_b$ to the corresponding terminal of $S_x$
+by a wire of the dimension of that factor. Contract each old leg with
+its wire. The total additional cost is
+\[
+ w\sqrt{1-2\eta(1-L_x(b))+\eta^2}
+ =w\big[1-\eta(1-L_x(b))+O(\eta^2)\big].
+\]
+Choose a sufficiently small fixed $\eta$ so the remainder is at most
+$\eta\gamma n/2$. This uses no homogeneity of $H$.
+\end{proof}
+
+We apply this lemma separately to a source contraction $M$ and a
+correction $R$. If $\fnorm{M-R-I}/\fnorm I=o(1)$, they cannot both
+have a uniform linear deficit at the target. Indeed, \eqref{eq:sum}
+would give $\sup_H H_x(M-R)\le w-\Omega(n)$, whereas
+Corollary~\ref{cor:plane} gives at least $w-o(1)$.
+
+\begin{lemma}\label{lem:cap}
+At the triangle $\eta ABO$ of parameter $b$, a stabilizer state with
+$n_A,n_B,\ell$ qubits at the three sites has cost at most
+$\eta[b(n_A+n_B)+(1-b)\ell]$. The same holds on the opposite triangle.
+\end{lemma}
+\begin{proof}
+By the tripartite stabilizer normal form~\cite{BFG},
+local Cliffords transform the state into a product of EPR pairs, GHZ
+triples and local qubits. Charge $\eta b$ per outer qubit and
+$\eta(1-b)$ per central qubit. The charges on an EPR pair sum to its
+length, and those on a GHZ triple sum to the triangle width $\eta(1+b)$.
+Local qubits cost zero.
+\end{proof}
+
+\section{The partial-swap projector}\label{sec:sector}
+Write $Y_k=I_{2^{2k}}$, with $k$ qubits per site. A binary code
+controls both the cost of the nonidentity swaps and the number of
+bits we can save on a third register.
+
+\subsection{Codes and Bell labels}
+Fix a target parameter $x$, a correction parameter $u$ and a rate
+$\rho>0$. We require
+\begin{equation}\label{eq:capacity}
+ \lambda=\frac{4(1-y_u)}{W_u}<1,\qquad
+ \rho<C_x(u):=1-\log(1+2^{-\lambda})-\frac{4L_x(u)}{W_u}.
+\end{equation}
+Set $r=\lfloor\rho k\rfloor$. Choose a subspace $D\le\F^k$ of dimension
+$r$ such that
+\begin{equation}\label{eq:cczcode}
+ \sum_{d\in D\setminus\{0\}}2^{-\lambda\wt(d)}
+ \le 2^r\left(\frac{1+2^{-\lambda}}{2}\right)^k.
+\end{equation}
+Indeed, for a uniform linear map $\F^r\to\F^k$ the expected sum over
+nonzero inputs is bounded by the right side, since each such input
+has a uniform image. By~\eqref{eq:capacity} the bound is below one, so
+any map with sum at most this bound must be injective.
+
+For $d\in D$, let $S_d$ swap the two $k$-qubit registers at precisely the
+positions in the support of $d$. For $a=(x,y)\in\F^{2k}$ define the real Bell vector
+\begin{equation}\label{eq:bell}
+ B_a=2^{-k/2}\sum_{b\in\F^k}(-1)^{b\cdot y}\ket{b,b+x}.
+\end{equation}
+Different $x$ give disjoint supports, and orthogonality at fixed $x$ follows
+from Fourier orthogonality. Writing $*$ for coordinatewise multiplication,
+the change of variable $b\mapsto b+d*x$ gives
+$S_d B_a=(-1)^{d\cdot(x*y)}B_a$.
+
+\begin{lemma}\label{lem:sector}
+There are a character $\sigma:D\to\{\pm1\}$ and a nonempty label set
+$\cS$ of size at most $2^{2k-r}$ such that the matrix $U$ with columns
+$B_a$ for $a\in\cS$ and zero otherwise satisfies
+\begin{equation}\label{eq:identity}
+ \norm U_{\op}=1,\qquad
+ Y_k=2^r UU^\transpose-\sum_{d\in D\setminus\{0\}}\sigma(d)S_d.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Every character occurs among the Bell vectors. Take $x$ to be all ones
+and extend the corresponding linear functional on $D$ to $y\cdot d$ on
+$\F^k$. Choose a character with the fewest labels and take
+$\cS=\{(x,y):(-1)^{d\cdot(x*y)}=\sigma(d)\text{ for all }d\in D\}$.
+The $2^r$ sectors partition $2^{2k}$ labels, proving the size bound.
+The nonzero columns of $U$ are orthonormal. The matrix
+$2^{-r}\sum_{d\in D}\sigma(d)S_d$ is one on their span and zero on the
+other Bell vectors, by character orthogonality. It therefore equals
+$UU^\transpose$. Isolating $S_0$ proves the identity.
+\end{proof}
+
+Let $G:\F^k\to\F^r$ have as rows a basis of $D$, and put $p(a)=x*y$
+for $a=(x,y)$. Write
+\[
+ \cS_s=\{a:Gp(a)=s\},\qquad M=2^{2k-r}.
+\]
+These are the sectors above, with $\sigma(G^\transpose v)=(-1)^{v\cdot s}$.
+Fix $s$ such that $\cS=\cS_s$ has size at most $M$. Every sector
+has size at most $2M$. Indeed its dimension is the trace of the
+character projector, and $\operatorname{tr} S_d=2^{2k-\wt(d)}$ since
+each swapped pair imposes one equality on a fixed string. Hence the
+dimension is at most $M(1+\sum_{d\ne0}2^{-\wt(d)})\le2M$
+by~\eqref{eq:cczcode} and $\lambda<1$.
+
+\subsection{The cost of a reconstructed projector}
+View the column index of $U$ as a third register. We will approximate
+$U$ by decoding a sum of stabilizers with a shorter third register.
+Decoding may use arbitrary linear maps on this register.
+
+\begin{lemma}\label{lem:budget}
+Fix parameters satisfying~\eqref{eq:capacity} and $0<b<1$.
+Suppose that, as $k\to\infty$, a matrix $W$ is a sum of $N$ terms,
+each obtained from a stabilizer on $(k,k,\ell)$ qubits by a linear map
+on its last register, and
+\[
+ \norm W_{\op}\le 1,\qquad 2^{2r-2k}\fnorm{W-U}^2=o(1).
+\]
+Then
+\[
+ (1+b)\log N\ \ge\ (1-b)(2k-\ell)-2k L_x(b)-o(k).
+\]
+\end{lemma}
+\begin{proof}
+Since $W$ and $U$ are contractions,
+\[
+ \fnorm{WW^\dagger-UU^\dagger}
+ \le\fnorm{(W-U)W^\dagger}+\fnorm{U(W-U)^\dagger}
+ \le 2\fnorm{W-U}.
+\]
+Put $P=2^r WW^\dagger$ and $R_0=\sum_{d\ne0}\sigma(d)S_d$ with
+$d\in D$. As $U$ is real,~\eqref{eq:identity} gives
+$\fnorm{P-R_0-Y_k}/\fnorm{Y_k}=o(1)$.
+
+At $\eta S_u$ each swapped pair changes two wires of length $2\eta$
+to two of length $2\eta y_u$ (Figure~\ref{fig:geometry}).
+Thus by~\eqref{eq:sum} and~\eqref{eq:cczcode},
+\[
+ 2^{(H_{u,\eta}(R_0)-4k\eta)/(\eta W_u)}
+ \le\sum_{d\ne0}2^{-\lambda\wt(d)}
+ \le 2^{-4k L_x(u)/W_u-(C_x(u)-\rho)k}.
+\]
+Lemma~\ref{lem:transport} gives $H_x(R_0)\le4k-\Omega(k)$.
+
+At the source triangle of parameter $b$, each stabilizer costs at most
+$\eta[2k-(1-b)(2k-\ell)]$ by Lemma~\ref{lem:cap}. Decoding is
+local at $O$. Apply~\eqref{eq:sum}
+on each triangle separately, conjugating the second preparation term
+by term, which preserves the stabilizer property. Contract the column
+registers at $O$ by the linear functional $\sum_a\bra a\otimes\bra a$.
+This gives
+\[
+ H_{b,\eta}(P)\le\eta\big[4k-2(1-b)(2k-\ell)+2(1+b)\log N\big].
+\]
+If the claimed bound failed by a positive multiple of $k$ along a
+subsequence, Lemma~\ref{lem:transport} would give $H_x(P)\le4k-\Omega(k)$
+there as well. This contradicts Corollary~\ref{cor:plane} as in
+Section~\ref{sec:plane}.
+\end{proof}
+
+\section{Reconstruction from a noisy CCZ state}\label{sec:reconstruct}
+Let $f$ be a vector of stabilizer rank $R$ with
+$\norm{f-c_{2k}}_2\le 1/2$. We use the two halves of this one vector
+to test the product before compressing the Bell labels.
+
+\subsection{The product test}
+Write $C=\CCZ^{\otimes 2k}$. The vectors $Z^e c_{2k}$ for $e\in\F^{6k}$
+form an orthonormal basis since $c_{2k}$ has constant modulus in the
+computational basis. Expand the error as
+\[
+ f-c_{2k}=\sum_e\alpha_e Z^e c_{2k},\qquad
+ \sum_e|\alpha_e|^2\le 1/4 .
+\]
+Apply the CCZ twirl of~\cite{Liu}, choosing $\xi\in\F^{6k}$ uniformly
+and applying $C X^\xi C$. This is Clifford since a first difference of a
+cubic phase is quadratic. It acts on each basis word by
+$(-1)^{\xi\cdot e}$. We analyze one word at a time, keeping this sign
+separate.
+
+Independently permute the $2k$ triples uniformly and split them
+into two halves of $k$ triples. Write $(u_i,v_i,z_i)$ for the three
+$k$-bit fault registers of half $i\in\{1,2\}$.
+Applying Hadamards to its third register gives
+\[
+ 2^{-k}\sum_{a=(x,y)}(-1)^{u_i\cdot x+v_i\cdot y}
+ \ket{x,y,p(a)+z_i},
+\]
+since the ideal CCZ phase at $(x,y,t)$ is $(-1)^{t\cdot p(a)}$.
+Postselect the two halves on equality of their three registers by
+adding the first half into the second with CNOTs and projecting the
+second onto zero. Once the inputs agree, the products agree exactly
+when $z_1=z_2$. Write $z$ for the common shift on a match.
+
+Compute the syndrome $G(p(a)+z)$ from the surviving product register,
+postselect it on $s$, and project the product register against the
+uniform plus state. For a uniform linear hash $h:\F^{2k}\to\F^\ell$
+chosen independently, append $h(a)$ by CNOTs. Apply Hadamards to $y$,
+add the result into $x$ and exchange the register order to obtain
+$B_a$. Suppressing a common scalar $2^{-5k/2}$, a matching word gives
+\begin{equation}\label{eq:shift}
+ \sum_{a=(x,y)\in\cS_{s+Gz}}
+ (-1)^{\sum_i(u_i\cdot x+v_i\cdot y)}B_a\otimes\ket{h(a)} .
+\end{equation}
+Unmatched words give zero. Clifford gates and computational postselection preserve stabilizer
+rays or give zero, and projection against a plus state is a Hadamard
+followed by computational postselection. In particular, the products came from the input
+state and all subsequent tests were binary linear. The output on $f$
+uses at most $R$ scaled stabilizers on registers of widths $(k,k,\ell)$.
+
+\subsection{Which shifts to protect}
+Group shifts by Hamming weight. Put $t=r/2$ and let
+\[
+ L=\left\{z\in\F^k:\binom{k}{\wt(z)}\le2^t\right\}.
+\]
+Thus $0\in L$ and $|L|\le(k+1)2^t$. For each fixed fault word,
+\begin{equation}\label{eq:match}
+ \Pr(\text{match and }z\notin L)\le 2^{-t}.
+\end{equation}
+An odd total weight on
+the third registers precludes a match. At weight $2w$ the permuted
+support is a uniform $2w$-subset of $2k$ positions, so
+\[
+ \Pr(\text{match})=\frac{\binom{k}{w}}{\binom{2k}{2w}}
+ \le\frac{1}{\binom{k}{w}}.
+\]
+Indeed the denominator counts in particular all subsets taking $w$
+positions from each half. On a match $\wt(z)=w$, proving~\eqref{eq:match}.
+
+We protect the target labels against collisions with the enlarged set
+\[
+ \mathcal A=\bigcup_{z\in L}\cS_{s+Gz},\qquad
+ \ell=\left\lceil2k-r+t+2\log(k+1)+4\right\rceil .
+\]
+We have $|\mathcal A|\le 2M(k+1)2^t$. A target $a\in\cS$ is isolated
+if no other label of $\mathcal A$ has the same hash. Each distinct
+competitor collides with probability $2^{-\ell}$, so isolation fails
+with probability at most $|\mathcal A|2^{-\ell}<1/2$.
+
+\subsection{Projection onto the joint column space}
+Let $V_j$ be the $4^k$ by $2^\ell$ matrix obtained from $f$ in trial
+$j$, with the common scalar in~\eqref{eq:shift} divided out. Each trial
+uses a fresh independent twirl, permutation and hash. Write $P_j$ for
+the orthogonal projector onto the span of the columns of $V_1,\ldots,V_j$,
+and put $P_0=0$.
+
+\begin{lemma}\label{lem:column}
+For $J=4k$, some realization gives $W=P_JU$ satisfying the hypotheses
+of Lemma~\ref{lem:budget} with $N=JR$.
+\end{lemma}
+\begin{proof}
+Fix $a\in\cS$. In trial $j$, let $I_a$ be the indicator of isolation
+and write $V_j\ket{h_j(a)}=d B_a+e_a$ with $e_a\perp B_a$. We claim
+\begin{equation}\label{eq:moments}
+ \mathbb E_\xi|1-d|^2\le 1/4,\qquad
+ \mathbb E[I_a\norm{e_a}_2^2]\le \tfrac12 M2^{-\ell-t}.
+\end{equation}
+For the first bound fix the permutation and hash. The ideal input
+contributes one to $d$. By~\eqref{eq:shift} each fault word in
+$f-c_{2k}$ contributes to $d-1$ with multiplier zero or a sign.
+Averaging over the twirl cancels cross terms between distinct words,
+leaving at most $\sum_e|\alpha_e|^2$.
+
+For the second bound, on isolation the ideal column has no other Bell
+labels, and neither does a matching word with shift in $L$. For the
+remaining words, first average over the twirl. By Bell orthogonality
+each squared amplitude is multiplied by the number of other labels in
+its shifted sector colliding with $a$. Drop $I_a$ for these terms and
+use the unconditional collision probability $2^{-\ell}$ per distinct
+label. There are at most $2M$ labels in each sector. Averaging over the
+permutation using~\eqref{eq:match} gives at most
+$2M2^{-\ell-t}\sum_e|\alpha_e|^2$, proving~\eqref{eq:moments}.
+
+Let $D_j=\norm{(I-P_j)B_a}_2^2$. Always $D_j\le D_{j-1}$. On isolation,
+we can subtract the new column from $B_a$ and approximate the residual
+in the previous span. Thus
+\[
+ D_j\le\norm{(I-P_{j-1})((1-d)B_a-e_a)}_2^2
+ \le 2|1-d|^2D_{j-1}+2\norm{e_a}_2^2 .
+\]
+Condition on all earlier trials. Isolation is independent of the fresh
+twirl, and the first estimate in~\eqref{eq:moments} holds for every
+permutation and hash. With $p=\Pr(I_a=1)\ge1/2$ we obtain
+\begin{equation}\label{eq:contraction}
+ \mathbb E[D_j\mid V_1,\ldots,V_{j-1}]
+ \le(1-p+p/2)D_{j-1}+M2^{-\ell-t}
+ \le\tfrac34D_{j-1}+M2^{-\ell-t}.
+\end{equation}
+Since $D_0=1$, iteration gives $\mathbb E D_J\le(3/4)^J+4M2^{-\ell-t}$.
+Summing over at most $M=2^{2k-r}$ target labels and using $r\le k$
+and $2t=r$ gives
+\[
+ 2^{2r-2k}\mathbb E\fnorm{P_JU-U}^2
+ \le 2^r(3/4)^{4k}+4\cdot2^{2k-\ell-t}
+ \le (81/128)^k+\frac{1}{4(k+1)^2}.
+\]
+Choose a realization attaining at most the mean. Then
+$\norm{P_JU}_{\op}\le1$ and the required error tends to zero.
+
+It remains to realize $W=P_JU$ by local decoding. Every column of $W$
+belongs to the range of $[V_1\ \cdots\ V_J]$, so there are matrices
+$K_j$ with $W=\sum_j V_jK_j$. Right multiplication acts only on
+the column register. Each $V_j$ uses at most $R$ scaled stabilizers
+before this map, giving $N=JR$ as claimed.
+\end{proof}
+
+\section{Proof of the rank bound}\label{sec:transfer}
+\subsection{The CCZ bound at error \texorpdfstring{$1/2$}{1/2}}
+Set $R=\chi_{1/2}(c_{2k})$. Since $2k-\ell=r/2-O(\log(k+1))$
+and $J=4k$, Lemmas~\ref{lem:budget} and~\ref{lem:column} give
+\begin{equation}\label{eq:rate}
+ \liminf_{k\to\infty}\frac{\log\chi_{1/2}(c_{2k})}{k}
+ \ge \frac{(1-b)\rho/2-2L_x(b)}{1+b}.
+\end{equation}
+For $(x,u,b,\rho)=(0.61767,0.85672,0.57331,0.21507)$ we have
+$\lambda<1$, $C_x(u)>0.215077$ and the right side of~\eqref{eq:rate}
+exceeds $0.027225$.
+The numerical inequalities above can be checked by squaring rational
+bounds for the square roots and using
+$\ln z=2\sum_{j\ge0}v^{2j+1}/(2j+1)$ for $v=(z-1)/(z+1)$.
+For $1\le z\le2$ the tail after $j=14$ is at most
+$2v^{31}/(31(1-v^2))$. Bisection with these bounds encloses
+$2^{-\lambda}$.
+
+\subsection{Transfer to powers of the \texorpdfstring{$T$}{T} state}
+\paragraph{Four $T$ states per CCZ.}
+First, $\chi_\delta(c_M)\le\chi_\delta(t_{4M})$. For completeness,
+a four-$T$ temporary AND \cite{Jones} uses the phase polynomial
+\[
+ b-(b\oplus x)-(b\oplus y)+(b\oplus x\oplus y)=(-2+4b)xy.
+\]
+For an ancilla $b$ initially in $\ket+$, implement these four phases
+using CNOTs, $T$, and $T^\dagger=S^\dagger T$ (here $S$ denotes the
+phase gate). Hadamard followed by the phase gate produces $\ket{xy}$
+with no residual phase. A controlled $Z$ to the third bit implements CCZ.
+Measure the ancilla in the $X$ basis and correct the minus outcome by
+controlled $Z$ on $x,y$. Injecting each $T$ by CNOT, computational
+measurement and a phase correction uses one $t_1$.
+For branch maps $K_b$ of this trace-preserving circuit, the ideal
+outputs are $\gamma_b c_M$ with $\sum_b|\gamma_b|^2=1$.
+The sum of squared branch errors is at most $\delta^2$, so some branch
+with $\gamma_b\ne0$ has error at most $|\gamma_b|\delta$. Dividing
+by $\gamma_b$ preserves the rank bound.
+
+\subsection{From one error to a fidelity bound}
+\begin{proof}[Proof of Theorem~\ref{thm:fixed}]
+We apply the averaging argument of~\cite[Section~5]{KS} to tensor
+powers as in~\cite[Section~6.2]{LD} and~\cite[Section~2.2]{LZapprox}.
+For either target $\psi_n$ there is a random Clifford $A$ with
+$\mathbb E A=\ket{\psi_n}\bra{\psi_n}$. For a single $T$ state
+choose the identity or $D=(X+Y)/\sqrt2$ with equal probability,
+where $X,Y$ are Pauli matrices. Conjugation by $D$ exchanges $X,Y$
+and negates $Z$, so $D$ is Clifford. It fixes $\ket T$ and has trace
+zero, hence $(I+D)/2=\ket T\bra T$. For a CCZ triple, the mean of
+$\CCZ X^\xi\CCZ$ over uniform $\xi\in\F^3$ is the projector onto
+$c_1$, since the mean of $X^\xi$ is the all-plus projector. Choose
+independently on all factors.
+
+Normalize $v$ and write $R=\chi(v)$ and $F=|\langle\psi_m,v\rangle|^2$.
+We may assume $F>0$. Put $w=v^{\otimes j}$ and
+$\alpha=\langle\psi_{mj},w\rangle$, so $|\alpha|^2=F^j$.
+For independent choices $A_1,\ldots,A_L$ on this register,
+\begin{equation}\label{eq:average}
+ \mathbb E\left\|\frac{1}{L\alpha}\sum_{i=1}^{L} A_i w
+                   -\psi_{mj}\right\|_2^2
+       =\frac{1-F^j}{L F^j}.
+\end{equation}
+Indeed, the vectors $A_iw-\alpha\psi_{mj}$ have mean zero and expected
+squared norm $1-F^j$, and independence cancels the cross terms.
+For $L=\lceil4F^{-j}\rceil$ some realization has error at most $1/2$
+and rank at most $LR^j$, since each Clifford preserves stabilizer rank.
+
+Let $j$ tend to infinity through multiples of eight. Put $k=mj/8$
+for $T$ states and $k=mj/2$ for CCZ states. In both cases
+$\chi_{1/2}(c_{2k})\le\chi_{1/2}(\psi_{mj})\le LR^j$ by the
+four-$T$ conversion or equality. Divide logarithms by $j$ and
+apply~\eqref{eq:rate} to obtain
+\[
+ \log R+\log(1/F)\ge
+ \begin{cases}
+ 0.027225m/8 & \text{for $T$ states},\\
+ 0.027225m/2 & \text{for CCZ states}.
+ \end{cases}
+\]
+Both right sides strictly exceed $cm$, proving the fidelity bound.
+Projection onto the line through any vector within distance
+$\delta<1$ of the target gives squared fidelity at least $1-\delta^2$.
+This proves the finite-length estimate. For fixed $\delta$, the strict
+margin above $cm$ eventually absorbs the constant $\log(1/(1-\delta^2))$.
+\end{proof}
+
+\begingroup\small
+\subsection*{Acknowledgments}
+We thank Jonas Helsen for the partial-swap projector construction for
+exact stabilizer rank described in Section~\ref{sec:sector}.
+This work was supported by the U.S. Department of Energy, Office of
+Science, Office of Advanced Scientific Computing Research, Accelerated
+Research in Quantum Computing under Award Number DE-SC0025336, as part
+of the Genesis Mission AutoQEC project. This material is also based upon
+work supported by the U.S. Department of Energy, Office of Science,
+National Quantum Information Science Research Centers, Quantum Science Center.
+
+\subsection*{AI Methodology}
+The authors proposed applying the December 2026 tensor geometry results
+and identified Liu's error reduction~\cite{Liu}. Starting from the
+partial-swap construction, Codex (GPT-6) derived the reduction to
+crossing identity wires and the rank bounds, simplified the circuit,
+and drafted the manuscript. The authors used Codex and Claude Opus to
+check the earlier proofs and numerical constants and also checked those
+arguments by hand. Codex subsequently developed the paired-product
+argument and the projection decoder, adapted the Clifford averaging
+argument of~\cite{KS,LD} to both targets, and checked the numerical
+constants with rational bounds.
+
+\begin{thebibliography}{OAI26b}
+\setlength{\itemsep}{2pt}
+\setlength{\parsep}{0pt}
+
+\bibitem[BFG06]{BFG}
+Sergey Bravyi, David Fattal, and Daniel Gottesman.
+GHZ extraction yield for multipartite stabilizer states.
+\emph{Journal of Mathematical Physics} \textbf{47}, 062106 (2006).
+\arxiv{quant-ph/0504208}.
+
+\bibitem[BG16]{BG}
+Sergey Bravyi and David Gosset.
+Improved classical simulation of quantum circuits dominated by Clifford gates.
+\emph{Physical Review Letters} \textbf{116}, 250501 (2016).
+\arxiv{1601.07601}.
+
+\bibitem[BSS16]{BSS}
+Sergey Bravyi, Graeme Smith, and John A.~Smolin.
+Trading classical and quantum computational resources.
+\emph{Physical Review X} \textbf{6}, 021043 (2016).
+\arxiv{1506.01396}.
+
+\bibitem[Hel26]{PS}
+Jonas Helsen. \emph{A partial-swap lower bound for exact stabilizer rank}.
+Unpublished research note in the
+\href{https://github.com/unitaryfoundation/stabrank-research}{\texttt{stabrank-research}}
+ledger, 27 November 2026.
+
+\bibitem[Jon13]{Jones}
+Cody Jones. Low-overhead constructions for the fault-tolerant
+Toffoli gate. \emph{Physical Review A} \textbf{87}, 022328 (2013). \arxiv{1212.5069}.
+
+\bibitem[KS26]{KS}
+Amolak Ratan Kalra and Pulkit Sinha.
+Stabilizer ranks, Barnes Wall lattices and magic monotones.
+\emph{Quantum} \textbf{10}, 2179 (2026). \arxiv{2503.04101}.
+
+\bibitem[Lab22]{Lab}
+Farrokh Labib. Stabilizer rank and higher-order Fourier analysis.
+\emph{Quantum} \textbf{6}, 645 (2022). \arxiv{2107.10551}.
+
+\bibitem[Lab26]{Hex}
+Farrokh Labib. Exponential lower bounds on approximate stabilizer rank
+from planar tensor stability. Preprint (2026).
+\href{https://hexagonmath.org/pdf/2612.01650v1}{Hexagon 2612.01650v1}.
+
+\bibitem[LR26]{LR}
+Farrokh Labib and Vincent Russo.
+Stabilizer rank bounds for magic-state orbits.
+Preprint (2026). \arxiv{2605.28586}.
+
+\bibitem[Liu26]{Liu}
+Yuchen Liu. Rank-preserving error reduction for approximate stabilizer rank.
+Preprint (2026).
+\href{https://doi.org/10.5281/zenodo.25008559}{doi:10.5281/zenodo.25008559}.
+
+\bibitem[LZ26a]{LZ}
+Yinchen Liu and Huanyi Zhou.
+Exponential lower bounds on exact stabilizer rank of magic states.
+Preprint (2026). \arxiv{2612.02236v1}.
+
+\bibitem[LZ26b]{LZapprox}
+Yinchen Liu and Huanyi Zhou.
+Exponential lower bounds on approximate stabilizer rank of $T$ states.
+Preprint (2026). \href{https://hexagonmath.org/pdf/2612.01733v1}{Hexagon 2612.01733v1}.
+
+\bibitem[LD26]{LD}
+Yimin Lu and Xuzhihan Ding.
+An exponential lower bound on the approximate stabilizer rank of $T$-state powers.
+Preprint (2026). \href{https://hexagonmath.org/pdf/2612.01599v1}{Hexagon 2612.01599v1}.
+
+\bibitem[MT24]{MT}
+Saeed Mehraban and Mehrdad Tahmasbi.
+Quadratic lower bounds on the approximate stabilizer rank:
+A probabilistic approach.
+In \emph{Proceedings of the 56th Annual ACM Symposium on Theory of Computing},
+pp.~608--619 (2024).
+\arxiv{2305.10277}.
+
+\bibitem[OAI26a]{EG}
+OpenAI. \href{https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf}{Euclidean geometry in the asymptotic spectrum of tensors}.
+Preprint (2026).
+
+\bibitem[OAI26b]{ATG}
+OpenAI. \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf}{Arithmetic tensor geometry}.
+Preprint (2026).
+
+\bibitem[PSV22]{PSV}
+Shir Peleg, Amir Shpilka, and Ben Lee Volk.
+Lower bounds on stabilizer rank.
+\emph{Quantum} \textbf{6}, 652 (2022). \arxiv{2106.03214}.
+
+\bibitem[Rya26]{Ryan}
+Jack Ryan. Exponential exact stabilizer rank and lower bounds for approximate
+stabilizer rank. Preprint (2026). \href{https://hexagonmath.org/pdf/2612.01669v1}{Hexagon 2612.01669v1}.
+
+\bibitem[SL26]{SL}
+Pulkit Sinha and Benjamin Lovitz.
+Improved bounds on stabilizer extent and Clifford rank.
+Preprint (2026). \arxiv{2610.06819}.
+
+\end{thebibliography}
+\endgroup
+\end{document}
