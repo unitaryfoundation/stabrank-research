@@ -3551,6 +3551,13 @@ graph LR
   S47912["S47912 ATG Theorem 8.1 for two crossing identity wires - deficit at most W_x h_2(alpha)/(1-alpha) at relative Frobenius error alpha (answers S47901)"]:::proved
   S47913["S47913 Exponential approximate stabilizer rank of T powers at every fixed error - rank at least 2^(m/3000) at squared fidelity at least 2^(-m/3000) (settles S41800)"]:::proved
   S47914["S47914 Approximate stabilizer rank of T powers at exponentially small error - rate 0.01455 at error o(2^(-0.0254375 m)/m) (settles S41583, S44741, S42080)"]:::proved
+  S47915["S47915 Sectors of the partial-swap characters - every sector of Bell labels has between 1 and 2 2^(2k-r) labels and gives I = 2^r U U^T - sum of signed swaps"]:::refereed
+  S47916["S47916 Paired product test - a stabilizer map sends a fault word Z^e CCZ^(2k) to a signed sum of Bell labels in the sector s + G z if its two halves have the same product shift z, and to zero otherwise"]:::refereed
+  S47917["S47917 Projection onto the joint column space - a rank-R approximant of CCZ^(2k) at error 1/2 gives W = P U, a sum of J R decoded stabilizers, with 2^(2r-2k) ||W - U||_F^2 at most 2^r (3/4)^J + 1/(4(k+1)^2)"]:::refereed
+  S47918["S47918 Rank budget of a decoded approximation to the partial-swap factor U - (1+b) log N ≥ (1-b)(2k - l) - 2k L_x(b) - o(k) for a sum of N decoded stabilizers on (k,k,l) qubits"]:::proved
+  S47919["S47919 Approximate CCZ rank at error 1/2 - liminf of log chi_(1/2)(CCZ^(2k)) / k exceeds 0.027225"]:::proved
+  S47920["S47920 Clifford averaging on tensor powers - a vector v of fidelity F with T^m or CCZ^m gives chi_(1/2) of the mj-th power at most ceil(4 F^(-j)) chi(v)^j"]:::refereed
+  S47921["S47921 Stabilizer rank at least 2^(cm) times the squared fidelity with T^m (c = 0.003403) or CCZ^m (c = 0.013612), for every m; hence chi_delta ≥ (1 - delta^2) 2^(cm)"]:::proved
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -36736,6 +36743,7 @@ graph LR
   S41800 -.-> S47913
   S43620 -.-> S47913
   S47914 -.-> S47913
+  S47921 -.-> S47913
   S47827 -.-> S47913
   S4552 -.-> S47913
   S41570 -.-> S47913
@@ -36750,6 +36758,68 @@ graph LR
   S42083 -.-> S47914
   S47913 -.-> S47914
   S47825 -.-> S47914
+  S47905 -.-> S47915
+  S41802 -.-> S47915
+  S47916 -.-> S47915
+  S47917 -.-> S47915
+  S47918 -.-> S47915
+  S0001 --> S47916
+  S47915 --> S47916
+  S47905 -.-> S47916
+  S47917 -.-> S47916
+  S47910 -.-> S47916
+  S0001 --> S47917
+  S47915 --> S47917
+  S47916 --> S47917
+  S47905 -.-> S47917
+  S47906 -.-> S47917
+  S47909 -.-> S47917
+  S47910 -.-> S47917
+  S47918 -.-> S47917
+  S47919 -.-> S47917
+  S0001 --> S47918
+  S41561 --> S47918
+  S47900 --> S47918
+  S47903 --> S47918
+  S47904 --> S47918
+  S47912 --> S47918
+  S47915 --> S47918
+  S47906 -.-> S47918
+  S47917 -.-> S47918
+  S47919 -.-> S47918
+  S47901 -.-> S47918
+  S0001 --> S47919
+  S0040 --> S47919
+  S47915 --> S47919
+  S47917 --> S47919
+  S47918 --> S47919
+  S47906 -.-> S47919
+  S47912 -.-> S47919
+  S47921 -.-> S47919
+  S47910 -.-> S47919
+  S0001 --> S47920
+  S0040 --> S47920
+  S47911 -.-> S47920
+  S47919 -.-> S47920
+  S47921 -.-> S47920
+  S2305 -.-> S47920
+  S41577 -.-> S47920
+  S0001 --> S47921
+  S0040 --> S47921
+  S47907 --> S47921
+  S47919 --> S47921
+  S47920 --> S47921
+  S47913 -.-> S47921
+  S47914 -.-> S47921
+  S47911 -.-> S47921
+  S47912 -.-> S47921
+  S47918 -.-> S47921
+  S47906 -.-> S47921
+  S47909 -.-> S47921
+  S47910 -.-> S47921
+  S41800 -.-> S47921
+  S43620 -.-> S47921
+  S4552 -.-> S47921
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000
