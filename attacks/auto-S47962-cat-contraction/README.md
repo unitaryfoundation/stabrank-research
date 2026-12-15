@@ -1,6 +1,6 @@
 # A smaller exact upper bound from a magic cat decomposition
 
-**Proposed proof, 15 December 2026.** **$c_T<0.3946513$** follows from [Section 12](#12-coupling-two-paths). For the shortest route read the first two identities in Section 1, then Sections 8, 9 and 12. Section 9 already gives $c_T<0.394965$ without a search. The earlier constructions give weaker bounds and explain how the cancellation was found.
+**Proposed proof, 15 December 2026.** **$c_T<0.3946$** follows from [Section 13](#13-charging-one-qubit-controls-across-copies). The main route consists of the two identities in Section 1 and Sections 8–13. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
 
 The construction uses the six-qubit decomposition of [Qassim, Pashayan and Gosset](https://arxiv.org/abs/2106.07740) (QPG). It saves 682,417,152 terms out of $3^{27}$ in their expansion of the magic cat on 110 qubits. In particular,
 $$
@@ -560,3 +560,90 @@ $$
  \quad P_{24}=12586269025,\quad P_{48}=135301852344706746049 .
 $$
 The same joins as in Section 8.3 now give $C_{192m+2}$ at cost $R_{48}^m$. The verifier scales every label by 16 to use integer operations and checks $R_{48}^{156250}<2^{11839539}$.
+
+## 13. Charging one-qubit controls across copies
+
+We now allow arbitrary real directions in Section 12. For some of them the control qubit is no longer a stabilizer. The cost can be bounded when many identical controls occur. With $\gamma=3^{1/4}$ we get
+$$
+ c_T \ \le\ \frac{\log_2(R_0+\gamma R_1)}{192}
+   =0.3945999940526\ldots<0.3946,
+$$
+where
+$$
+ R_0=62092830844559293555843,\qquad R_1=1540529742949037530176.
+$$
+The price $R_0+\gamma R_1$ applies in the exponent. Section 12 remains the better bound here for one $C_{194}$.
+
+### 13.1. How the control is charged
+
+For any nonzero $\mu$ the argument of Section 8.2 still pairs a branch and its mirror, at the cost of one copy of
+$$
+ |0\rangle+(\bar\mu/\mu)|1\rangle .
+$$
+Absorb any additional fourth root on this qubit by a Clifford phase. Apply the controlled Pauli and postselect the control on $|+\rangle$. A direction $(p,q)$ sets $\mu$ proportional to $p-iq$ by a real factor. Its charge is 0 at zero, 1 when $pq=0$ or $|p|=|q|$ and $\gamma$ otherwise. More explicitly, a term of charge $\gamma$ is the image of one single-qubit state under a stabilizer operation, up to scale. The input state depends only on the direction, and the list of directions is finite.
+
+To recall the bound on these inputs (S0330 and S0362), write $u=|0\rangle+t|1\rangle$. Let $V$ send $|b\rangle$ to $|b^5\rangle$ and use $H_2$ for the normalized Hadamard. Put $E=4H_2^{\otimes5}VH_2$ and let $K_5$ be the product of all ten controlled $Z$ gates. Then
+$$
+ u^{\otimes5}
+ =\tfrac{t(1+t^2)}{2}EXu
+  +\tfrac{t(1-t^2)}{2}K_5EXZu+(1-t^4)VZu .
+$$
+Indeed $E|0\rangle,E|1\rangle$ sum the even, respectively odd, basis vectors with unit amplitudes. At weight $j$, $K_5$ gives the sign $(-1)^{\binom j2}$. Substitution yields $t^j$ at all six weights. The three maps are scaled Clifford isometries. Replacing a single copy by five therefore gives $\chi(u^{\otimes m})\le3\chi(u^{\otimes(m-4)})$ for $m\ge5$, hence at most $16\gamma^m$ by the computational basis on up to four qubits.
+
+Suppose one block has $R_0$ ordinary terms and $R_1$ terms each needing one such input. In a product of $l$ blocks, group identical inputs in each branch. If $j$ inputs occur, their joint rank is at most $16^D\gamma^j$, where $D$ is the fixed number of input types. Reorder them, apply the branch operations and join the blocks. Summing the costs gives
+$$
+ \chi(C_{192l+2})\le 16^D(R_0+\gamma R_1)^l.
+$$
+The prefactor disappears on taking the exponent. Joining one more $T$ and projecting as before proves the claimed bound once the two counts are established.
+
+### 13.2. A 23-site block followed by a 25-site block
+
+For each block start the alternating product at $H_+$ when computing its label. Use
+$$
+ z=2^{-15}h_t/a_t=x+iy,\qquad w=2^{-16}h_s/a_s=u+iv .
+$$
+Thus the initial values in the multiplier rule of Section 12.1 are 256 and 512. For the whole 48-site correction use $\mu=2^{-33}(1-i)$ again. Now the first block has odd length. The second block in the whole correction starts at $H_-$, hence contributes the conjugate ratio. Its contribution together with the first is
+$$
+ \tfrac12\operatorname{Re}((1-i)z\bar w)=\tfrac12[x(u-v)+y(u+v)].
+$$
+For the two shorter corrections use $F(z)$ on the second block and $G(w)$ on the first. As in Section 12.2, retain each corresponding fixed word on the opposite block. A direction $(p,q)$ on the first block uses $\mu=2^{-16}(p-iq)$, on the second $\mu=2^{-17}(p-iq)$. Default to
+$$
+ F(x,y)=\big((1-y)/2,(1-y)/2\big),\qquad G(u,v)=(1-u,0).
+$$
+The complete exceptions are the dictionaries **F23** and **G25** in [verify.py](verify.py). Both the input and output pairs in these dictionaries are multiplied by 16. The verifier then evaluates all directions at scale 32, so even the defaults on the smallest labels are integral. There are 35 exceptions for $F$ and 27 for $G$. They were found by the search of Section 12.3, also trying intersections of two lines of candidate directions and charging the more general inputs as in Section 13.1.
+
+| Block supplying the fixed word | Labels | Words charging 1 | Words charging $\gamma$ | Branches per correction |
+| --- | ---: | ---: | ---: | ---: |
+| first | 90 | 60344131979 | 21749089984 | $P_{25}$ |
+| second | 98 | 573132686883 | 171370725760 | $P_{23}$ |
+
+Without any masks this cancels 22545014234940976461696 words and gives exponent $0.39460089248\ldots$.
+
+### 13.3. A last adjustment on four labels
+
+Number the sites of each block starting at 0. A seed $(r,s)$ denotes the set $\{0,1,r,r+1,s,s+1\}$ and all its cyclic shifts within the block. For the first block use $(3,10)$. For the second use $(3,10)$ and $(5,13)$. At each mask replace the six selected factors by $4A$ as in Section 10. This costs $P_{17}$ on the first block and $P_{19}$ on the second. The alternating signs persist even when a dimer straddles the ends. The initial sign can be either one.
+
+Use the following extra corrections on **every** mask of the indicated block, only for words of the specified label in the opposite block. All pairs here are unscaled.
+
+| Fixed label | Block corrected | Direction per mask |
+| --- | --- | --- |
+| $w=(-1/2,1/2)$ | first | $(0,15/8)$ |
+| $z=(-2,2)$ | second | $(3/4,0)$ |
+| $z=(2,0)$ | second | $(3/4,-3/4)$ |
+| $z=(0,-4)$ | second | $(0,-15/4)$ |
+
+Call the first-block direction $B(w)$ and the second-block direction $A'(z)$, zero off the table. If $i,j$ are the numbers of masks contained in the respective sets of positions carrying the letter $A$, cancellation is precisely
+$$
+ \tfrac12[x(u-v)+y(u+v)]+F(z)\cdot w+G(w)\cdot z
+      +iB(w)\cdot z+jA'(z)\cdot w=1 .
+$$
+In particular the count includes interactions between adjustments in opposite blocks.
+
+For each block of length $n$ the verifier counts sets of $A$ positions by their size $n-h$ and mask count. For each such set and $0\le d\le h$, the label is the initial value times $2^{-h/2}\exp(i(2d-h)\pi/4)$ with multiplicity $\binom hd$. Summing multiplicities of pairs satisfying the last display gives $N=22596916902967614592896$. The masks cost $J=44235570121255497600$ ordinary terms. The two branch counts are
+$$
+\begin{aligned}
+ R_0&=3^{48}-N+J+P_{48}+60344131979P_{25}+573132686883P_{23},\\
+ R_1&=21749089984P_{25}+171370725760P_{23}.
+\end{aligned}
+$$
+For $q=13160741/10^7$, direct integer arithmetic gives $q^4>3$ and $(R_0+qR_1)^{625}<2^{47352}$. Since $47352/(625\cdot192)=0.3946$, this proves the strict bound.

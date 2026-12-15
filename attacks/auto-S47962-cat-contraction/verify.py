@@ -556,6 +556,150 @@ def coupled():
     print("C194 <=", cost, "exponent for display only", log2(cost)/192)
 
 
+
+# Section 13. Each key and each value in these tables is 16 times
+# the corresponding pair. The rule functions return 32 times the value.
+F23 = {
+    (-64,-64): (40,-40), (-64,0): (48,-80), (-64,64): (56,-24),
+    (-32,-32): (12,36), (-16,-16): (16,-16), (-16,0): (0,16),
+    (-8,0): (0,-24), (-8,8): (0,8), (-4,-4): (0,20),
+    (-2,-2): (18,0), (0,-128): (-72,72), (0,-64): (0,80),
+    (0,-32): (0,48), (0,-16): (16,0), (0,-8): (-12,12),
+    (0,-4): (0,20), (0,-2): (-9,9), (0,2): (-7,7),
+    (0,4): (-4,-20), (0,8): (-20,-12), (0,32): (-32,-48),
+    (0,128): (0,-112), (2,-2): (-10,18), (4,-4): (10,-2),
+    (4,0): (-10,-22), (4,4): (12,0), (8,-8): (24,0),
+    (8,0): (12,-8), (8,8): (-8,-16), (32,-32): (0,48),
+    (32,0): (0,16), (32,32): (-8,-16), (64,0): (-40,8),
+    (64,64): (-24,24), (128,0): (-72,88),
+}
+G25 = {
+    (-64,-64): (64,-16), (-64,0): (8,24), (-64,64): (0,-80),
+    (-32,0): (0,32), (-16,-16): (16,-16), (-16,16): (16,16),
+    (-8,-8): (0,24), (-8,8): (0,-24), (-4,-4): (-20,20),
+    (-4,4): (0,-20), (-2,2): (0,-18), (0,-128): (-104,-120),
+    (0,-64): (-56,-72), (0,-16): (8,-8), (0,8): (-4,-20),
+    (0,16): (8,8), (0,64): (80,-16), (4,-4): (-24,-12),
+    (4,4): (6,-6), (8,-8): (4,4), (8,0): (20,12),
+    (8,8): (-8,-16), (32,-32): (-80,16), (32,32): (16,-16),
+    (64,-64): (-72,-24), (64,64): (0,-48), (128,0): (-40,72),
+}
+# Offsets in the other block, in units of 1/32.
+SHIFT25 = {(-32,32): (24,0), (32,0): (24,-24), (0,-64): (0,-120)}
+SHIFT23 = {(-8,8): (0,60)}
+
+
+def rule32(n, label):
+    x, y = label
+    table = F23 if n == 23 else G25
+    if label in table:
+        u, v = table[label]
+        return 2*u, 2*v
+    if n == 23:
+        return 16-y, 16-y
+    return 32-2*x, 0
+
+
+def hits_by_weight(n):
+    # Every mask consists of disjoint dimers. A dimer across the cut
+    # deletes one letter at each end and the signs still alternate.
+    seeds = [(3,10)] + ([(5,13)] if n == 25 else [])
+    masks = {sum(1 << ((j+i) % n) for j in (0,1,r,r+1,s,s+1))
+             for r, s in seeds for i in range(n)}
+    check(len(masks) == n*len(seeds), "distinct six-site masks")
+    hits = bytearray(1 << n)
+    for mask in masks:
+        rest = [i for i in range(n) if not (mask >> i) & 1]
+        check(len(rest) == n-6 and all((a-b) % 2 for a,b in zip(rest,rest[1:])),
+              "remaining sites alternate")
+        extra = ((1<<n)-1) ^ mask
+        part = extra
+        while True:
+            hits[part | mask] += 1
+            if part == 0:
+                break
+            part = (part-1) & extra
+    H = [[0]*(len(masks)+1) for _ in range(n+1)]
+    for a, h in enumerate(hits):
+        H[n-a.bit_count()][h] += 1
+    check(all(sum(row) == comb(n,j) for j,row in enumerate(H)), "A-set count")
+    return H
+
+
+def grouped_words(n, hist):
+    # m[z][r] counts the words of label z with r masks in their A-set.
+    m = {}
+    for h, row in enumerate(hist):
+        for j in range(h+1):
+            d = (2*j-h) % 8
+            t = 1 << ((n+2)//3+4-(h+1)//2)
+            x, y = [(1,0),(1,1),(0,1),(-1,1),(-1,0),(-1,-1),(0,-1),(1,-1)][d]
+            label = x*t, y*t
+            dst = m.setdefault(label, Counter())
+            for r, a in enumerate(row):
+                if a:
+                    dst[r] += a*comb(h,j)
+    check(sum(sum(c.values()) for c in m.values()) == 3**n, "all words")
+    return m
+
+
+def kind(v):
+    p, q = v
+    if p == q == 0:
+        return 0
+    return 1 if p*q == 0 or abs(p) == abs(q) else 2
+
+
+def weighted():
+    A = grouped_words(23, hits_by_weight(23))
+    B = grouped_words(25, hits_by_weight(25))
+    check((len(A),len(B)) == (90,98), "label counts")
+    check(len(F23)==35 and len(G25)==27 and F23.keys()<=A.keys()
+          and G25.keys()<=B.keys(), "rule exceptions")
+    check(SHIFT25.keys()<=A.keys() and SHIFT23.keys()<=B.keys(), "shift labels")
+    check(all(kind(v)==1 for v in [*SHIFT25.values(), *SHIFT23.values()]),
+          "all mask phases allowed")
+    total = 0
+    before = 0
+    for z, row in A.items():
+        x,y = z
+        p,q = rule32(23,z)
+        r,s = SHIFT25.get(z,(0,0))
+        for w, col in B.items():
+            u,v = w
+            a,b = rule32(25,w)
+            t,l = SHIFT23.get(w,(0,0))
+            # All terms have common denominator 512.
+            val = x*(u-v)+y*(u+v) + p*u+q*v + a*x+b*y
+            if val == 512:
+                before += sum(row.values())*sum(col.values())
+            for i, c in row.items():
+                for j, d in col.items():
+                    if val + i*(t*x+l*y) + j*(r*u+s*v) == 512:
+                        total += c*d
+    check(before == 22545014234940976461696, "before conditional masks")
+
+    def tally(n, hist, k):
+        return sum(sum(row.values()) for z,row in hist.items() if kind(rule32(n,z)) == k)
+    free = tally(23,A,1), tally(25,B,1)
+    extra = tally(23,A,2), tally(25,B,2)
+    check(free == (60344131979,573132686883), "ordinary row counts")
+    check(extra == (21749089984,171370725760), "encoded row counts")
+    price = 50*branch_cost(19)*sum(sum(A[t].values()) for t in SHIFT25)
+    price += 23*branch_cost(17)*sum(sum(B[t].values()) for t in SHIFT23)
+    check(total-before-price == 7667097905382633600, "conditional mask saving")
+    r0 = (3**48 - total + price + branch_cost(48)
+          + free[0]*branch_cost(25) + free[1]*branch_cost(23))
+    r1 = extra[0]*branch_cost(25) + extra[1]*branch_cost(23)
+    check((r0,r1) == (62092830844559293555843,1540529742949037530176),
+          "two kinds of branches")
+    q = Q(13160741,10**7)
+    check(q**4 > 3 and (r0 + q*r1)**625 < 2**47352,
+          "weighted exponent below 0.3946")
+    print("C194 with one-qubit controls, cancellations", total, "masks cost", price)
+    print("Branches",r0,r1,"exponent for display only",log2(r0+3**.25*r1)/192)
+
+
 if __name__ == "__main__":
     local()
     small_example()
@@ -568,4 +712,5 @@ if __name__ == "__main__":
     masked()
     rotated()
     coupled()
+    weighted()
     print("PASS")
