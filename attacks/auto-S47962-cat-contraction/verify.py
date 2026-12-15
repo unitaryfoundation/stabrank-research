@@ -1,4 +1,4 @@
-"""Certificate for the 110-qubit cat decomposition. Python 3.10+, no dependencies.
+"""Certificate for the magic cat decompositions. Python 3.10+, no dependencies.
 
 Every amplitude in the calculation is a Gaussian dyadic rational. We store
 pairs of integers for the exact grouped-word test, with the common denominator
@@ -7,7 +7,7 @@ examples only use Gaussian dyadics with fewer than 53 bits of precision.
 """
 from collections import Counter
 from itertools import product
-from math import comb, log2
+from math import comb, log2, prod
 
 
 def check(condition, label):
@@ -160,8 +160,89 @@ def certificate():
     print("Exponent for display only", log2(cost)/108, "vs", log2(3)/4)
 
 
+def conjugate_trick():
+    # Two groups of two with one position in each half. This exhausts the
+    # word identities, tag complement map and the relative phase in (6).
+    mu = (1+1j)/8
+    for t in product(range(3), repeat=4):
+        a = prod(A[x] for x in t)
+        h = prod((B if j % 2 == 0 else BINV)[x] for j, x in enumerate(t))
+        d = prod(D[x] for x in t)
+        f = mu*h+mu.conjugate()*h.conjugate()/d
+        check(d*a == a.conjugate(), "word phase")
+        for z in product((0, 1), repeat=2):
+            tag = (-1j)**sum(z)
+            dz = prod(D[x]**z[j//2] for j, x in enumerate(t))
+            dc = prod(D[x]**(1-z[j//2]) for j, x in enumerate(t))
+            correction = mu*h*dz+(mu*h*dc).conjugate()
+            check(f*dz == correction, "complementary tag coefficients")
+            check(a*dz*tag == ((a-f)*dz+correction)*tag, "reconstruction")
+    for z in product((0, 1), repeat=5):
+        for c in (1, 1j, 1+1j, 1-1j):
+            first = (-1j)**sum(z)*mu*c
+            second = (-1j)**(5-sum(z))*(mu*c).conjugate()
+            check(second/first in ROOTS, "phase on complementary strings")
+    print("Two-correction identities and tag phases passed")
+
+
+def histogram(n):
+    result = [1, 0, 0, 0]
+    for _ in range(n):
+        result = [sum(result[(r-j) % 4] for j in (0, 1, 3)) for r in range(4)]
+    return result
+
+
+def fifteen():
+    u = (-1, 1j, -1, -1j)
+    v = (0, 1+1j, 0, 1-1j)
+    e = ((2, 0, 0, 0), (0, -2-2j, -2j, 0),
+         (0, -2j, 2, 2j), (0, 0, 2j, -2+2j))
+    M, Q = histogram(7), histogram(8)
+    check(M == [547, 547, 546, 547], "seven")
+    check(Q == [1641, 1640, 1640, 1640], "eight")
+    cost_u = sum(M[j] for j in range(4) if u[j])*2**8
+    cost_v = sum(Q[j] for j in range(4) if v[j])*2**7
+    cost_e = 0
+    for r, s in product(range(4), repeat=2):
+        check(u[r]+v[s]+e[r][s] == ROOTS[(r+s) % 4], "residual table")
+        for c in (u[r], v[s], e[r][s]):
+            check(not c or c.conjugate()/c in ROOTS, "conjugate ratio")
+        if e[r][s]:
+            cost_e += M[r]*Q[s]
+    check((cost_u, cost_v, cost_e) == (559872, 419840, 7172267), "costs")
+    return cost_u+cost_v+cost_e
+
+
+def grouped():
+    # Compute 2^30 Z over all words by Gaussian integer multiplication.
+    values = Counter({(1, 0): 1})
+    for _ in range(30):
+        new = Counter()
+        for old, n in values.items():
+            for q in [(1, 0), (1, 1), (1, -1)]:
+                new[mul(old, q)] += n
+        values = new
+    check(sum(values.values()) == 3**30, "all thirty-letter words")
+    # 2^30 mu = 512(1+i). Test |Z|^2 = 2 Re(mu*conj(Z)) at this scale.
+    matches = {(x, y): n for (x, y), n in values.items()
+               if x*x+y*y == 1024*(x+y)}
+    check(matches == {(1024, 0): 7891503459840, (0, 1024): 7876120412160,
+                      (1024, 1024): 7508392320000}, "zeros by product")
+    N = sum(comb(30, p)*comb(p, j) for p, d in [(20, 0), (20, 2), (21, 1)]
+            for j in range(p+1) if (2*j-p) % 8 == d)
+    check(N == sum(matches.values()) == 23276016192000, "zeros by types")
+    cost = 2**20*fifteen()
+    H = 3**30-N+cost
+    check(cost == 8547969531904 and H == 191163085434553, "five copies")
+    check(2**5*H < 1437**5 and 4353**125 < 2**1511, "rate < 0.396")
+    print("Grouped cancellation count", N, "cost", cost, "H", H)
+    print("Grouped exponent for display only", log2(1458+H**0.2)/28)
+
+
 if __name__ == "__main__":
     local()
     small_example()
     certificate()
+    conjugate_trick()
+    grouped()
     print("PASS")
