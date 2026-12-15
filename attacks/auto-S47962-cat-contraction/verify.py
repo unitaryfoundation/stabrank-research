@@ -359,6 +359,48 @@ def alternating():
     print("Alternating exponent for display only", log2(bound)/(4*n))
 
 
+
+def conditional(x):
+    # Five free bits. Position 1 is the next port.
+    s = sum(x)
+    left = int(s == 0)-int(s == 4 and x[0]*x[1] == 0)
+    w = int(x == (1,1,0,0,0))
+    right = int(s == 4 and x[0]*x[1] == 1)
+    return left+w, -right-w
+
+
+def adaptive():
+    for x in product((0,1),repeat=5):
+        parts = conditional(x)
+        value = sum(u*v for u,v in zip(B,six_basis((0,)+x)))
+        check(2*sum(parts) == value, "conditional identity")
+        check(not parts[1] or x[0] == 1, "fixed outgoing bit")
+        mirror = tuple(1-b for b in x)
+        partner = sum(u*v for u,v in zip(BINV,six_basis((1,)+mirror)))
+        check(-2j*sum(parts) == partner, "mirrored conditional identity")
+    for j in range(2):
+        supp = [x for x in product((0,1),repeat=5) if conditional(x)[j]]
+        check(len(supp)==4 and all(sum(z)%2 == 0 for z in zip(*supp)),
+              "affine plane")
+    free, fixed = 1,0
+    for k in range(1,25):
+        free, fixed = 2*free+fixed, free+fixed
+        if k <= 9:
+            states = [False]
+            for _ in range(k):
+                states = [l for prior in states for l in
+                          ((False,True) if prior else (False,False,True))]
+            check(sum(states)==fixed and len(states)==free+fixed,
+                  "branch count")
+    count = path_count(24,16,1)
+    check((count,free+fixed) == (35579491200,12586269025), "adaptive count")
+    cost = 3**24 - count + free + fixed
+    check(cost == 259436314306, "C98 bound")
+    check(cost**6250 < 2**(3*78993), "exponent < 0.394965")
+    print("Adaptive path", free+fixed, "terms replaced", count, "C98 <=",cost)
+    print("Adaptive exponent for display only", log2(cost)/96)
+
+
 if __name__ == "__main__":
     local()
     small_example()
@@ -367,4 +409,5 @@ if __name__ == "__main__":
     grouped()
     paths()
     alternating()
+    adaptive()
     print("PASS")
