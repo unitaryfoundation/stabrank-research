@@ -1,6 +1,6 @@
 # A smaller exact upper bound from a magic cat decomposition
 
-**Proposed proof, 15 December 2026.** **$c_T<0.394965$** follows from [Section 9](#9-using-the-bit-fixed-at-the-preceding-site). For the shortest route, read the first two identities in Section 1, then go straight to Sections 8–9. The earlier constructions give weaker bounds and explain how the cancellation was found.
+**Proposed proof, 15 December 2026.** **$c_T<0.394951$** follows from [Section 10](#10-correcting-words-with-many-copies-of-a). For the shortest route, read the first two identities in Section 1, then go straight to Sections 8–10. Section 9 already gives $c_T<0.394965$ without a mask search. The earlier constructions give weaker bounds and explain how the cancellation was found.
 
 The construction uses the six-qubit decomposition of [Qassim, Pashayan and Gosset](https://arxiv.org/abs/2106.07740) (QPG). It saves 682,417,152 terms out of $3^{27}$ in their expansion of the magic cat on 110 qubits. In particular,
 $$
@@ -416,3 +416,44 @@ python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47962-cat-cont
 The verifier checks the six-bit expansion, the contraction phases, the two slices, (3), the two coefficient ratios, the cancellation count and the final integer inequality. It groups words by counts on each half, so it need not store $3^{22}$ terms. A separate calculation checks (4) on all inputs with two leaves. For Section 6 the verifier also checks the two correction formulas on small instances, the histogram calculation, the residual matrix, the phase condition and both integer comparisons. For Section 7 it checks the revised phase costs, all batches of runs, the mixed pair of runs, both infinite series via their geometric tails and the power comparison for (8). Section 8 has separate checks of all 64 entries of (12) and its mirror, the fixed bits, the recurrence, the cancellation count and the final comparison in (11). Section 9 adds checks of (14), its mirror, the affine planes and the branch counts in (13).
 
 The baseline is [QPG, Quantum 5, 606 (2021)](https://arxiv.org/abs/2106.07740), S0006 and S0007. I checked the ledger through S47921 and searched for subsequent exact T upper exponents and magic cat decompositions on 15 December 2026. This round reserves S47962–S48001 after the separate fixed-error PR. Its proof is awaiting independent review.
+
+## 10. Correcting words with many copies of A
+
+The first correction cancels words with 16 or 17 non-$A$ letters. On words with more $A$ letters its coefficient can be too large by a factor of four. We can adjust it on selected sets of words at a lower cost.
+
+Number the 24 sites from 0. For a set $S$ of six sites, define $Y_S$ as in Section 9 but replace the local tensor in $H$ by $4A$ at those sites. Leave all the other signs unchanged and take the mirror as before. Use the following 30 sets $\mathcal F$, written in hexadecimal with bit $i$ selecting site $i$.
+
+~~~text
+000636 0018c3 001b18 00618c 00c01b 0181b0
+01b600 03006c 030303 063006 06c0c0 0c0360
+0c6c00 1800d8 18c300 1b1800 303030 318006
+360600 600c60 636000 6c000c 800c0d 806061
+8d8001 b00181 c006c0 c0d800 c60030 d80006
+~~~
+
+For each $S$ the signs at the 18 remaining sites alternate in path order. Each $4A$ uses one stabilizer. If its incoming bit is fixed, it transmits that bit to the outgoing port. If the input is free we may leave both bits free. These steps also work in the mirror, since $JA=A$ and $\bar A$ is a Pauli translate of $A$. Thus the recurrence of Section 9 runs for 18 steps instead of 24 and each $Y_S$ costs at most $39\,088\,169$ stabilizers after the joins.
+
+Subtract
+$$
+ Y-\tfrac34\sum_{S\in\mathcal F}Y_S .
+$$
+If $Z$ is the set of positions where word $t$ has letter $A$, let $m(Z)$ count members of $\mathcal F$ contained in $Z$. The coefficient of $t$ in $Y_S$ is the one in $Y$ if $S\subseteq Z$ and is zero otherwise. Its coefficient in the combined correction therefore gains a factor $1-3m(Z)/4$.
+
+For $h=24-|Z|$ put $z_j=(1+i)^j(1-i)^{h-j}$. Both $1+i$ and $1-i$ occur once at each non-$A$ site in the ratio alphabet of Section 8.3. By that section the number of cancellations with this $Z$ is
+$$
+ b_h(m)=\sum_{j=0}^h\binom hj
+ \mathbf 1\!\left[64(4-3m)(\operatorname{Re} z_j+\operatorname{Im} z_j)=2^h\right],
+ \qquad m=m(Z).
+$$
+Summing $b_{24-|Z|}(m(Z))$ over all subsets $Z$ gives $36\,992\,271\,712$. To reproduce the count, start at $m=0$ for every set. For each mask, enumerate all subsets of the 18 other sites and increment $m$ on their unions with the mask. This counts overlaps exactly.
+
+The resulting bound is
+$$
+ \begin{aligned}
+ \chi(C_{98})&\le 3^{24}-36\,992\,271\,712+12\,586\,269\,025
+                    +30\cdot39\,088\,169\\
+              &=259\,196\,178\,864=:R'',\\
+ c_T&\le\log_2(R'')/96=0.39495055722461\ldots <0.394951 .
+ \end{aligned} \tag{15}
+$$
+The last comparison uses $(R'')^{31250}<2^{3\cdot394951}$.

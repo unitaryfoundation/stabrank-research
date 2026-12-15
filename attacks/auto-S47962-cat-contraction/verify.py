@@ -401,6 +401,59 @@ def adaptive():
     print("Adaptive exponent for display only", log2(cost)/96)
 
 
+MASKS = [int(s,16) for s in """
+000636 0018c3 001b18 00618c 00c01b 0181b0
+01b600 03006c 030303 063006 06c0c0 0c0360
+0c6c00 1800d8 18c300 1b1800 303030 318006
+360600 600c60 636000 6c000c 800c0d 806061
+8d8001 b00181 c006c0 c0d800 c60030 d80006
+""".split()]
+
+
+def zeros(h, m):
+    total = 0
+    for j in range(h+1):
+        a,b = tensor((1+1j,1-1j), (j,h-j))
+        if 64*(4-3*m)*(a+b) == 2**h:
+            total += comb(h,j)
+    return total
+
+
+def masked():
+    check(len(MASKS)==len(set(MASKS))==30, "mask count")
+    for mask in MASKS:
+        check(0 < mask < 1<<24 and mask.bit_count()==6, "six sites")
+        live = [i for i in range(24) if not (mask>>i)&1]
+        check(all((j-i)%2 for i,j in zip(live,live[1:])), "alternation")
+    tables = [[zeros(h,m) for m in range(31)] for h in range(25)]
+    count = sum(comb(24,h)*row[0] for h,row in enumerate(tables))
+    check(count==35579491200, "starting count")
+    # Count cancellations as we increment the number of hits for each Z.
+    hits = bytearray(1<<24)
+    for mask in MASKS:
+        complement = ((1<<24)-1) ^ mask
+        x = complement
+        while True:
+            Z = x | mask
+            m = hits[Z]
+            row = tables[24-Z.bit_count()]
+            count += row[m+1] - row[m]
+            hits[Z] += 1
+            if not x:
+                break
+            x = (x-1) & complement
+    check(count==36992271712, "cancellations after all overlaps")
+    free, fixed = 1,0
+    for _ in range(18):
+        free, fixed = 2*free+fixed, free+fixed
+    check(free+fixed==39088169, "filtered correction")
+    cost = 3**24 - count + 12586269025 + 30*(free+fixed)
+    check(cost==259196178864, "filtered C98")
+    check(cost**31250 < 2**(3*394951), "exponent < 0.394951")
+    print("Thirty masks, terms replaced", count, "C98 <=", cost)
+    print("Filtered exponent for display only", log2(cost)/96)
+
+
 if __name__ == "__main__":
     local()
     small_example()
@@ -410,4 +463,5 @@ if __name__ == "__main__":
     paths()
     alternating()
     adaptive()
+    masked()
     print("PASS")
