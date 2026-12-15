@@ -1,6 +1,6 @@
 # Two-sided reconstruction for approximate stabilizer rank
 
-**Proposed proof, 15 December 2026.** This is a direct modification of [Labib–Russo, arXiv:2612.22763](https://arxiv.org/abs/2612.22763) (LR). It uses the same planar stability input from *Arithmetic tensor geometry*. In particular the conclusion is conditional on the external results used for the planar comparison in LR. The argument requires neither the rectangular matrix multiplication formula nor a stability assertion about arbitrary spectral points.
+**Proposed proof, 15 December 2026.** This is a direct modification of [Labib–Russo, arXiv:2612.22763](https://arxiv.org/abs/2612.22763) (LR). It uses the same planar stability input from *Arithmetic tensor geometry*. In particular the conclusion is conditional on the external results used for the planar comparison in LR. For three antipodal wires in Section 9 we apply the same external theorems directly. The argument requires neither the rectangular matrix multiplication formula nor a stability assertion about arbitrary spectral points.
 
 ## Result
 
@@ -16,6 +16,8 @@ Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\l
 | CCZ | 0.013612 | **0.027226** |
 
 For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.00345230769\ldots$. The mixed construction is in Section 8. Ordinary unpunctured $\mathrm{RM}(2,7)$ already gives **0.008465**. The CCZ argument alone and the four-T conversion in LR give **0.006806** for T, without any Reed–Muller code.
+
+[Section 9](#9-what-changes-when-the-error-decays-exponentially) treats smaller errors separately. It gives $0.0195865$ per T at error $2^{-0.0192m}$, and $0.0587595$ per CCZ at error $2^{-0.0576m}$.
 
 **What changes.** We keep LR's Bell sectors, partial swaps, triangles and Clifford averaging. We can dispense with the test comparing the two halves, the permutation of triples and the list of protected shifts. We use two independent random reconstructions $W_1,W_2$ from the same approximating vector. Use
 $$
@@ -238,6 +240,123 @@ $$
 $$
 for the squared-fidelity bound on $T$ powers. This is the largest of the three certified direct T rates here.
 
+## 9. What changes when the error decays exponentially?
+
+Let $m$ denote the number of copies of the target. In this section each entry means a lower bound on $\liminf_{m\to\infty}m^{-1}\log_2\chi_{\delta_m}(\psi_m)$ under the stated error hypothesis.
+
+| Target | Error at most | Four sites | Six sites |
+|---|---:|---:|---:|
+| T | $2^{-0.0163m}$ | $0.019329$ | $0.0195129$ |
+| T | $2^{-0.0192m}$ | $0.019218$ | $0.0195865$ |
+| CCZ | $2^{-0.0576m}$ | $0.0587595$ | same |
+
+For T, the four-site column uses S47912. The six-site column uses the same theorems of *Arithmetic tensor geometry* for one more antipodal wire. For CCZ one can measure the syndrome as in Section 3 and use four sites throughout. S47914 gave $0.01455$ for T at error $o(2^{-0.0254375m}/m)$ and S47906 together with S47912 gave $0.0582$ for CCZ at error $o(2^{-0.10175m}/m)$. The new estimates apply in particular to those regimes. The rates in this table cannot replace the fixed-error rates in Sections 6 and 8.
+
+### 9.1. A tradeoff for measured syndromes
+
+In Sections 3–5 let $m=\tau k$ and assume $\delta_m\le 2^{-\kappa m}$ with fixed $\kappa>0$. Keep the code and the smallest sector. Use
+$$
+ t=\max(0,r/2-2\kappa m),\qquad
+ \ell=\big\lceil 2k-r+t+2\log(k+1)\big\rceil .
+$$
+For a fixed $a$ in that sector let $I_a$ indicate that no other member of the sector hashes to $h(a)$. Its probability is at least $1-M2^{-\ell}\ge1/2$ for large $k$. On this event the ideal word and its scalar perturbation contribute nothing to $e_a$ in (5). For the other faults we may drop the indicator in the nonnegative bound after averaging over the twirl. Thus
+$$
+ \mathbb E[I_a\|e_a\|^2]\le 2\delta_m^2 M 2^{-\ell}.
+$$
+The twirl bound on $|1-\beta_a|^2$ is at most $\delta_m^2$ for every hash. Use the projection update only on isolation and monotonicity of $D_j$ otherwise. For large $k$,
+$$
+ \mathbb E D_j\le\tfrac34\,\mathbb E D_{j-1}+4\delta_m^2 M2^{-\ell}.
+$$
+With $J=8k$ this gives $\theta_k\le (3/4)^{8k}+16\delta_m^2M2^{-\ell}=o(2^{-r/2})$. Equation (7) becomes
+$$
+ \liminf\frac{\log\chi_{\delta_m}(\psi_m)}m\ge
+ \frac{(1-b)\min(\rho,\rho/2+2\kappa\tau)-2L_x(b)}{\tau(1+b)}. \tag{9}
+$$
+For $\kappa=0$ the formula applies for fixed error below one by the earlier Clifford averaging argument. For $\kappa>0$ and lengths between consecutive allowed multiples one may pad the approximant with a bounded number of exact target copies. This costs a bounded rank factor and multiplies the error envelope at the next multiple by at most a constant. The logarithmic slack in $\ell$ absorbs it.
+
+This proves the CCZ row with $\tau=1$ and the first column of parameters in Section 9.5. In that case $4\kappa>\rho$.
+
+### 9.2. An unmeasured control for T
+
+We can avoid the triple condition for small errors by keeping a control register, following the controlled-swap formulation of [Liu–Zhou](https://hexagonmath.org/pdf/2612.01733v1). The T encoding below and the product of errors in (A) change the rate. Fix $g=1$ or $2$. Group $k$ Bell pairs into $k/g$ groups of $g$ pairs, and put
+$$
+ \tau=2+1/g,\quad m=\tau k,\quad r=\lfloor\rho k\rfloor .
+$$
+Take a random binary linear map from $r$ bits into $k/g$ bits, repeating each output bit $g$ times to form $G^{\mathsf T}h$. For (1) choose
+$$
+ I_*<-\frac1g\log_2\left(\frac{1+2^{-g\lambda}}2\right),\qquad
+ I_*-\rho>4L_x(u)/W_u.
+$$
+As before the first moment gives a map satisfying (1), automatically injective for large $k$. No divisibility condition is used.
+
+Let $|\widehat s\rangle=2^{-r/2}\sum_h(-1)^{h\cdot s}|h\rangle$. Now $U$ has all $4^k$ columns,
+$$
+ U|a\rangle=|\widehat{Gp(a)}\rangle B_a,\qquad
+ 2^rUU^*=I+R,\qquad
+ R=\sum_{h\ne0}X^h\otimes S_{G^{\mathsf T}h}. \tag{10}
+$$
+The equality follows on the Bell basis since $\sum_h(-1)^{s\cdot h}X^h=2^r|\widehat s\rangle\langle\widehat s|$. The identity has dimension $2^{2k+r}$.
+
+In one group use raw T bits $y+z1^{2g+1}$, where $z$ is its control bit. The vector $y$ is even. For $g=1$ form it from $v_1,w_1$ with respective columns $110,101$. For $g=2$ use the following four columns for $v_1,w_1,v_2,w_2$,
+$$
+ 11000,\quad10100,\quad11110,\quad11101.
+$$
+They are bases of the respective even subspaces. Parity recovers $z$. In both cases
+$$
+ |y|/2\equiv v_1+w_1+\sum_{j=1}^g v_j w_j \pmod2 .
+$$
+Indeed the polar form of $|y|/2\bmod 2$ on even words is the binary dot product and the displayed bases are symplectic. Complementing $y$ multiplies the phase by $\zeta^{2g+1}(-1)^{|y|/2}$. Remove $(-1)^{z(v_1+w_1)}$ by controlled Z gates.
+
+After the linear decoding, project all controls into the image of the map on $k/g$ bits before repetition and decode them to $h$. Copy $a$ to the column register, then form $B_a$. Up to a common scalar the remaining factors besides (10) are $\prod_{\rm groups}\zeta^{|y|}$, depending only on $a$, and $\prod_{\rm groups}\zeta^{(2g+1)z}$, depending only on $h$. Remove the former at the column site and the latter at the first outer site, which holds the entire control. These two arbitrary maps are applied only when bounding spectral prices. All earlier operations preserve stabilizer decompositions.
+
+### 9.3. Error estimate
+
+Apply the input twirl of Section 3 to a rank-$R_f$ approximant $f$ with $\|f-\psi_m\|\le\delta_m$. In a group the raw fault $e$ contributes $(-1)^{e\cdot y+z|e|}$. For each fault the output has the same common normalization, a column sign and a shifted Fourier label in (10). Write $W$ for the trial, including the two local maps, and $E=U-W$. The Bell labels imply that $E^*E$ is diagonal for every draw. Orthogonality of the twirl signs gives $\mathbb E\|E|a\rangle\|^2\le\delta_m^2$ for every $a$.
+
+Use two independent trials from $f$ and $X=2^r[W_1U^*+(U-W_1)W_2^*]-R$. By (A),
+$$
+ \mathbb E\frac{\|I-X\|_F^2}{2^{2k+r}}
+ \le \frac{2^{2r}}{2^{2k+r}}\,4^k\delta_m^4=2^r\delta_m^4 .
+$$
+Thus $\rho<4\kappa\tau$ suffices at error $2^{-\kappa m}$. Padding as in Section 9.1 covers all lengths. There is no hash in this argument.
+
+### 9.4. The direction of the control wire
+
+Take unit directions $A=(x,y_x), B=(-x,y_x), C=(b,y_b)$ and their antipodes. Put the two Bell legs at $A,B$ and the control at $C$. The three identity wires have total price $4k+2r$. The needed comparison is a direct instance of [*Arithmetic tensor geometry*, Theorems 5.8 and 8.1](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026). In Theorem 8.1 take three two-point supports of dimensions $2^k,2^k,2^r$ with antipodal ends. Use its last clause with arbitrary complex matrices and zero modular error. The common geometric bound is zero by taking the origin, so $K_L=0$. For $\epsilon=\|I-X\|_F/\|I\|_F=o(1)$ the deficit in the supremum is at most $\Delta(S)h_2(\alpha)/(1-\alpha)=o(1)$, where $\alpha=\log_2(1+3\epsilon)$ and $\Delta(S)$ is the hull semiperimeter. As with S47912 we take these two external results as unchecked inputs.
+
+For $R$ in (10), move the four data terminals to the rectangle of Section 1 at scale $\eta$. Put the inner control terminals at $\pm\eta C/4$, inside this rectangle for both choices below. They do not enlarge the hull. The tensor $X^h$ is one wire followed by a local permutation. The two transport segments and the inner control wire are collinear and cost exactly $2r$ altogether. Thus (1) gives $H(R)\le4k+2r-\Omega(k)$ uniformly.
+
+For either term involving $W_i$, put its tripartite source at $\eta C,\eta(-b,y_b),0$, or the reflection for $W_i^*$. Its qubit widths are $k+r,k,2k$. By S47904 the cost after folding and the local maps is at most
+$$
+ \eta[2k+br+(1+b)\log R_f].
+$$
+Send the two data legs as in Section 2 and the control radially at cost $(1-\eta)r$. The arbitrary opposite side costs $2k+r$. The total is at most
+$$
+ 4k+2r+\eta[(1+b)\log R_f-(1-b)r+2k L_x(b)]+O(\eta^2 k).
+$$
+As in Section 5 a linear saving would contradict the comparison. Thus
+$$
+ \liminf\frac{\log\chi_{\delta_m}(T^{\otimes m})}{m}
+ \ \ge\ \frac{(1-b)\rho-2L_x(b)}{\tau(1+b)} . \tag{11}
+$$
+
+For the four-site version put the control at $A$ and its partner at $-A$. Its transport from the triangle costs an extra $\eta r L_x(b)+O(\eta^2k)$. For $R$ use $\pm\eta A/4$ on the inside. Subtract $\rho L_x(b)$ in the numerator of (11). The remaining proof uses exactly S47912.
+
+### 9.5. Certificates
+
+| Parameter | $g=1$ | $g=2$ |
+|---|---:|---:|
+| $(x,y_x)$ | $(78923,94764)/123325$ | $(36059,51060)/62509$ |
+| $(u,y_u)$ | $(340,189)/389$ | $(272,225)/353$ |
+| $(b,y_b)$ | $(15648,24265)/28873$ | $(124356,215683)/248965$ |
+| $\lambda$ | $400/529$ | $256/497$ |
+| $q>2^{-g\lambda}$ | $236830737/400000000$ | $979297369/2000000000$ |
+| $I_*$ | $6101/18539$ | $1525/7176$ |
+| $\rho$ | $230093637/10^9$ | $162999681/10^9$ |
+| right side of (11) | $516195545888809/26354651160000000$ | $1138382102153310061/58339805972500000000$ |
+
+For each column the verifier checks $((1+q)/2)<2^{-g I_*}$, both strict margins, the geometry and all the finite local phases. The first column with $\tau=1$ in (9) gives $0.0587595194\ldots$ for CCZ.
+
 ## Reproduction
 
 From the research repository root run
@@ -246,10 +365,10 @@ From the research repository root run
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47922-two-sided/verify.py
 ~~~
 
-The verifier checks all finite numerical inequalities, the binary phase calculation on every three-bit fault, a small compressed syndrome example, and the character identity for error Gram matrices. The finite checks do not verify the asymptotic proof or S47912.
+The verifier checks all finite numerical inequalities, the binary phase calculation on every three-bit fault, a small compressed syndrome example, and the character identity for error Gram matrices. The finite checks do not verify the asymptotic proof or the ATG inputs.
 
 ## Scope and provenance
 
-This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7, S47925 in Section 6 and S47926 in Section 8. S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
+This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7, S47925 in Section 6 S47926 in Section 8 and S47927–S47929 in Section 9. S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
 
 For comparison I checked [Liu–Zhou on approximate rank](https://hexagonmath.org/pdf/2612.01733v1), [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1), [Labib–Russo](https://arxiv.org/abs/2612.22763) and the ledger through S47921 for fixed-error rank. The exact-rank lower exponent in the [Liu–Zhou appendix](https://arxiv.org/abs/2612.02236) remains stronger at zero error.

@@ -242,8 +242,74 @@ def test_twirl():
     print("Two-sided complex Gram identity and local Bell signs passed")
 
 
+
+def tagged():
+    # Two data bits per pair. The raw position z complements the block.
+    for g in (1,2):
+        n=2*g+1
+        masks=[0b00011,0b00101,0b01111,0b10111][:2*g]
+        enc={}
+        for a in range(1<<(2*g)):
+            y=0
+            for j,b in enumerate(masks):
+                if (a>>j)&1:
+                    y^=b
+            require(y.bit_count()%2==0,"even subspace")
+            parity=sum(((a>>(2*j))&3)==3 for j in range(g))%2
+            linear=((a&1)^((a>>1)&1))
+            require((y.bit_count()//2)%2 == (parity^linear), "swap phase")
+            for z in range(2):
+                x=y^(((1<<n)-1)*z)
+                enc[x]=(a,z)
+                for e in range(1<<n):
+                    left=x.bit_count()+4*(x&e).bit_count()-4*linear*z
+                    right=(y.bit_count()+n*z+4*z*parity+4*(y&e).bit_count()
+                           +4*z*e.bit_count())
+                    require((left-right)%8 == 0, "tagged fault identity")
+        require(len(enc)==2**n, "invertible linear encoding")
+        for p,q,t in product(range(2),repeat=3):
+            z=sum(sign((s^t)&p)*sign(s&q) for s in range(2))
+            require(z==2*int(p==q)*sign(t&p), "control translation")
+
+    data=[
+        (1,(78923,94764,123325),(340,189,389),(15648,24265,28873),
+         Q(400,529),Q(236830737,400000000),Q(6101,18539),Q(230093637,10**9),
+         Q(192,10000),Q(516195545888809,26354651160000000)),
+        (2,(36059,51060,62509),(272,225,353),(124356,215683,248965),
+         Q(256,497),Q(979297369,2000000000),Q(1525,7176),Q(162999681,10**9),
+         Q(163,10000),Q(1138382102153310061,58339805972500000000)),
+    ]
+    def circle(triple):
+        a,b,c=triple
+        require(a*a+b*b==c*c and min(triple)>0,"circle")
+        return Q(a,c),Q(b,c)
+    for g,X,U,B,lam,q,I,rho,delta,exact in data:
+        x,yx=circle(X)
+        u,yu=circle(U)
+        b,yb=circle(B)
+        require(lam==2*(1-yu)/(u+yu), "lambda")
+        require(max(x,b)/4 <= u and max(yx,yb)/4 <= yu, "tag inside rectangle")
+        moment(g*lam,q,{0:1,1:1},1,g*I)
+        tau=2+Q(1,g)
+        require(I-rho>2*(1-x*u-yx*yu)/(u+yu), "swap savings")
+        require(4*tau*delta>rho, "relative error exponent")
+        loss=1-x*b-yx*yb
+        rate=((1-b)*rho-2*loss)/(tau*(1+b))
+        reduced=rate-rho*loss/(tau*(1+b))
+        require(rate==exact, "tagged rate")
+        require(reduced > Q(19218 if g==1 else 19329,10**6), "four sites")
+        if g==1:
+            require(rate>Q(195865,10**7), "small error, T")
+            require(3*rate>Q(587595,10**7), "small error, CCZ")
+            require(rho<4*Q(576,10**4),"CCZ accuracy")
+        else:
+            require(rate>Q(195129,10**7),"small error, paired T")
+        print("Tag g =",g,"rate",rate,float(rate),"four sites",float(reduced))
+
+
 if __name__ == "__main__":
     certificate()
     verify_mixed()
     test_twirl()
+    tagged()
     print("PASS")
