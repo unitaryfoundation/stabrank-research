@@ -440,8 +440,7 @@ def fixed_profile():
     return prof
 
 
-def fixed_marks():
-    prof = fixed_profile()
+def fixed_marks(prof):
     x,yx = circle_pair(299,1044)
     b,yb = circle_pair(17,65)
     rho = Q(1601111,10**7)
@@ -471,11 +470,92 @@ def fixed_marks():
     print("Fixed marks positive subintervals",count)
 
 
+
+# Section 12. Endpoint / 10000, first and second rational directions,
+# and Bernoulli parameter / 1000. When p = 0 use Section 10 directly.
+COVER = [
+    (0,23,80,0,1,0), (1544,9,28,0,1,0), (2957,40,109,17,71,467),
+    (4226,21,53,1,4,321), (5377,38,91,29,112,220), (6313,16,37,4,15,153),
+    (7091,59,133,34,125,105), (7678,58,129,30,109,81),
+    (8007,52,115,34,123,71), (8161,34,75,23,83,66),
+    (8237,59,130,33,119,63), (8329,46,101,37,133,58),
+    (8554,50,109,33,118,46),
+]
+
+
+def root_above(v, order):
+    # A rational upper enclosure for a positive square or fourth root.
+    from math import isqrt
+    require(order in (2,4) and v>0, "radical")
+    m = int(v*2**(48*order))
+    a = isqrt(m)
+    if order == 4:
+        a = isqrt(a)
+    r = Q(a+1,2**48)
+    require((r-Q(1,2**48))**order <= v < r**order, "root enclosure")
+    return r
+
+
+def zero_blocks(prof):
+    x,yx = circle_pair(103,360)
+    b,yb = circle_pair(93,356)
+    rho = Q(16011,100000)
+    c = ((1-b)*rho/2-2*(1-x*b-yx*yb))/(3*(1+b))
+    require(c == Q(147145865215531,16959764765400000), "cover rate")
+    require(c > Q(867617,10**8), "rounded cover rate")
+    require(prof[0][0] == 1 and all(w > 25 for w in prof if w),
+            "zero blocks survive uniquely")
+    edges = [(a,10000) for a,*_ in COVER]+[(1,0)]
+    require(edges[0][0] == 0, "cover starts at zero")
+    count = 0
+    for (_,h,l,i,j,t),L,H in zip(COVER,edges,edges[1:]):
+        require(L[0]*H[1]<H[0]*L[1], "cover endpoints")
+        u,yu = circle_pair(h,l)
+        require(0 < h < l, "positive inner direction")
+        W = 2*(u+yu)
+        lam = 4*(1-yu)/W
+        require(0 < lam < 1, "cover angle")
+        d = 4*(1-u*x-yu*yx)/W
+        A = B = Q(1)
+        p = Q(t,1000)
+        require(0<=p<1, "probability")
+        if p:
+            a,ya = circle_pair(i,j)
+            require(0 < i < j, "positive transport direction")
+            step = W/(8*(a+ya))
+            d += 4*step*(1-x*a-yx*ya)/W
+            s = root_above((u+step*a)**2+(yu+step*ya)**2,2)
+            # Lower g increases the zero-block weight. Round it down
+            # before the Taylor bound to keep denominators modest.
+            g = 412*(1+step-s)/W
+            require(g>0 and g<=103*d, "direct transport gain")
+            h0 = Q(int(4*g*2**42),2**42)
+            pwr = negpow(h0)[1]
+            A = root_above(1/(1-p+p/pwr),4)
+            B = root_above(1/(1-p),4)
+        q = Q(int(negpow(lam)[1]*2**38)+1,2**38)
+        J = Q(int(206*(rho+d)*2**46)+1,2**46)
+        threshold = Q(int(negpow(J)[0]*2**96),2**96)
+        f = [sum(row[j]*q**(w-j)*(B if w else A)
+                 for w,row in prof.items() if row[j])/2**29 for j in range(26)]
+        P = [(threshold*comb(25,j//2) if j%2==0 else 0) - 2**25*v
+             for j,v in enumerate(convolve(f,f))]
+        den = (2**77 * (2**38)**103)**2
+        whole = [int(v*den) for v in P]
+        require(all(a==v*den for a,v in zip(whole,P)), "cover scaling")
+        count += certify_positive(pullback(whole,L,H))
+    require(count==20 and len(COVER)==13, "cover interval count")
+    print("Zero blocks, intervals",len(COVER),"subintervals",count)
+    print("T, fixed error with zero blocks",c,float(c))
+
+
 if __name__ == "__main__":
     certificate()
     verify_mixed()
     test_twirl()
     tagged()
     multiple_rectangles()
-    fixed_marks()
+    prof = fixed_profile()
+    fixed_marks(prof)
+    zero_blocks(prof)
     print("PASS")

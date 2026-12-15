@@ -8,14 +8,14 @@ Let $\psi_m$ consist of $m$ copies of $T$ or $m$ copies of CCZ. For every nonzer
 $$
  \chi(v) \ \ge\ 2^{cm}\frac{|\langle\psi_m,v\rangle|^2}{\|v\|_2^2}.
 $$
-Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\le\delta<1$. The exact fractions for T and CCZ appear in Sections 11 and 6, respectively. The following rounded-down constants also work without the prefactor for all sufficiently large $m$ at fixed $\delta$.
+Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\le\delta<1$. The exact fractions for T and CCZ appear in Sections 12 and 6, respectively. The following rounded-down constants also work without the prefactor for all sufficiently large $m$ at fixed $\delta$.
 
 | target | LR | proposed |
 |---|---:|---:|
-| T | 0.003403 | **0.00866523** |
+| T | 0.003403 | **0.00867617** |
 | CCZ | 0.013612 | **0.027226** |
 
-For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.00345230769\ldots$. [Section 11](#11-fixing-the-25-marked-positions) gives the strongest fixed-error T estimate. Section 8 gives **0.008523886** using just one inner rectangle for all swaps. Ordinary unpunctured $\mathrm{RM}(2,7)$ already gives **0.008465**. The CCZ argument alone and the four-T conversion in LR give **0.006806** for T, without any Reed–Muller code.
+For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.00345230769\ldots$. [Section 12](#12-sending-zero-blocks-directly) gives the strongest fixed-error T estimate. [Section 11](#11-fixing-the-25-marked-positions) gives **0.00866523** without the covering argument. Section 8 gives **0.008523886** using just one inner rectangle for all swaps. Ordinary unpunctured $\mathrm{RM}(2,7)$ already gives **0.008465**. The CCZ argument alone and the four-T conversion in LR give **0.006806** for T, without any Reed–Muller code.
 
 [Section 9](#9-what-changes-when-the-error-decays-exponentially) treats smaller errors separately. It gives $0.0195865$ per T at error $2^{-0.0192m}$, and $0.0587595$ per CCZ at error $2^{-0.0576m}$.
 
@@ -471,6 +471,106 @@ $$
  =0.00866523949565\ldots>0.00866523 .
 $$
 
+## 12. Sending zero blocks directly
+
+We obtain the fixed-error T rate **0.00867617**. Use the marks from Section 11. In a retained word a whole block of 103 bits can be zero. A sum of partial swaps with the same known zero blocks factors as the identity on those blocks times a smaller sum. This allows the identity wires to bypass one rectangle. Revealing the zero blocks one at a time would introduce too many groups. We cover the possible zero sets by fewer, smaller sets.
+
+### 12.1. Two inner rectangles
+
+Write $X=(x,y_x)$, $U=(u,y_u)$ and $C=(a,y_a)$ for positive unit directions. A rectangle specified by a positive vector has the four sign choices for its corners. Use the semiperimeters $W_x,W_u,W_a$ of Section 1. Fix a positive step $l$, put $V=U+lC$ and write
+$$
+ W_V=W_u+lW_a=(1+\alpha)W_u,\qquad
+ s=\|V\|_2,\qquad
+ d=\frac{4[L_x(u)+l L_x(a)]}{W_u},\qquad
+ g=\frac{4n(1+l-s)}{W_u}.
+$$
+Here $n=103$ and $k=nm$. Use $\lambda=4(1-y_u)/W_u$ as before. For $0\le p<1$ put
+$$
+ A=(1-p+p2^{g/\alpha})^{-\alpha},\qquad B=(1-p)^{-\alpha}.
+$$
+We may also omit the second rectangle, setting $l=0$, $A=B=1$. Let $j(z)$ be the number of zero blocks of $z$.
+
+**Claim.** For a class $\mathcal D$ of words, it suffices for a uniform linear saving on their signed swap sum that
+$$
+  2^{kd}\sum_{z\in\mathcal D} 2^{-\lambda|z|} A^{j(z)} B^{m-j(z)}
+  \le 2^{-\epsilon k}. \tag{14}
+$$
+This reduces to Section 10.1 when $l=0$. Moreover the summand including $2^{kd}$ is at least $2^{-|z|}$ when $\lambda<1$. Indeed $s\ge X\cdot V$ implies $g\le nd$, so $A\ge 2^{-nd}$ and $B\ge1$.
+
+### 12.2. The covering argument
+
+Fix $j=j(z)$ and $0\le h\le j$. Every $j$-subset of the $m$ blocks contains a member of a family of at most
+$$
+      (m+2)\binom mh\big/\binom jh
+$$
+sets of size $h$. In fact a uniform $h$-set hits a given $j$-set in this sense with probability $\binom jh/\binom mh$. Taking $\lceil(m+1)\binom mh/\binom jh\rceil$ independent draws, the probability of missing any $j$-set is bounded by $2^m e^{-(m+1)}<1$.
+
+Assign each word to one contained set of this family. Use the rectangles at $\eta U$ and $\eta V$ for a small fixed scale $\eta$. Within a group $\mathcal G$ let $M_{\mathcal G}=\sum_{z\in\mathcal G}2^{-\lambda |z|}$. On the $k-nh$ remaining coordinates, folding at $\eta U$ costs at most
+$$
+  \eta\left[4(k-nh)+W_u\log_2 M_{\mathcal G}\right].
+$$
+Send those legs to $\eta V$ at cost $4\eta l(k-nh)$. The $nh$ omitted coordinates require only antipodal wires at $\eta V$, of total cost $4\eta s nh$. Thus at $\eta V$ the price of the group is bounded by
+$$
+ \eta\left[4k(1+l)+W_u\log_2(2^{-gh}M_{\mathcal G})\right].
+$$
+This works for any signs and also for $nh=k$. Discard empty groups. Fold the groups at $\eta V$. If there are $N$ of them, use
+$$
+ \left(\sum_{\mathcal G} M_{\mathcal G}^{1/(1+\alpha)}\right)^{1+\alpha}
+ \le N^\alpha\sum_{\mathcal G} M_{\mathcal G}.
+$$
+The resulting bound has the same form with $2^{-gh}M_{\mathcal G}$ replaced by
+$$
+ (m+2)^\alpha Q_h\!\!\sum_{z\in\mathcal D:\,j(z)=j}2^{-\lambda |z|},
+ \qquad
+ Q_h=2^{-gh}\left(\binom mh\big/\binom jh\right)^\alpha .
+$$
+
+We may choose $h$ separately for each $j$. Give $Q_h^{-1/\alpha}$ value zero for $h>j$. Its expectation for $h\sim{\rm Bin}(m,p)$ is
+$$
+ \sum_{h=0}^j\binom jh(p\,2^{g/\alpha})^h(1-p)^{m-h}
+ =(1-p+p\,2^{g/\alpha})^j (1-p)^{m-j}.
+$$
+Some $h\le j$ therefore satisfies $Q_h\le A^j B^{m-j}$. Folding the $m+1$ possible values of $j$ costs at most another $O(\eta\log(m+1))$. Finally send the four legs from $\eta V$ to the target rectangle at $X$. This costs $4k[1-\eta X\cdot V+O(\eta^2)]$. Since $4(1+l-X\cdot V)=W_u d$, (14) implies a price at most $4k-\eta W_u\epsilon k+O(\eta^2 k)+O(\eta\log(m+1))$. This proves the claim for a sufficiently small constant $\eta$. The same proof works with a fixed finite list of choices of the parameters, by folding their sums at the target.
+
+### 12.3. From the cover to a rate
+
+Take the matched code of Section 11. Its minimum block weight before deletion is 32, so a zero retained block comes only from the zero word. For the corresponding parameters replace $F_J$ by
+$$
+ \widehat F(q,t)=B(F_J(q,t)-2^{-29})+2^{-29}A .
+$$
+A nonzero block now carries factor $B$ and a zero block carries $A$. Test
+$$
+ \frac{2^{25}\widehat F(2^{-\lambda},t)^2}{(1+t^2)^{25}}
+         < 2^{-206(\rho+d)}. \tag{15}
+$$
+The counting variable for picking an interval is still the total number of **marked ones** as in Section 10.2. The number of zero blocks is used only to price each such class. In the matching calculation the weighted moment before matching is $\widehat F(q,t)^m$, since the extra factors multiply across the independent blocks. Thus (15) gives (14) for the random subcode by the first-moment argument of Section 10.2. Here we use the lower bound following (14) both to rule out a kernel and to control the sector sizes. The remaining steps are Sections 2–6, with the same unchecked input S47912.
+
+### 12.4. Parameters for (15)
+
+Use
+$$
+ X=(74160,118991)/140209,\qquad
+ (b,y_b)=(66216,118087)/135385,\qquad \rho=16011/100000.
+$$
+Each row gives a left endpoint divided by 10000, two pairs for $U,C$ in the convention of Section 10.3, and $1000p$. When the last entry is zero, omit $C$ and the second rectangle. Otherwise set $l=W_u/(4W_a)$, hence $\alpha=1/4$.
+
+~~~text
+(0,23,80,0,1,0), (1544,9,28,0,1,0), (2957,40,109,17,71,467),
+(4226,21,53,1,4,321), (5377,38,91,29,112,220), (6313,16,37,4,15,153),
+(7091,59,133,34,125,105), (7678,58,129,30,109,81),
+(8007,52,115,34,123,71), (8161,34,75,23,83,66),
+(8237,59,130,33,119,63), (8329,46,101,37,133,58),
+(8554,50,109,33,118,46)
+~~~
+
+The verifier rounds $s$ up, then $4g$ down and $2^{-4g}$ up, so the resulting $A$ is an upper bound. It bounds both fourth roots from above by integer comparisons. The rest is the degree-50 polynomial test of Section 10.3 on 20 subintervals. The fixed-error lower exponent for T from (7) is
+$$
+ c=\frac{147145865215531}{16959764765400000}
+   =0.00867617371177\ldots .
+$$
+Consequently every nonzero vector $v$ on $N$ qubits satisfies
+$\chi(v)\ge 2^{cN}|\langle T^{\otimes N},v\rangle|^2/\|v\|^2$. At any fixed error $\delta<1$ the lower bound $2^{0.00867617N}$ holds eventually.
+
 ## Reproduction
 
 From the research repository root run
@@ -479,10 +579,10 @@ From the research repository root run
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47922-two-sided/verify.py
 ~~~
 
-The verifier enumerates the marked weight distribution in Section 11, checks both sets of rectangle choices, all finite numerical inequalities, the binary phase calculation on every three-bit fault, a small compressed syndrome example, and the character identity for error Gram matrices. The finite checks do not verify the asymptotic proof or the ATG inputs.
+The verifier enumerates the marked weight distribution in Section 11, checks all three sets of rectangle choices, all finite numerical inequalities, the binary phase calculation on every three-bit fault, a small compressed syndrome example, and the character identity for error Gram matrices. The finite checks do not verify the asymptotic proof or the ATG inputs.
 
 ## Scope and provenance
 
-This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7, S47925 in Section 6, S47926 in Section 8, S47927–S47929 in Section 9, S47930–S47931 in Section 10 and S47932 in Section 11. S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
+This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7, S47925 in Section 6, S47926 in Section 8, S47927–S47929 in Section 9, S47930–S47931 in Section 10, S47932 in Section 11 and S47933–S47934 in Section 12. S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
 
 For comparison I checked [Liu–Zhou on approximate rank](https://hexagonmath.org/pdf/2612.01733v1), [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1), [Labib–Russo](https://arxiv.org/abs/2612.22763) and the ledger through S47921 for fixed-error rank. The exact-rank lower exponent in the [Liu–Zhou appendix](https://arxiv.org/abs/2612.02236) remains stronger at zero error.
