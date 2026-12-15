@@ -1,6 +1,6 @@
 # A smaller exact upper bound from a magic cat decomposition
 
-**Proposed proof, 15 December 2026.** **$c_T<0.3946$** follows from [Section 13](#13-charging-one-qubit-controls-across-copies). The main route consists of the two identities in Section 1 and Sections 8–13. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
+**Proposed proof, 15 December 2026.** **$c_T<0.3945875$** follows from [Section 14](#14-pairing-terms-across-copies). The main route consists of the two identities in Section 1 and Sections 8–14. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
 
 The construction uses the six-qubit decomposition of [Qassim, Pashayan and Gosset](https://arxiv.org/abs/2106.07740) (QPG). It saves 682,417,152 terms out of $3^{27}$ in their expansion of the magic cat on 110 qubits. In particular,
 $$
@@ -647,3 +647,69 @@ $$
 \end{aligned}
 $$
 For $q=13160741/10^7$, direct integer arithmetic gives $q^4>3$ and $(R_0+qR_1)^{625}<2^{47352}$. Since $47352/(625\cdot192)=0.3946$, this proves the strict bound.
+
+## 14. Pairing terms across copies
+
+We obtain
+$$
+                        c_T<0.3945875 .
+$$
+The two blocks again have 23 and 25 sites. Section 13 grouped only the control qubits across copies. We now group entire 25-site states. Use the tables $F,G$ in Section 13.2 and **omit all masks in Section 13.3**. This section concerns the exponent.
+
+### 14.1. Weighted sums
+
+Charge a direction $a$ the amount $p(a)$ from Section 13.1, using $q=13160741/10^7>\gamma$ for a general direction. A 25-site correction $H(a)$ with relative coefficient $a\cdot w$ costs $P_{25}p(a)$. A product of corrections can use the product of their prices. These prices count ordinary branches with a factor $q$ for each control that is not a stabilizer. At the end of the expansion, Section 13.1 bounds the true rank by the weighted count times a fixed constant. Every construction below uses a fixed finite list of directions.
+
+Suppose two alternatives of one expansion have weights $a,b>0$, and a copy of each together can instead be made for $c<ab$. Write $\lambda=c/(ab)$. When those alternatives occur $i,j$ times in a product, pair as many as possible. Their cost is at most
+$$
+ a^i b^j\lambda^{\min(i,j)}
+ \le (\lambda a)^i b^j+a^i(\lambda b)^j .
+$$
+For $d$ disjoint pairs apply this inequality independently. After expanding $l$ copies there are at most $2^d$ ways to choose which weights get the factors $\lambda$. For any one choice the sum of weights over the products is the $l$th power of the modified sum of single-copy weights. Thus if $B$ was the original sum we can use
+$$
+  2^d \left(B-\sum_{\text{pairs}}(1-\lambda)\min(a,b)\right)^l .
+$$
+The argument includes all multiplicities, even zero. The paired factors may lie arbitrarily far apart. Prepare them with their two end ports open and join the path only after all preparations. No permutation of the final path is needed.
+
+### 14.2. Which alternatives are paired?
+
+Let $m_z,n_w$ count the words with labels $z=(x,y)$ in the first block and $w=(u,v)$ in the second. Write $L(f)$ for the 25-site expansion with coefficient $a_s f(w(s))$ on each original word $s$, followed by the internal joins. In this notation $H(a)=L(w\mapsto a\cdot w)$. Define
+$$
+ r_z(w)=1-\tfrac12[x(u-v)+y(u+v)]-F(z)\cdot w-z\cdot G(w),\qquad
+ V_z=L(r_z)+H(F(z)).
+$$
+Keep the whole-path correction and the first-block corrections $G(w)$ unchanged. For every first word of label $z$, the second block then needs exactly $V_z$. The fixed first word is a scaled stabilizer or zero. We can combine all first words of that label into one alternative costing
+$$
+ a_z=m_z b_z,\qquad b_z=\sum_{w:r_z(w)\ne0}n_w+P_{25}p(F(z)).
+$$
+The initial total $B$ is
+$$
+ P_{48}+P_{23}\sum_w n_w p(G(w))+\sum_z a_z
+ =62100497942464676189443+1540529742949037530176q .
+$$
+
+For each pair $(z,t)$ the verifier gives two tables $D,E$ of directions on 25-site labels. To prepare $V_z\otimes V_t$ do the following, with $w,v$ now denoting the two **labels**.
+
+* Keep $H(F(z))\otimes H(F(t))$.
+* For every fixed first word of label $w$ use the correction on the other factor with direction $r_z(w)F(t)+D(w)$. Reverse the roles with direction $r_t(v)F(z)+E(v)$ for every fixed second word of label $v$. Include the original coefficient of each fixed word.
+* Keep each product of original words with its original coefficient times
+$$
+     r_z(w)r_t(v)-D(w)\cdot v-E(v)\cdot w .
+$$
+
+Adding the four contributions gives exactly $(r_z(w)+F(z)\cdot w)(r_t(v)+F(t)\cdot v)$ as required. If $J_{zt}$ is the resulting cost, the joint price of the two alternatives is $m_z m_t J_{zt}$, so $\lambda=J_{zt}/(b_z b_t)$. The verifier counts the last line by testing all $98^2$ label pairs. We found the directions by alternately changing $D$ and $E$, as in Section 12.3.
+
+### 14.3. Certificate
+
+The 14 disjoint pairs and all changes appear in **COUPLINGS** in [verify.py](verify.py). All labels are multiplied by 16 and all direction changes by 512. Missing changes are zero. The verifier checks $0<\lambda<1$ for every pair. In units of $3^{48}/10^8$, the respective savings $(1-\lambda)\min(a_z,a_t)$ rounded down are
+
+~~~text
+43028 26507 13418 12250 10310 10863 11937 4477 1977 2214 2358 1974 2406 1930
+~~~
+
+Their sum is 145649. Hence we can use
+$$
+  B'=B-145649\cdot 3^{48}/10^8,\qquad
+  c_T\le \frac{\log_2 B'}{192}=0.3945872671543\ldots .
+$$
+Indeed, the path of $l$ blocks gives $C_{192l+2}$ at cost at most a fixed constant times $(B')^l$ by Section 14.1. Use the final contraction with $T$ as before. The verifier checks $(B')^{1250}<2^{94701}$ by integer arithmetic.
