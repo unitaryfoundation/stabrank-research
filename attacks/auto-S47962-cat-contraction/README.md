@@ -1,6 +1,6 @@
 # A smaller exact upper bound from a magic cat decomposition
 
-**Proposed proof, 15 December 2026.** The strongest estimate is **$c_T<0.39596$** in [Section 7](#7-a-path-of-centers). It uses a path of six-qubit cats, with four more cats attached at each vertex. [Section 6](#6-a-stronger-bound-from-five-copies) already gives $c_T<0.396$ with just one center per cat. The shorter argument below already gives a strict improvement.
+**Proposed proof, 15 December 2026.** **$c_T<0.395551$** follows from [Section 8](#8-an-alternating-path). For the shortest route, read the first two identities in Section 1, then go straight to Section 8. The earlier constructions give weaker bounds and explain how the cancellation was found.
 
 The construction uses the six-qubit decomposition of [Qassim, Pashayan and Gosset](https://arxiv.org/abs/2106.07740) (QPG). It saves 682,417,152 terms out of $3^{27}$ in their expansion of the magic cat on 110 qubits. In particular,
 $$
@@ -314,6 +314,61 @@ $$
 $$
 Induction gives $Z_M\le \lambda^M/(1-S_t)$ because $z^Mw_M\le1$. Thus the entire cat costs $O((3^5\lambda)^M)$. Joining it to a $T$ produces $T^{\otimes(20M+1)}$. The same restriction argument as before proves (8). Finally $(3^5\lambda)^{1250}<2^{9899}$ verifies the strict bound $c_T<0.39596$ using integers.
 
+## 8. An alternating path
+
+This proof is independent of Sections 2–7. Use just the notation $A,B,K$, the triple $a=(2,\alpha,\bar\alpha)$ and the contraction from Section 1. On a path of $k=38$ six-qubit cats it gives
+$$
+ \chi(C_{154})\le 1\,256\,131\,143\,487\,044\,953 =: R,\qquad
+ c_T\le\frac{\log_2 R}{152}=0.39555061053504\ldots <0.395551. \tag{11}
+$$
+
+### 8.1. A term that fixes four bits
+
+Define the antilinear map $Jv=-iX^{\otimes6}\bar v$, with conjugation in the computational basis. It sends $A,B,K$ to $A,-iB,iK$ respectively, so it fixes each of $2A,\alpha B,\bar\alpha K$. Put
+$$
+ H_+=4A-B-K,\qquad H_-=JH_+=4A+iB-iK .
+$$
+Choose the first two bits for the edges of the path. Let $U$ be the diagonal Clifford with entries $(-1)^{ef+e+f}$, where $e,f$ are the last two bits. Then
+$$
+ H_+=UB+UK-4|1111\rangle(|00\rangle+i|11\rangle). \tag{12}
+$$
+At weight zero both sides are 2. At weight four the first two terms on the right sum to $-2$, except at $111100$ where $2-4=-2$. At weight six only the last term contributes and gives $-4i$. Both sides vanish elsewhere. Each term is proportional to a stabilizer.
+
+The last term fixes both edge bits to one. Its image under $J$ fixes them to zero. When the $H$ signs alternate along the path, the contraction kills every word with two consecutive last terms. The count $P_k$ of remaining words has
+$$
+ P_0=1,\quad P_1=3,\qquad P_k=2P_{k-1}+2P_{k-2}\quad(k\ge2).
+$$
+A word either ends with an ordinary term or ends with an ordinary term followed by the last term.
+
+### 8.2. Pairing the two orientations
+
+Let $H=H_+\otimes H_-\otimes H_+\otimes\cdots$ with $k$ factors and $J_kv=(-i)^k X^{\otimes6k}\bar v$. For $\mu=2^{-26}$, contract the correction
+$$
+ Y=\mu H+\mu J_kH
+$$
+along the path. It costs at most $P_k$ stabilizers. To see this, expand $H$ by (12) and its $J$ image. Pair each product term $v$ with $J_kv$ **before** contraction. A product with consecutive last terms dies in both orientations.
+
+For every other product, $v+J_kv$ is a scaled stabilizer or zero. In (12) conjugation fixes the first two terms and acts by a $Z$ on the last bit of the third. On their $J$ images the same statement holds up to a fourth root of unity. Hence $J_kv=\gamma P v$ for a Pauli $P$ and a fourth root $\gamma$. Prepare $|0\rangle+\gamma|1\rangle$, apply controlled $P$ to $v$ and postselect the control on $|+\rangle$. These are stabilizer operations. The path contraction preserves the bound.
+
+### 8.3. Which coefficients vanish?
+
+Compare $C_6^{\otimes k}$ and $Y$ before contraction in the product expansion on $A,B,K$. For a word $t$ let $a_t$ be its coefficient in the former and $h_t$ its coefficient in $H$. Since $J$ fixes each weighted term in $C_6$, the residual coefficient divided by $a_t$ is
+$$
+ 1-2\operatorname{Re}\left(\mu\,h_t/a_t\right).
+$$
+The three one-site values of twice the coefficient ratio $a_j/h_j$ are $1,1+i,1-i$ in some order for either orientation. Let $h$ count the nonunit choices and $j$ count $1+i$ among them. Then
+$$
+ \frac{a_t}{h_t}=2^{h/2-k}\zeta^{2j-h}.
+$$
+The zero condition is $2^{(26-h)/2}\cos(\pi(2j-h)/4)=1$. The allowed pairs $(h,2j-h\bmod8)$ are $(26,0),(25,1),(25,7)$. This removes
+$$
+ N=\sum_{(h,d)}\binom{38}{h}\sum_{\substack{0\le j\le h\\2j-h\equiv d\bmod8}}
+ \binom hj=136\,304\,955\,572\,502\,528
+$$
+terms. The estimate needs no independence of the contracted vectors, since every remaining product word costs at most one stabilizer.
+
+The correction adds $P_{38}=41\,584\,381\,386\,555\,392$ terms. Thus $R=3^{38}-N+P_{38}$. Joining $m$ copies of $C_{154}$ gives $C_{152m+2}$ at cost $R^m$. Joining one more $T$ gives $T^{\otimes(152m+1)}$. Projecting extra qubits onto $\langle0|$ handles intermediate lengths. The integer comparison $R^{125000}<2^{19\cdot395551}$ proves (11).
+
 ## Verification
 
 Run from the repository root
@@ -322,6 +377,6 @@ Run from the repository root
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47962-cat-contraction/verify.py
 ~~~
 
-The verifier checks the six-bit expansion, the contraction phases, the two slices, (3), the two coefficient ratios, the cancellation count and the final integer inequality. It groups words by counts on each half, so it need not store $3^{22}$ terms. A separate calculation checks (4) on all inputs with two leaves. For Section 6 the verifier also checks the two correction formulas on small instances, the histogram calculation, the residual matrix, the phase condition and both integer comparisons. For Section 7 it checks the revised phase costs, all batches of runs, the mixed pair of runs, both infinite series via their geometric tails and the power comparison for (8).
+The verifier checks the six-bit expansion, the contraction phases, the two slices, (3), the two coefficient ratios, the cancellation count and the final integer inequality. It groups words by counts on each half, so it need not store $3^{22}$ terms. A separate calculation checks (4) on all inputs with two leaves. For Section 6 the verifier also checks the two correction formulas on small instances, the histogram calculation, the residual matrix, the phase condition and both integer comparisons. For Section 7 it checks the revised phase costs, all batches of runs, the mixed pair of runs, both infinite series via their geometric tails and the power comparison for (8). Section 8 has separate checks of all 64 entries of (12) and its mirror, the fixed bits, the recurrence, the cancellation count and the final comparison in (11).
 
 The baseline is [QPG, Quantum 5, 606 (2021)](https://arxiv.org/abs/2106.07740), S0006 and S0007. I checked the ledger through S47921 and searched for subsequent exact T upper exponents and magic cat decompositions on 15 December 2026. This round reserves S47962–S48001 after the separate fixed-error PR. Its proof is awaiting independent review.

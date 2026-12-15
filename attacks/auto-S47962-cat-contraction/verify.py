@@ -305,6 +305,60 @@ def paths():
     print("Path exponent for display only", log2(3**5*float(rate))/20)
 
 
+
+def six_basis(y):
+    s = sum(y)
+    return (int(s == 0)-1j*int(s == 6), int(s%2 == 0),
+            (-1)**(s//2)*int(s%2 == 0))
+
+
+def alternative(y):
+    # Positions 1 and 2 are the ports. Last two bits are the free pair.
+    a,b = y[-2:]
+    _,even,quad = six_basis(y)
+    u = (-1)**(a*b+a+b)
+    extra = int(all(y[:4]) and a == b)*1j**a
+    return u*even, u*quad, extra
+
+
+def alternating():
+    pairs = []
+    for y in product(range(2), repeat=6):
+        rev = tuple(1-bit for bit in y)
+        s = six_basis(y)
+        flipped = tuple(-1j*v.conjugate() for v in six_basis(rev))
+        check(all(v == u/d for u,v,d in zip(s,flipped,D)), "mirror on A,B,K")
+        r = alternative(y)
+        rbar = tuple(-1j*v.conjugate() for v in alternative(rev))
+        for terms, coeffs, forced in ((r,B,1),(rbar,BINV,0)):
+            check(terms[0]+terms[1]-4*terms[2] == sum(x*z for x,z in
+                  zip(s,coeffs)), "new decomposition")
+            check(not terms[2] or all(t==forced for t in y[:4]), "fixed ports")
+        pairs.append((r,rbar))
+    check(sum(bool(r[2]) for r,_ in pairs) == 2, "exceptional support")
+    for j in range(2):
+        check({2*A[t]/h for t,h in enumerate((B,BINV)[j])} ==
+              {1,1+1j,1-1j}, "ratio alphabet")
+    # Path count using the two types of final letter.
+    ordinary, special = 2, 1
+    for n in range(2,39):
+        ordinary, special = 2*(ordinary+special), ordinary
+        if n <= 9:
+            by_words = sum(all(a != 2 or b != 2 for a,b in zip(w,w[1:]))
+                           for w in product(range(3),repeat=n))
+            check(ordinary+special == by_words, "short path enumeration")
+    price = ordinary+special
+    n = 38
+    count = path_count(n,26,0)
+    check(count == 136304955572502528, "alternating cancellations")
+    check(price == 41584381386555392, "alternating price")
+    bound = 3**n - count + price
+    check(bound == 1256131143487044953, "C154 bound")
+    check(bound**125000 < 2**(19*395551), "exponent < 0.395551")
+    print("Alternating path", price, "terms replaced", count, "C154 <=", bound)
+    print("Alternating exponent for display only", log2(bound)/(4*n))
+
+
 if __name__ == "__main__":
     local()
     small_example()
@@ -312,4 +366,5 @@ if __name__ == "__main__":
     conjugate_trick()
     grouped()
     paths()
+    alternating()
     print("PASS")
