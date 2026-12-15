@@ -8,14 +8,14 @@ Let $\psi_m$ consist of $m$ copies of $T$ or $m$ copies of CCZ. For every nonzer
 $$
  \chi(v) \ \ge\ 2^{cm}\frac{|\langle\psi_m,v\rangle|^2}{\|v\|_2^2}.
 $$
-Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\le\delta<1$. The following rounded-down constants also work without the prefactor for all sufficiently large $m$ at fixed $\delta$.
+Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\le\delta<1$. The exact fractions for T and CCZ appear in Sections 8 and 6, respectively. The following rounded-down constants also work without the prefactor for all sufficiently large $m$ at fixed $\delta$.
 
 | target | LR | proposed |
 |---|---:|---:|
-| T | 0.003403 | **0.008519** |
+| T | 0.003403 | **0.008523886** |
 | CCZ | 0.013612 | **0.027226** |
 
-For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.00345230769\ldots$. Ordinary unpunctured $\mathrm{RM}(2,7)$ already gives **0.008465**. The CCZ argument alone and the four-T conversion in LR give **0.006806** for T, without any Reed–Muller code.
+For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.00345230769\ldots$. The mixed construction is in Section 8. Ordinary unpunctured $\mathrm{RM}(2,7)$ already gives **0.008465**. The CCZ argument alone and the four-T conversion in LR give **0.006806** for T, without any Reed–Muller code.
 
 **What changes.** We keep LR's Bell sectors, partial swaps, triangles and Clifford averaging. We can dispense with the test comparing the two halves, the permutation of triples and the list of protected shifts. We use two independent random reconstructions $W_1,W_2$ from the same approximating vector. Use
 $$
@@ -159,7 +159,7 @@ Use the following pairs $(a,y_a)$ and parameters. The constants are rational and
 
 For CCZ take the random binary code of LR. The average moment per bit is $(1+2^{-\lambda})/2<(1+0.6131719)/2<2^{-218/703}$. For T use the code constructed in Section 7 below, which depends only on $\lambda$ and the rate of the final random subcode. Take $k$ through multiples of 120. For the simpler direct T bound take multiples of 128, $I_*=0.20570$, $\rho=0.15864$, and use independent $\mathrm{RM}(2,7)$ blocks without punctures. Its moment is checked from the same weight table, and (7) gives $587911/69448440>0.008465$.
 
-In each case a random linear map from $r$ bits into the ambient code sends nonzero inputs to uniform words. The expected sum in (1) is below one for large $k$, so a map attaining at most its mean is injective. The construction of the matched ambient code in the exact note gives the polynomial factor in (1).
+In each case a random linear map from $r$ bits into the ambient code sends nonzero inputs to uniform words. The expected sum in (1) is below one for large $k$, so a map attaining at most its mean is injective. The construction of the matched ambient code in Section 7 gives the polynomial factor in (1).
 
 For normalized $v$ of positive squared fidelity $F$, average $\lceil4 F^{-j}\rceil$ independent Clifford twirls of $v^{\otimes j}$ divided by $\langle\psi_m,v\rangle^j$ as in LR (S47920). The expected squared error is at most $1/4$ and the rank is at most $\lceil4 F^{-j}\rceil\chi(v)^j$. Taking $j$ to infinity through multiples of the input block length in (7) proves $\log\chi(v)-\log F\ge cm$ with $c$ equal to the exact fraction in the table. Projecting the target onto the line of an approximant at error $\delta<1$ gives $F\ge1-\delta^2$. The strict margins over the rounded exponents absorb the prefactor at fixed error.
 
@@ -173,23 +173,23 @@ Take $m$ independent blocks of $C$. In each choose eight positions uniformly wit
 
 Use $q=731072/10^6>2^{-\lambda}$, where $\lambda=578/1279$. Let $A_w$ be the number of words of weight $w$ in $C$, and put
 
-$
+$$
  F(t)=2^{-29}\sum_{w=0}^{128} A_w
  \sum_{j=0}^8\frac{\binom wj\binom{128-w}{8-j}}{\binom{128}8}\,q^{w-j}t^j.
-$
+$$
 
 A term with an impossible $j$ is zero. The coefficient of $t^j$ is the expected weight $q^{\text{retained ones}}$ of a uniform word with the indicator of $j$ marked ones included. The finite certificate below gives
 
-$
+$$
  \frac{16 F(t)}{(1+t^2)^4}< B=\frac{3428}{10^{11}}<2^{-120 I_*}\qquad(t\ge0). \tag{8}
-$
+$$
 
 To see how this yields (1), let $N=8m$ and $a_j=[t^j]F(t)^m$. Given $j$ marked ones, the probability that they are a union of matched pairs is zero for odd $j$, and $\binom{N/2}{j/2}/\binom Nj$ for even $j$. Consequently
 
-$
+$$
  \mathbb E_{\rm marks,matching}\mathbb E_{h\in H} q^{|h|}
  \le 2^{4m}\sum_{j\ {\rm even}}a_j\frac{\binom{N/2}{j/2}}{\binom Nj}.
-$
+$$
 
 Indeed, on each fixed realization the uniform average over the constrained space is at most $2^{4m}$ times the average over $C^m$ with the constraint indicator inserted. The bound follows by averaging. For $p=j/N$, the binomial ratio is at most $(N+1)2^{-Nh_2(p)/2}$, by the elementary type bounds for binomial coefficients. Meanwhile $a_j\le F(t)^m/t^j$ for $t>0$. Take $t=\sqrt{p/(1-p)}$, with endpoints interpreted by limits. Then $t^{-j}2^{-Nh_2(p)/2}=(1+t^2)^{-N/2}$. Equation (8) gives an upper bound of $(N+1)^2B^m$ for the double expectation.
 
@@ -207,6 +207,37 @@ For a quadratic with alternating polar matrix of rank $h$, squaring its Walsh su
 
 The accompanying [verify.py](verify.py) checks the table, all rational parameters and (8). For the latter, put $P(t)=B(1+t^2)^4-16F(t)$ and substitute $t=z/(1-z)$. The Bernstein coefficients of $(1-z)^8P(z/(1-z))$ on $[0,1]$ are $[t^j]P(t)/\binom8j$. Exact bisection gives five intervals with strictly positive Bernstein coefficients. Bernstein basis functions are nonnegative and sum to one. The comparisons with fractional powers of two use integer powers only.
 
+## 8. Mixing eight and nine marks
+
+The improvement from $0.008519$ to $0.008523886$ only changes the moment estimate. Group the Reed–Muller blocks in threes. In each group mark eight coordinates in the first block and nine in each of the other two, independently and uniformly within each block. Match the $26m$ marks in one uniform perfect matching across all $m$ groups. As in Section 7 impose equality within pairs and delete the marked coordinates. Then $k=358m$, the number of constraints is $13m$, and the triple condition still holds.
+
+For $p=8,9$ write $F_p$ for $F$ with $8$ replaced by $p$ in the sum and the binomial factors, with the same $q$ in both polynomials. Use
+$$
+ \lambda=\frac{4802}{10721},\qquad q=\frac{7331061539}{10^{10}}>2^{-\lambda},
+ \qquad I_*=\frac{132323}{644400}.
+$$
+The same calculation now uses $F_8(t)F_9(t)^2$ for one group. The verifier certifies
+$$
+ \frac{2^{13}F_8(t)F_9(t)^2}{(1+t^2)^{13}}
+ <\frac{74207674}{10^{30}}<2^{-358 I_*}
+ \qquad(t\ge0).
+$$
+The polynomial after clearing denominators has degree 26. The Bernstein test uses 14 intervals with rational endpoints. With $N=26m$ the type estimate of Section 7 gives the moment bound $(N+1)^2 2^{-358m I_*}$. The same random linear map then gives (1).
+
+Choose
+$$
+ (x,y_x)=\frac{(1003,1596)}{1885},\qquad
+ (u,y_u)=\frac{(5537,5184)}{7585},\qquad
+ (b,y_b)=\frac{(11544,20383)}{23425},\qquad
+ \rho=\frac{79392343}{500000000}.
+$$
+The slack in (1) is $1504500859/3255683593500000000>0$. Substitution in (7) and the finite-length argument of Section 6 give
+$$
+ c_T^{\rm low}=\frac{337119181047991}{39549939000000000}
+ =0.00852388624538\ldots
+$$
+for the squared-fidelity bound on $T$ powers. This is the largest of the three certified direct T rates here.
+
 ## Reproduction
 
 From the research repository root run
@@ -219,6 +250,6 @@ The verifier checks all finite numerical inequalities, the binary phase calculat
 
 ## Scope and provenance
 
-This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7 and S47925 in Section 6. S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
+This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7, S47925 in Section 6 and S47926 in Section 8. S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
 
 For comparison I checked [Liu–Zhou on approximate rank](https://hexagonmath.org/pdf/2612.01733v1), [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1), [Labib–Russo](https://arxiv.org/abs/2612.22763) and the ledger through S47921 for fixed-error rank. The exact-rank lower exponent in the [Liu–Zhou appendix](https://arxiv.org/abs/2612.02236) remains stronger at zero error.

@@ -34,11 +34,11 @@ def rm27():
     return weights
 
 
-def enumerator(weights, q):
-    # j = number of ones among the 8 uniformly punctured coordinates.
-    return [sum(n * comb(w, j) * comb(128-w, 8-j) * q**(w-j)
-                for w, n in weights.items() if j <= w <= 120+j)
-            / (2**29 * comb(128, 8)) for j in range(9)]
+def enumerator(weights, q, t=8):
+    # j = number of ones among the t uniformly punctured coordinates.
+    return [sum(n * comb(w, j) * comb(128-w, t-j) * q**(w-j)
+                for w, n in weights.items() if j <= w <= 128-t+j)
+            / (2**29 * comb(128, t)) for j in range(t+1)]
 
 
 def positive_unit_interval(coeff, depth=0):
@@ -122,7 +122,8 @@ def params(name, x, u, b, I, rho, per_pair, bound):
     c = ((1-b)*rho/2-2*(1-x*b-yx*yb))/(per_pair*(1+b))
     require(c > bound, "exponent")
     expected = {"CCZ": Q(53603867,1968844800), "T, ordinary RM": Q(587911,69448440),
-                "T, matched RM": Q(7888789,925979200)}
+                "T, matched RM": Q(7888789,925979200),
+                "T, mixed RM": Q(337119181047991,39549939000000000)}
     require(c == expected[name], "exact exponent")
     print(name, "lambda", lam, "slack", slack, "c", c, float(c))
     return lam
@@ -133,6 +134,38 @@ def moment(lam, q, counts, n, I):
     raw = sum(num*q**w for w,num in counts.items())/sum(counts.values())
     p = n*I
     require(raw**p.denominator * 2**p.numerator < 1, "moment")
+
+
+def convolve(a, b):
+    out = [Q(0)] * (len(a)+len(b)-1)
+    for j, x in enumerate(a):
+        for k, y in enumerate(b):
+            out[j+k] += x*y
+    return out
+
+
+def verify_mixed():
+    # One 8-mark block and two 9-mark blocks, one global matching.
+    x = Q(1003,1885), Q(1596,1885)
+    u = Q(5537,7585), Q(5184,7585)
+    b = Q(11544,23425), Q(20383,23425)
+    I = Q(132323,644400)
+    rho = Q(79392343,500000000)
+    lam = params("T, mixed RM",x,u,b,I,rho,3,Q(8523886,10**9))
+    require(lam == Q(4802,10721), "mixed lambda")
+    q = Q(7331061539,10**10)
+    require(q**lam.denominator * 2**lam.numerator > 1, "mixed q")
+    weights = rm27()
+    f8, f9 = (enumerator(weights,q,t) for t in (8,9))
+    f = convolve(f8,convolve(f9,f9))
+    require(len(f) == 27, "degree")
+    B = Q(74207674,10**30)
+    h = I*358
+    require(h == Q(132323,1800), "block exponent")
+    require(B**h.denominator * 2**h.numerator < 1, "mixed moment")
+    p = [(B*comb(13,j//2) if j%2 == 0 else 0) - 8192*f[j] for j in range(27)]
+    leaves = positive_unit_interval([p[j]/comb(26,j) for j in range(27)])
+    print("Mixed Bernstein intervals", leaves)
 
 
 def certificate():
@@ -211,5 +244,6 @@ def test_twirl():
 
 if __name__ == "__main__":
     certificate()
+    verify_mixed()
     test_twirl()
     print("PASS")
