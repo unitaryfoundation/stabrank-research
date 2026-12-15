@@ -1,6 +1,6 @@
 # A smaller exact upper bound from a magic cat decomposition
 
-**Proposed proof, 15 December 2026.** **$c_T<0.394951$** follows from [Section 10](#10-correcting-words-with-many-copies-of-a). For the shortest route, read the first two identities in Section 1, then go straight to Sections 8–10. Section 9 already gives $c_T<0.394965$ without a mask search. The earlier constructions give weaker bounds and explain how the cancellation was found.
+**Proposed proof, 15 December 2026.** **$c_T<0.3949505$** follows from [Section 11](#11-eight-sets-and-their-rotations). For the shortest route, read the first two identities in Section 1, then go straight to Sections 8–11. Section 9 already gives $c_T<0.394965$ without a mask search. The earlier constructions give weaker bounds and explain how the cancellation was found.
 
 The construction uses the six-qubit decomposition of [Qassim, Pashayan and Gosset](https://arxiv.org/abs/2106.07740) (QPG). It saves 682,417,152 terms out of $3^{27}$ in their expansion of the magic cat on 110 qubits. In particular,
 $$
@@ -457,3 +457,39 @@ $$
  \end{aligned} \tag{15}
 $$
 The last comparison uses $(R'')^{31250}<2^{3\cdot394951}$.
+
+
+## 11. Eight sets and their rotations
+
+Use Section 10 with a new family $\mathcal F$. Take the following eight masks and all their rotations by $0,6,12,18$ sites, modulo 24.
+~~~text
+01806c  006303  031803  0006c6  006c0c  0018d8  00c630  036060
+~~~
+These give 32 distinct sets. Each consists of three disjoint adjacent pairs on the cycle. Deleting them leaves the remaining path signs alternating. Thus every extra correction again costs at most $39\,088\,169$.
+
+Here is a second way to check the cancellation count. Let $N_{j,s}$ be the number of $j$-element subfamilies whose union has size $s$. We only need the following nonzero entries with $s\le12$.
+
+| $j$ | $s=0$ | $6$ | $9$ | $10$ | $11$ | $12$ |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 1 | 0 | 32 | 0 | 0 | 0 | 0 |
+| 2 | 0 | 0 | 8 | 258 | 132 | 98 |
+| 3 | 0 | 0 | 0 | 0 | 16 | 216 |
+| 4 | 0 | 0 | 0 | 0 | 0 | 2 |
+
+To compute it, start with the empty family and add masks in increasing order of their indices. Stop a branch as soon as the union exceeds size 12. In fact $b_h(m)=0$ for $h<12$. In Section 10 the nonzero absolute values of $\operatorname{Re}z_j+\operatorname{Im} z_j$ equal $2^{\lceil h/2\rceil}$, and $|4-3m|\ge1$.
+
+Write $\Delta b_h(m)=b_h(m+1)-b_h(m)$. Expand $b_h(m)$ as $\sum_j\binom mj\Delta^j b_h(0)$. For each $j$ masks contained in $Z$, the $h$ non-$A$ letters must lie outside their union. Therefore the cancellation count is
+$$
+ \sum_{j,s} N_{j,s}\sum_{h=12}^{24-s}\binom{24-s}h\Delta^j b_h(0)
+ =37\,071\,830\,016 .
+$$
+The verifier checks this against the direct subset count in Section 10. Consequently
+$$
+ \begin{aligned}
+ \chi(C_{98}) &\le 3^{24}-37\,071\,830\,016+12\,586\,269\,025+32\cdot39\,088\,169\\
+ &=259\,194\,796\,898=:R_*,\\
+ c_T&\le\frac{\log_2 R_*}{96}=0.39495047709865\ldots <0.3949505 .
+ \end{aligned} \tag{16}
+$$
+For the strict bound one has $R_*^{62500}<2^{3\cdot789901}$.

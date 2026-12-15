@@ -419,18 +419,18 @@ def zeros(h, m):
     return total
 
 
-def masked():
-    check(len(MASKS)==len(set(MASKS))==30, "mask count")
-    for mask in MASKS:
+def subset_count(masks,n):
+    check(len(masks)==len(set(masks))==n, "mask count")
+    for mask in masks:
         check(0 < mask < 1<<24 and mask.bit_count()==6, "six sites")
         live = [i for i in range(24) if not (mask>>i)&1]
         check(all((j-i)%2 for i,j in zip(live,live[1:])), "alternation")
-    tables = [[zeros(h,m) for m in range(31)] for h in range(25)]
+    tables = [[zeros(h,m) for m in range(n+1)] for h in range(25)]
     count = sum(comb(24,h)*row[0] for h,row in enumerate(tables))
     check(count==35579491200, "starting count")
     # Count cancellations as we increment the number of hits for each Z.
     hits = bytearray(1<<24)
-    for mask in MASKS:
+    for mask in masks:
         complement = ((1<<24)-1) ^ mask
         x = complement
         while True:
@@ -442,6 +442,11 @@ def masked():
             if not x:
                 break
             x = (x-1) & complement
+    return count
+
+
+def masked():
+    count = subset_count(MASKS,30)
     check(count==36992271712, "cancellations after all overlaps")
     free, fixed = 1,0
     for _ in range(18):
@@ -454,6 +459,35 @@ def masked():
     print("Filtered exponent for display only", log2(cost)/96)
 
 
+def rotated():
+    seeds = [0x01806c, 0x006303, 0x031803, 0x0006c6,
+             0x006c0c, 0x0018d8, 0x00c630, 0x036060]
+    masks = [((s<<r)|(s>>(24-r))) & ((1<<24)-1)
+             for s in seeds for r in (0,6,12,18)]
+    total = subset_count(masks,32)
+
+    unions = Counter()
+    def count(U, j, start):
+        if U.bit_count()>12:
+            return
+        unions[j,U.bit_count()] += 1
+        for a in range(start,len(masks)):
+            count(U|masks[a],j+1,a+1)
+    count(0,0,0)
+    check(unions=={(0,0):1,(1,6):32,(2,9):8,(2,10):258,(2,11):132,
+                   (2,12):98,(3,11):16,(3,12):216,(4,12):2}, "union table")
+    def delta(h,j):
+        return sum((-1)**(j-d)*comb(j,d)*zeros(h,d) for d in range(j+1))
+    manual = sum(v*comb(24-s,h)*delta(h,j) for (j,s),v in unions.items()
+                 for h in range(12,25-s))
+    check(total==manual==37071830016, "rotations, two cancellation counts")
+    cost = 3**24 - total + 12586269025 + 32*39088169
+    check(cost==259194796898,"rotated sets")
+    check(cost**62500 < 2**(3*789901), "exponent < 0.3949505")
+    print("Rotated sets, terms replaced",total,"C98 <=",cost)
+    print("Exponent for display only",log2(cost)/96)
+
+
 if __name__ == "__main__":
     local()
     small_example()
@@ -464,4 +498,5 @@ if __name__ == "__main__":
     alternating()
     adaptive()
     masked()
+    rotated()
     print("PASS")
