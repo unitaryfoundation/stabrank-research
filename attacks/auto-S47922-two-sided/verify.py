@@ -399,10 +399,83 @@ def multiple_rectangles():
     print("Positive subintervals for the 25-mark bound",count)
 
 
+# A deterministic set of marks on the points of F_2^7, labelled in binary.
+MARKED = (0,1,11,14,24,28,31,37,41,48,49,50,64,66,70,74,84,96,99,102,
+          105,117,118,120,126)
+FIXED_DIRECTIONS = [
+    (0,36,125), (1567,29,90), (3025,5,14), (4284,5,13),
+    (5324,15,37), (6145,47,112), (6737,3,7), (7125,36,83),
+    (7350,24,55), (7463,7,16), (7523,32,73), (7562,43,98),
+    (7583,18,41), (7602,29,66), (7622,51,116), (7641,11,25),
+    (7663,48,109), (7685,26,59), (7710,15,34), (7756,42,95),
+    (7833,55,124), (8027,43,96), (8460,41,90),
+]
+
+
+def fixed_profile():
+    # The constant monomial complements a word, changing (w,j) to (128-w,25-j).
+    require(len(set(MARKED))==25 and min(MARKED)>=0 and max(MARKED)<128,"marks")
+    mask = sum(1<<i for i in MARKED)
+    generators = [sum(1<<i for i in range(128) if i&z==z)
+                  for z in range(1,128) if z.bit_count()<=2]
+    require(len(generators)==28, "linear and quadratic monomials")
+
+    def words(gens):
+        span = [0]
+        for g in gens:
+            span += [v^g for v in span]
+        return span
+
+    short = words(generators[:14])
+    second = words(generators[14:])
+    a = [[0]*26 for _ in range(129)]
+    for u in second:
+        for v in short:
+            word = u^v
+            a[word.bit_count()][(word&mask).bit_count()] += 1
+    prof = {w:[a[w][j]+a[128-w][25-j] for j in range(26)]
+            for w in range(129) if any(a[w]) or any(a[128-w])}
+    require({w:sum(row) for w,row in prof.items()}==rm27(),"full weights")
+    require(prof[32][:3]==[0,12,178], "weight 32 check")
+    return prof
+
+
+def fixed_marks():
+    prof = fixed_profile()
+    x,yx = circle_pair(299,1044)
+    b,yb = circle_pair(17,65)
+    rho = Q(1601111,10**7)
+    c = ((1-b)*rho/2-2*(1-x*b-yx*yb))/(3*(1+b))
+    print("Deterministic marks",c,float(c))
+    require(c>Q(866523,10**8), "deterministic mark rate")
+    edges = [(a,10000) for a,_,_ in FIXED_DIRECTIONS]+[(1,0)]
+    count = 0
+    for (_,m,n),L,H in zip(FIXED_DIRECTIONS,edges,edges[1:]):
+        require(L[0]*H[1]<H[0]*L[1], "endpoints")
+        u,yu = circle_pair(m,n)
+        lam = 2*(1-yu)/(u+yu)
+        require(0<lam<1, "angle")
+        J = 206*(rho+2*(1-x*u-yx*yu)/(u+yu))
+        q = Q(int(negpow(lam)[1]*2**38)+1,2**38)
+        B = Q(int(negpow(J)[0]*2**96),2**96)
+        f = [sum(row[j]*q**(w-j) for w,row in prof.items() if row[j])/2**29
+             for j in range(26)]
+        P = [(B*comb(25,j//2) if j%2==0 else 0) - 2**25*v
+             for j,v in enumerate(convolve(f,f))]
+        den = (2**29 * (2**38)**103)**2
+        whole = [int(p*den) for p in P]
+        require(all(a==p*den for a,p in zip(whole,P)), "integer scaling")
+        count += certify_positive(pullback(whole,L,H))
+    require(count==32 and len(FIXED_DIRECTIONS)==23, "fixed intervals")
+    require(c==Q(16104879678163,1858561403437500), "fixed rate fraction")
+    print("Fixed marks positive subintervals",count)
+
+
 if __name__ == "__main__":
     certificate()
     verify_mixed()
     test_twirl()
     tagged()
     multiple_rectangles()
+    fixed_marks()
     print("PASS")

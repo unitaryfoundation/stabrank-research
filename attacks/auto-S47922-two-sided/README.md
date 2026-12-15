@@ -8,14 +8,14 @@ Let $\psi_m$ consist of $m$ copies of $T$ or $m$ copies of CCZ. For every nonzer
 $$
  \chi(v) \ \ge\ 2^{cm}\frac{|\langle\psi_m,v\rangle|^2}{\|v\|_2^2}.
 $$
-Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\le\delta<1$. The exact fractions for T and CCZ appear in Sections 10 and 6, respectively. The following rounded-down constants also work without the prefactor for all sufficiently large $m$ at fixed $\delta$.
+Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\le\delta<1$. The exact fractions for T and CCZ appear in Sections 11 and 6, respectively. The following rounded-down constants also work without the prefactor for all sufficiently large $m$ at fixed $\delta$.
 
 | target | LR | proposed |
 |---|---:|---:|
-| T | 0.003403 | **0.008664** |
+| T | 0.003403 | **0.00866523** |
 | CCZ | 0.013612 | **0.027226** |
 
-For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.00345230769\ldots$. [Section 10](#10-choosing-a-rectangle-after-counting-the-marked-ones) gives the strongest fixed-error T estimate. Section 8 gives **0.008523886** using just one inner rectangle for all swaps. Ordinary unpunctured $\mathrm{RM}(2,7)$ already gives **0.008465**. The CCZ argument alone and the four-T conversion in LR give **0.006806** for T, without any Reed–Muller code.
+For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.00345230769\ldots$. [Section 11](#11-fixing-the-25-marked-positions) gives the strongest fixed-error T estimate. Section 8 gives **0.008523886** using just one inner rectangle for all swaps. Ordinary unpunctured $\mathrm{RM}(2,7)$ already gives **0.008465**. The CCZ argument alone and the four-T conversion in LR give **0.006806** for T, without any Reed–Muller code.
 
 [Section 9](#9-what-changes-when-the-error-decays-exponentially) treats smaller errors separately. It gives $0.0195865$ per T at error $2^{-0.0192m}$, and $0.0587595$ per CCZ at error $2^{-0.0576m}$.
 
@@ -435,6 +435,42 @@ $(u_i,y_{u_i})=(2hl,l^2-h^2)/(h^2+l^2)$. Each interval ends at the next left end
 
 The verifier rounds $2^{-\lambda_i}$ up to a multiple of $2^{-38}$ and the right side of (13) down to a multiple of $2^{-96}$ using rational bounds on the exponential series. It clears denominators and checks positivity of the difference after moving both sides to one degree-50 polynomial. For endpoints $a/b,c/d$, use the substitution $t=(a+cz)/(b+dz)$ and multiply by $(b+dz)^{50}$. Strictly positive coefficients certify positivity on the interval including the leading coefficient at infinity when $d=0$. If needed, split $z\ge0$ at 1 and repeat on each part. The 17 directions require 22 subintervals in all.
 
+## 11. Fixing the 25 marked positions
+
+The random choice of marks in Section 10 occasionally leaves an entire word of weight 32 on the retained coordinates. We can prevent this by choosing the same 25 positions in every block. The matching of the marked positions remains random.
+
+Index the points of $\mathbb F_2^7$ by their binary expansions from 0 to 127. Use this set $J$ of marks in each block.
+~~~text
+0 1 11 14 24 28 31 37 41 48 49 50 64 66 70 74 84 96 99 102 105 117 118 120 126
+~~~
+In place of the hypergeometric average $F_{25}$ use the exact polynomial
+$$
+ F_J(q,t)=2^{-29}\!\!\sum_{w\in\mathrm{RM}(2,7)}
+      q^{|w_{J^c}|}t^{|w_J|}.
+$$
+For example, of the 10,668 words of weight 32, none misses $J$, twelve have one marked one, and 178 have two. The entire polynomial enters the calculation. Use
+$$
+ (x,y_x)=\frac{(624312,1000535)}{1179337},\qquad
+ (b,y_b)=\frac{(1105,1968)}{2257},\qquad
+ \rho=\frac{1601111}{10^7}.
+$$
+Take the following directions as in Section 10.3, this time dividing the first column by **10000**.
+~~~text
+(0,36,125), (1567,29,90), (3025,5,14), (4284,5,13),
+(5324,15,37), (6145,47,112), (6737,3,7), (7125,36,83),
+(7350,24,55), (7463,7,16), (7523,32,73), (7562,43,98),
+(7583,18,41), (7602,29,66), (7622,51,116), (7641,11,25),
+(7663,48,109), (7685,26,59), (7710,15,34), (7756,42,95),
+(7833,55,124), (8027,43,96), (8460,41,90),
+~~~
+The verifier checks (13) with $F_J$ on each of the 23 intervals. It generates the 28 linear and quadratic monomials as 128-bit evaluation vectors. It splits these into two halves and XORs every word from one half with every word from the other. This counts each polynomial with zero constant term exactly once. Add the complementary words to account for the constant term. The rest of the check is the rational calculation from Section 10.3.
+
+Section 10.2 only needs the product moment of the independent inner words before matching. With the marks fixed this is $F_J(q,t)^m$ instead of $F_{25}(q,t)^m$. The perfect matching probability and all steps after (13) therefore apply as written. Equation (7) and the all-length argument give the fixed-error T bound with
+$$
+ c=\frac{16104879678163}{1858561403437500}
+ =0.00866523949565\ldots>0.00866523 .
+$$
+
 ## Reproduction
 
 From the research repository root run
@@ -443,10 +479,10 @@ From the research repository root run
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47922-two-sided/verify.py
 ~~~
 
-The verifier checks the 17 rectangle choices, all finite numerical inequalities, the binary phase calculation on every three-bit fault, a small compressed syndrome example, and the character identity for error Gram matrices. The finite checks do not verify the asymptotic proof or the ATG inputs.
+The verifier enumerates the marked weight distribution in Section 11, checks both sets of rectangle choices, all finite numerical inequalities, the binary phase calculation on every three-bit fault, a small compressed syndrome example, and the character identity for error Gram matrices. The finite checks do not verify the asymptotic proof or the ATG inputs.
 
 ## Scope and provenance
 
-This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7, S47925 in Section 6, S47926 in Section 8, S47927–S47929 in Section 9 and S47930–S47931 in Section 10. S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
+This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7, S47925 in Section 6, S47926 in Section 8, S47927–S47929 in Section 9, S47930–S47931 in Section 10 and S47932 in Section 11. S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
 
 For comparison I checked [Liu–Zhou on approximate rank](https://hexagonmath.org/pdf/2612.01733v1), [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1), [Labib–Russo](https://arxiv.org/abs/2612.22763) and the ledger through S47921 for fixed-error rank. The exact-rank lower exponent in the [Liu–Zhou appendix](https://arxiv.org/abs/2612.02236) remains stronger at zero error.
