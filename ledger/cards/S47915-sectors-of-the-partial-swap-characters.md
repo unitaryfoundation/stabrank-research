@@ -3,7 +3,7 @@ id: S47915
 aliases: [S47915]
 kind: lemma
 title: "Sectors of the partial-swap characters - every sector of Bell labels has between 1 and 2 2^(2k-r) labels and gives I = 2^r U U^T - sum of signed swaps"
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-15
 round: attacks/auto-S47913-arxiv-rates
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S47905, S41802, S47916, S47917, S47918]
 proofs: [attacks/auto-S47913-arxiv-rates/README.md, attacks/auto-S47913-arxiv-rates/manuscript-2026-12-14.tex]
-referees: []
+referees: [attacks/auto-S47913-arxiv-rates/referees.md#01-referee-s47915, attacks/auto-S47913-arxiv-rates/referees.md#02-referee-s47915]
 superseded_by:
 tags: [partial-swap, projector, CCZ]
 statement_sha: 047ffde710986c9e
@@ -46,3 +46,4 @@ Proof idea. $S_d$ sends $|b,b+x\rangle$ to $|b+d*x,\,b+d*x+x\rangle$, which give
 ## History
 
 - 2026-12-15 carded from the arXiv version (arXiv:2612.22763) of the Labib and Russo manuscript. Searched the cards of the earlier round for the sector identity: it is inside the proof of [[S47905]] for one sector and has no card of its own.
+- 2026-12-15 refereed twice by fresh-context referees, both Correct (`attacks/auto-S47913-arxiv-rates/referees.md#01-referee-s47915`, `attacks/auto-S47913-arxiv-rates/referees.md#02-referee-s47915`). Both checked (a), (b), (c) exactly at small $k$, one of them for every subspace $D\le\mathbb F_2^k$ with $k\le4$. Remarks: the weight condition is used only for the bound $2M$ and is needed there ($k=2$, $D=\mathbb F_2^2$ has a sector of $9$ labels against $2M=8$); (a) holds for every $d\in\mathbb F_2^k$.

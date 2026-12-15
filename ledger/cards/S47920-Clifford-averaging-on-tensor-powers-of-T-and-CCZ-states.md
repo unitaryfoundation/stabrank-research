@@ -3,7 +3,7 @@ id: S47920
 aliases: [S47920]
 kind: lemma
 title: "Clifford averaging on tensor powers - a vector v of fidelity F with T^m or CCZ^m gives chi_(1/2) of the mj-th power at most ceil(4 F^(-j)) chi(v)^j"
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-15
 round: attacks/auto-S47913-arxiv-rates
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S47911, S47919, S47921, S2305, S41577]
 proofs: [attacks/auto-S47913-arxiv-rates/README.md, attacks/auto-S47913-arxiv-rates/manuscript-2026-12-14.tex]
-referees: []
+referees: [attacks/auto-S47913-arxiv-rates/referees.md#03-referee-s47920, attacks/auto-S47913-arxiv-rates/referees.md#04-referee-s47920]
 superseded_by:
 tags: [approximate-rank, fidelity, T-state, CCZ, transfer, norm-based]
 statement_sha: bc36239b272fdd22
@@ -41,3 +41,4 @@ Attribution. The averaging is due to Kalra and Sinha (arXiv:2503.04101, Section 
 ## History
 
 - 2026-12-15 carded from the arXiv version (arXiv:2612.22763), with a general number $\Lambda$ of samples. Searched the cards for Clifford averaging and for Kalra and Sinha: [[S2305]] cites their paper for a different bound, and no card states the averaging.
+- 2026-12-15 refereed twice by fresh-context referees, both Correct (`attacks/auto-S47913-arxiv-rates/referees.md#03-referee-s47920`, `attacks/auto-S47913-arxiv-rates/referees.md#04-referee-s47920`). Both verified the two Clifford constructions by explicit matrices and the variance identity by complete enumeration over all realizations in small cases ($10$ and $58$ cases), including $F=1$, $j=1$, $\Lambda=1$ and a stabilizer $v$.

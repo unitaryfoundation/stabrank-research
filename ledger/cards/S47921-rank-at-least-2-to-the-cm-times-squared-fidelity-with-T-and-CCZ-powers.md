@@ -3,7 +3,7 @@ id: S47921
 aliases: [S47921]
 kind: theorem
 title: "Stabilizer rank at least 2^(cm) times the squared fidelity with T^m (c = 0.003403) or CCZ^m (c = 0.013612), for every m; hence chi_delta >= (1 - delta^2) 2^(cm)"
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-15
 round: attacks/auto-S47913-arxiv-rates
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S47913, S47914, S47911, S47912, S47918, S47906, S47909, S47910, S41800, S43620, S4552]
 proofs: [attacks/auto-S47913-arxiv-rates/README.md, attacks/auto-S47913-arxiv-rates/manuscript-2026-12-14.tex]
-referees: []
+referees: [attacks/auto-S47913-arxiv-rates/referees.md#03-referee-s47921, attacks/auto-S47913-arxiv-rates/referees.md#04-referee-s47921]
 superseded_by:
 tags: [T-state, CCZ, approximate-rank, lower-bound, fidelity, exponent, planar-stability, unchecked-import]
 statement_sha: 12b51e3978f29fce
@@ -43,3 +43,4 @@ Context. The manuscript names concurrent work on $T$ states under the same prepr
 ## History
 
 - 2026-12-15 carded at the owner's request from the arXiv version. The carded statement is that of the manuscript file in the round directory; the arXiv listing was compared with it for the title, the authors and the two constants.
+- 2026-12-15 refereed twice by fresh-context referees, both Correct (`attacks/auto-S47913-arxiv-rates/referees.md#03-referee-s47921`, `attacks/auto-S47913-arxiv-rates/referees.md#04-referee-s47921`), as an implication from the cited cards. Both checked that [[S47907]] is applied within its range (at $M=2k$, $m=8k$, $\delta=\frac12$), the limit along the subsequence against the liminf, the two divisions, and all three clauses. Remark: the last clause holds from $m\ge8\cdot10^6\log_2\frac1{1-\delta^2}$ for $T$ states and $m\ge2\cdot10^6\log_2\frac1{1-\delta^2}$ for CCZ states. The effective status stays `proved` because [[S47912]] is unrefereed.

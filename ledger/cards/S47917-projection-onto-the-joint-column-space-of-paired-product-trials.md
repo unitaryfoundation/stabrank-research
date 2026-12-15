@@ -3,7 +3,7 @@ id: S47917
 aliases: [S47917]
 kind: proposition
 title: "Projection onto the joint column space - a rank-R approximant of CCZ^(2k) at error 1/2 gives W = P U, a sum of J R decoded stabilizers, with 2^(2r-2k) ||W - U||_F^2 at most 2^r (3/4)^J + 1/(4(k+1)^2)"
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-15
 round: attacks/auto-S47913-arxiv-rates
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S47905, S47906, S47909, S47910, S47918, S47919]
 proofs: [attacks/auto-S47913-arxiv-rates/README.md, attacks/auto-S47913-arxiv-rates/manuscript-2026-12-14.tex]
-referees: []
+referees: [attacks/auto-S47913-arxiv-rates/referees.md#01-referee-s47917, attacks/auto-S47913-arxiv-rates/referees.md#02-referee-s47917]
 superseded_by:
 tags: [approximate-rank, partial-swap, projector, stabilizer-map, CCZ, norm-based]
 statement_sha: 0049fdfa01fdfdf9
@@ -46,3 +46,4 @@ The statement holds for every $R$; it is used with $R=\chi_{1/2}(c_{2k})$.
 ## History
 
 - 2026-12-15 carded from the arXiv version (arXiv:2612.22763), with a general number of trials $J$.
+- 2026-12-15 refereed twice by fresh-context referees, both Correct (`attacks/auto-S47913-arxiv-rates/referees.md#01-referee-s47917`, `attacks/auto-S47913-arxiv-rates/referees.md#02-referee-s47917`). Both checked the independence structure (isolation depends on the hash only, the first moment holds for every permutation and hash, the past enters only through the frozen distance), that dropping the isolation indicator is a pointwise inequality, the collision probability $2^{-\ell}$ and the arithmetic of $\ell$ in exact integers. Both evaluated the one-trial moment bounds exactly at $k\le2$ or $k\le3$ with short hashes, and ran chains of trials on explicit $f$ at distance exactly $\frac12$. Remarks: (a) and (b) hold for every realization and only (c) selects one; the factor $\frac34$ is loose; at small $k$ the prescribed $\ell$ exceeds $2k$, so simulations of (c) itself are in an easy regime, which is why the intermediate inequalities were evaluated at short hashes.

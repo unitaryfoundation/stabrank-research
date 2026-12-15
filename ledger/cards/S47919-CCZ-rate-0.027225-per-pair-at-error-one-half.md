@@ -3,7 +3,7 @@ id: S47919
 aliases: [S47919]
 kind: theorem
 title: "Approximate CCZ rank at error 1/2 - liminf of log chi_(1/2)(CCZ^(2k)) / k exceeds 0.027225"
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-15
 round: attacks/auto-S47913-arxiv-rates
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S47906, S47912, S47921, S47910]
 proofs: [attacks/auto-S47913-arxiv-rates/README.md, attacks/auto-S47913-arxiv-rates/manuscript-2026-12-14.tex]
-referees: []
+referees: [attacks/auto-S47913-arxiv-rates/referees.md#03-referee-s47919, attacks/auto-S47913-arxiv-rates/referees.md#04-referee-s47919]
 superseded_by:
 tags: [approximate-rank, asymptotic-spectrum, lower-bound, CCZ, planar-stability, exponent, unchecked-import]
 statement_sha: 47a693f2003eab1f
@@ -40,3 +40,4 @@ What it rests on. [[S47912]], through [[S47918]]. The parameters were found by t
 ## History
 
 - 2026-12-15 carded from the arXiv version (arXiv:2612.22763). The general inequality is stated with the hypothesis $\rho<1$, which the capacity condition implies.
+- 2026-12-15 refereed twice by fresh-context referees, both Correct (`attacks/auto-S47913-arxiv-rates/referees.md#03-referee-s47919`, `attacks/auto-S47913-arxiv-rates/referees.md#04-referee-s47919`), as an implication from the cited cards. Both checked the random-code argument with injectivity, the hypotheses of [[S47917]] and [[S47918]], and the bound on $2k-\ell$. Both recomputed the numbers independently of the round's script, one with interval arithmetic and outward-rounded rational arithmetic: $\lambda=0.7055994111\ldots$, $C_x(u)=0.2150771962110\ldots$, right side $0.0272252855197\ldots$, with the margins $1.962\cdot10^{-7}$ and $2.855\cdot10^{-7}$. Remark: the margin of $\rho$ below $C_x(u)$ is $7.2\cdot10^{-6}$.

@@ -62,6 +62,8 @@ Setting: $k,D,G,r,p,B_a,\mathcal S_s$ as in Section 2 (the weight condition on $
 7. On $(x,y)$: Hadamard gates on $y$, a CNOT from each qubit of $y$ to the qubit of $x$ in the same position, and the exchange of the two registers. This sends $|x,y\rangle$ to $2^{-k/2}\sum_b(-1)^{b\cdot y}|b,b+x\rangle=B_{(x,y)}$.
 8. Multiplication by $2^{5k/2}$.
 
+In steps 4 and 5 the projections are the bras $\langle0|^{\otimes3k}$ and $\langle+|^{\otimes k}$: they remove the second half and the register $q$, so the output lives on $(k,k,\ell)$ qubits.
+
 (a) Each step maps scaled stabilizers to scaled stabilizers. For step 1: $CX^\xi C=X^\xi\cdot(X^\xi CX^\xi C)$, and $X^\xi CX^\xi C$ is diagonal with entries $(-1)^{g(z+\xi)+g(z)}$, $g(z)=\sum_jz_{j,1}z_{j,2}z_{j,3}$; the difference of a cubic is quadratic, so this is a product of $Z$ and $CZ$ gates and signs. For step 5, $\langle+|=\langle0|H$.
 
 (b) Let $e$ be a word. Since $C$ commutes with $Z^e$ and $c_{2k}=C|{+}\rangle^{\otimes6k}$,
@@ -96,7 +98,7 @@ on a match $|z_1|=w$, and if $z_1\notin\Lambda$ then $\binom kw>2^t$, while the 
 $$\Pr(I_a=0)\le|\mathcal A|\,2^{-\ell}\le\frac1{8(k+1)}<\frac12 .$$
 Write the column of $V$ at $h(a)$ as $V|h(a)\rangle=d\,B_a+e_a$ with $e_a\perp B_a$. By Section 3 (b),
 $$d=1+\sum_e\alpha_e(-1)^{\xi\cdot e}m_e,\qquad e_a=\sum_{a'\ne a,\ h(a')=h(a)}\Bigl([a'\in\mathcal S]+\sum_e\alpha_e(-1)^{\xi\cdot e}m_{e,a'}\Bigr)B_{a'},$$
-where $m_e,m_{e,a'}\in\{0,1,-1\}$ depend on $(\pi,h)$ and not on $\xi$, and $m_{e,a'}\ne0$ only if $z_1=z_2$ and $a'\in\mathcal S_{s+Gz_1}$.
+where $m_e,m_{e,a'}\in\{0,1,-1\}$ depend on $\pi$ and not on $\xi$ or $h$, and $m_{e,a'}\ne0$ only if $z_1=z_2$ and $a'\in\mathcal S_{s+Gz_1}$.
 
 *First moment.* For every $(\pi,h)$, averaging over $\xi$ kills the cross terms between distinct words, so $\mathbb E_\xi|1-d|^2=\sum_e|\alpha_e|^2m_e^2\le\frac14$.
 
@@ -193,6 +195,7 @@ If $g$ has rank $R$ and $\|g-\psi_m\|\le\delta<1$, then $g\ne0$ and the squared 
 
 ## 9. What was and was not checked
 
+- Each of the seven cards was refereed twice by fresh-context referees, all fourteen verdicts Correct (`referees.md`). Referees 01 and 02 read S47915 to S47917, referees 03 and 04 read S47918 to S47921; S47918, S47919 and S47921 were judged as implications from the cited cards, with [[S47912]] taken as given. Remarks from the reports, none a gap: the weight condition in S47915 is needed for the bound $2M$ ($D=\mathbb F_2^2$ has a sector of $9$ labels against $8$); the contraction factor $\frac34$ in Section 4 is loose, since in fact $p\ge\frac{15}{16}$; at small $k$ the hash length of S47917 exceeds $2k$, so simulations of its final bound are in an easy regime, and the referees evaluated the intermediate inequalities exactly at short hashes instead; against two exact decodings $W=U$ the budget of S47918 requires $\sup_uC_x(u)\le2(1-y_x)$, which holds on a grid of $x$ and is nearly sharp as $x\to0$; the hypothesis $\rho<1$ in S47919 is redundant; the last clause of S47921 holds from $m\ge8\cdot10^6\log(1/(1-\delta^2))$ for $T$ and $2\cdot10^6\log(1/(1-\delta^2))$ for CCZ.
 - The proofs above were written by the carding session from the manuscript and checked line by line against it. The differences are of presentation: explicit quantifiers in Section 5, a general number of trials $J$ in Section 4, the hash length written as $\lceil2k-r/2+\dots\rceil$, and the constant $\log5$ in Section 8.
 - [[S47912]] is unchecked, as before. Everything in Sections 2, 3, 4, 7 is independent of it.
 - The Lean project `lean-projector/` formalizes the bounds of the same Theorem 1, conditional on an interface `Spectrum` that packages the planar systems, the transport and cap inequalities and a form of the comparison inequality. Its proof differs in details (an even code dimension $2\lfloor0.107535k\rfloor$, a hash of $2k-t+\lceil\log(k+1)\rceil+24$ bits, a cutoff $k\ge10^{24}$). It was not compared with these notes line by line and no card cites it as a proof.

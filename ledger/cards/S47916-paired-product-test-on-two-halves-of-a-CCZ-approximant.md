@@ -3,7 +3,7 @@ id: S47916
 aliases: [S47916]
 kind: proposition
 title: "Paired product test - a stabilizer map sends a fault word Z^e CCZ^(2k) to a signed sum of Bell labels in the sector s + G z if its two halves have the same product shift z, and to zero otherwise"
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-15
 round: attacks/auto-S47913-arxiv-rates
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S47905, S47917, S47910]
 proofs: [attacks/auto-S47913-arxiv-rates/README.md, attacks/auto-S47913-arxiv-rates/manuscript-2026-12-14.tex]
-referees: []
+referees: [attacks/auto-S47913-arxiv-rates/referees.md#01-referee-s47916, attacks/auto-S47913-arxiv-rates/referees.md#02-referee-s47916]
 superseded_by:
 tags: [approximate-rank, partial-swap, stabilizer-map, CCZ]
 statement_sha: 60ea627cfa1381f8
@@ -47,3 +47,4 @@ $\Phi$ is: the twirl $CX^\xi C$ with $C=CCZ^{\otimes2k}$; the permutation $\pi$ 
 ## History
 
 - 2026-12-15 carded from the arXiv version (arXiv:2612.22763), with the map written out step by step.
+- 2026-12-15 refereed twice by fresh-context referees, both Correct (`attacks/auto-S47913-arxiv-rates/referees.md#01-referee-s47916`, `attacks/auto-S47913-arxiv-rates/referees.md#02-referee-s47916`). Each wrote its own implementation of the eight steps and compared it with (b), exhaustively at $k=1$ and on thousands of words at $k=2$, enumerated (c) over all permutations (one for $k\le3$, the other for $k\le4$), and tested (a) on random stabilizer inputs. Remarks: the projections in the map are bras that remove their registers; $CCZ^{\otimes2k}$ alone is not Clifford, only the twirl $CX^\xi C$ is.

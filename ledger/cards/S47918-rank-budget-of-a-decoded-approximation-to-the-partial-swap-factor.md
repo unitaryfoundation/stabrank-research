@@ -3,7 +3,7 @@ id: S47918
 aliases: [S47918]
 kind: proposition
 title: "Rank budget of a decoded approximation to the partial-swap factor U - (1+b) log N >= (1-b)(2k - l) - 2k L_x(b) - o(k) for a sum of N decoded stabilizers on (k,k,l) qubits"
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-15
 round: attacks/auto-S47913-arxiv-rates
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S47906, S47917, S47919, S47901]
 proofs: [attacks/auto-S47913-arxiv-rates/README.md, attacks/auto-S47913-arxiv-rates/manuscript-2026-12-14.tex]
-referees: []
+referees: [attacks/auto-S47913-arxiv-rates/referees.md#03-referee-s47918, attacks/auto-S47913-arxiv-rates/referees.md#04-referee-s47918]
 superseded_by:
 tags: [approximate-rank, asymptotic-spectrum, lower-bound, CCZ, planar-stability, partial-swap, unchecked-import]
 statement_sha: e56dd303743d0fee
@@ -55,3 +55,4 @@ Every upper bound uses only the axioms of [[S41561]] and [[S47900]] with binary 
 ## History
 
 - 2026-12-15 carded from the arXiv version (arXiv:2612.22763), with the quantifiers of the manuscript's "as $k\to\infty$" written out. Its effective status is capped by [[S47912]], which is unrefereed.
+- 2026-12-15 refereed twice by fresh-context referees, both Correct (`attacks/auto-S47913-arxiv-rates/referees.md#03-referee-s47918`, `attacks/auto-S47913-arxiv-rates/referees.md#04-referee-s47918`), as an implication from the cited cards with [[S47912]] taken as given. Both checked the leg placement against [[S47912]] and [[S47903]], the value of a swap, the normalisation of the sum inequality at its three uses ($\eta W_u$, $\eta(1+b)$, $W_x$), the use of [[S47904]] before the decoding map and of its second clause for the conjugate, the choice of $\eta$ before $k$, and that the hypotheses imply the weight condition of [[S47915]]. Both also tested the Statement against exact decodings $W=U$ with a short third register: it would fail if $\sup_uC_x(u)>2(1-y_x)$ for some $x$, and on a grid of $x$ this does not happen, with the two sides agreeing to leading order as $x\to0$. Remark: at $\ell=0$ the cap [[S47904]] is used with an empty register at the origin. The refereed status is of the implication; the import is still unchecked.
