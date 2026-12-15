@@ -1,0 +1,13 @@
+lambda      = 0.705599411183206659454986414981842146131375044383872100525034
+C_x(u)      = 0.215077196211069853797648728820372828108189500290399357683322
+rate        = 0.0272252855197672072433483619080749247888781678213665021002142
+margins: C - 0.215077 = 1.962e-07, rate - 0.027225 = 2.855e-07
+1. constants OK
+sector sizes [12, 12, 12, 28] M = 16
+2. sectors and the identity OK
+3. product test formula on 1400 instances (k = 1 exhaustive in e, pi, s; k = 2 sampled) OK
+4. matching counts C(k,w) of C(2k,2w), and C(k,w)^2 <= C(2k,2w) OK
+5. hash length arithmetic for k <= 300, 0 <= r <= k OK
+6. (I + D)/2 = |T><T|, D Clifford, mean of CCZ X^xi CCZ = |c_1><c_1| OK
+ALL OK
+[run_capped] done, peak RSS 0.00 GiB, exit 0

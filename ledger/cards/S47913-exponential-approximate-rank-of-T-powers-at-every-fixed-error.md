@@ -10,7 +10,7 @@ round: attacks/auto-S41800-projector-chain
 uses: [S0001, S0040, S47911, S47912]
 assumes: []
 concludes: []
-related: [S41800, S43620, S47914, S47827, S4552, S41570, S43103]
+related: [S41800, S43620, S47914, S47921, S47827, S4552, S41570, S43103]
 proofs: [attacks/auto-S41800-projector-chain/projector-paper.tex, attacks/auto-S41800-projector-chain/README.md]
 referees: []
 superseded_by:
@@ -41,3 +41,4 @@ The rate. The proof of [[S47911]] gives $130\cdot0.0582/22356>1/2955$; $1/3000$ 
 ## History
 
 - 2026-12-14 created when [[S47901]] was answered by [[S47912]], to carry the unconditional statement. Declared proved; the combination is modus ponens and was not sent to a referee of its own.
+- 2026-12-15 the arXiv version of the paper (arXiv:2612.22763) improves the rate to $0.003403$, with a bound linear in the squared fidelity: [[S47921]]. This card stays as the first version of the proof.
