@@ -8,14 +8,14 @@ Let $\psi_m$ consist of $m$ copies of $T$ or $m$ copies of CCZ. For every nonzer
 $$
  \chi(v) \ \ge\ 2^{cm}\frac{|\langle\psi_m,v\rangle|^2}{\|v\|_2^2}.
 $$
-Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\le\delta<1$. The exact fractions for T and CCZ appear in Sections 8 and 6, respectively. The following rounded-down constants also work without the prefactor for all sufficiently large $m$ at fixed $\delta$.
+Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\le\delta<1$. The exact fractions for T and CCZ appear in Sections 10 and 6, respectively. The following rounded-down constants also work without the prefactor for all sufficiently large $m$ at fixed $\delta$.
 
 | target | LR | proposed |
 |---|---:|---:|
-| T | 0.003403 | **0.008523886** |
+| T | 0.003403 | **0.008664** |
 | CCZ | 0.013612 | **0.027226** |
 
-For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.00345230769\ldots$. The mixed construction is in Section 8. Ordinary unpunctured $\mathrm{RM}(2,7)$ already gives **0.008465**. The CCZ argument alone and the four-T conversion in LR give **0.006806** for T, without any Reed–Muller code.
+For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.00345230769\ldots$. [Section 10](#10-choosing-a-rectangle-after-counting-the-marked-ones) gives the strongest fixed-error T estimate. Section 8 gives **0.008523886** using just one inner rectangle for all swaps. Ordinary unpunctured $\mathrm{RM}(2,7)$ already gives **0.008465**. The CCZ argument alone and the four-T conversion in LR give **0.006806** for T, without any Reed–Muller code.
 
 [Section 9](#9-what-changes-when-the-error-decays-exponentially) treats smaller errors separately. It gives $0.0195865$ per T at error $2^{-0.0192m}$, and $0.0587595$ per CCZ at error $2^{-0.0576m}$.
 
@@ -238,7 +238,7 @@ $$
  c_T^{\rm low}=\frac{337119181047991}{39549939000000000}
  =0.00852388624538\ldots
 $$
-for the squared-fidelity bound on $T$ powers. This is the largest of the three certified direct T rates here.
+for the squared-fidelity bound on $T$ powers. Section 10 improves this by using several rectangles.
 
 ## 9. What changes when the error decays exponentially?
 
@@ -357,6 +357,84 @@ For the four-site version put the control at $A$ and its partner at $-A$. Its tr
 
 For each column the verifier checks $((1+q)/2)<2^{-g I_*}$, both strict margins, the geometry and all the finite local phases. The first column with $\tau=1$ in (9) gives $0.0587595194\ldots$ for CCZ.
 
+## 10. Choosing a rectangle after counting the marked ones
+
+We can increase the fixed-error T exponent to **0.008664**. Only the bound for the sum of partial swaps changes. A single rectangle is a poor fit for two different populations in the matched code. Words with very few marked ones are rare, and for them it is more important to avoid a large transport cost. The other words can use a larger swap saving.
+
+### 10.1. A sufficient condition with several rectangles
+
+Fix finitely many $u_i\in(0,1)$ and write
+$$
+ \lambda_i=\frac{4(1-y_{u_i})}{W_{u_i}}\in(0,1),
+ \qquad d_i=\frac{4L_x(u_i)}{W_{u_i}} .
+$$
+Partition the nonzero words of $D$ into classes $D_i$ in any way. In place of the moment condition in (1) it is enough that for some $\epsilon>0$,
+$$
+ \sum_i\sum_{z\in D_i} 2^{k d_i-\lambda_i |z|}
+       \le 2^{-\epsilon k}.                                      \tag{12}
+$$
+First, $\sum_{z\ne0}2^{-|z|}$ is bounded by this sum, so the sector sizes used in Sections 1 and 4 still hold. Second, in (2) group the swaps by $D_i$. On the rectangle at $u_i$ and scale $\eta$, the group has price at most
+$$
+ \eta\left[4k+W_{u_i}\log_2
+           \sum_{z\in D_i}2^{-\lambda_i |z|}\right]
+ \le\eta[4k-4kL_x(u_i)-W_{u_i}\epsilon k].
+$$
+Ignore empty groups. The connecting wires add $4k[1-\eta(1-L_x(u_i))+O(\eta^2)]$. A fixed small $\eta$ works for every group, since the list is finite. All groups have now reached the same outer sites. Folding there costs only a constant above the largest price. This proves the linear saving on $R_0$ used in Section 5. Each calculation uses the same compatible system. All subsequent steps giving (7) are unchanged.
+
+### 10.2. Twenty-five marks per block
+
+Let $m$ be even, $k=103m$ and $N=25m$. Start with $m$ copies of $\mathrm{RM}(2,7)$ and mark 25 uniformly chosen coordinates of each independently. Impose equality on the pairs of a uniform perfect matching of all $N$ marks and then delete the marks. As in Section 7 the remaining code satisfies the triple condition. Every retained word has a unique lift to the constrained code, since the minimum weight of a nonzero block is 32. For each retained word count the number $j$ of ones on the deleted coordinates of that lift, and set
+$$
+ t=\sqrt{j/(N-j)}
+$$
+with $t=\infty$ for $j=N$. Assign the word to class $i$ according to $t$, as specified below.
+
+Use
+$$
+ (x,y_x)=\frac{(507873,815864)}{961025},\qquad
+ (b,y_b)=\frac{(30349,54180)}{62101},\qquad
+ \rho=\frac{399259}{2500000}.
+$$
+Let $F_{25}(q,t)$ be the polynomial of Section 7 with 25 in place of 8 and $q$ variable. On the interval for $i$ the certificate proves
+$$
+ \frac{2^{25}F_{25}(2^{-\lambda_i},t)^2}{(1+t^2)^{25}}
+ <2^{-206(\rho+d_i)}.                                           \tag{13}
+$$
+The inequality is strict on the closed intervals, including the limiting value at infinity. Thus there is a common $\sigma>0$ for which it still holds with $\rho+\sigma$.
+
+Indeed, for a fixed $j$ belonging to class $i$, the expected contribution to the uniform moment of a retained word, before multiplying by $2^{kd_i}$, is bounded as in Section 7 by
+$$
+ 2^{N/2}\frac{\binom{N/2}{j/2}}{\binom Nj}
+ [v^j]F_{25}(2^{-\lambda_i},v)^m
+ \ \le\ (N+1)
+ \left(\frac{2^{25}F_{25}(2^{-\lambda_i},t)^2}{(1+t^2)^{25}}\right)^{m/2}.
+$$
+This is for even $j$, the odd contribution being zero. The expectation is over both marks and matching. The left side is an upper bound because the matching imposes at most $N/2$ independent equations. After multiplying by $2^{kd_i}$ and summing over $j$, the expected weighted moment, including the zero word, is at most $(N+1)^2 2^{-k(\rho+\sigma)}$.
+
+Choose a uniform linear map of $\lfloor\rho k\rfloor$ bits into this random retained code. Each nonzero input has uniform image conditional on the code. Thus the expected sum in (12), taken over nonzero inputs, is at most $(N+1)^2 2^{-k\sigma}$. A realization attaining at most the mean has no nonzero kernel element for large $m$, since its contribution would be at least one. The image supplies the desired $D$, with any fixed $\epsilon\in(0,\sigma)$ eventually.
+
+Equation (7) with three T states per pair and the averaging argument of Section 6 now give the squared-fidelity bound for every length at
+$$
+ c=\frac{4440973777247}{512577468750000}
+ =0.00866400504898\ldots .
+$$
+In particular at any fixed $\delta<1$ the lower bound $2^{0.008664n}$ holds for all sufficiently large $n$.
+
+### 10.3. Finite certificate for (13)
+
+Read each triple $(a,h,l)$ as a left endpoint $a/2000$ and a direction
+$(u_i,y_{u_i})=(2hl,l^2-h^2)/(h^2+l^2)$. Each interval ends at the next left endpoint and the last ends at infinity. Either choice at a common boundary works.
+
+~~~text
+(0,20,69), (319,32,99), (619,41,114), (887,7,18),
+(1109,16,39), (1281,45,106), (1402,42,97), (1477,7,16),
+(1518,51,116), (1538,41,93), (1550,34,77), (1557,19,43),
+(1561,23,52), (1569,35,79), (1584,4,9), (1618,43,96),
+(1733,54,119),
+~~~
+
+The verifier rounds $2^{-\lambda_i}$ up to a multiple of $2^{-38}$ and the right side of (13) down to a multiple of $2^{-96}$ using rational bounds on the exponential series. It clears denominators and checks positivity of the difference after moving both sides to one degree-50 polynomial. For endpoints $a/b,c/d$, use the substitution $t=(a+cz)/(b+dz)$ and multiply by $(b+dz)^{50}$. Strictly positive coefficients certify positivity on the interval including the leading coefficient at infinity when $d=0$. If needed, split $z\ge0$ at 1 and repeat on each part. The 17 directions require 22 subintervals in all.
+
 ## Reproduction
 
 From the research repository root run
@@ -365,10 +443,10 @@ From the research repository root run
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47922-two-sided/verify.py
 ~~~
 
-The verifier checks all finite numerical inequalities, the binary phase calculation on every three-bit fault, a small compressed syndrome example, and the character identity for error Gram matrices. The finite checks do not verify the asymptotic proof or the ATG inputs.
+The verifier checks the 17 rectangle choices, all finite numerical inequalities, the binary phase calculation on every three-bit fault, a small compressed syndrome example, and the character identity for error Gram matrices. The finite checks do not verify the asymptotic proof or the ATG inputs.
 
 ## Scope and provenance
 
-This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7, S47925 in Section 6 S47926 in Section 8 and S47927–S47929 in Section 9. S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
+This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7, S47925 in Section 6, S47926 in Section 8, S47927–S47929 in Section 9 and S47930–S47931 in Section 10. S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
 
 For comparison I checked [Liu–Zhou on approximate rank](https://hexagonmath.org/pdf/2612.01733v1), [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1), [Labib–Russo](https://arxiv.org/abs/2612.22763) and the ledger through S47921 for fixed-error rank. The exact-rank lower exponent in the [Liu–Zhou appendix](https://arxiv.org/abs/2612.02236) remains stronger at zero error.

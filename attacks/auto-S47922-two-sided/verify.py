@@ -307,9 +307,102 @@ def tagged():
         print("Tag g =",g,"rate",rate,float(rate),"four sites",float(reduced))
 
 
+# Each direction is (2z,1-z^2)/(1+z^2), z = numerator/denominator.
+# Intervals for t start at the entry in the first column divided by 2000.
+# A row ends where the next row begins. The last ends at infinity.
+DIRECTIONS = [
+    (0,20,69), (319,32,99), (619,41,114), (887,7,18),
+    (1109,16,39), (1281,45,106), (1402,42,97), (1477,7,16),
+    (1518,51,116), (1538,41,93), (1550,34,77), (1557,19,43),
+    (1561,23,52), (1569,35,79), (1584,4,9), (1618,43,96),
+    (1733,54,119),
+]
+
+
+def circle_pair(a, b):
+    return Q(2*a*b,a*a+b*b), Q(b*b-a*a,b*b+a*a)
+
+
+def exp_interval(y):
+    # 0 <= y < 1. After degree 16 the ratio of terms is less than 1/2.
+    require(0 <= y < 1, "exponential argument")
+    s = v = Q(1)
+    for i in range(1,17):
+        v *= y/i
+        s += v
+    return s, s+2*v*y/17
+
+
+def negpow(s):
+    # Bound 2^(-s) between two rational numbers.
+    lo,hi = Q(69314718055994,10**14),Q(69314718055995,10**14)
+    require(exp_interval(lo)[1] < 2 < exp_interval(hi)[0], "natural log 2")
+    n = int(s)
+    alpha = s-n
+    return (Q(1,2**n)/exp_interval(alpha*hi)[1],
+            Q(1,2**n)/exp_interval(alpha*lo)[0])
+
+
+def pullback(P, endpoint1, endpoint2):
+    # Return (b+dz)^n P((a+cz)/(b+dz)), n = deg P.
+    a,b = endpoint1
+    c,d = endpoint2
+    def times(v, x, y):
+        return [s*x+t*y for s,t in zip(v+[0],[0]+v)]
+    out, mult = [P[-1]], [1]
+    for p in reversed(P[:-1]):
+        mult = times(mult,b,d)
+        out = [s+p*t for s,t in zip(times(out,a,c),mult)]
+    return out
+
+
+def certify_positive(P, depth=0):
+    # Positive coefficients prove positivity for z >= 0 and at infinity.
+    if min(P)>0:
+        return 1
+    require(depth<16, "interval did not certify")
+    return (certify_positive(pullback(P,(0,1),(1,1)),depth+1)
+            + certify_positive(pullback(P,(1,1),(1,0)),depth+1))
+
+
+def multiple_rectangles():
+    weights = rm27()
+    x,yx = circle_pair(381,1333)
+    b,yb = circle_pair(89,341)
+    rho = Q(1597036,10**7)
+    c = ((1-b)*rho/2-2*(1-x*b-yx*yb))/(3*(1+b))
+    require(c>Q(8664,10**6), "fixed error with 25 marks")
+    require(c == Q(4440973777247,512577468750000), "rate fraction")
+    print("25 marks",c,float(c))
+    edges = [(a,2000) for a,_,_ in DIRECTIONS]+[(1,0)]
+    require(edges[0][0]==0, "first endpoint")
+    count = 0
+    for (start,m,n),L,H in zip(DIRECTIONS,edges,edges[1:]):
+        require(L[0]*H[1]<H[0]*L[1], "endpoints")
+        u,yu = circle_pair(m,n)
+        lam = 2*(1-yu)/(u+yu)
+        require(0<lam<1, "angle")
+        J = 206*(rho+2*(1-x*u-yx*yu)/(u+yu))
+        q = Q(int(negpow(lam)[1]*2**38)+1,2**38)
+        B = Q(int(negpow(J)[0]*2**96),2**96)
+        f = enumerator(weights,q,25)
+        f2 = convolve(f,f)
+        P = [(B*comb(25,j//2) if j%2==0 else 0) - 2**25*v
+             for j,v in enumerate(f2)]
+        # Remove a common denominator.
+        den = (2**29 * comb(128,25) * (2**38)**103)**2
+        whole = [int(p*den) for p in P]
+        require(all(a==p*den for a,p in zip(whole,P)), "integer scaling")
+        leaves = certify_positive(pullback(whole,L,H))
+        count += leaves
+    require(count==22 and len(DIRECTIONS)==17, "interval count")
+    print("Positive subintervals for the 25-mark bound",count)
+
+
 if __name__ == "__main__":
     certificate()
     verify_mixed()
     test_twirl()
     tagged()
+    multiple_rectangles()
     print("PASS")
