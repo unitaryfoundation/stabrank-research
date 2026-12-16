@@ -14,7 +14,7 @@ There is also a converse for the specific products used here. Let $R_n(\delta)$ 
 $$
  R_n(\delta)=a\xi^n(1+o(1)).
 $$
-Section 5 bounds the exponent of the saving in this dictionary from above by $0.198470$. The converse does not apply to unrestricted stabilizers.
+Section 5 bounds the exponent of the saving in this dictionary from above by $0.198470$. A [family of matrices](BALLS.md) improves that exponent to **0.193246**. The converse does not apply to unrestricted stabilizers.
 
 ## 1. The error as a sum over binary characters
 
@@ -151,6 +151,8 @@ One can evaluate this bound with $n+1$ distinct diagonal values. The choice $c=F
 
 ## 6. Finite bounds at Euclidean error $1/2$
 
+The [Hamming ball argument](BALLS.md) strengthens all 15 lower bounds below. For instance, at 50 copies it gives $6296\le R_{50}(1/2)\le7106$.
+
 The two columns on the right are also upper bounds on **unrestricted** approximate rank. Only the lower bound is restricted to the two nearest products. The middle column gives an explicit comparison with rescaled independent samples. These are certificates of upper and lower bounds, with no optimality claim for any individual entry.
 
 | Copies | Two-letter lower (8) | Independent | Adaptive (5) | Explicit list |
@@ -206,12 +208,13 @@ The adaptive estimate applies too. Sort the $2^n-1$ numbers $|y_z|^2$ in nonincr
 
 The starting points are the random subspaces of [Bravyi and Gosset](https://arxiv.org/abs/1601.07601), the extent upper bound of [Bravyi et al.](https://arxiv.org/abs/1808.00128), and S41670. Correlated sampling also appears in [Kocia and Tulloch](https://arxiv.org/abs/2202.01233). The quantity studied here is the Euclidean error of a single vector after optimal rescaling. An algorithm estimating outcome probabilities from an ensemble has a different error criterion.
 
-S48043 proves (2)–(5), S48044 gives the exponential additive saving, S48045 gives the converse (6)–(8), and S48046 records the finite examples. S48047 extends the sampling argument to all stabilizer spans. S48042 asks for the growth rate of the saving and remains open between the two exponents. This does not settle the unrestricted question S41673.
+S48043 proves (2)–(5), S48044 gives the exponential additive saving, S48045 gives the converse (6)–(8), and S48046 records the finite examples. S48047 extends the sampling argument to all stabilizer spans. S48048 and S48049 improve the restricted converse with a family of matrices. S48042 asks for the growth rate of the saving and remains open between the two exponents. This does not settle the unrestricted question S41673.
 
-Run from the root of the research repository. The program needs only the Python standard library.
+Run from the root of the research repository. Each program needs only the Python standard library.
 
 ~~~sh
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S48042-adaptive-sampling/verify.py
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S48042-adaptive-sampling/verify_balls.py
 ~~~
 
 **15 December log.** Checked the dossier for S41673 and the approximate-rank indexes of S0001 and S0040. I chose S48042 to quantify the gap left by S41670. Conditioning just the last row removes a single short character. Making the same choice at every row gives (2). The matrix calculation then improves the control of the opposite end of this gap. All arguments here await independent review.
