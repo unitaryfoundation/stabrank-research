@@ -2,7 +2,7 @@
 
 These results study the scope of specific methods. They leave the best lower exponent for unrestricted T powers unchanged.
 
-[Configurations and shared labels](#configurations-and-shared-labels) · [Small blocks](#small-blocks) · [Pencils](#pencils) · [Products of pencils](#products-of-pencils) · [Mixed flattenings](#mixed-flattenings) · [Four input qubits](#four-input-qubits)
+[Configurations and shared labels](#configurations-and-shared-labels) · [Small blocks](#small-blocks) · [Pencils](#pencils) · [Products of pencils](#products-of-pencils) · [Mixed flattenings](#mixed-flattenings) · [Four input qubits](#four-input-qubits) · [One input and three parties](#one-input-and-three-parties)
 
 These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
 
@@ -388,3 +388,37 @@ Take $`m`$ product columns on $`n`$ qubits in a diagonal configuration as in [S4
 [Ledger card](../../ledger/cards/S48113-four-input-pieces.md) · [fibers](FIBERS.md)
 
 <!-- S48113 5cf6ee7d78cf1f8b -->
+
+## One input and three parties
+
+### S48114
+
+**The triangle parity map sends a stabilizer to Bell triangles and four-level GHZ states**
+
+For a one-qubit vector $`w`$ set $`W(w)=\sum_{x,y,z}w_{x+y+z}|x,y\rangle_A|x,z\rangle_B|y,z\rangle_C`$ with indices in the binary field. If an $`n`$-qubit stabilizer has affine support of dimension $`d`$, its image under the tensor power of $`W`$ is locally Clifford equivalent up to scale to $`d`$ Bell triangles and $`n-d`$ four-level GHZ states. At any tripartite spectral point with sum $`s`$ of the three wire distances, the largest log-base-two value on these images is $`n\max(2,s)`$.
+
+[Ledger card](../../ledger/cards/S48114-triangle-parity-cost.md) · [lifts](LIFTS.md)
+
+<!-- S48114 ed1f51b09aabb1cd -->
+
+### S48115
+
+**Five cases suffice for one-qubit stabilizer maps into three parties**
+
+Fix a complex tripartite spectral point $`\phi`$ and let $`s`$ be the sum of its wire distances. Let $`D`$ be a product of $`n`$ maps, one per input qubit, each with a nonzero stabilizer Choi vector and three output registers. Group the output registers by party. Write $`K(D)`$ for the largest value of $`\phi(Dv)`$ on stabilizers $`v`$. All logarithms are binary.
+
+For every $`n`$ the maximum of $`\log(\phi(DT^{\otimes n})/K(D))/n`$ over these maps equals the maximum of zero and five numbers. Three are $`\log\phi(L_J(T))-1-d(K,N)`$ for the full Pauli map of [S46740](../../ledger/cards/S46740-the-Pauli-configuration-of-a-product-state-is-a-cut-of-a-power-of-one-2x4x4-tensor-and-the-value-window-of-L-T.md) on party $`J`$ with labels at the two other parties $`K,N`$. The others are $`\log\phi(W((1,a)))-\max(2,s)`$ for $`a=e^{i\pi/4}`$ or $`a=\sqrt2-1`$ in [S48114](#s48114). One repeated map attains the maximum.
+
+[Ledger card](../../ledger/cards/S48115-one-qubit-stabilizer-maps.md) · [lifts](LIFTS.md)
+
+<!-- S48115 8b11032cc72d9ef3 -->
+
+### S48116
+
+**The two remaining triangle cases are weighted products and one is an eight-cycle**
+
+The two triangle tensors in [S48115](#s48115) are each equivalent under invertible local maps to two-by-two matrix multiplication with one entry weighted by $`-1`$ or $`17-12\sqrt{2}`$ respectively. The first is also equivalent to the sum of $`|a,b\bmod 2\rangle_A|b\rangle_B|b+a\rangle_C`$ over bits $`a`$ and integers $`b`$ modulo four, using addition modulo four on the last party. If $`\phi`$ extends to a fourth party with distances to the original three summing to $`s/2`$, neither triangle term in [S48115](#s48115) is positive.
+
+[Ledger card](../../ledger/cards/S48116-weighted-multiplication-and-cycles.md) · [lifts](LIFTS.md)
+
+<!-- S48116 d86012666e304e57 -->
