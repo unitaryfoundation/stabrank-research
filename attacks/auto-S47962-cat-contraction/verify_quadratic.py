@@ -26,7 +26,7 @@ def single(f, r, discount=0):
     return norm(f, discount)+G*sum(n[w] for w in n if r[w])
 
 
-def products(rows, roots, discounts=None):
+def products(rows, roots, discounts=None, observe=None):
     cut = Counter() if discounts is None else dict(discounts)
     states = {(0,)+z: item for z, item in roots.items()}
     refs = {tuple(t) for row in rows for t in row[:2]}
@@ -51,6 +51,8 @@ def products(rows, roots, discounts=None):
                  for t in n}
             joint += G*n[w]*single(h,y,cut[k])
             child = (j,)+w
+            if observe is not None:
+                observe(child,y)
             if child in refs:
                 check(l[0]==k[0]==0, "children of roots only")
                 states[child] = h,y

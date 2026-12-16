@@ -1,8 +1,8 @@
 # Exact upper bounds for T powers and symmetric states
 
-[S48126](#s48126) gives the strongest bound on T powers here. The earlier estimates show which savings enter the final calculation.
+[S48129](#s48129) gives the strongest bound on T powers here. The earlier estimates show which savings enter the final calculation.
 
-[Magic cats](#magic-cats) · [Symmetric qubit states](#symmetric-qubit-states) · [Face states and repeated controls](#face-states-and-repeated-controls) · [Product inequalities](#product-inequalities) · [Projecting both endpoints](#projecting-both-endpoints)
+[Magic cats](#magic-cats) · [Symmetric qubit states](#symmetric-qubit-states) · [Face states and repeated controls](#face-states-and-repeated-controls) · [Product inequalities](#product-inequalities) · [Projecting both endpoints](#projecting-both-endpoints) · [Corrections after fixing a prefix](#corrections-after-fixing-a-prefix)
 
 These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
 
@@ -562,3 +562,35 @@ The exact complex stabilizer rank exponent of $`T^{\otimes n}`$ satisfies $`c_T<
 [Ledger card](../../ledger/cards/S48126-exact-T-four-mask-lists.md) · [Proof](README.md)
 
 <!-- S48126 02c894a2eebbe488 -->
+
+## Corrections after fixing a prefix
+
+### S48127
+
+**A fixed prefix leaves the endpoint discount available on the suffix**
+
+Fix the first $`p`$ letters of a 25-site word. On the remaining sites take a mask $`E`$ whose deletion leaves $`\ell>0`$ alternating sites. On words with this prefix and $`A`$ at the masked sites, a directional correction costs at most $`P_\ell`$ on an axis or diagonal and $`q(P_\ell-(1-1/r)P_{\ell-1})`$ otherwise, under the price assumptions of [S48122](#s48122). It leaves the other words unchanged.
+
+[Ledger card](../../ledger/cards/S48127-prefix-mask.md) · [prefix](PREFIX.md) · [Proof](README.md)
+
+<!-- S48127 5aeab28373ee9753 -->
+
+### S48128
+
+**Four fixed letters reduce the cost of a term in product 433 by 2641193008**
+
+In row 433 of pairs730.json the child at integer label $`(64,0)`$ admits a reduction of 2641193008 from its initial cost.
+
+[Ledger card](../../ledger/cards/S48128-four-letters.md) · [prefix](PREFIX.md) · [Proof](README.md)
+
+<!-- S48128 bd9002cc8c4e6851 -->
+
+### S48129
+
+**Fixed prefixes give an exact T exponent below 0.394555972143**
+
+The exact complex stabilizer rank exponent of $`T^{\otimes n}`$ satisfies $`c_T<0.394555972143`$.
+
+[Ledger card](../../ledger/cards/S48129-prefix-bound.md) · [prefix](PREFIX.md) · [Proof](README.md)
+
+<!-- S48129 c7b9b1e6034ea01a -->

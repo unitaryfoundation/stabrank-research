@@ -13,7 +13,7 @@ R = Q("1.3145388")
 GOAL = 2467350000
 
 
-def saving(z, masks, residual):
+def saving(z, masks, residual, cutoff=R):
     # Each mask is a set of sites written in hex and a pair of integers
     # giving its direction in units of 1/32. Labels use units of 1/16.
     D = []
@@ -27,7 +27,7 @@ def saving(z, masks, residual):
         n = len(keep)
         cost = P(n)
         if v.base.kind((x,y))==2:
-            cost = v.q*(P(n)-P(n-1)*(1-1/R))
+            cost = v.q*(P(n)-P(n-1)*(1-1/cutoff))
         total+=cost
         D.append((e,(x,y)))
     # Group the 25-letter words by the exact set of A positions.
