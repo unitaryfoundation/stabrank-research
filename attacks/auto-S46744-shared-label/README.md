@@ -1,6 +1,6 @@
 # The full Pauli orbit suffices for the configuration bound
 
-**Research note, 15 December 2026.** This gives a proposed resolution of CUT (S46744) and a barrier for the exact T exponent goal S43105. Sections 1–3 use only [Li's untwisting lemma, Theorem 2.1](https://arxiv.org/abs/2611.04175) beyond standard spectral properties. Sections 4–5 state the additional, unchecked rectangular exponent inputs they need. Sections 6–7 are elementary restrictions on finite degenerations. The best exact lower exponent in the literature remains $0.0656263017\ldots$.
+**Research note, 15–16 December 2026.** This gives a proposed resolution of CUT (S46744) and a barrier for the exact T exponent goal S43105. Sections 1–3 use only [Li's untwisting lemma, Theorem 2.1](https://arxiv.org/abs/2611.04175) beyond standard spectral properties. Sections 4–5 state the additional, unchecked rectangular exponent inputs they need. Sections 6–7 are elementary restrictions on finite degenerations. The best exact lower exponent in the literature remains $0.0656263017\ldots$.
 
 For a three-party spectral point $\phi$ write $t=d_\phi(B,C)$, so $\phi(E_{BC}(m))=m^t$ for the shared label $E_{BC}(m)=\sum_{j=1}^m|j\rangle_B|j\rangle_C$. We use $0\le t\le1$, monotonicity under local maps, multiplicativity and ordinary direct-sum additivity. The last property gives subadditivity for ordinary sums by folding. When the pieces share the $A$ space but have independent direct-sum spaces at $B,C$, Li gives
 $$
@@ -192,6 +192,14 @@ We obtain $3x+6y\le 2k$. Add a third of this inequality to the first one to get 
 
 The [finite block proof](SMALL.md) extends the obstruction through three qubits, allowing each piece to use just part of the first register. It uses a quadratic form that vanishes on the product columns and survives a changing basis. The proof also applies the square Landsberg–Ottaviani bound to rule out the specific witness S43146 through twelve qubits. The [unequal-price estimate](ASYMMETRIC.md) uses the rectangular upper bound of Section 4. It covers all one-, two- and three-qubit configurations with at most $4^b$ labels on $b$ qubits.
 
+## 9. A single test for the exact exponent
+
+At the Liu–Zhou point, improving the full-orbit estimate is equivalent to a strict lower bound for the price of
+$$
+              P_2=a_0b_0c_0+a_1b_0c_1+a_0b_1c_1+a_1b_1c_2.
+$$
+The [pencil proof](PENCIL.md) shows that the threshold is $\log_2\phi(P_2)>1.2707486468\ldots$ and a bound of $1.278$ would suffice to exceed $0.07$ per T. It also gives an equivalent test over all $2\times b\times c$ tensors and a finite obstruction to one proposed split of the square of $P_2$. Establishing the strict bound remains open.
+
 ## Checks and status
 
 Run the adjacent script from the repository root.
@@ -200,6 +208,7 @@ Run the adjacent script from the repository root.
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_small.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_asymmetric.py
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_pencil.py
 ~~~
 
 The script tests the shared-label partition, finite collision counts, the constants by rational intervals and the small flattenings. The analytical proofs do not require numerical optimization. The rectangular exponent formulas above are preprint inputs. No part of Sections 1–3 or 6–7 needs the rectangular formula.
