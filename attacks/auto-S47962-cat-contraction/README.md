@@ -1,6 +1,6 @@
 # A smaller exact upper bound from a magic cat decomposition
 
-**Proposed proof, 15–16 December 2026.** **$c_T<0.394557121154$ and $c_{\rm sym}<0.39513749$** follow from the two identities in Section 1 and Sections 8–25 and 27, including the [common price argument](PRICES.md), the [product of two savings](QUADRATIC.md) and the [two projections](OPEN.md). Sections 16.1 and 19.1 prove **$c_F\le(\log_2 3945)/32<0.37330655$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
+**Proposed proof, 15–16 December 2026.** **$c_T<0.394556967152$ and $c_{\rm sym}<0.39513749$** follow from the two identities in Section 1 and Sections 8–25 and 27–28, including the [common price argument](PRICES.md), the [product of two savings](QUADRATIC.md) and the [two projections](OPEN.md). Sections 16.1 and 19.1 prove **$c_F\le(\log_2 3945)/32<0.37330655$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
 
 The construction uses the six-qubit decomposition of [Qassim, Pashayan and Gosset](https://arxiv.org/abs/2106.07740) (QPG). It saves 682,417,152 terms out of $3^{27}$ in their expansion of the magic cat on 110 qubits. In particular,
 $$
@@ -1318,4 +1318,30 @@ The [proof and certificate](OPEN.md) give **$c_T<0.394557121154$**. This estimat
 
 ~~~sh
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47962-cat-contraction/verify_open.py
+~~~
+
+
+## 28. Fixed endpoints on masked paths
+
+Keep the two projections and all notation in [OPEN.md](OPEN.md). This gives two further savings.
+
+First, apply the argument of Section 27 to the masked paths of Section 23. Each site replaced by $4A$ transmits a fixed bit to the outgoing port, including the projected bit if this is the last site. On the unmasked sites the signs alternate. With $j$ unmasked sites the recurrence of Section 9 therefore gives $P_j$ branches, $P_{j-1}$ with the designated bit fixed. In the mirror the designated bit then has the opposite value. For a general direction we can put the relative phase on the control at cost $q$, using a stabilizer bra on the designated bit. After normalization this costs at most $q/r$ for that branch.
+
+The 37 extra masks at $z=(0,-1/2)$ use a general direction. Ten leave 19 sites and 27 leave 18. Thus in addition to the saving already counted in Section 27 we can deduct
+$$
+     E=2205220864\,q(1-1/r)(10P_{18}+27P_{17}).
+$$
+We keep the original prices for the 23 masks with a special direction.
+
+Second, replace the 797 product identities by [730 identities](pairs730.json) chosen using the single-path discount $\Delta$ in OPEN.md. The format is that of [QUADRATIC.md](QUADRATIC.md). There are 498 states and 30 rows with children used later. Of the 730 rows, 83 pair two roots, 21 pair a root and a child, and 626 pair two children. The two masked labels are absent. The bounds from pairs of identical states are positive at 308 states. Under the assumption $S<2467350000$ in units of $3^{48}/10^{12}$, the five stages increase 29, 33, 36, 34 and 37 bounds. The last test gives $S>2467355822$, a contradiction.
+
+In particular the new product saving **replaces** the old one. Write $B_{27}$ for the rational upper bound on $x^{192}$ in Section 4 of OPEN.md. Then
+$$
+ x^{192}\le B_{27}-E-(2467350000-2457876000)\frac{3^{48}}{10^{12}}
+ =\frac{11016801287369577336146708240710875378736681}{172801278252100000000}.
+$$
+The logarithm divided by 192 is strictly between $0.394556967151$ and $0.394556967152$. The same upper bound holds for $x<r$, giving **$c_T<0.394556967152$**.
+
+~~~sh
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47962-cat-contraction/verify_pairs730.py
 ~~~
