@@ -8,14 +8,14 @@ Let $\psi_m$ consist of $m$ copies of $T$ or $m$ copies of CCZ. For every nonzer
 $$
  \chi(v) \ \ge\ 2^{cm}\frac{|\langle\psi_m,v\rangle|^2}{\|v\|_2^2}.
 $$
-Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\le\delta<1$. The exact fractions for T and CCZ appear in Sections 16 and 6, respectively. The following rounded-down constants also work without the prefactor for all sufficiently large $m$ at fixed $\delta$.
+Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\le\delta<1$. The exact fractions for T and CCZ appear in Sections 17 and 6, respectively. The following rounded-down constants also work without the prefactor for all sufficiently large $m$ at fixed $\delta$.
 
 | target | LR | proposed |
 |---|---:|---:|
-| T | 0.003403 | **0.00868020028** |
+| T | 0.003403 | **0.00868312829** |
 | CCZ | 0.013612 | **0.027226** |
 
-For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.00345230769\ldots$. [Section 16](#16-matching-between-types) gives the strongest fixed-error T estimate by matching between the two block types. [Section 15](#15-twelve-steps-with-separate-probabilities) gives **0.0086801805** with unrestricted matching. Section 14 gives **0.008680069** with four steps. Section 13 gives **0.00867751** with just one covering step. [Section 12](#12-sending-zero-blocks-directly) gives **0.00867617** with one block size. [Section 11](#11-fixing-the-25-marked-positions) gives **0.00866523** without the covering argument. Section 8 gives **0.008523886** using just one inner rectangle for all swaps. Ordinary unpunctured $\mathrm{RM}(2,7)$ already gives **0.008465**. The CCZ argument alone and the four-T conversion in LR give **0.006806** for T, without any Reed–Muller code.
+For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.00345230769\ldots$. [Section 17](#17-using-the-neighbors-of-selected-blocks) uses the neighbors of selected zero blocks to give the strongest fixed-error T estimate. [Section 16](#16-matching-between-types) gives **0.00868020028** by matching between the two block types. [Section 15](#15-twelve-steps-with-separate-probabilities) gives **0.0086801805** with unrestricted matching. Section 14 gives **0.008680069** with four steps. Section 13 gives **0.00867751** with just one covering step. [Section 12](#12-sending-zero-blocks-directly) gives **0.00867617** with one block size. [Section 11](#11-fixing-the-25-marked-positions) gives **0.00866523** without the covering argument. Section 8 gives **0.008523886** using just one inner rectangle for all swaps. Ordinary unpunctured $\mathrm{RM}(2,7)$ already gives **0.008465**. The CCZ argument alone and the four-T conversion in LR give **0.006806** for T, without any Reed–Muller code.
 
 [Section 9](#9-what-changes-when-the-error-decays-exponentially) treats smaller errors separately. It gives $0.0195865$ per T at error $2^{-0.0192m}$, and $0.0587595$ per CCZ at error $2^{-0.0576m}$.
 
@@ -717,7 +717,7 @@ Section 6 then gives the claimed bound for every length with the squared-fidelit
 
 ## 16. Matching between types
 
-The strongest T rate here is **0.00868020028**. We match a block with 25 marks only to blocks with 24 marks, and conversely. This forces the marked weight to be equal on the two sides. We can then evaluate the two polynomials at different points. The change matters most near zero marked weight.
+Matching between the types gives **0.00868020028**. We match a block with 25 marks only to blocks with 24 marks, and conversely. This forces the marked weight to be equal on the two sides. We can then evaluate the two polynomials at different points. The change matters most near zero marked weight.
 
 Take $24m$ copies of the 25-mark block on the left and $25m$ copies of the 24-mark block on the right, with the two sets of positions in Sections 11 and 14.2. Each side has $N=600m$ marks. Use a uniform bijection between the marks, require agreement on each pair and delete the marks. Now $k=(24\cdot103+25\cdot104)m=5072m$. The triple condition and unique lifting hold as before. The dimension after imposing all equalities is at least $29\cdot49m-N$.
 
@@ -749,18 +749,90 @@ $$
 $$
 The planar comparison S47912 remains an unchecked input.
 
+## 17. Using the neighbors of selected blocks
+
+This raises the fixed-error T exponent to **0.00868312829**. A left block selected for direct transport has 25 marked zeros. The matching tells us which positions on the right must also be zero. We can use that information in choosing a cover of the right blocks. The only information we send about the left selection is the index already charged for in the covering argument.
+
+Use the code in Section 16 with $M=24m$ left blocks, $25m$ right blocks, $N=25M=600m$ marks on each side and $k=5072m$ retained coordinates. Use Section 16 directly for $t\le0.689$ and $t\ge0.86$. In the middle interval fix $j$, the common number of marked ones, and $a$, the number of zero left blocks. Split into bands
+$$
+      l\ \le\ \frac{25a}{N-j}\ \le\ u .
+$$
+The quotient lies in $[0,1]$ since each zero left block contributes 25 marked zeros. Either band works at a shared endpoint. Write $\alpha_1=4/31$, $\alpha_2=9/31$ and choose the two lengths to give these widths as in Section 14.1. Below $g_i(n),d,\lambda$ refer to these two steps and $q=2^{-\lambda}$.
+
+### 17.1. Conditional covers
+
+Choose $0<\theta,p_2<1$ and $0\le p_1<1$. On the left use (17) at step one with $p_1$ to get $A_1,B_1$ at length 103. At step two select $h=\lceil\theta a\rceil$ zero left blocks. Replace the last step of (17) on the left by
+$$
+ \begin{aligned}
+ A &= A_1^{1-\theta} 2^{-\theta g_2(103)}
+      \left[\left(\frac{\theta}{p_2}\right)^\theta
+      \left(\frac{1-\theta}{1-p_2}\right)^{1-\theta}\right]^{\alpha_2},\\
+ B &= B_1(1-p_2)^{-\alpha_2}.
+ \end{aligned}                                                        \tag{20}
+$$
+
+To justify this choice, fix a covering family as in Section 12.2, with an assignment depending only on the left zero set. Fix these rules before drawing the matching. There are at most $(M+2)\binom Mh/\binom ah$ choices of the selected set $S$. Fold the sums for these choices at the second rectangle, after handling the right blocks separately within each choice. As in Section 14.1, the factor for the left blocks, up to a polynomial, is
+$$
+ 2^{-h g_2(103)}\left(\binom Mh/\binom ah\right)^{\alpha_2}
+                   A_1^{a-h}B_1^{M-a}.
+$$
+Use $\binom Mh\le p_2^{-h}(1-p_2)^{-(M-h)}$ and
+$\binom ah\ge 2^{a H_2(\theta)}/\operatorname{poly}(M)$, with $H_2$ binary entropy. The latter follows from the binomial type bound with $h/a$ in place of $\theta$, since rounding $\theta a$ changes $a H_2$ by $O(\log(M+1))$. For $a=0$ the binomial coefficient is one. This gives $A^a B^{M-a}$ up to a polynomial.
+
+Set $e=l\theta$ and $J=\lfloor e(N-j)\rfloor$. Take the first $J$ marks of $S$ in a fixed order, possible since $J\le25h$. Under the matching they designate $J$ positions on the right. Give a right block type $s$ if it contains $s$ designated positions. For each type $0\le s\le24$ use its own two probabilities in (17) at length 104, giving $A_s^R,B_s^R$.
+
+For fixed $S$ the right types are known. The proof of Section 14.1 applies inside that group with the 25 right types, and with step one for the left blocks outside $S$. At step two the sum over right covers and then over $S$ is legitimate because the same power $1/(1+\alpha_2)$ occurs in both sums. Equivalently, apply the group-count bound to the right covers separately for each $S$, then apply it once to the left family. The varying counts of right zeros by type give only polynomially many classes. Thus the factor for a word is bounded, up to a polynomial, by $A^a B^{M-a}$ times the product of the appropriate right factors. These factors still protect the trace estimate. Indeed the bracket in (20) is at least one by nonnegativity of relative entropy, so $A\ge2^{-103d}$, and the other bounds are as in Section 14.1.
+
+### 17.2. Counting the designated positions
+
+Fix a pair of words with $j$ marked ones on each side, before imposing equality. The probability of equality is $1/\binom Nj$. Conditional on equality, the bijection of the $N-j$ zero marks is uniform. Since $S$ and the first $J$ positions were determined on the left, the designated positions are a uniform $J$-subset of the right zero marks.
+
+For a nonnegative summand, we can upper bound this conditional expectation by a polynomial times its expectation under independent designation with probability $e$ on each right zero mark. Indeed conditioning the independent choices on size $J$ gives the desired law. The probability of that size is at least $(1-e)/(N-j+1)$ by comparing with a binomial mode. This includes $e=0$. We use the independent law only in this counting estimate.
+
+For one block let $w$ denote the full word and $z(w)$ its marked weight. Use $f_L(w)=A$ if $w=0$ and $B$ otherwise. Define $f_R(w,s)$ analogously using $A_s^R,B_s^R$. For parameters $v>0$ and $r\ge0$ put
+$$
+ \begin{aligned}
+ P_L(t)&=2^{-29}\sum_w q^{|w|-z(w)}(vt)^{z(w)} f_L(w)
+              2^{r[u(1-z(w)/25)-{\bf1}_{w=0}]},\\
+ P_R(t)&=2^{-29}\sum_w q^{|w|-z(w)}(t/v)^{z(w)}
+             \mathbb E_{s\sim\mathrm{Bin}(24-z(w),e)} f_R(w,s).
+ \end{aligned}                                                        \tag{21}
+$$
+On the band, the extra powers of two on the left multiply to $2^{r[u(N-j)/25-a]}\ge1$. This lets us drop the band restriction in the coefficient estimate. The right expectation factors over blocks by independence. Applying Section 16 to these two polynomials gives the sufficient inequality
+$$
+ \frac{2^{600}P_L(t)^{24}P_R(t)^{25}}{(1+t^2)^{600}}
+                  <2^{-5072(\rho+d)}.                                  \tag{22}
+$$
+In detail, before dropping the restrictions we use the actual product of factors for the matched word, including its deterministic assignment to $S$. The averaging just proved bounds its contribution to the first moment. The remaining argument selects the matching and subcode from that first moment as before. The polynomial bounds, including the sum over $a,j$, are absorbed by uniform strict slack in (22).
+
+### 17.3. Certificate
+
+Take $(848,2941)$ for $X$, $(203,771)$ for $(b,y_b)$ and $\rho=0.16173112$. The two outer ranges in `verify_neighbors.py` use the row format of Section 16. Each entry of `neighbors.json` gives $1000l,1000u$ and the consecutive rows covering $0.689\le t\le0.86$. A row gives
+
+* $10^5$ times the left endpoint, followed by the pairs for $U,C_1,C_2$,
+* $10^5p_1$, $10^5p_2$, $200\theta$, $10^5v$ and $10^5r$,
+* the pairs of right probabilities in units of $10^{-5}$ for $s=0,1,\ldots$. Repeat the last pair through $s=24$.
+
+The verifier bounds the two savings from below and all block factors from above. It uses (20) as the weighted geometric mean of $A_1((1-\theta)/(1-p_2))^{\alpha_2}$ and $2^{-g_2(103)}(\theta/p_2)^{\alpha_2}$ with weights $1-\theta,\theta$. Integer comparisons enclose the roots, including the 200th root. The check of (22) uses the coefficient ratios in Section 16. All 51 rows pass on 73 pieces, including all ten bands in the middle range. By (7) and Section 6, conditional on S47912,
+$$
+ \chi_\delta(T^{\otimes n})\ \ge\ (1-\delta^2)2^{cn},\qquad
+ c=\frac{6029178798117061}{694355604957812500}=0.00868312829199871\ldots
+$$
+for all $n\ge1$ and $0\le\delta<1$. The corresponding squared-fidelity bound holds for every nonzero approximant.
+
 ## Reproduction
 
 From the research repository root run
 
 ~~~sh
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47922-two-sided/verify.py
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47922-two-sided/verify_neighbors.py
 ~~~
 
-The verifier enumerates the two marked weight distributions in Sections 11 and 14, checks all seven sets of rectangle choices, all finite numerical inequalities, the binary phase calculation on every three-bit fault, a small compressed syndrome example, and the character identity for error Gram matrices. The finite checks do not verify the asymptotic proof or the ATG inputs.
+The first verifier enumerates the two marked weight distributions in Sections 11 and 14, checks all seven sets of rectangle choices, all finite numerical inequalities, the binary phase calculation on every three-bit fault, a small compressed syndrome example, and the character identity for error Gram matrices. The second verifier enumerates the same two distributions and checks the conditional covers of Section 17. The finite checks do not verify the asymptotic proof or the ATG inputs.
 
 ## Scope and provenance
 
-This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7, S47925 in Section 6, S47926 in Section 8, S47927–S47929 in Section 9, S47930–S47931 in Section 10, S47932 in Section 11, S47933–S47934 in Section 12, S47935 in Section 13, S47936 in Section 14, S47937 in Section 15 and S47938 in Section 16. S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
+This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7, S47925 in Section 6, S47926 in Section 8, S47927–S47929 in Section 9, S47930–S47931 in Section 10, S47932 in Section 11, S47933–S47934 in Section 12, S47935 in Section 13, S47936 in Section 14, S47937 in Section 15, S47938 in Section 16 and S47939 in Section 17. S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
 
 For comparison I checked [Liu–Zhou on approximate rank](https://hexagonmath.org/pdf/2612.01733v1), [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1), [Labib–Russo](https://arxiv.org/abs/2612.22763) and the ledger through S47921 for fixed-error rank. The exact-rank lower exponent in the [Liu–Zhou appendix](https://arxiv.org/abs/2612.02236) remains stronger at zero error.
