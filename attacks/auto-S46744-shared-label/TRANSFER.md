@@ -2,7 +2,7 @@
 
 For five input qubits and output dimensions 2 and 16, **the 32 mixed ranks of any isomorphism sum to at least 243**. The ordinary placement of wires attains 243. We also give a stronger rank inequality valid for every number of inputs and arbitrary output dimensions.
 
-The application is to changes of basis in [MIXED.md](MIXED.md). With five qubit factors, if the first map keeps all $m$ columns in product form, at most $32m/243$ independent full pieces with output dimensions 2 and 16 can occur. Each piece may use its own complex isomorphism. This extends [the four-input result](FIBERS.md) to this split of five inputs. The split into 4 and 8 and the unrestricted lower exponent remain open.
+The application is to changes of basis in [MIXED.md](MIXED.md). With five qubit factors, if the first map keeps all $m$ columns in product form, at most $32m/243$ independent full pieces with output dimensions 2 and 16 can occur. Each piece may use its own complex isomorphism. This extends [the four-input result](FIBERS.md) to this split of five inputs. The [split into 4 and 8](FIVE-INPUTS.md) completes the five-input case. The unrestricted lower exponent is unchanged.
 
 ## 1. What a partial evaluation preserves
 

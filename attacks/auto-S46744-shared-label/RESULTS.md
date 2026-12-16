@@ -2,7 +2,7 @@
 
 These results study the scope of specific methods. They leave the best lower exponent for unrestricted T powers unchanged.
 
-[Configurations and shared labels](#configurations-and-shared-labels) · [Small blocks](#small-blocks) · [Pencils](#pencils) · [Products of pencils](#products-of-pencils) · [Mixed flattenings](#mixed-flattenings) · [Four input qubits](#four-input-qubits) · [One input and three parties](#one-input-and-three-parties) · [Stabilizer maps on two or more inputs](#stabilizer-maps-on-two-or-more-inputs) · [Five inputs with a qubit output](#five-inputs-with-a-qubit-output)
+[Configurations and shared labels](#configurations-and-shared-labels) · [Small blocks](#small-blocks) · [Pencils](#pencils) · [Products of pencils](#products-of-pencils) · [Mixed flattenings](#mixed-flattenings) · [Four input qubits](#four-input-qubits) · [One input and three parties](#one-input-and-three-parties) · [Stabilizer maps on two or more inputs](#stabilizer-maps-on-two-or-more-inputs) · [Five inputs with a qubit output](#five-inputs-with-a-qubit-output) · [The other five-input split and the general count](#the-other-five-input-split-and-the-general-count)
 
 These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
 
@@ -548,3 +548,45 @@ Under the product-column condition of [S48113](#s48113), $`m`$ columns on five q
 [Ledger card](../../ledger/cards/S48165-five-input-pieces.md) · [transfer](TRANSFER.md) · [fibers](FIBERS.md) · [mixed](MIXED.md)
 
 <!-- S48165 57efb4aa882a1d8e -->
+
+## The other five-input split and the general count
+
+### S48166
+
+**A bound on degrees and independent coefficient rows in a matrix pencil**
+
+Let $`M+tN`$ be a complex matrix pencil of size $`p`$ by $`z`$, with generic rank $`a`$, zero joint kernel and images together spanning the target. There is a basis of its polynomial left relations with independent leading coefficients. Its $`p-a`$ degrees are positive and sum to at most $`2a-z`$. All coefficient rows of all its basis elements are linearly independent.
+
+[Ledger card](../../ledger/cards/S48166-pencil-coefficients.md) · [five-inputs](FIVE-INPUTS.md) · [transfer](TRANSFER.md) · [fibers](FIBERS.md) · [mixed](MIXED.md)
+
+<!-- S48166 2562a853e34829c8 -->
+
+### S48167
+
+**One restriction removes all short relations across the smaller cuts**
+
+In the setting of [S48110](#s48110), fix a site $`i`$. For the evaluation from the full support let $`P`$ be the degree list from [S48166](#s48166), and let $`L_S`$ be the list for the evaluation on $`Si`$ to $`S`$. For every nonnegative integer $`h`$ there is a single subspace of the dual second output of codimension $`\sum_{\ell\in P,\ell\le h}\ell`$ such that restricting the transposed isomorphism to that subspace gives mixed rank at most $`r_S-\sum_{\ell\in L_S,\ell\le h}(\ell+1)`$ for every $`S`$ omitting $`i`$.
+
+[Ledger card](../../ledger/cards/S48167-pencil-projection.md) · [five-inputs](FIVE-INPUTS.md) · [transfer](TRANSFER.md) · [fibers](FIBERS.md) · [mixed](MIXED.md)
+
+<!-- S48167 1562a1dcce2c58e3 -->
+
+### S48168
+
+**Five input qubits with output dimensions four and eight have mixed rank sum at least 243**
+
+For every complex isomorphism from five qubits to outputs of dimensions 4 and 8, the 32 mixed ranks sum to at least $`3^5=243`$. Equality holds for the ordinary placement of wires.
+
+[Ledger card](../../ledger/cards/S48168-four-by-eight-ranks.md) · [five-inputs](FIVE-INPUTS.md) · [transfer](TRANSFER.md) · [fibers](FIBERS.md) · [mixed](MIXED.md)
+
+<!-- S48168 87fffc0a28eed322 -->
+
+### S48169
+
+**Product columns give at most 32m over 243 full pieces for every five-input split**
+
+Under the product-column condition of [S48113](#s48113), $`m`$ columns on five qubits give at most $`32m/243`$ full pieces with independent output spaces. Each piece may use its own split and arbitrary invertible identification. More generally the bound is $`m(2/3)^n`$ whenever the full pieces factor on groups of at most five inputs up to basis changes at the two outputs. Different pieces may use different groups.
+
+[Ledger card](../../ledger/cards/S48169-all-five-input-pieces.md) · [five-inputs](FIVE-INPUTS.md) · [transfer](TRANSFER.md) · [fibers](FIBERS.md) · [mixed](MIXED.md)
+
+<!-- S48169 450595577a485c51 -->
