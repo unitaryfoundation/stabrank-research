@@ -1,0 +1,525 @@
+# Exact upper bounds for T powers and symmetric states
+
+[S48123](#s48123) gives the strongest bound on T powers here. The earlier estimates show which savings enter the final calculation.
+
+[Magic cats](#magic-cats) · [Symmetric qubit states](#symmetric-qubit-states) · [Face states and repeated controls](#face-states-and-repeated-controls) · [Product inequalities](#product-inequalities) · [Projecting both endpoints](#projecting-both-endpoints)
+
+These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
+
+## Magic cats
+
+### S47962
+
+**A 110-qubit magic cat uses at most 7624915067835 stabilizers, saving 682417152 from the six-qubit tree**
+
+For the magic cat of [S0002](../../ledger/cards/S0002-cat-state.md), the exact complex stabilizer rank ([S0001](../../ledger/cards/S0001-stabilizer-rank.md)) satisfies
+
+~~~math
+\chi(\mathrm{cat}_{110})\le 3^{27}-682\,417\,152=7\,624\,915\,067\,835 .
+~~~
+
+[Ledger card](../../ledger/cards/S47962-exact-magic-cat-110-saving.md) · [Proof](README.md)
+
+<!-- S47962 61f25f7bf2914da3 -->
+
+### S47963
+
+**Exact T upper exponent at most log2(7624915067835)/108 = 0.396239429689... below log2(3)/4**
+
+For every integer $`n\ge1`$,
+
+~~~math
+\chi(T^{\otimes(n+108)})\le 7\,624\,915\,067\,835\,\chi(T^{\otimes n}).
+~~~
+
+In particular the exact stabilizer rank exponent of [S0300](../../ledger/cards/S0300-spanning-number-and-exponents.md) satisfies
+
+~~~math
+c_T\le \frac{\log_2(7\,624\,915\,067\,835)}{108}
+ <\frac{\log_2 3}{4}.
+~~~
+
+[Ledger card](../../ledger/cards/S47963-exact-T-exponent-below-log2-3-over-4.md) · [Proof](README.md)
+
+<!-- S47963 4a5a1ffb43f817c8 -->
+
+### S47964
+
+**Five copies of the six-leaf shared-bit term cost at most 191163085434553 stabilizers**
+
+Let $`g=\sum_{x\in\mathbb F_2^5,\ |x|\ {\rm even}}i^{|x|/2}|x\rangle`$ be the unnormalized five-qubit magic cat ([S0002](../../ledger/cards/S0002-cat-state.md)), with $`\bar g`$ its coordinatewise complex conjugate. For $`F=|0\rangle g^{\otimes6}-i|1\rangle\bar g^{\otimes6}`$ we have
+
+~~~math
+\chi(F^{\otimes5})\le 191\,163\,085\,434\,553.
+~~~
+
+[Ledger card](../../ledger/cards/S47964-five-copies-of-the-shared-bit-branch.md) · [Proof](README.md)
+
+<!-- S47964 3536bcf2d2a43375 -->
+
+### S47965
+
+**Exact T upper exponent at most log2(1458 + 191163085434553^(1/5))/28 = 0.395986937592... below 0.396**
+
+Let $`H=191\,163\,085\,434\,553`$. The exact complex stabilizer rank exponent of the T state ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0300](../../ledger/cards/S0300-spanning-number-and-exponents.md)) satisfies
+
+~~~math
+c_T\le\frac{\log_2(1458+H^{1/5})}{28}<0.396 .
+~~~
+
+[Ledger card](../../ledger/cards/S47965-exact-T-upper-exponent-below-0.396.md) · [Proof](README.md)
+
+<!-- S47965 60351e1193cbb6f8 -->
+
+### S47966
+
+**A path of six-qubit cats gives exact T upper exponent below 0.39596**
+
+Let $`\lambda=996115/10^6`$. For all positive integers $`M`$, the magic cat on $`20M+2`$ qubits has complex stabilizer rank at most $`O((3^5\lambda)^M)`$ with an absolute implied constant. The exact T exponent ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0300](../../ledger/cards/S0300-spanning-number-and-exponents.md)) therefore satisfies
+
+~~~math
+c_T\le\frac{\log_2(3^5\lambda)}{20}
+ =0.39595983588152\ldots <0.39596.
+~~~
+
+[Ledger card](../../ledger/cards/S47966-cat-path-exact-T-rate.md) · [Proof](README.md)
+
+<!-- S47966 43617b40dc466a1e -->
+
+### S47967
+
+**Alternating six-qubit corrections give exact T upper exponent below 0.395551**
+
+Let $`R=1256131143487044953`$. The complex stabilizer rank of the magic cat on 154 qubits is at most $`R`$. Therefore the exact T exponent ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0300](../../ledger/cards/S0300-spanning-number-and-exponents.md)) satisfies
+
+~~~math
+c_T\le\log_2(R)/152=0.39555061053504\ldots <0.395551 .
+~~~
+
+[Ledger card](../../ledger/cards/S47967-alternating-six-cat-exact-T.md) · [Proof](README.md)
+
+<!-- S47967 f35c463ad58845e6 -->
+
+### S47968
+
+**Conditioning on one bit gives exact T upper exponent below 0.394965**
+
+The magic cat on 98 qubits has complex stabilizer rank at most $`R'=259436314306`$. Therefore the exact T exponent ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0300](../../ledger/cards/S0300-spanning-number-and-exponents.md)) satisfies
+
+~~~math
+c_T\le\log_2(R')/96=0.39496447371978\ldots <0.394965 .
+~~~
+
+[Ledger card](../../ledger/cards/S47968-adaptive-six-cat-exact-T.md) · [Proof](README.md)
+
+<!-- S47968 c1ebc04a415378f9 -->
+
+### S47969
+
+**Thirty additional corrections give an exact T upper exponent below 0.394951**
+
+The exact stabilizer rank of the 98-qubit magic cat is at most $`259196178864`$. Thus $`c_T\le\log_2(259196178864)/96=0.39495055722461\ldots<0.394951`$.
+
+[Ledger card](../../ledger/cards/S47969-additional-cat-corrections.md) · [Proof](README.md)
+
+<!-- S47969 40e492e56687dfe9 -->
+
+### S47970
+
+**Eight sets and their rotations give exact T upper exponent below 0.3949505**
+
+The exact stabilizer rank of the 98-qubit magic cat is at most $`259194796898`$. Thus $`c_T\le\log_2(259194796898)/96=0.39495047709865\ldots<0.3949505`$.
+
+[Ledger card](../../ledger/cards/S47970-rotating-cat-corrections.md) · [Proof](README.md)
+
+<!-- S47970 1bbbc83863a2238e -->
+
+### S47971
+
+**Coupling two blocks of 24 sites gives exact T upper exponent below 0.3946513**
+
+The 194-qubit magic cat has exact stabilizer rank at most $`R=64559542556453036356356`$. Hence $`c_T\le\log_2(R)/192=0.39465129397814\ldots<0.3946513`$.
+
+[Ledger card](../../ledger/cards/S47971-coupled-cat-blocks.md) · [Proof](README.md)
+
+<!-- S47971 e8efcc0f8780d1da -->
+
+### S47972
+
+**Charging repeated one-qubit controls gives exact T exponent strictly below 0.3946**
+
+Write $`\gamma=3^{1/4}`$. The exact exponent for powers of T satisfies
+
+~~~math
+\begin{aligned}
+ c_T&\le\log_2(62092830844559293555843+1540529742949037530176\gamma)/192\\[2pt]
+ &=0.3945999940526\ldots<0.3946
+\end{aligned}.
+~~~
+
+[Ledger card](../../ledger/cards/S47972-repeated-cat-controls.md) · [Proof](README.md)
+
+<!-- S47972 c5e0d53434cfc7b2 -->
+
+### S47973
+
+**Pairing terms across copies gives exact T exponent below 0.3945875**
+
+With $`q=13160741/10^7`$ and
+
+~~~math
+\begin{aligned}
+ B'&=62100497942464676189443+1540529742949037530176q\\[2pt]
+ &\quad-145649\cdot3^{48}/10^8
+\end{aligned},
+~~~
+
+the exact exponent for powers of T satisfies $`c_T\le\log_2(B')/192<0.3945875`$.
+
+[Ledger card](../../ledger/cards/S47973-cat-across-copies.md) · [Proof](README.md)
+
+<!-- S47973 cb7c3b09159cf69c -->
+
+## Symmetric qubit states
+
+### S47974
+
+**Two ways to span the low Taylor coefficients of a qubit tensor power**
+
+Let $`J_n(v,m)`$ be the span of the first $`m+1`$ coefficients of $`(v+sw)^{\otimes n}`$ at $`s=0`$ for any independent qubit vectors $`v,w`$. Take $`m=\lfloor\alpha n\rfloor`$, $`0<\alpha<1`$, and put $`c=c_{\rm sym}`$ ([S0300](../../ledger/cards/S0300-spanning-number-and-exponents.md)). The limsup of $`n^{-1}\log_2 S(J_n(v,m))`$ is at most
+
+* $`\frac14\log_2(1+2r)-\alpha\log_2 r`$ if $`v`$ is a stabilizer, for every $`0<r<1`$,
+* $`1/L+b+(c-b)L\alpha`$ if $`c_v\le b<c`$, for every fixed positive integer $`L<1/\alpha`$.
+
+The coefficient spaces of distinct lines $`[v_i]`$ at orders $`m_i`$ span $`\mathrm{Sym}_n`$ whenever $`\sum_i(m_i+1)>n`$.
+
+[Ledger card](../../ledger/cards/S47974-spanning-taylor-coefficients.md) · [Proof](README.md)
+
+<!-- S47974 7a842b77dd512386 -->
+
+### S47975
+
+**The six stabilizer lines and eight face lines give a symmetric spanning exponent below 0.3957**
+
+The spanning number of the symmetric subspace satisfies $`c_{\rm sym}<0.3957`$ ([S0300](../../ledger/cards/S0300-spanning-number-and-exponents.md)). Thus for all sufficiently large $`n`$ a single family of fewer than $`2^{0.3957n}`$ stabilizers spans a space containing all symmetric $`n`$-qubit vectors, including every Dicke state.
+
+[Ledger card](../../ledger/cards/S47975-symmetric-spanning-below-03957.md) · [Proof](README.md)
+
+<!-- S47975 6cf303c191f83b9d -->
+
+### S47976
+
+**Adding the twelve T lines lowers the symmetric spanning exponent below 0.3955521**
+
+With the notation of [S0300](../../ledger/cards/S0300-spanning-number-and-exponents.md), $`c_{\rm sym}<0.3955521`$. This also bounds the exact rank exponent of any sequence of symmetric vectors, with limsup if no limit exists.
+
+[Ledger card](../../ledger/cards/S47976-symmetric-spanning-with-T-lines.md) · [Proof](README.md)
+
+<!-- S47976 a5543de920da9c72 -->
+
+### S47977
+
+**The symmetric spanning bound lowers the exact T upper exponent to 0.39458716**
+
+Let $`q=13154461/10^7`$ and
+
+~~~math
+\begin{aligned}
+ B&=62100497942464676189443+1540529742949037530176q\\[2pt]
+ &\quad-14567174\cdot 3^{48}/10^{10}.
+\end{aligned}
+~~~
+
+Then $`c_T\le(\log_2 B)/192=0.3945871514595\ldots<0.39458716`$ ([S0300](../../ledger/cards/S0300-spanning-number-and-exponents.md), [S0040](../../ledger/cards/S0040-capture-and-approximate-rank.md)).
+
+[Ledger card](../../ledger/cards/S47977-lower-cost-control-qubits.md) · [Proof](README.md)
+
+<!-- S47977 7ee65ab0e967c011 -->
+
+### S47978
+
+**63 terms per sixteen extra face states, giving exact upper exponent log2(63)/16**
+
+For the face-state dictionary of [S4315](../../ledger/cards/S4315-face-centre-word-rank-recursion-c-F-le-3-over-8.md), $`R_{j+8}\le63R_j`$ for all $`j\ge1`$. In particular $`\chi(F^{\otimes(4+16l)})\le3\cdot63^l`$ for $`l\ge0`$ and $`c_F\le(\log_2 63)/16=0.37357999521874\ldots<3/8`$. Here $`F=(1+\sqrt3,1+i)`$ as in [S3611](../../ledger/cards/S3611-face-centre-magic-state-F.md).
+
+[Ledger card](../../ledger/cards/S47978-face-state-sixty-three.md) · [Proof](README.md)
+
+<!-- S47978 e22f700e019ce467 -->
+
+### S47979
+
+**The face-state substitution gives symmetric exponent below 0.3954738 and exact T exponent below 0.39458714**
+
+One has $`c_{\rm sym}<0.395554`$ independently of the new T bounds, $`c_{\rm sym}<0.3954738`$ with [S47977](#s47977), and $`c_T\le(\log_2 B_{16})/192=0.39458713836974\ldots <0.39458714`$, where
+
+~~~math
+\begin{aligned}
+ B_{16}&=62100497942464676189443+1540529742949037530176\cdot13153747/10^7\\[2pt]
+ &\quad-14567364\cdot 3^{48}/10^{10}.
+\end{aligned}
+~~~
+
+[Ledger card](../../ledger/cards/S47979-face-state-interpolation.md) · [Proof](README.md)
+
+<!-- S47979 992fd99351a0809c -->
+
+### S47980
+
+**Splitting first words among 44 pairs gives exact T exponent below 0.394580563**
+
+With $`q=13153747/10^7`$, write
+
+~~~math
+\begin{aligned}
+ B&=62100497942464676189443+1540529742949037530176q\\[2pt]
+ &\quad-2158669261\cdot3^{48}/10^{12}.
+\end{aligned}
+~~~
+
+Then $`c_T\le\log_2(B)/192=0.39458056290085\ldots <0.394580563`$.
+
+[Ledger card](../../ledger/cards/S47980-split-pairs.md) · [Proof](README.md)
+
+<!-- S47980 ccfa4d01c5e7f75c -->
+
+### S47981
+
+**Grouping blocks by linear span bounds the number of stabilizers required for the first Taylor coefficients**
+
+Let $`c_v\le b<C\le c_{\rm sym}`$, $`0<r<1`$, $`L\ge1`$ an integer and $`0<\alpha<1`$. Write $`N_d`$ for the number of $`d`$-dimensional subspaces of $`\mathbb F_2^7`$. If
+
+~~~math
+\sum_{d=0}^7 N_d r^d 2^{-(C-b)L(128-2^d)} < r^{127L\alpha},
+~~~
+
+then the first $`\lfloor\alpha n\rfloor+1`$ coefficient spaces at $`v`$ in [S47974](#s47974), taken together, have stabilizer spanning exponent strictly below $`c_{\rm sym}`$.
+
+[Ledger card](../../ledger/cards/S47981-subspace-taylor.md) · [Proof](README.md)
+
+<!-- S47981 23a7ead47002d226 -->
+
+### S47982
+
+**Linear subspaces give symmetric exponent below 0.3952347 and T exponent below 0.394580523**
+
+We have $`c_{\rm sym}<0.3953141`$ independently of the new T constructions. Including [S47980](#s47980) gives $`c_{\rm sym}<0.3952347`$ and $`c_T<0.394580523`$.
+
+[Ledger card](../../ledger/cards/S47982-subspace-interpolation.md) · [Proof](README.md)
+
+<!-- S47982 2ce69768c78fd149 -->
+
+### S47983
+
+**3945 words per 32 extra face states give exact exponent log2(3945)/32**
+
+In the dictionary of [S4315](../../ledger/cards/S4315-face-centre-word-rank-recursion-c-F-le-3-over-8.md), $`R_{j+16}\le3945R_j`$ for every $`j\ge1`$. Hence $`\chi(F^{\otimes(4+32l)})\le3\cdot3945^l`$ for $`l\ge0`$ and $`c_F\le(\log_2 3945)/32=0.37330654952815\ldots <0.37330655`$.
+
+[Ledger card](../../ledger/cards/S47983-face-middle.md) · [Proof](README.md)
+
+<!-- S47983 59a4d5f4c7481513 -->
+
+### S47984
+
+**The second face identity gives symmetric exponent below 0.395219 and exact T exponent below 0.394580520**
+
+We have $`c_{\rm sym}<0.3952977`$ using [S47983](#s47983) independently of the new T constructions. Including [S47980](#s47980) gives $`c_{\rm sym}<0.395219`$ and $`c_T<0.394580520`$.
+
+[Ledger card](../../ledger/cards/S47984-middle-jet.md) · [Proof](README.md)
+
+<!-- S47984 bc11e0a1efc6c6df -->
+
+## Face states and repeated controls
+
+### S47985
+
+**Exact word counts 2, 3, 6, 9, 15 and 24 for one through six pairs of face states**
+
+In the three-letter face-state dictionary of [S4315](../../ledger/cards/S4315-face-centre-word-rank-recursion-c-F-le-3-over-8.md) the first six word ranks are $`(2,3,6,9,15,24)`$. Up to slot permutations, cyclic shifts in individual slots and simultaneous reflection with conjugation, the 15-word minimum at length five is unique. These lower bounds concern word rank only.
+
+[Ledger card](../../ledger/cards/S47985-face-minima.md) · [face rank](FACE_RANK.md)
+
+<!-- S47985 28e6691a34df2a54 -->
+
+### S47986
+
+**Three minimum six-letter face orbits and their common 18-word orthogonal array**
+
+In the notation and symmetry group of [S47985](#s47985) there are 43 orbits of independent 16-word solutions at length five with all coefficients nonzero, and three orbits of minimum 24-word solutions at length six. With letters $`a,b,-c`$ and $`z=e^{i\pi/3}`$, each 24-word solution has 18 coefficients in $`\{-1,-z^2,-z^4\}`$ and none in $`\{1,z^2,z^4\}`$. On these 18 words every ordered letter pair occurs twice in each pair of slots.
+
+[Ledger card](../../ledger/cards/S47986-face-orbits.md) · [face rank](FACE_RANK.md)
+
+<!-- S47986 7c3149eee35123e9 -->
+
+### S47987
+
+**At least 38 words for seven pairs in the face-state dictionary**
+
+For the three-letter face-state dictionary of [S4315](../../ledger/cards/S4315-face-centre-word-rank-recursion-c-F-le-3-over-8.md) we have $`R_7\ge38`$. This gives no lower bound on unrestricted stabilizer rank.
+
+[Ledger card](../../ledger/cards/S47987-face-seven.md) · [face rank](FACE_RANK.md)
+
+<!-- S47987 f11488ddf38e7ced -->
+
+### S47988
+
+**A second round of pairings gives exact T exponent below 0.394578909**
+
+The exact stabilizer rank of tensor powers of T has exponent $`c_T<0.394578909`$.
+
+[Ledger card](../../ledger/cards/S47988-nested-pairs.md) · [Proof](README.md)
+
+<!-- S47988 33ad6eed1140e78f -->
+
+### S47989
+
+**One qubit supplies the last T phase and the control at a fixed end, giving c_T below 0.394567261848**
+
+For the exact stabilizer rank exponent of T, $`c_T<0.394567261848`$. With $`x=2^{c_T}`$, $`q=1.3151424`$ and $`B_{20}`$ as in [S47988](#s47988), one has $`x^{193}\le x(B_{20}-qD)+qD`$ for $`D=314690103538836721280`$.
+
+[Ledger card](../../ledger/cards/S47989-one-control-at-the-fixed-end.md) · [Proof](README.md)
+
+<!-- S47989 ee0e97bd5f11d2db -->
+
+### S47990
+
+**Taylor coefficients grouped modulo a different subspace at each order**
+
+For a qubit line $`v`$ with exact exponent at most $`b<C\le c_{\rm sym}`$, the coefficient spaces through degree $`\lfloor\alpha n\rfloor`$ at $`v`$ have spanning exponent strictly below $`c_{\rm sym}`$ under the weighted subspace test (21) of Section 22.1.
+
+[Ledger card](../../ledger/cards/S47990-flag-taylor-spans.md) · [Proof](README.md)
+
+<!-- S47990 6185822873592900 -->
+
+### S47991
+
+**Symmetric stabilizer spanning exponent below 0.39513749**
+
+The symmetric spanning exponent satisfies $`c_{\rm sym}<0.39513749`$. The argument using only the six stabilizer and eight face lines gives $`c_{\rm sym}<0.39521166`$. Both bounds apply to every family of Dicke states.
+
+[Ledger card](../../ledger/cards/S47991-symmetric-flag-upper.md) · [Proof](README.md)
+
+<!-- S47991 958bcaca1f8e469c -->
+
+### S47992
+
+**Exact T exponent below 0.394567248626 using the new control price**
+
+The exact stabilizer rank exponent of T is strictly less than $`0.394567248626`$.
+
+[Ledger card](../../ledger/cards/S47992-cat-flag-controls.md) · [Proof](README.md)
+
+<!-- S47992 4618fe653638d79d -->
+
+### S47993
+
+**Two unused labels give exact T exponent below 0.394566885211**
+
+The complex exact stabilizer rank exponent of T powers is strictly below $`0.394566885211`$.
+
+[Ledger card](../../ledger/cards/S47993-two-unused-labels.md) · [Proof](README.md)
+
+<!-- S47993 3a2847f85f3dacb4 -->
+
+## Product inequalities
+
+### S47994
+
+**Asymptotic exact stabilizer rank is a maximum of multiplicative functions**
+
+For each pure state $`X`$ the asymptotic exact stabilizer rank $`\lim_m\chi(X^{\otimes m})^{1/m}`$ is the maximum of $`p(X)`$ over nonnegative functions on all state vectors that are multiplicative on tensor products, subadditive on vector sums, invariant under nonzero scaling, normalized on zero and unit scalars and monotone under postselected stabilizer operations.
+
+[Ledger card](../../ledger/cards/S47994-asymptotic-rank-duality.md) · [prices](PRICES.md)
+
+<!-- S47994 9d1bb6cc21699f33 -->
+
+### S47995
+
+**A linear inequality for a pair of exact stabilizer rank decompositions**
+
+For an admissible function $`p`$ and states with estimates $`a_i\ge p(V_i)`$ let $`d_i=a_i-p(V_i)`$. If omissions leave estimates $`a,b`$ in two states $`i,j`$ as in PRICES.md and the product of the reduced states costs $`J`$ including child terms with multiplicities $`n_k`$, then $`b d_i+a d_j-\sum_k n_k d_k\ge ab-J`$.
+
+[Ledger card](../../ledger/cards/S47995-common-savings.md) · [prices](PRICES.md)
+
+<!-- S47995 c04ca004dd14b194 -->
+
+### S47996
+
+**Combining 502 inequalities gives exact T exponent below 0.394566484611**
+
+The exact stabilizer rank exponent of T powers is strictly below $`0.394566484611`$.
+
+[Ledger card](../../ledger/cards/S47996-shared-savings-exact-T.md) · [prices](PRICES.md)
+
+<!-- S47996 1b593a6d460755bd -->
+
+### S47997
+
+**Bounds on individual savings strengthen the common price inequalities**
+
+For a pair with costs $`a,b`$, initial expansion price $`J`$, and children $`k`$ of multiplicities $`N_k`$, let $`0\le l_i\le d_i`$ be known lower bounds on the savings. Put $`u=\min(a,l_i)`$, $`w=\min(b,l_j)`$. Then $`(b-w)d_i+(a-u)d_j-\sum_k N_k d_k\ge ab-J-uw`$.
+
+[Ledger card](../../ledger/cards/S47997-lower-prices-for-products.md) · [quadratic](QUADRATIC.md)
+
+<!-- S47997 cd18058b6febf60a -->
+
+### S47998
+
+**Keeping the product of savings gives exact T exponent below 0.3945663948352**
+
+The exact stabilizer rank exponent of T powers is strictly below $`0.3945663948352`$.
+
+[Ledger card](../../ledger/cards/S47998-quadratic-exact-t.md) · [quadratic](QUADRATIC.md)
+
+<!-- S47998 94f87ded58cde2b7 -->
+
+### S47999
+
+**The last T phase can pass through a literal A into a neighboring path**
+
+In the 23-site and 25-site construction place the final projection at the joining site on the first path. For the $`m_z`$ first words of label $`z`$, let $`\theta_z`$ be the fraction ending in $`A`$. With $`p(T)=x`$ the cost for each such group and state $`V`$ on the second path is at most $`xm_z[(1-\theta_z)p(V)+\theta_z p(DV)/x]`$, where $`D=\operatorname{diag}(1,\zeta^{-1})`$ acts at the incident port of the second path. In the averaged price the bound for a general correction is reduced by $`\theta_z q(1-1/x)P_{24}`$.
+
+[Ledger card](../../ledger/cards/S47999-junction-phase.md) · [junction](JUNCTION.md)
+
+<!-- S47999 8c2eee05b76e9bf4 -->
+
+### S48000
+
+**Projecting at the join gives exact T exponent below 0.394562728796**
+
+The exact complex stabilizer rank exponent of $`T^{\otimes n}`$ is strictly less than $`0.394562728796`$.
+
+[Ledger card](../../ledger/cards/S48000-junction-exact-exponent.md) · [junction](JUNCTION.md)
+
+<!-- S48000 2d52e2c92c81e96d -->
+
+## Projecting both endpoints
+
+### S48001
+
+**Two independent phase projections give exact T exponent below 0.394557121154**
+
+The exact complex stabilizer rank exponent of $`T^{\otimes n}`$ satisfies $`c_T<0.394557121154`$.
+
+[Ledger card](../../ledger/cards/S48001-two-capped-paths.md) · [open](OPEN.md)
+
+<!-- S48001 6e08cdeaf038381d -->
+
+### S48122
+
+**A general correction on a masked path retains the endpoint discount**
+
+In the normalized price of [S48001](#s48001), a path correction in a general direction with $`j\ge1`$ unmasked sites and alternating surviving signs costs at most $`q P_j-q(1-1/r)P_{j-1}`$. This applies even when an end of the path is masked.
+
+[Ledger card](../../ledger/cards/S48122-project-masked-corrections.md) · [Proof](README.md) · [open](OPEN.md)
+
+<!-- S48122 343d9f409f82504c -->
+
+### S48123
+
+**Projected masked paths and 730 product inequalities give exact T exponent below 0.394556967152**
+
+The exact complex stabilizer rank exponent of $`T^{\otimes n}`$ satisfies $`c_T<0.394556967152`$.
+
+[Ledger card](../../ledger/cards/S48123-exact-T-with-projected-masks.md) · [Proof](README.md) · [open](OPEN.md)
+
+<!-- S48123 86164f3a19b6a5cb -->
