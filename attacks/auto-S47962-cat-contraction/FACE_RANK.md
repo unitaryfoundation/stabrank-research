@@ -28,10 +28,12 @@ The symmetries we use are as follows.
 These generate the group meant by "orbit" here. In particular any chosen permutation of the three letters in the first slot is possible, allowing a simultaneous reflection on the other slots. When reducing the first member of a **pair** of expansions to an orbit representative, use both orientations of the representative. This way we need only complex-linear operations on the pair, preserving the coefficient ratio tested below. The function `both` implements this convention.
 
 Write an expansion grouped in one slot as
-$$
- a\otimes A+b\otimes B-c\otimes C,\qquad
- A-C=V,\quad (B-C)/z=V,\quad (A-B)/(1-z)=V,\quad V=v^{\otimes(n-1)} .
-$$
+~~~math
+\begin{aligned}
+ &a\otimes A+b\otimes B-c\otimes C,\\[2pt]
+ &A-C=V,\quad (B-C)/z=V,\quad (A-B)/(1-z)=V,\quad V=v^{\otimes(n-1)} .
+\end{aligned}
+~~~
 Each of these contractions kills one group. Thus any two group sizes sum to at least $R_{n-1}$, and $2R_n\ge3R_{n-1}$, as in S3603. A contraction with exactly $R_{n-1}$ terms has distinct tail words and is independent.
 
 If $A-C$ and $(B-C)/z$ are written as normalized expansions, each tail from the $C$ group occurs with coefficients $u,w$ satisfying $u=zw$, provided that tail occurs only in $C$. To count matches, fix a permutation and a possible reflection of the second support. Each pair of words determines the only translation taking one to the other. Count the pairs with the required coefficient ratio by translation. The phase of a translation depends only on its coordinate sum, so it can be tested before applying the permutation.
@@ -77,9 +79,9 @@ Here we classify **independent** 16-word expansions at length five, again requir
 With no repeated tail, $A-C$ is an independent solution of size $16-k$ by closure. Each split gives a target $D=zV+C$ for the expansion of $B$ in $k$ words of length four. There are 90,180 cases before filtering, counting both orientations in the search.
 
 **Contraction filter.** In each slot of $D$ write the two slices as $x,y$ in the basis $a,b$. The contractions killing the three letters have values $y,x,x-y$, up to sign. For each value compute its minimum word count truncated at five. Enumerate all independent supports of sizes one through four on the 27 words of length three, checking membership by normals, with zero handled separately. Let the three truncated values be $r_0,r_1,r_2$. If an expansion of $D$ has counts $p_0,p_1,p_2$ in this slot then
-$$
+~~~math
  \sum_i p_i=k,\qquad r_i\le k-p_i,\qquad \sum_i r_i\le2k.
-$$
+~~~
 Checking the last inequality at all four slots leaves 1,812 cases.
 
 **Completing the support.** For each surviving case the verifier finds one slot with the following property. For every feasible triple of counts there is an index $d$ with $r_d=k-p_d\le4$. The verifier explicitly checks this condition. The contraction killing $d$ is minimal. Enumerate all its minimum expansions and all splits according to the two surviving counts. This determines those two groups completely.
