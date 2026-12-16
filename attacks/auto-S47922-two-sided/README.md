@@ -8,14 +8,14 @@ Let $\psi_m$ consist of $m$ copies of $T$ or $m$ copies of CCZ. For every nonzer
 $$
  \chi(v) \ \ge\ 2^{cm}\frac{|\langle\psi_m,v\rangle|^2}{\|v\|_2^2}.
 $$
-Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\le\delta<1$. The exact fractions for T and CCZ appear in Sections 13 and 6, respectively. The following rounded-down constants also work without the prefactor for all sufficiently large $m$ at fixed $\delta$.
+Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\le\delta<1$. The exact fractions for T and CCZ appear in Sections 14 and 6, respectively. The following rounded-down constants also work without the prefactor for all sufficiently large $m$ at fixed $\delta$.
 
 | target | LR | proposed |
 |---|---:|---:|
-| T | 0.003403 | **0.00867751** |
+| T | 0.003403 | **0.008680069** |
 | CCZ | 0.013612 | **0.027226** |
 
-For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.00345230769\ldots$. [Section 13](#13-one-short-block-for-every-six-long-blocks) gives the strongest fixed-error T estimate. [Section 12](#12-sending-zero-blocks-directly) gives **0.00867617** with one block size. [Section 11](#11-fixing-the-25-marked-positions) gives **0.00866523** without the covering argument. Section 8 gives **0.008523886** using just one inner rectangle for all swaps. Ordinary unpunctured $\mathrm{RM}(2,7)$ already gives **0.008465**. The CCZ argument alone and the four-T conversion in LR give **0.006806** for T, without any Reed–Muller code.
+For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.00345230769\ldots$. [Section 14](#14-nested-covers) gives the strongest fixed-error T estimate. Section 13 gives **0.00867751** with just one covering step. [Section 12](#12-sending-zero-blocks-directly) gives **0.00867617** with one block size. [Section 11](#11-fixing-the-25-marked-positions) gives **0.00866523** without the covering argument. Section 8 gives **0.008523886** using just one inner rectangle for all swaps. Ordinary unpunctured $\mathrm{RM}(2,7)$ already gives **0.008465**. The CCZ argument alone and the four-T conversion in LR give **0.006806** for T, without any Reed–Muller code.
 
 [Section 9](#9-what-changes-when-the-error-decays-exponentially) treats smaller errors separately. It gives $0.0195865$ per T at error $2^{-0.0192m}$, and $0.0587595$ per CCZ at error $2^{-0.0576m}$.
 
@@ -606,6 +606,97 @@ $$
 $$
 Under S47912 this gives $\chi(v)\ge 2^{cn}|\langle T^{\otimes n},v\rangle|^2/\|v\|_2^2$ for every nonzero $v$, by the same averaging as in Section 6.
 
+## 14. Nested covers
+
+We obtain the fixed-error T exponent **0.008680069**. Use equally many blocks with 24 marks and 25 marks, all copies of $\mathrm{RM}(2,7)$. In the sum of swaps, a block known to be zero can receive its identity wires at any of several nested rectangles. The outer rectangles allow shorter paths for these wires but cost more for the group labels. We account for this choice with a recursion.
+
+### 14.1. A sequence of rectangles
+
+Use $X,U,\lambda$ as in Section 12. For a fixed number $L$ of steps choose positive unit directions $C_j$ and lengths $l_j>0$. Put
+$$
+ V_j=U+\sum_{i\le j}l_i C_i,\quad s_j=1+\sum_{i\le j} l_i,\quad
+ \alpha_j=W_{V_j}/W_u-1,\qquad d=\frac{4(s_L-X\cdot V_L)}{W_u}.
+$$
+The empty sums give $V_0=U$ and $s_0=1$. For each block of retained length $n$ start $A_0(n)=B_0(n)=1$. For $1\le j\le L$ and $0\le p_j<1$ use
+$$
+ \begin{aligned}
+ g_j(n)&=4n(s_j-\|V_j\|_2)/W_u,\\
+ A_j(n)&=\left((1-p_j)A_{j-1}(n)^{-1/\alpha_j}
+                    +p_j2^{g_j(n)/\alpha_j}\right)^{-\alpha_j},\\
+ B_j(n)&=B_{j-1}(n)(1-p_j)^{-\alpha_j}.
+ \end{aligned}                                                  \tag{17}
+$$
+In (14), for each zero block use $A_L(n)$ and for each nonzero block use $B_L(n)$, multiplying all these factors. This still suffices to give a linear saving.
+
+To see this, fix the number of zero blocks of each type. At level $j$ the inductive cost bound at $\eta V_j$ for a sum over a class of words of total retained length $K$ is
+$$
+ \eta\left[4K s_j+W_u\log_2
+ \left(\sum_z 2^{-\lambda|z|}\prod_{\text{blocks}} f_j(z)\right)\right]+O(\log k).
+$$
+Here $f_j$ denotes the corresponding $A_j$ or $B_j$ on a block. The pure swap estimate at $\eta U$ gives the base case. Empty groups can be omitted. At the next step consider $m$ blocks of one type, with $a$ zero blocks. Choose the covering family of Section 12.2 for a common $h$-set of zeros, $h\le a$. For several types take the product of the families, and assign each word to just one group.
+
+In each group remove the selected blocks, use the previous bound at $\eta V_{j-1}$ on what remains, then transport the remaining legs by distance $\eta l_j$. Supply the selected identity wires at $\eta V_j$. For this type the direct wires cost $4\eta nh\|V_j\|_2$, replacing $4\eta nh s_j$. This contributes $2^{-g_j(n)h}$ inside the logarithm. As in Section 12.2, summing $N$ groups at $\eta V_j$ uses
+$$
+       \left(\sum M_G^{1/(1+\alpha_j)}\right)^{1+\alpha_j}
+                    \le N^{\alpha_j}\sum M_G.
+$$
+Ignoring polynomial factors, the combined factor for this type is at most
+$$
+ Q_h=2^{-g_j(n)h}
+      \left(\binom mh/\binom ah\right)^{\alpha_j}
+       A_{j-1}(n)^{a-h} B_{j-1}(n)^{m-a}.
+$$
+Take $h$ binomial with parameters $m,p_j$, setting $Q_h^{-1/\alpha_j}=0$ for $h>a$. The binomial theorem gives
+$$
+ \mathbb E Q_h^{-1/\alpha_j}
+           =(A_j(n)^a B_j(n)^{m-a})^{-1/\alpha_j}.
+$$
+Thus we can choose $h$ for each type to get (17). The number of steps and types is fixed, so all polynomial factors cost $O(\log k)$. This proves the induction. Sum over the polynomially many zero counts and transport to $X$ as in Section 12. Since $g_j(n)\le4n(s_j-X\cdot V_j)/W_u\le nd$, induction gives $A_j(n)\ge 2^{-nd}$ and $B_j(n)\ge1$. The argument for traces and injectivity is unchanged.
+
+### 14.2. Two sets of marks
+
+Keep the 25 marks of Section 11. For the other blocks choose these 24 positions.
+~~~text
+4 11 17 26 32 33 38 41 57 59 66 68 73 76 78 87 90 96 97 98 101 107 118 119
+~~~
+Take $m$ blocks of each type, $m$ even. Match all $49m$ marks uniformly and delete them after imposing equality on matched pairs. Thus $k=207m$. For $n=103,104$ write $F_n$ for the normalized joint enumerator of retained and marked weight as in Section 11. Set
+$$
+ \widehat F_n=B_L(n)(F_n-2^{-29})+A_L(n)2^{-29},\qquad q=2^{-\lambda}.
+$$
+A nonzero block retains a one since its full weight is at least 32. Applying the matching estimate of Section 10.2 with one batch of two blocks, the sufficient inequality for each interval is
+$$
+ \frac{2^{49}(\widehat F_{103}(q,t)\widehat F_{104}(q,t))^2}
+ {(1+t^2)^{49}}<2^{-414(\rho+d)}.                                  \tag{18}
+$$
+Indeed the contribution of each marked weight before $2^{kd}$ is bounded by $49m+1$ times the left side raised to $m/2$. This estimate is applied before choosing the random subcode. The zero counts used to prove (17) need not be specified in (18) since their weights multiply.
+
+### 14.3. Certificate
+
+Use $(731,2535)$ for $X$, $(79,300)$ for $(b,y_b)$ and $\rho=0.1616945$. For each row the first entry is $10^4$ times the left endpoint, the next pair specifies $U$ by Section 10.3, and the last entry selects a list of steps. Index zero means no steps.
+~~~text
+(0,9,31,0), (1287,6,19,0), (2523,28,79,1), (3653,65,171,2),
+(4648,66,163,2), (5551,69,164,3), (6308,19,44,4), (6865,79,179,4),
+(7244,4,9,5), (7468,64,143,5), (7587,64,143,6), (7633,95,212,6),
+(7669,35,78,6), (7705,31,69,6), (7745,9,20,6), (7800,23,51,6),
+(7886,33,73,7), (8120,53,116,7)
+~~~
+List numbers 1 through 7 each have four triples, in order from inner to outer. A triple gives the pair for $C_j$ and then $1000p_j$. Use $l_j=W_u/(12 W_{C_j})$, hence $\alpha_j=j/12$.
+~~~text
+((29,127,71), (9,38,501), (32,111,0), (32,111,0)),
+((32,129,26), (32,127,51), (31,120,266), (21,73,9)),
+((23,88,17), (19,72,31), (26,97,60), (19,69,121)),
+((11,41,14), (33,122,24), (23,84,44), (19,68,78)),
+((28,103,12), (26,95,22), (31,112,39), (31,110,56)),
+((26,95,11), (27,98,20), (22,79,36), (32,113,43)),
+((35,127,11), (33,119,19), (7,25,34), (35,123,32))
+~~~
+The verifier bounds $g_j$ from below and each successive $A_j,B_j$ from above. The reciprocal roots in (17) have integer orders $12,6,4,3$. Integer comparisons enclose them on a $2^{-48}$ grid. The verifier recomputes the two joint enumerators, checks the degree-98 inequalities on 21 pieces covering all 18 intervals and obtains in (7)
+$$
+              c=\frac{52071332708669657}{5998953201756000000}
+                 =0.00868006983175455\ldots .
+$$
+Applying Section 6 gives the stated fidelity inequality and the fixed-error lower bound for all lengths, conditional on S47912.
+
 ## Reproduction
 
 From the research repository root run
@@ -614,10 +705,10 @@ From the research repository root run
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47922-two-sided/verify.py
 ~~~
 
-The verifier enumerates the marked weight distribution in Section 11, checks all four sets of rectangle choices, all finite numerical inequalities, the binary phase calculation on every three-bit fault, a small compressed syndrome example, and the character identity for error Gram matrices. The finite checks do not verify the asymptotic proof or the ATG inputs.
+The verifier enumerates the two marked weight distributions in Sections 11 and 14, checks all five sets of rectangle choices, all finite numerical inequalities, the binary phase calculation on every three-bit fault, a small compressed syndrome example, and the character identity for error Gram matrices. The finite checks do not verify the asymptotic proof or the ATG inputs.
 
 ## Scope and provenance
 
-This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7, S47925 in Section 6, S47926 in Section 8, S47927–S47929 in Section 9, S47930–S47931 in Section 10, S47932 in Section 11, S47933–S47934 in Section 12 and S47935 in Section 13. S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
+This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7, S47925 in Section 6, S47926 in Section 8, S47927–S47929 in Section 9, S47930–S47931 in Section 10, S47932 in Section 11, S47933–S47934 in Section 12, S47935 in Section 13 and S47936 in Section 14. S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
 
 For comparison I checked [Liu–Zhou on approximate rank](https://hexagonmath.org/pdf/2612.01733v1), [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1), [Labib–Russo](https://arxiv.org/abs/2612.22763) and the ledger through S47921 for fixed-error rank. The exact-rank lower exponent in the [Liu–Zhou appendix](https://arxiv.org/abs/2612.02236) remains stronger at zero error.

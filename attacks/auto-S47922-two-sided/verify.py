@@ -412,10 +412,11 @@ FIXED_DIRECTIONS = [
 ]
 
 
-def fixed_profile():
-    # The constant monomial complements a word, changing (w,j) to (128-w,25-j).
-    require(len(set(MARKED))==25 and min(MARKED)>=0 and max(MARKED)<128,"marks")
-    mask = sum(1<<i for i in MARKED)
+def fixed_profile(marked=MARKED):
+    p = len(marked)
+    # The constant monomial complements a word, changing (w,j) to (128-w,p-j).
+    require(len(set(marked))==p and p in (24,25) and min(marked)>=0 and max(marked)<128,"marks")
+    mask = sum(1<<i for i in marked)
     generators = [sum(1<<i for i in range(128) if i&z==z)
                   for z in range(1,128) if z.bit_count()<=2]
     require(len(generators)==28, "linear and quadratic monomials")
@@ -428,15 +429,15 @@ def fixed_profile():
 
     short = words(generators[:14])
     second = words(generators[14:])
-    a = [[0]*26 for _ in range(129)]
+    a = [[0]*(p+1) for _ in range(129)]
     for u in second:
         for v in short:
             word = u^v
             a[word.bit_count()][(word&mask).bit_count()] += 1
-    prof = {w:[a[w][j]+a[128-w][25-j] for j in range(26)]
+    prof = {w:[a[w][j]+a[128-w][p-j] for j in range(p+1)]
             for w in range(129) if any(a[w]) or any(a[128-w])}
     require({w:sum(row) for w,row in prof.items()}==rm27(),"full weights")
-    require(prof[32][:3]==[0,12,178], "weight 32 check")
+    require(prof[32][:3]==([0,12,178] if p==25 else [0,22,258]), "weight 32 check")
     return prof
 
 
@@ -620,6 +621,102 @@ def mixture(prof):
     print("T, fixed error with mixed blocks",c,float(c))
 
 
+# Section 14. The two mark sets have different sizes.
+MARKED_24 = (4,11,17,26,32,33,38,41,57,59,66,68,73,76,78,87,90,96,97,98,101,107,118,119)
+NESTED = [
+    (0,9,31,0), (1287,6,19,0), (2523,28,79,1), (3653,65,171,2),
+    (4648,66,163,2), (5551,69,164,3), (6308,19,44,4), (6865,79,179,4),
+    (7244,4,9,5), (7468,64,143,5), (7587,64,143,6), (7633,95,212,6),
+    (7669,35,78,6), (7705,31,69,6), (7745,9,20,6), (7800,23,51,6),
+    (7886,33,73,7), (8120,53,116,7)
+]
+STEPS = [(),
+    ((29,127,71), (9,38,501), (32,111,0), (32,111,0)),
+    ((32,129,26), (32,127,51), (31,120,266), (21,73,9)),
+    ((23,88,17), (19,72,31), (26,97,60), (19,69,121)),
+    ((11,41,14), (33,122,24), (23,84,44), (19,68,78)),
+    ((28,103,12), (26,95,22), (31,112,39), (31,110,56)),
+    ((26,95,11), (27,98,20), (22,79,36), (32,113,43)),
+    ((35,127,11), (33,119,19), (7,25,34), (35,123,32))
+]
+
+
+def reciprocal_root_above(v, m):
+    # Strict upper dyadic bound for v**(-1/m).
+    require(v>0 and m in (12,6,4,3), "nested radical")
+    d = 2**48
+    w = int(d**m/v)
+    lo,hi = 0,2*d
+    while hi**m<=w:
+        hi *= 2
+    while hi>lo+1:
+        a = (hi+lo)//2
+        if a**m<=w:
+            lo = a
+        else:
+            hi = a
+    require(lo**m*v <= d**m < hi**m*v, "nested enclosure")
+    return Q(hi,d)
+
+
+def nested_factors(a,c,row,x,yx):
+    require(0<a<c and 0<=row<len(STEPS), "nested direction")
+    u,yu = circle_pair(a,c)
+    W = 2*(u+yu)
+    lam = 4*(1-yu)/W
+    require(0<lam<1, "nested lambda")
+    v,w,s = u,yu,1
+    A,B = [Q(1),Q(1)],Q(1)
+    for j,(i,l,t) in enumerate(STEPS[row],1):
+        require(0<i<l and 0<=t<1000 and 12%j==0, "step")
+        h,yh = circle_pair(i,l)
+        step = W/(24*(h+yh))
+        v,w,s = v+step*h,w+step*yh,s+step
+        require(2*(v+w)==(1+Q(j,12))*W, "width")
+        p,m = Q(t,1000),12//j
+        z = 4*(s-root_above(v*v+w*w,2))/W
+        require(0<=z<=4*(s-x*v-yx*w)/W, "saving")
+        for r,n in enumerate([103,104]):
+            lower = Q(int(m*n*z*2**42),2**42)
+            # g is rounded down and A up. Both changes decrease
+            # the argument of the decreasing reciprocal root.
+            A[r] = reciprocal_root_above((1-p)/A[r]**m+p/negpow(lower)[1],m)
+        B *= reciprocal_root_above(1-p,m)
+    d = 4*(s-x*v-yx*w)/W
+    q = Q(int(negpow(lam)[1]*2**38)+1,2**38)
+    return q,d,A,B
+
+
+def nested(prof,prof24):
+    x,yx = circle_pair(731,2535)
+    b,yb = circle_pair(79,300)
+    rho = Q(1616945,10**7)
+    c = ((1-b)*rho/2-2*(1-x*b-yx*yb))/(3*(1+b))
+    require(c>Q(8680069,10**9), "rounded nested rate")
+    edges = [(a,10000) for a,*_ in NESTED]+[(10000,0)]
+    require(edges[0][0]==0, "nested start")
+    count = 0
+    for (_,u,v,row),L,H in zip(NESTED,edges,edges[1:]):
+        require(L[0]*H[1]<H[0]*L[1], "nested endpoints")
+        q,d,A,B = nested_factors(u,v,row,x,yx)
+        scale = 2**60
+        product = [1]
+        for a,p,pr in zip(A,[25,24],[prof,prof24]):
+            f = [int(scale*sum(r[j]*q**(w-j)*(B if w else a)
+                           for w,r in pr.items() if r[j]))+1 for j in range(p+1)]
+            product = integer_product(product,f)
+        lhs = integer_product(product,product)
+        # Two blocks of dimension 29, squared, then subtract 49 marks.
+        J = Q(int(414*(rho+d)*2**46)+1,2**46)
+        bound = int(negpow(J)[0]*2**67*scale**4)
+        require(len(lhs)==99 and bound>0, "nested degree and scale")
+        P = [(bound*comb(49,j//2) if j%2==0 else 0)-v for j,v in enumerate(lhs)]
+        count += certify_positive(pullback(P,L,H))
+    require(len(NESTED)==18 and count==21, "nested pieces")
+    require(c==Q(52071332708669657,5998953201756000000), "nested fraction")
+    print("Nested cover, pieces",count)
+    print("T, fixed error with nested covers",c,float(c))
+
 if __name__ == "__main__":
     certificate()
     verify_mixed()
@@ -630,4 +727,5 @@ if __name__ == "__main__":
     fixed_marks(prof)
     zero_blocks(prof)
     mixture(prof)
+    nested(prof,fixed_profile(MARKED_24))
     print("PASS")
