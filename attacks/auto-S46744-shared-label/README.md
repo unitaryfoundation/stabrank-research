@@ -226,6 +226,10 @@ In the cycle basis there is a different obstruction allowing **arbitrary first m
 
 For example, with the two-slice leg shared, let the original pencil have dimensions $2,b,c$ and add wires of sizes $s,r$ from that leg to the other two. Every full piece uses all $2sr$ coordinates on the shared leg. A degeneration retaining all dimensions forces each output rectangle to have dimensions $(s,2r)$ or $(2s,r)$. The count is at most $(b+c)/3$. This count still holds when the two other dimensions can drop if $\min(b,c)\le9$ or $sr<150$. The strict pencil inequality itself remains open.
 
+## 12. Preparing an intermediate CCZ state
+
+[RECTANGLES.md](RECTANGLES.md) bounds the same method for arbitrary first columns on three to ten qubits, including entangled columns. At four T states per CCZ, the best exponent per T obtainable by splitting and pricing rectangles separately is at most 0.052097612 for one CCZ and 0.064778423 for a pair. This uses the assumed rectangular upper bound of Section 4, the uniform stabilizer denominator and all shapes of rectangles. The estimate for three or more CCZ states leaves the question open.
+
 ## Checks and status
 
 Run the checks from the repository root. [FIVE-INPUTS.md](FIVE-INPUTS.md#exhaustion-and-reproduction) and [SIX-BINARY.md](SIX-BINARY.md#reproduction) give instructions for the independent checks.
@@ -236,6 +240,7 @@ python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-l
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_asymmetric.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_pencil.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_registers.py
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_rectangles.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_products.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_mixed.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_fibers.py

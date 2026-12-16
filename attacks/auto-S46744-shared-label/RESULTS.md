@@ -2,7 +2,7 @@
 
 These results study the scope of specific methods. They leave the best lower exponent for unrestricted T powers unchanged.
 
-[Configurations and shared labels](#configurations-and-shared-labels) · [Small blocks](#small-blocks) · [Pencils](#pencils) · [Products of pencils](#products-of-pencils) · [Mixed flattenings](#mixed-flattenings) · [Four input qubits](#four-input-qubits) · [One input and three parties](#one-input-and-three-parties) · [Stabilizer maps on two or more inputs](#stabilizer-maps-on-two-or-more-inputs) · [Five inputs with a qubit output](#five-inputs-with-a-qubit-output) · [The other five-input split and the general count](#the-other-five-input-split-and-the-general-count) · [Six inputs with a binary output](#six-inputs-with-a-binary-output) · [Extra wires on a single pencil](#extra-wires-on-a-single-pencil)
+[Configurations and shared labels](#configurations-and-shared-labels) · [Small blocks](#small-blocks) · [Pencils](#pencils) · [Products of pencils](#products-of-pencils) · [Mixed flattenings](#mixed-flattenings) · [Four input qubits](#four-input-qubits) · [One input and three parties](#one-input-and-three-parties) · [Stabilizer maps on two or more inputs](#stabilizer-maps-on-two-or-more-inputs) · [Five inputs with a qubit output](#five-inputs-with-a-qubit-output) · [The other five-input split and the general count](#the-other-five-input-split-and-the-general-count) · [Six inputs with a binary output](#six-inputs-with-a-binary-output) · [Extra wires on a single pencil](#extra-wires-on-a-single-pencil) · [Pauli configurations with entangled columns](#pauli-configurations-with-entangled-columns)
 
 These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
 
@@ -702,3 +702,45 @@ Let $`d(A,B)=d(A,C)=u\ge t=d(B,C)>0`$ at a complex spectral point satisfying the
 [Ledger card](../../ledger/cards/S48179-wired-price.md) · [registers](REGISTERS.md) · [pencil](PENCIL.md)
 
 <!-- S48179 8a1d519cbdff3778 -->
+
+## Pauli configurations with entangled columns
+
+### S48180
+
+**A single exterior matrix charges every piece of a rectangular semidirect sum**
+
+Let a tensor of border rank at most $`k`$ degenerate to a sum of $`W_{p,q}`$ with independent first vectors within each piece and disjoint direct summands at the last two legs. For every pair $`P,Q`$ of positive integers, $`\sum n_{pq} K_{P,Q}(p,q)\le k`$, with the charges in equations (2) and (3) of RECTANGLES.md. When $`p\ge P`$ or $`q\ge Q`$ the charge is $`(P+Q-1)\min(1,p/P,q/Q)`$. The first vectors of different pieces can use unrelated bases.
+
+[Ledger card](../../ledger/cards/S48180-exterior-rectangle-charges.md) · [rectangles](RECTANGLES.md) · [small](SMALL.md) · [asymmetric](ASYMMETRIC.md)
+
+<!-- S48180 4efaf3159402e5b5 -->
+
+### S48181
+
+**Full rectangles on eight coordinates require border rank at least ten thirds of their count**
+
+An arbitrary sum of $`N`$ full rectangular pieces with first dimension eight, split at both other legs as in [S48180](#s48180), has border rank at least $`10N/3`$. Both orientations of the two shapes may occur.
+
+[Ledger card](../../ledger/cards/S48181-eight-coordinate-count.md) · [rectangles](RECTANGLES.md) · [small](SMALL.md) · [asymmetric](ASYMMETRIC.md)
+
+<!-- S48181 b754aa441c96f743 -->
+
+### S48182
+
+**Ceilings for the separate prices of arbitrary rectangles on three to ten qubits**
+
+Assume the general rectangular exponent upper bound of Amanov, van den Berg and Zuiddam. For a degeneration as in [S48180](#s48180) on $`b`$ first qubits with $`3\le b\le10`$, and a complex spectral point with $`t=d(B,C)>0`$, $`v=d(A,B)`$, $`u=d(A,C)`$, we have $`(\sum n_{pq}p^{v/t}q^{u/t})^t\le 2^{bc_b}2^{b(1-t)}k^t`$. The eight values of $`10^9 c_b`$ in order are 69463482, 75745710, 80744194, 86371230, 91012570, 94824762, 97641360 and 100087305. At $`t=0`$ the maximum of the individual prices suffices.
+
+[Ledger card](../../ledger/cards/S48182-rectangular-price-table.md) · [rectangles](RECTANGLES.md) · [small](SMALL.md) · [asymmetric](ASYMMETRIC.md)
+
+<!-- S48182 dcbab1728362a16b -->
+
+### S48183
+
+**One or two CCZ states at four T states each cannot beat Liu-Zhou by the separate rectangle prices**
+
+Under the assumption of [S48182](#s48182), prepare one or two CCZ states with four T states per CCZ. Use a Pauli configuration of the resulting block, the uniform stabilizer bound and the semidirect-sum estimate from pricing rectangular pieces separately. The exponent certified per T is at most 0.052097612 for one CCZ and 0.064778423 for two, even allowing all shapes with independent output spaces and all wire prices.
+
+[Ledger card](../../ledger/cards/S48183-CCZ-rectangle-ceilings.md) · [rectangles](RECTANGLES.md) · [small](SMALL.md) · [asymmetric](ASYMMETRIC.md)
+
+<!-- S48183 54985dd70dca56ae -->
