@@ -1,6 +1,6 @@
 # A smaller exact upper bound from a magic cat decomposition
 
-**Proposed proof, 15–16 December 2026.** **$c_T<0.394562728796$ and $c_{\rm sym}<0.39513749$** follow from the two identities in Section 1 and Sections 8–26, including the [common price argument](PRICES.md), the [product of two savings](QUADRATIC.md) and the [placement of the last phase](JUNCTION.md). Sections 16.1 and 19.1 prove **$c_F\le(\log_2 3945)/32<0.37330655$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
+**Proposed proof, 15–16 December 2026.** **$c_T<0.394557121154$ and $c_{\rm sym}<0.39513749$** follow from the two identities in Section 1 and Sections 8–25 and 27, including the [common price argument](PRICES.md), the [product of two savings](QUADRATIC.md) and the [two projections](OPEN.md). Sections 16.1 and 19.1 prove **$c_F\le(\log_2 3945)/32<0.37330655$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
 
 The construction uses the six-qubit decomposition of [Qassim, Pashayan and Gosset](https://arxiv.org/abs/2106.07740) (QPG). It saves 682,417,152 terms out of $3^{27}$ in their expansion of the magic cat on 110 qubits. In particular,
 $$
@@ -1307,4 +1307,15 @@ The [proof and calculation](JUNCTION.md) use the same tables as Section 25 and g
 
 ~~~sh
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47962-cat-contraction/verify_junction.py
+~~~
+
+
+## 27. A separate projection for each path
+
+Leave the two paths separate and project an endpoint on each of them. This gives 194 T states. The long correction needs more branches. When both projected bits are fixed, their combined phase costs no extra control. The saving on single-path corrections then covers the extra branches.
+
+The [proof and certificate](OPEN.md) give **$c_T<0.394557121154$**. This estimate starts from Section 20 and uses the prices and inequalities through Section 25.
+
+~~~sh
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47962-cat-contraction/verify_open.py
 ~~~
