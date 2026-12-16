@@ -1,6 +1,6 @@
 # The full Pauli orbit suffices for the configuration bound
 
-**Research note, 15–16 December 2026.** This gives a proposed resolution of CUT (S46744) and a barrier for the exact T exponent goal S43105. Sections 1–3 use only [Li's untwisting lemma, Theorem 2.1](https://arxiv.org/abs/2611.04175) beyond standard spectral properties. Sections 4–5 state the additional, unchecked rectangular exponent inputs they need. Sections 6–7 are elementary restrictions on finite degenerations. The best exact lower exponent in the literature remains $0.0656263017\ldots$.
+**Research note, 15–16 December 2026.** This gives a proposed resolution of CUT (S46744) and a barrier for the exact T exponent goal S43105. Sections 1–3 use only [Li's untwisting lemma, Theorem 2.1](https://arxiv.org/abs/2611.04175) beyond standard spectral properties. Sections 4–5 state the additional, unchecked rectangular exponent inputs they need. Sections 6–7 and the dimension estimates in Section 11 are elementary restrictions on finite degenerations. The best exact lower exponent in the literature remains $0.0656263017\ldots$.
 
 [JOINT.md](JOINT.md) computes the asymptotic cost of the worst stabilizer on a general map. At spectral points with a common center it reduces the search for a better two-input exponent to the full Pauli maps, assuming the square matrix multiplication upper bound. [LIFTS.md](LIFTS.md) treats one input at arbitrary spectral points.
 
@@ -220,6 +220,12 @@ For the target of S43146 each half of the first register has $P$ qubits. The out
 
 In the cycle basis there is a different obstruction allowing **arbitrary first maps** at every length. If both other maps are monomial, one can obtain at most $m(2/3)^n$ disjoint full rectangular blocks with independent vectors in each, from a product of cycles with $m$ rows. This gives a sharp bound on three-letter powers. Section 4 of [MIXED.md](MIXED.md) also treats unequal prices and products of paths.
 
+## 11. Attaching wires to one pencil
+
+[REGISTERS.md](REGISTERS.md) shows that attaching arbitrary matrix wires to a single pencil and splitting it into full rectangular pieces cannot improve the estimate of Section 9 by pricing the pieces separately. This holds for every restriction, including when the two unshared dimensions drop, and for every degeneration keeping all dimensions. Any one of the three legs can be shared.
+
+For example, with the two-slice leg shared, let the original pencil have dimensions $2,b,c$ and add wires of sizes $s,r$ from that leg to the other two. Every full piece uses all $2sr$ coordinates on the shared leg. A degeneration retaining all dimensions forces each output rectangle to have dimensions $(s,2r)$ or $(2s,r)$. The count is at most $(b+c)/3$. This count still holds when the two other dimensions can drop if $\min(b,c)\le9$ or $sr<150$. The strict pencil inequality itself remains open.
+
 ## Checks and status
 
 Run the checks from the repository root. [FIVE-INPUTS.md](FIVE-INPUTS.md#exhaustion-and-reproduction) and [SIX-BINARY.md](SIX-BINARY.md#reproduction) give instructions for the independent checks.
@@ -229,6 +235,7 @@ python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-l
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_small.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_asymmetric.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_pencil.py
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_registers.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_products.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_mixed.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_fibers.py

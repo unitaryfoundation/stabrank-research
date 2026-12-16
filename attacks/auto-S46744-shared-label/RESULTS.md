@@ -2,7 +2,7 @@
 
 These results study the scope of specific methods. They leave the best lower exponent for unrestricted T powers unchanged.
 
-[Configurations and shared labels](#configurations-and-shared-labels) · [Small blocks](#small-blocks) · [Pencils](#pencils) · [Products of pencils](#products-of-pencils) · [Mixed flattenings](#mixed-flattenings) · [Four input qubits](#four-input-qubits) · [One input and three parties](#one-input-and-three-parties) · [Stabilizer maps on two or more inputs](#stabilizer-maps-on-two-or-more-inputs) · [Five inputs with a qubit output](#five-inputs-with-a-qubit-output) · [The other five-input split and the general count](#the-other-five-input-split-and-the-general-count) · [Six inputs with a binary output](#six-inputs-with-a-binary-output)
+[Configurations and shared labels](#configurations-and-shared-labels) · [Small blocks](#small-blocks) · [Pencils](#pencils) · [Products of pencils](#products-of-pencils) · [Mixed flattenings](#mixed-flattenings) · [Four input qubits](#four-input-qubits) · [One input and three parties](#one-input-and-three-parties) · [Stabilizer maps on two or more inputs](#stabilizer-maps-on-two-or-more-inputs) · [Five inputs with a qubit output](#five-inputs-with-a-qubit-output) · [The other five-input split and the general count](#the-other-five-input-split-and-the-general-count) · [Six inputs with a binary output](#six-inputs-with-a-binary-output) · [Extra wires on a single pencil](#extra-wires-on-a-single-pencil)
 
 These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
 
@@ -636,3 +636,69 @@ Under the product-column assumption of [S48113](#s48113), $`M`$ columns on six i
 [Ledger card](../../ledger/cards/S48173-six-binary-pieces.md) · [six-binary](SIX-BINARY.md) · [five-inputs](FIVE-INPUTS.md) · [transfer](TRANSFER.md) · [fibers](FIBERS.md) · [mixed](MIXED.md)
 
 <!-- S48173 dcea4c7dc6d78335 -->
+
+## Extra wires on a single pencil
+
+### S48174
+
+**A surviving wire forces independent faithful modules on the output pieces**
+
+Suppose a complex tensor with an $`s`$-dimensional wire between $`U,V`$ degenerates to a sum of full rectangles sharing $`U`$ of dimension $`sh`$ and using independent spaces of sizes $`p_i,q_i`$ on $`V,W`$. Here $`p_iq_i=sh`$ and each piece identifies $`U^*`$ with the full matrix space. There is a limit $`H\subseteq\operatorname{End}(U)`$ of conjugates of $`M_s\otimes I_h`$ and faithful unital $`H`$-modules $`D_i`$ of dimensions $`d_i\ge p_i`$, with $`\sum_i d_i\le\dim V`$ for the original $`V`$ and $`H`$-linear surjections $`D_i^{\oplus q_i}\to U`$. For a restriction each $`d_i`$ is a multiple of $`s`$.
+
+[Ledger card](../../ledger/cards/S48174-wire-action.md) · [registers](REGISTERS.md)
+
+<!-- S48174 22ab062c89454eaa -->
+
+### S48175
+
+**A matrix algebra limit requires extra space on a rectangle wider than the wire**
+
+In [S48174](#s48174) we have $`d_i\ge s`$. If $`p_i>s`$, then
+
+~~~math
+d_i\ge f(s)=\left\lceil(3+\sqrt{8s(s-1)+1})/2\right\rceil>\sqrt2\,s.
+~~~
+
+[Ledger card](../../ledger/cards/S48175-wire-corner.md) · [registers](REGISTERS.md)
+
+<!-- S48175 0715fd006aa16464 -->
+
+### S48176
+
+**Dimension bounds for full pieces sharing the two-slice leg of a pencil with two extra wires**
+
+For a complex $`2\times b\times c`$ tensor $`P`$ set $`S=P\otimes E_{AB}(s)\otimes E_{AC}(r)`$. If $`S`$ restricts to $`N`$ full rectangles sharing $`A`$ with independent $`B,C`$ spaces, each using a basis of the $`2sr`$-dimensional shared space, then $`3N\le b+c`$. For a degeneration using all dimensions, each rectangle has shape $`(s,2r)`$ or $`(2s,r)`$. Even with dimensions discarded on $`B,C`$, the same count bound holds for degenerations when $`\min(b,c)\le9`$, $`sr<150`$, or $`f(s)/s+f(r)/r\ge3`$ with $`f`$ from [S48175](#s48175).
+
+[Ledger card](../../ledger/cards/S48176-wired-pencil-count.md) · [registers](REGISTERS.md)
+
+<!-- S48176 d63bb0843ce624c8 -->
+
+### S48177
+
+**A rank-one idempotent above half the dimension of a product of matrix algebras**
+
+If a unital complex subalgebra $`J\subseteq\bigoplus_a\operatorname{End}(V_a)`$ has no idempotent of total rank one, then $`\dim J\le\frac12\sum_a(\dim V_a)^2`$.
+
+[Ledger card](../../ledger/cards/S48177-idempotent-half.md) · [registers](REGISTERS.md)
+
+<!-- S48177 504b3834981f9caf -->
+
+### S48178
+
+**Rectangles sharing a matrix leg of a pencil with extra wires**
+
+With $`S`$ as in [S48176](#s48176), suppose the full rectangles instead share $`B`$, using independent spaces on $`A,C`$ and an arbitrary isomorphism of the entire $`bs`$-dimensional $`B`$ space in each piece. Then $`3N\le 2r(1+c/b)`$ for any restriction and for any degeneration using all dimensions on $`A,C`$. If $`C`$ is shared instead, $`3N\le 2s(1+b/c)`$.
+
+[Ledger card](../../ledger/cards/S48178-wired-matrix-leg.md) · [registers](REGISTERS.md)
+
+<!-- S48178 a755feea1938a7b3 -->
+
+### S48179
+
+**A single pencil enlarged by arbitrary wires cannot improve the full-piece certificate without a lossy degeneration**
+
+Let $`d(A,B)=d(A,C)=u\ge t=d(B,C)>0`$ at a complex spectral point satisfying the semidirect-sum inequality. For a $`2\times b\times c`$ pencil $`P`$, attach arbitrary matrix wires, absorbing any $`BC`$ wire into $`P`$ first. Restrict to independent full rectangular pieces on any one shared leg as in [S48176](#s48176) and [S48178](#s48178), or degenerate to them with all dimensions retained. Pricing the pieces separately by the semidirect-sum inequality and dividing out the added $`AB,AC`$ wires gives a lower estimate on $`\phi(P)`$ no greater than $`2^u((b+c)/3)^t`$. For $`A`$ shared this ceiling also holds in the dimension-loss cases of [S48176](#s48176).
+
+[Ledger card](../../ledger/cards/S48179-wired-price.md) · [registers](REGISTERS.md) · [pencil](PENCIL.md)
+
+<!-- S48179 8a1d519cbdff3778 -->
