@@ -34,6 +34,10 @@ def constants():
     check(Q(13, 4*256)+Q(1, 32) == Q(45, 1024) > Q(43, 1000), "two top, equal")
     check(Q(3, 4)-2*Q(3, 32)-Q(1, 4)-u/8 > Q(13, 100), "two top, unequal")
     check(f**-8 < 4 and h**-9 > 4, "cutoff")
+    check(b < Q(3,4), "non-top case g <= 1/4")
+    check(1-u/2+2*(1-b) > Q(91,100), "intersection slack")
+    for d,g,k in [(1,u/2,30),(2,Q(1,2),56),(3,u/4,83)]:
+        check((f**-d-1)*(1+g)<Q(k,100),"pair criterion for d="+str(d))
     print("All rational comparisons passed")
 
 

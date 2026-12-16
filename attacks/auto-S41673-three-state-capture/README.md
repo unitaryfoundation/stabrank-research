@@ -1,6 +1,6 @@
 # Capture by triples and by stabilizers on small blocks
 
-Sections 1–5 address arbitrary triples. Sections 6–7 are independent of them and give exponential lower bounds for restricted decompositions of any length.
+Sections 1–5 address arbitrary triples. Sections 6–7 give exponential lower bounds for restricted decompositions of any length. Section 8 proves the sharp capture bound for any two choices per block, including all fifteen single-qubit pairs.
 
 **Proposed proof, 15 December 2026.** NORM-BASED. This resolves the three-dimensional case of S41673. Put $F=\cos^2(\pi/8)$. For every three-dimensional span $W$ of stabilizer states and every $n$,
 $$
@@ -186,6 +186,7 @@ python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S41673-three-st
 ~~~
 
 **Scope.** This attack uses S48002–S48041, the next block after the pending drafts at the time of opening. I checked the existing work through S47921 and searched the literature on capture by three stabilizer states. The general conjecture S41673 and the rate in S41671 remain open. The new deductions have not been independently refereed.
+
 ## 6. Polynomial extent on a common partition
 
 **15 December 2026.** NORM-BASED. For arbitrary list sizes I asked whether the recursion of S43860 and S43900 could prove a polynomial version of S41673. Here the new step is to reconstruct a vector from two *anticommuting* Pauli projections. It removes the factor $\log(n+1)$ in the exponent of S43861 and gives a positive answer to S45263. Section 7 uses the specific target to get a better rate when the stabilizers are products in the original coordinates.
@@ -372,3 +373,65 @@ $$
 Let $K_\sigma$ be the cost of the projected list. By (14) and the branch bound, $\sum_\sigma K_\sigma\le5K$ and each $K_\sigma\le K$. If the inequality for $f$ fails, induction gives $r_\sigma\le q_\sigma$ and $(r_\sigma/q_\sigma)^p\le K_\sigma/K$, strictly wherever $r_\sigma>0$. Summing contradicts (16). Multiplication by $F^n$ and maximization over $f$ prove (15).
 
 These restricted bounds give no improvement for unrestricted lists consisting of highly entangled states with no useful common partition. The proof of (15) uses coordinates matched to the T target. Applying a common entangling Clifford to the list can invalidate that hypothesis.
+
+## 8. Sharp capture for two choices per block
+
+**15 December 2026.** Here we prove S41673 for lists of arbitrary length with a common partition into blocks of **any size** and at most two possible stabilizer rays per block. This includes all fifteen single-qubit pairs. The one-qubit minorant of S42043 stops at five of these pairs by S42044. The proof below uses rank-one matrices and a dual operator instead. It allows larger sets of letters in Section 8.3.
+
+Let $y_m=F^{-m/2}h^{\otimes m}$ in the frame of Section 1. A letter on $m$ qubits will be represented by a rank-one matrix. We require two properties for the local alphabet:
+* The linear map $A$ on the span of the letters preserves the inner product for the Frobenius inner product on matrices.
+* Some matrix $C$ with $\|C\|_{\rm op}\le1$ satisfies $\operatorname{Tr}(C^*A(s))=\langle y_m|s\rangle$ on every letter.
+
+No positivity of $C$ is required. If these properties hold for each block, take the tensor products of the maps and of the matrices. If $f$ is in the span of $R$ products, its image $M$ has rank at most $R$ and $\|M\|_F=\|f\|$. By the singular value inequalities,
+$$
+ |\langle y_n|f\rangle|
+ \le\left\|\bigotimes_j C_j\right\|_{\rm op}\|M\|_*
+ \le\sqrt R\,\|M\|_F.
+$$
+Here $\|M\|_*$ is the sum of the singular values. Taking an independent sublist spanning $V$ and maximizing over unit vectors gives
+$$
+           \boxed{\displaystyle \|P_V T^{\otimes n}\|^2\le F^n\dim V.}       \tag{17}
+$$
+We have returned both $V$ and the target to the T frame in (17). This is an unconditional lower bound $\chi_\delta\ge (1-\delta^2)F^{-n}$ for approximations within the specified class. As the class includes products of the two nearest letters, the optimal fixed-error exponent over this class is exactly $\log_2(1/F)$. Indeed the uniform mean of $|0\rangle$ and $|+\rangle$ is $\sqrt F h$. Averaging $R$ independent uniform products scaled by $F^{-n/2}$ has expected squared error $(F^{-n}-1)/R$.
+
+### 8.1 The criterion for a pair
+
+For distinct unit rays $s_0,s_1$ choose phases with $g=\langle s_0|s_1\rangle\ge0$, and put $a_i=\langle y_m|s_i\rangle$, $d_i=1-|a_i|^2\ge0$. It suffices that
+$$
+              |g-\bar a_0 a_1|\le 1-g+\sqrt{d_0d_1}.               \tag{18}
+$$
+Choose two unit vectors $u_i$ in dimension two with inner product $\sqrt g$ and send $s_i$ to $P_i=u_i u_i^*$. This preserves the Gram matrix. For any complex $x_0,x_1$,
+$$
+ \left\|x_0P_0+x_1P_1\right\|_*^2
+ =|x_0|^2+|x_1|^2+2g\operatorname{Re}(\bar x_0x_1)+2(1-g)|x_0x_1|.
+$$
+Indeed the square of the sum of two singular values equals the squared Frobenius norm plus twice the absolute determinant. The formula dominates $|x_0a_0+x_1a_1|^2$ by (18) and $d_0|x_0|^2+d_1|x_1|^2\ge2\sqrt{d_0d_1}|x_0x_1|$. Thus the desired linear functional has norm at most one on the span in the trace norm. Extend it to all matrices with the same norm by complex Hahn–Banach. Trace norm duality supplies $C$. A single letter only needs a scalar.
+
+### 8.2 Proof of (18) for stabilizers
+
+If $g=0$ this follows from $|a_i|\le1$. Suppose $s_0$ is top. Apply Hadamards within the block so that $s_0=|0^m\rangle$ and $a_0=1$. Since $g>0$, the support of $s_1$ is linear of dimension $d$ with amplitude magnitudes $g=2^{-d/2}$. Choose $d$ pivot coordinates as in Section 1. Each support vector has weight at least the weight of its pivot vector. Therefore
+$$
+ |a_1-g|\le g\sum_{x\in\mathbb F_2^d\setminus\{0\}}t^{|x|}
+          = g((1+t)^d-1)=1-g .
+$$
+The same argument applies if $s_1$ is top.
+
+Otherwise $d_i\ge1-\theta$ by Section 2. When $g\le1/4$, we have $g+\theta\le1-g+1-\theta$, giving (18). Every remaining case has $g=2^{-d/2}$ with $d=1,2,3$. The two states lie in a common stabilizer code of dimension $2^d$. To see this, take the first by a Clifford to $|0^m\rangle$. The second then has support a linear subspace of dimension $d$, and we can pull back its coordinate span. By S4550 the squared projection of $y_m$ onto this code is at most $F^{-d}$. Inverting the Gram matrix of the pair gives
+$$
+ |g-\bar a_0a_1|^2-d_0d_1
+ = |a_0|^2+|a_1|^2-2g\operatorname{Re}(\bar a_0a_1)-1+g^2
+ \le (F^{-d}-1)(1-g^2).
+$$
+For $d=1,2,3$ respectively, $(F^{-d}-1)(1+g)$ is below $0.30,0.56,0.83$, whereas $1-g+2(1-\theta)$ is above $0.91$ throughout. Hence the last bound is at most $(1-g)^2+2(1-g)\sqrt{d_0d_1}$. This proves (18), and thus (17).
+
+### 8.3 Larger alphabets
+
+Two closure rules extend the conclusion beyond pairs.
+
+**Orthogonal groups.** A local alphabet can be a union of alphabets with mutually orthogonal spans. Place the corresponding matrices in separate diagonal blocks, taking the direct sum of the dual matrices. This preserves every inner product and the dual norm remains at most one.
+
+**Letters meeting at a top state.** Let $s_0$ be top and suppose, after rephasing so $g_j=\langle s_0|s_j\rangle\ge0$, that the residuals $s_j-g_js_0$, $j\ge1$, are mutually orthogonal. Use $u_0=e_0$ and $u_j=\sqrt{g_j}e_0+\sqrt{1-g_j}e_j$ in an orthonormal basis, and map $s_j$ to $u_j u_j^*$. The off-diagonal overlaps away from the center are $g_i g_j$, as required. Take $a_0=1$. Use the diagonal dual with $\overline{C_{00}}=1$ and $\overline{C_{jj}}=(a_j-g_j)/(1-g_j)$ for $j\ne0$. These entries have modulus at most one by the top case of (18). Duplicate rays can be discarded.
+
+For example, with $s_0=|0^m\rangle$, take letters with linear supports intersecting pairwise only at zero. One may include a letter $(|0^m\rangle+\lambda_x|x\rangle)/\sqrt2$ for every nonzero binary word $x$, for arbitrary individual fourth roots of unity $\lambda_x$. This gives $2^m$ letters, all mutually nonorthogonal. A term in (17) may select any one of them on this block. These constructions can also be iterated by taking tensor products of local representations.
+
+No common entangling Clifford can be inserted in (17) without a further argument, since it could alter the functional on the letters. The general question S41673 is still open.
