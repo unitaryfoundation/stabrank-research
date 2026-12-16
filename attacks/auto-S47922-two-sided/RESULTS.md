@@ -1,0 +1,431 @@
+# Approximate lower bounds for T powers
+
+[S47946](#s47946) gives the strongest bound here. The proof uses the planar comparison from *Arithmetic tensor geometry*. Earlier cards record the intermediate exponents.
+
+[Reconstruction](#reconstruction) · [Code constructions](#code-constructions) · [Matching and return positions](#matching-and-return-positions) · [Final estimate](#final-estimate)
+
+These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
+
+## Reconstruction
+
+### S47922
+
+**Two independent reconstructions from one approximant give a product of errors small enough for planar stability**
+
+Let $`k,D,G,r,M,\mathcal S_s,U=U_s`$ be as in [S47915](../../ledger/cards/S47915-sectors-of-the-partial-swap-characters.md), including the weight condition there, with $`|\mathcal S_s|\le M`$. Put $`d=4^k`$, $`J=2k`$, $`\ell=\lceil2k-r/2+2\log_2(k+1)\rceil`$ and $`\theta=2^{-2k}+16M2^{-\ell}`$. Let $`\psi`$ be either $`(CCZ|+++\rangle)^{\otimes k}`$ or $`T^{\otimes3k}`$, where $`T=(|0\rangle+e^{i\pi/4}|1\rangle)/\sqrt2`$. In the T case suppose additionally that $`\sum_i z_i z'_i z''_i=0`$ in $`\mathbb F_2`$ for every $`z,z',z''\in D`$, including repetitions.
+
+If $`\|f-\psi\|_2\le1/2`$ and $`\chi(f)\le R`$ ([S0001](../../ledger/cards/S0001-stabilizer-rank.md)), there exist two complex $`d\times d`$ matrices $`W_1,W_2`$ such that
+
+1. Each $`W_i`$, read as a tensor on registers of $`k,k,2k`$ qubits, is the sum of at most $`JR`$ tensors $`(\mathrm{id}\otimes\mathrm{id}\otimes K)s'`$ with $`s'`$ a scaled stabilizer state on registers of $`k,k,\ell`$ qubits and $`K`$ an arbitrary linear map from $`\ell`$ to $`2k`$ qubits.
+2. With $`*`$ denoting conjugate transpose,
+
+~~~math
+\frac{2^{2r}}{d}\|(U-W_1)(U-W_2)^*\|_F^2\le 2^r\theta^2.
+~~~
+
+The right side tends to zero as $`k\to\infty`$ uniformly for $`0\le r\le k`$.
+
+[Ledger card](../../ledger/cards/S47922-two-sided-reconstruction-from-a-single-approximant.md) · [Proof](README.md)
+
+<!-- S47922 e78855124e0e712f -->
+
+### S47923
+
+**The planar rank budget with arbitrary maps on the opposite side of each reconstruction**
+
+Let $`x,u,b\in(0,1)`$, $`y_t=\sqrt{1-t^2}`$, $`W_t=2(t+y_t)`$, $`L_x(t)=1-xt-y_xy_t`$ and $`\lambda=4(1-y_u)/W_u\in(0,1)`$. Along any infinite sequence of increasing integers $`k`$ let $`D\le\mathbb F_2^k`$ be a subspace of dimension $`r`$ satisfying
+
+~~~math
+\sum_{z\in D\setminus\{0\}}2^{-\lambda|z|}\le 2^{-\gamma k}
+ \quad\text{for a fixed }\gamma>4L_x(u)/W_u .
+~~~
+
+Let $`U=U_s`$ for a basis matrix and any sector as in [S47915](../../ledger/cards/S47915-sectors-of-the-partial-swap-characters.md). Let $`W_1,W_2`$ be complex $`4^k\times4^k`$ matrices each of which, read as a tensor on $`k,k,2k`$ qubits, is a sum of at most $`N\ge1`$ tensors $`(\mathrm{id}\otimes\mathrm{id}\otimes K)s'`$ with $`s'`$ a scaled stabilizer state on $`k,k,\ell`$ qubits ([S0001](../../ledger/cards/S0001-stabilizer-rank.md)) and $`K`$ an arbitrary linear map from $`\ell`$ to $`2k`$ qubits. Suppose
+
+~~~math
+2^{2r-2k}\|(U-W_1)(U-W_2)^*\|_F^2\longrightarrow0.
+~~~
+
+Then
+
+~~~math
+\liminf_{k\to\infty}\frac{(1+b)\log_2 N-(1-b)(2k-\ell)+2kL_x(b)}{k}\ge0 .
+~~~
+
+[Ledger card](../../ledger/cards/S47923-one-reduced-triangle-suffices-for-each-reconstruction.md) · [Proof](README.md)
+
+<!-- S47923 f5be9b5f1de446ee -->
+
+### S47924
+
+**A matched RM(2,7) subcode meets the triple condition with moment exponent 0.20665 at lambda = 578/1279**
+
+Let $`\lambda=578/1279`$, $`I_*=0.20665`$, and fix $`0<\rho<I_*`$. For all sufficiently large multiples $`k`$ of $`120`$ there exists $`D\le\mathbb F_2^k`$ of dimension $`r=\lfloor\rho k\rfloor`$ such that $`\sum_i z_i z'_i z''_i=0`$ in $`\mathbb F_2`$ for all $`z,z',z''\in D`$, including repetitions, and
+
+~~~math
+\sum_{z\in D\setminus\{0\}}2^{-\lambda|z|}\le 2^{-(I_*-\rho)k+O(\log k)} .
+~~~
+
+[Ledger card](../../ledger/cards/S47924-matched-RM-code-for-direct-T-reconstruction.md) · [Proof](README.md)
+
+<!-- S47924 f72640e3d66681b1 -->
+
+### S47925
+
+**Fixed-error lower exponents 0.008519 for T and 0.027226 for CCZ, with rank at least 2^(cm) times squared fidelity at every length**
+
+Let $`(\psi_m,c)`$ be either $`(T^{\otimes m},0.008519)`$, with $`T=(|0\rangle+e^{i\pi/4}|1\rangle)/\sqrt2`$, or $`((CCZ|+++\rangle)^{\otimes m},0.027226)`$. For every $`m\ge1`$ and every nonzero vector $`v`$ on the qubits of $`\psi_m`$,
+
+~~~math
+\chi(v)\ge 2^{cm}\frac{|\langle\psi_m,v\rangle|^2}{\|v\|_2^2}.
+~~~
+
+Consequently $`\chi_\delta(\psi_m)\ge (1-\delta^2)2^{cm}`$ for every $`m\ge1`$ and $`0\le\delta<1`$, and $`\chi_\delta(\psi_m)\ge2^{cm}`$ for all sufficiently large $`m`$ at each fixed $`0\le\delta<1`$ ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0040](../../ledger/cards/S0040-capture-and-approximate-rank.md)).
+
+[Ledger card](../../ledger/cards/S47925-fixed-error-rates-T-0.008519-and-CCZ-0.027226.md) · [Proof](README.md)
+
+<!-- S47925 24dc2da1cee3adcc -->
+
+### S47926
+
+**Mixing eight and nine marked coordinates gives fixed-error T lower exponent 0.008523886**
+
+Put $`T=(|0\rangle+e^{i\pi/4}|1\rangle)/\sqrt 2`$ and $`c=337119181047991/39549939000000000`$. For every $`m\ge1`$ and every nonzero $`m`$-qubit vector $`v`$,
+
+~~~math
+\chi(v)\ge 2^{cm}\frac{|\langle T^{\otimes m},v\rangle|^2}{\|v\|_2^2}.
+~~~
+
+In particular $`\chi_\delta(T^{\otimes m})\ge (1-\delta^2)2^{cm}`$ for all $`0\le\delta<1`$, and $`\chi_\delta(T^{\otimes m})\ge2^{0.008523886m}`$ for all sufficiently large $`m`$ at each such fixed $`\delta`$ ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0040](../../ledger/cards/S0040-capture-and-approximate-rank.md)).
+
+[Ledger card](../../ledger/cards/S47926-mixed-mark-T-lower-bound.md) · [Proof](README.md)
+
+<!-- S47926 960a83dba0e19e02 -->
+
+### S47927
+
+**ATG comparison on three antipodal identity wires in the plane**
+
+Place three identity wires of respective qubit widths $`n_1,n_2,n_3\ge1`$ at three fixed antipodal pairs on the unit circle. Suppose $`X`$ is an arbitrary complex tensor of this format and $`\|I-X\|_F/\|I\|_F=o(1)`$ along a sequence of such widths. Then $`\sup_H H(X)\ge 2(n_1+n_2+n_3)-o(1)`$ over the compatible planar systems of [S47900](../../ledger/cards/S47900-compatible-planar-systems.md).
+
+[Ledger card](../../ledger/cards/S47927-atg-three-antipodal-wires.md) · [Proof](README.md)
+
+<!-- S47927 ef0e848ed13fb1d3 -->
+
+### S47928
+
+**Two-sided reconstruction gives a small-error CCZ lower rate above 0.0587595**
+
+If $`\delta_m\le2^{-0.0576m}`$ then
+
+~~~math
+\liminf_{m\to\infty}\frac{\log_2\chi_{\delta_m}(CCZ^{\otimes m})}m
+ \ge \frac{516195545888809}{8784883720000000}>0.0587595 .
+~~~
+
+[Ledger card](../../ledger/cards/S47928-two-sided-error-exponent-ccz.md) · [Proof](README.md)
+
+<!-- S47928 bd3d0c73710ad13e -->
+
+## Code constructions
+
+### S47929
+
+**An unmeasured control gives small-error T lower rates 0.0195129 and 0.0195865**
+
+For complex approximate stabilizer rank of $`T^{\otimes m}`$ let $`c(\kappa)`$ denote the liminf of the base-two log rank divided by $`m`$ at Euclidean error $`2^{-\kappa m}`$. Using [S47927](#s47927),
+
+~~~math
+c(0.0163)\ge0.0195129,\qquad c(0.0192)\ge0.0195865 .
+~~~
+
+Using only the four-site comparison [S47912](../../ledger/cards/S47912-ATG-quantitative-stability-of-two-crossing-wires.md) in place of [S47927](#s47927), $`c(0.0163)\ge0.019329`$.
+
+[Ledger card](../../ledger/cards/S47929-control-wire-approximate-T.md) · [Proof](README.md)
+
+<!-- S47929 4be8b3087b0a8474 -->
+
+### S47930
+
+**The partial swaps may use different rectangles for different codewords**
+
+In [S47923](#s47923) one may replace the moment condition with the following. Fix a finite list $`u_i`$ with $`0<u_i<1`$, $`\lambda_i=4(1-y_{u_i})/W_{u_i}\in(0,1)`$ and $`d_i=4L_x(u_i)/W_{u_i}`$. If there is a partition of the nonzero codewords into classes $`D_i`$ such that
+
+~~~math
+\sum_i\sum_{z\in D_i}2^{k d_i-\lambda_i |z|}\le 2^{-\epsilon k}
+~~~
+
+for a fixed $`\epsilon>0`$, the same rank budget follows.
+
+[Ledger card](../../ledger/cards/S47930-separate-swap-rectangles.md) · [Proof](README.md)
+
+<!-- S47930 6cf992cd22db7ebb -->
+
+### S47931
+
+**Grouping partial swaps by the number of marked ones gives fixed-error T lower exponent 0.008664**
+
+Set $`c=4440973777247/512577468750000`$. For every $`n\ge1`$ and every nonzero $`n`$-qubit vector $`v`$,
+
+~~~math
+\chi(v)\ge 2^{cn}\frac{|\langle T^{\otimes n},v\rangle|^2}{\|v\|_2^2}.
+~~~
+
+In particular $`\chi_\delta(T^{\otimes n})\ge (1-\delta^2)2^{cn}`$ for $`0\le\delta<1`$. For each fixed such $`\delta`$ this gives $`\chi_\delta(T^{\otimes n})\ge 2^{0.008664n}`$ eventually ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0040](../../ledger/cards/S0040-capture-and-approximate-rank.md)).
+
+[Ledger card](../../ledger/cards/S47931-twenty-five-mark-T-lower-bound.md) · [Proof](README.md)
+
+<!-- S47931 f0664ef68a27f7a7 -->
+
+### S47932
+
+**Fixing 25 Reed–Muller positions gives a fixed-error T lower exponent of 0.00866523**
+
+Put $`c=16104879678163/1858561403437500`$. Every nonzero $`n`$-qubit vector $`v`$ satisfies
+
+~~~math
+\chi(v)\ge 2^{cn}\frac{|\langle T^{\otimes n},v\rangle|^2}{\|v\|_2^2}.
+~~~
+
+Consequently $`\chi_\delta(T^{\otimes n})\ge (1-\delta^2)2^{cn}`$ for all $`n\ge1`$ and $`0\le\delta<1`$. For each fixed such $`\delta`$ this gives $`\chi_\delta(T^{\otimes n})\ge2^{0.00866523n}`$ eventually ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0040](../../ledger/cards/S0040-capture-and-approximate-rank.md)).
+
+[Ledger card](../../ledger/cards/S47932-fixed-marked-set-T-lower-bound.md) · [Proof](README.md)
+
+<!-- S47932 83a8d59912dcd453 -->
+
+### S47933
+
+**A cover of the zero blocks lowers the price of a partial-swap sum**
+
+In [S47930](#s47930) allow the following additional choice in any class. Write $`k=103m`$ and $`j(z)`$ for the number of zero blocks in a partition into blocks of length 103. For directions $`X,U,C`$ at parameters $`x,u,a`$, choose $`l>0`$ and $`0\le p<1`$. Put $`\alpha=lW_a/W_u`$, $`g=412(1+l-\|U+lC\|)/W_u`$ and $`d=4(L_x(u)+l L_x(a))/W_u`$. Keep $`\lambda=4(1-y_u)/W_u\in(0,1)`$. In the moment condition for that class one may use
+
+~~~math
+2^{kd-\lambda|z|}
+ (1-p+p2^{g/\alpha})^{-\alpha j(z)}(1-p)^{-\alpha(m-j(z))}
+~~~
+
+as the contribution of $`z`$.
+
+[Ledger card](../../ledger/cards/S47933-zero-block-cover.md) · [Proof](README.md)
+
+<!-- S47933 d44debaafd3fe566 -->
+
+### S47934
+
+**Sending zero blocks directly gives a fixed-error T lower exponent of 0.00867617**
+
+Put $`c=147145865215531/16959764765400000`$. Every nonzero $`n`$-qubit vector $`v`$ satisfies
+
+~~~math
+\chi(v)\ge 2^{cn}\frac{|\langle T^{\otimes n},v\rangle|^2}{\|v\|_2^2}.
+~~~
+
+Consequently $`\chi_\delta(T^{\otimes n})\ge (1-\delta^2)2^{cn}`$ for all $`n\ge1`$ and $`0\le\delta<1`$. For each fixed such $`\delta`$ this gives $`\chi_\delta(T^{\otimes n})\ge2^{0.00867617n}`$ eventually ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0040](../../ledger/cards/S0040-capture-and-approximate-rank.md)).
+
+[Ledger card](../../ledger/cards/S47934-fixed-error-with-zero-blocks.md) · [Proof](README.md)
+
+<!-- S47934 490cf722be84a0f2 -->
+
+### S47935
+
+**A joint matching of affine and quadratic blocks gives fixed-error T lower exponent 0.00867751**
+
+Put $`c=794797649372329/91592778615000000`$. Every nonzero $`n`$-qubit vector $`v`$ satisfies
+
+~~~math
+\chi(v)\ge 2^{cn}\frac{|\langle T^{\otimes n},v\rangle|^2}{\|v\|_2^2}.
+~~~
+
+Consequently $`\chi_\delta(T^{\otimes n})\ge (1-\delta^2)2^{cn}`$ for all $`n\ge1`$ and $`0\le\delta<1`$. For each fixed such $`\delta`$ this gives $`\chi_\delta(T^{\otimes n})\ge 2^{0.00867751n}`$ eventually ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0040](../../ledger/cards/S0040-capture-and-approximate-rank.md)).
+
+[Ledger card](../../ledger/cards/S47935-mixed-block-cover.md) · [Proof](README.md)
+
+<!-- S47935 766773f405a46802 -->
+
+### S47936
+
+**Four nested covers give a fixed-error T lower exponent of 0.008680069**
+
+Put $`c=52071332708669657/5998953201756000000`$. Every nonzero $`n`$-qubit vector $`v`$ satisfies
+
+~~~math
+\chi(v)\ge 2^{cn}\frac{|\langle T^{\otimes n},v\rangle|^2}{\|v\|_2^2}.
+~~~
+
+Consequently $`\chi_\delta(T^{\otimes n})\ge (1-\delta^2)2^{cn}`$ for all $`n\ge1`$ and $`0\le\delta<1`$. For each fixed such $`\delta`$ this gives $`\chi_\delta(T^{\otimes n})\ge 2^{0.008680069n}`$ eventually ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0040](../../ledger/cards/S0040-capture-and-approximate-rank.md)).
+
+[Ledger card](../../ledger/cards/S47936-nested-block-covers.md) · [Proof](README.md)
+
+<!-- S47936 a1c34ec07b95a49e -->
+
+### S47937
+
+**Twelve nested covers give a fixed-error T lower exponent of 0.0086801805**
+
+Let $`c=1173015548044327122431/135137229808911000000000`$. Under [S47912](../../ledger/cards/S47912-ATG-quantitative-stability-of-two-crossing-wires.md), for any nonzero $`n`$-qubit vector $`v`$,
+
+~~~math
+\chi(v)\ \ge\ 2^{cn}\frac{|\langle T^{\otimes n},v\rangle|^2}{\|v\|_2^2}.
+~~~
+
+In particular $`\chi_\delta(T^{\otimes n})\ge(1-\delta^2)2^{cn}`$ for $`n\ge1`$ and $`0\le\delta<1`$. At fixed $`\delta`$ this gives $`\chi_\delta(T^{\otimes n})\ge 2^{0.0086801805n}`$ for all sufficiently large $`n`$ ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0040](../../ledger/cards/S0040-capture-and-approximate-rank.md)).
+
+[Ledger card](../../ledger/cards/S47937-twelve-steps-for-approximate-T.md) · [Proof](README.md)
+
+<!-- S47937 15e010a802202477 -->
+
+## Matching and return positions
+
+### S47938
+
+**Matching across block types gives the T lower exponent 0.00868020028**
+
+Under [S47912](../../ledger/cards/S47912-ATG-quantitative-stability-of-two-crossing-wires.md), for $`c=4766790054119239519/549156689842000000000`$ and every nonzero $`n`$-qubit vector $`v`$,
+
+~~~math
+\chi(v)\ge 2^{cn}\frac{|\langle T^{\otimes n},v\rangle|^2}{\|v\|_2^2}.
+~~~
+
+Thus $`\chi_\delta(T^{\otimes n})\ge (1-\delta^2)2^{cn}`$ at $`n\ge1`$ and $`0\le\delta<1`$. At each fixed error below one this gives at least $`2^{0.00868020028n}`$ for all sufficiently large $`n`$ ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0040](../../ledger/cards/S0040-capture-and-approximate-rank.md)).
+
+[Ledger card](../../ledger/cards/S47938-bipartite-marked-pairing.md) · [Proof](README.md)
+
+<!-- S47938 f8cad6e7923fe831 -->
+
+### S47939
+
+**Counting known zero positions gives the T lower exponent 0.00868312829**
+
+Under [S47912](../../ledger/cards/S47912-ATG-quantitative-stability-of-two-crossing-wires.md), for $`c=6029178798117061/694355604957812500`$ and every nonzero $`n`$-qubit vector $`v`$,
+
+~~~math
+\chi(v)\ge 2^{cn}\frac{|\langle T^{\otimes n},v\rangle|^2}{\|v\|_2^2}.
+~~~
+
+Thus $`\chi_\delta(T^{\otimes n})\ge (1-\delta^2)2^{cn}`$ at $`n\ge1`$ and $`0\le\delta<1`$. For fixed error below one this gives at least $`2^{0.00868312829n}`$ at all sufficiently large $`n`$ ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0040](../../ledger/cards/S0040-capture-and-approximate-rank.md)).
+
+[Ledger card](../../ledger/cards/S47939-conditional-neighbors.md) · [Proof](README.md)
+
+<!-- S47939 2ff40cd69cb14fe5 -->
+
+### S47940
+
+**A right cover can reveal more zero positions on the left**
+
+For the two-width bipartite cover of [S47939](#s47939), let $`T_0`$ count the marked zeros, $`J`$ the first designation, and $`K`$ the number of undesignated marks in selected zero right blocks. On $`K\ge J'=\lfloor y(T_0-J)\rfloor`$, the left preimages of $`J'`$ such marks form a uniform subset of the remaining left zero marks conditional on the first images and fixed words, provided the right assignment ignores the residual matching. This gives the two-case sufficient test of Section 18.2.
+
+[Ledger card](../../ledger/cards/S47940-returning-zero-marks.md) · [Proof](README.md)
+
+<!-- S47940 f73fe058a3c13e1e -->
+
+### S47941
+
+**Return positions give the fixed-error T lower exponent 0.00868362120**
+
+Under [S47912](../../ledger/cards/S47912-ATG-quantitative-stability-of-two-crossing-wires.md) take $`c=81071435371455282449/9336132175749600000000`$. For every nonzero $`n`$-qubit vector $`v`$,
+
+~~~math
+\chi(v)\ge 2^{cn}\frac{|\langle T^{\otimes n},v\rangle|^2}{\|v\|_2^2}.
+~~~
+
+Consequently $`\chi_\delta(T^{\otimes n})\ge(1-\delta^2)2^{cn}`$ for all $`n\ge1`$ and $`0\le\delta<1`$. For fixed error below one, $`2^{0.00868362120n}`$ is a lower bound at all sufficiently large $`n`$ ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0040](../../ledger/cards/S0040-capture-and-approximate-rank.md)).
+
+[Ledger card](../../ledger/cards/S47941-t-return-bound.md) · [Proof](README.md)
+
+<!-- S47941 9bc84afc14a6daca -->
+
+### S47942
+
+**Measured T controls lose at most the collision entropy of their residual phase**
+
+Under [S47912](../../ledger/cards/S47912-ATG-quantitative-stability-of-two-crossing-wires.md), let $`G`$ be a binary $`r\times k`$ matrix of rank $`r`$ as in [S47915](../../ledger/cards/S47915-sectors-of-the-partial-swap-characters.md). Impose the stronger swap test
+
+~~~math
+\begin{aligned}
+ & \sum_{h\ne0}2^{4k L_x(u)/W_u-\lambda|G^{\mathsf T}h|}\le 2^{-\sigma k},\\[2pt]
+ &W_u=2(u+\sqrt{1-u^2}),\qquad \lambda=4(1-\sqrt{1-u^2})/W_u
+\end{aligned}
+~~~
+
+for fixed $`x,u\in(0,1)`$, $`0<\lambda<1`$ and $`\sigma>0`$. For any diagonal Clifford phase $`C`$ on $`r`$ bits define
+
+~~~math
+f(h)=C(h)e^{3\pi i|G^{\mathsf T}h|/4},\qquad Z=\sum_s\left|2^{-r}\sum_h (-1)^{s\cdot h} f(h)\right|^4 .
+~~~
+
+Along a family with uniform exponential slack take $`\rho_{\rm eff}=\liminf_k (r+\log_2 Z)/k`$. For any fixed $`b`$ in $`(0,1)`$, with outer parameter $`x`$ as in the test,
+
+~~~math
+\liminf_k\frac{\log_2\chi_{1/2}(T^{\otimes 3k})}{3k}\ge
+ \frac{(1-b)\rho_{\rm eff}/2-2L_x(b)}{3(1+b)} .
+~~~
+
+Here $`L_x(b)=1-xb-\sqrt{(1-x^2)(1-b^2)}`$. For all multiples of a fixed length this gives the squared-fidelity bound at every length as in [S47925](#s47925) ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0040](../../ledger/cards/S0040-capture-and-approximate-rank.md)). No triple condition is needed.
+
+[Ledger card](../../ledger/cards/S47942-collision-entropy.md) · [Proof](README.md) · [collision](COLLISION.md)
+
+<!-- S47942 31bd6d69d8f5c69b -->
+
+### S47943
+
+**The ranks of active parity lists bound the collision probability after a diagonal Clifford**
+
+For the matrix and collision probability of [S47942](#s47942), let the binary column cubics sum to $`\sum_{j=1}^p v_j^{\otimes 3}`$, with all tensor entries included. For uniform $`u\in\mathbb F_2^r`$, put $`I=\{j:v_j\cdot u=1\}`$, $`d=\dim\operatorname{span}\{v_j:j\in I\}`$, $`A=\sum_{j\in I}v_jv_j^{\mathsf T}`$. Without a swap test or external comparison,
+
+~~~math
+(3/4)^p\le\mathbb E_u2^{-d}\le\max_C Z\le\mathbb E_u2^{-\operatorname{rank} A}.
+~~~
+
+All three inequalities are equalities when the $`v_j`$ are independent.
+
+[Ledger card](../../ledger/cards/S47943-cubic-signs.md) · [Proof](README.md) · [collision](COLLISION.md)
+
+<!-- S47943 b6369029c3300b41 -->
+
+### S47944
+
+**A measured code can give a stronger bound than any triple subcode at the same directions**
+
+Let $`r/k=8317/50000`$, $`G=[I_r\mid A\mid A]`$ over the binary field with $`(k-r)/2`$ integral. There exist such matrices with effective dimension $`r\log_2(3/2)`$ for which [S47942](#s47942) at the directions in COLLISION.md gives a T exponent above $`0.00450248`$ under [S47912](../../ledger/cards/S47912-ATG-quantitative-stability-of-two-crossing-wires.md). Every subcode obeying the triple condition gives less than $`0.00382768`$ in the original formula at the same outer and triangle directions. These are bounds delivered by the formulas on this family, with no upper bound on the true exponent ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0040](../../ledger/cards/S0040-capture-and-approximate-rank.md)).
+
+[Ledger card](../../ledger/cards/S47944-systematic-pairs.md) · [Proof](README.md) · [collision](COLLISION.md)
+
+<!-- S47944 977cb6eba5c8743e -->
+
+## Final estimate
+
+### S47945
+
+**Using all selected marks with a quadratic loss in the band width**
+
+In the matched code of [S47938](#s47938), suppose $`j`$ marks are one on each side, $`T_0=N-j`$ is linear in the code length and $`a`$ left blocks vanish. On a fixed band $`0<l\le25a/T_0\le u<1`$ select $`\lceil\theta a\rceil`$ of those blocks by [S47939](#s47939), with $`0<\theta<1`$. Designate the partners of all $`25\lceil\theta a\rceil`$ marks of these blocks. For a nonnegative summand, its conditional expectation given equality is bounded, up to a polynomial, by the expectation under independent designation with probability $`e=\theta(l+u)/2`$, weighted by
+
+~~~math
+2^{-ra+rD/(25\theta)+\epsilon T_0},\qquad
+ \epsilon=\frac{14427}{10000}
+ \frac{\theta^2(u-l)^2}{8\min_{s\in\{l,u\}}\theta s(1-\theta s)}.
+~~~
+
+Here $`D`$ counts independent designations and $`r`$ is any fixed real number. One may use a finite decreasing list of return fractions terminating at zero with the shortfall multipliers in TILTS.md.
+
+[Ledger card](../../ledger/cards/S47945-exact-designation.md) · [Proof](README.md) · [tilts](TILTS.md)
+
+<!-- S47945 0de27300aa247538 -->
+
+### S47946
+
+**Four cover steps give the fixed-error T lower exponent 0.00868381401**
+
+Under [S47912](../../ledger/cards/S47912-ATG-quantitative-stability-of-two-crossing-wires.md), put $`c=626339482034589597961/72127233632220000000000`$. For every $`n\ge1`$, every nonzero $`n`$-qubit vector $`v`$ and $`0\le\delta<1`$,
+
+~~~math
+\chi(v)\ge2^{cn}\frac{|\langle T^{\otimes n},v\rangle|^2}{\|v\|_2^2},
+ \qquad
+ \chi_\delta(T^{\otimes n})\ge(1-\delta^2)2^{cn}.
+~~~
+
+For fixed $`\delta<1`$ the lower bound $`2^{0.00868381401n}`$ holds at all sufficiently large $`n`$ ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0040](../../ledger/cards/S0040-capture-and-approximate-rank.md)).
+
+[Ledger card](../../ledger/cards/S47946-tilted-return-exponent.md) · [Proof](README.md) · [tilts](TILTS.md)
+
+<!-- S47946 0094101a13992baf -->
