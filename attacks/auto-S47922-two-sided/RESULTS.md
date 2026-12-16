@@ -1,8 +1,8 @@
 # Approximate lower bounds for T powers
 
-[S47961](#s47961) gives the strongest bound here. The proof uses the planar comparison from *Arithmetic tensor geometry*. Earlier cards record the intermediate exponents.
+[S48203](#s48203) gives the strongest bound here. The proof uses the planar comparison from *Arithmetic tensor geometry*. Earlier cards record the intermediate exponents.
 
-[Reconstruction](#reconstruction) · [Code constructions](#code-constructions) · [Matching and return positions](#matching-and-return-positions) · [Counting marked positions](#counting-marked-positions) · [Choosing both lists together](#choosing-both-lists-together) · [Counting the selection steps](#counting-the-selection-steps) · [Choosing neighboring blocks together](#choosing-neighboring-blocks-together)
+[Reconstruction](#reconstruction) · [Code constructions](#code-constructions) · [Matching and return positions](#matching-and-return-positions) · [Counting marked positions](#counting-marked-positions) · [Choosing both lists together](#choosing-both-lists-together) · [Counting the selection steps](#counting-the-selection-steps) · [Choosing neighboring blocks together](#choosing-neighboring-blocks-together) · [Matching 26 marks to 23](#matching-26-marks-to-23)
 
 These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
 
@@ -662,3 +662,33 @@ For each fixed $`0\le\delta<1`$ the approximate rank is at least $`2^{0.00868451
 [Ledger card](../../ledger/cards/S47961-coupled-t-exponent.md) · [Proof](README.md) · [entropy](ENTROPY.md) · [coupling](COUPLING.md)
 
 <!-- S47961 6cac7bdfff78eaad -->
+
+## Matching 26 marks to 23
+
+### S48202
+
+**A 26 and 23 mark split gives an admissible swap rate of 0.16194133**
+
+Use $`23m`$ left blocks of $`\mathrm{RM}(2,7)`$ with 26 marks each and $`26m`$ right blocks with 23 marks each as in SPLIT.md. Take $`X`$ from $`(10619,36794)`$ in the parametrization of [S47936](#s47936) and $`\rho=0.16194133`$. For every sufficiently large $`m`$ the construction yields a triple code of length $`k=5076m`$ and dimension $`\lfloor\rho k\rfloor`$ with a uniform linear saving for the nonidentity signed swap sum in the compatible planar systems at $`X`$. The trace sum $`\sum_{z\ne0}2^{-|z|}`$ is exponentially small in $`k`$.
+
+[Ledger card](../../ledger/cards/S48202-split-swap-code.md) · [Proof](README.md) · [entropy](ENTROPY.md) · [coupling](COUPLING.md) · [split](SPLIT.md)
+
+<!-- S48202 8a0f227da5bcf563 -->
+
+### S48203
+
+**Changing the marked coordinates gives a fixed-error T lower exponent of 0.00868469116**
+
+Under [S47912](../../ledger/cards/S47912-ATG-quantitative-stability-of-two-crossing-wires.md), put $`c=321298221413734557483/36995929413928286500000`$. For each $`n\ge1`$, nonzero $`n`$-qubit vector $`v`$ and $`0\le\delta<1`$,
+
+~~~math
+\chi(v)\ge 2^{cn}\frac{|\langle T^{\otimes n},v\rangle|^2}{\|v\|^2},
+ \qquad
+ \chi_\delta(T^{\otimes n})\ge (1-\delta^2)2^{cn}.
+~~~
+
+For each fixed $`0\le\delta<1`$ the approximate rank is at least $`2^{0.00868469116n}`$ for all sufficiently large $`n`$ ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0040](../../ledger/cards/S0040-capture-and-approximate-rank.md)).
+
+[Ledger card](../../ledger/cards/S48203-split-t-exponent.md) · [Proof](README.md) · [entropy](ENTROPY.md) · [coupling](COUPLING.md) · [split](SPLIT.md)
+
+<!-- S48203 23d3511768f41732 -->

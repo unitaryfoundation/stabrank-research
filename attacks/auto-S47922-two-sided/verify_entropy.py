@@ -19,6 +19,8 @@ RHO = Q(161730835, 10**9)
 L = 8
 LN2 = A(2).log()
 ONE, ZERO = A(1), A(0)
+DL, DR = 25, 24
+VARIANCE = A(8)
 UNIT = 10**9
 DA, DS, DT = A(54) / 1000, A(64) / 1000, A(96) / 1000
 STEPS = [A(13 * i) / 320 for i in range(1, L + 1)]
@@ -101,7 +103,13 @@ def charge(angles, alpha):
         g.append(4 * LN2 * (s - (u * u + v * v).sqrt()) / W)
     d = 4 * (s - u * x - v * y) / W
     require(all(0 < z < d * LN2 for z in g), "gain")
-    return (-lam * LN2).exp(), g, (821 - 5072 * (rat(RHO) + d)) * LN2 / 600
+    return (
+        (-lam * LN2).exp(),
+        g,
+        ((DL + DR) * 29 - DL * DR - (128 * (DL + DR) - 2 * DL * DR) * (rat(RHO) + d))
+        * LN2
+        / (DL * DR),
+    )
 
 
 def terms(prof, D, q):
@@ -129,7 +137,7 @@ def exterior(data, profs, endpoints, j=None, sgn=0, limit=None):
             ell[3 - j] = a * (b.exp() - 1) / r
             offset = a * (-b * s + p[1] - 1 + 1 / r)
     val = ZERO
-    for D, w, v, lam, prof in zip((25, 24), (w1, w2), layers, ell, profs, strict=True):
+    for D, w, v, lam, prof in zip((DL, DR), (w1, w2), layers, ell, profs, strict=True):
         a, b = ONE, ONE
         for z, u, r in zip(dec(v), SMALL, g, strict=True):
             require(0 <= z < 1, "probability")
@@ -166,7 +174,7 @@ def priors(P, Q0, mu, nu, zz):
         a0, d0 = 1 - X0[i], 1 - Y0[i]
         e0 = 1 - X0[i] - Y0[i] + zz * mu[i] * nu[i]
         r = e0 / (a0 * d0)
-        K -= INC * (ln(r) + ln(a0) / 25 + ln(d0) / 24)
+        K -= INC * (ln(r) + ln(a0) / DL + ln(d0) / DR)
         u = [r] + [(1 - zz * b[j] * nu[i] / P[j]) / d0 for j in range(i, L)]
         t = [r] + [(1 - zz * c[j] * mu[i] / Q0[j]) / a0 for j in range(i, L)]
         table = [t] + [
@@ -299,7 +307,7 @@ def finish(data, q, prof, frac=ZERO, orig=ONE):
         (w + tilt * DA).exp(),
         2 * D,
     )
-    require(variance < 8, "variance")
+    require(variance < VARIANCE, "variance")
     return frac, const, slope, curvature, bounds, w, ln(F0), mean
 
 
@@ -358,7 +366,7 @@ def quadratic(end, hcap, params, target, K, data):
     for y in [B, C]:
         add(f * (1 / eps - 1) * (z / (a * c) + abs(gamma) * bound) ** 2 * DA**2 / 2, y)
 
-    for D, b, E, info in zip((25, 24), (a, c), (B, C), data, strict=True):
+    for D, b, E, info in zip((DL, DR), (a, c), (B, C), data, strict=True):
         frac, const, slope, curve, rows, w, lF, m = info
         s = z / b
         lo, hi = b - DA, b + DA
@@ -377,7 +385,7 @@ def quadratic(end, hcap, params, target, K, data):
             E,
         )
         add(
-            (-1 / (hi * (1 - h * hi)) - 2 * k * m + k * k * 8 * (1 - h * lo) / h)
+            (-1 / (hi * (1 - h * hi)) - 2 * k * m + k * k * VARIANCE * (1 - h * lo) / h)
             / (2 * D),
             E,
         )
@@ -448,8 +456,8 @@ def check_row(left, row, profs, coupling=None):
     total = sum(sum(map(abs, r)) for r in J)
     quartic = total * total.exp() / 4
     data = [
-        vertex(25, z / a, Lp, Rp, q, g, U, J, G, quartic, profs[0]),
-        vertex(24, z / c, Rp, Lp, q, g, V, tr(J), tr(G), quartic, profs[1]),
+        vertex(DL, z / a, Lp, Rp, q, g, U, J, G, quartic, profs[0]),
+        vertex(DR, z / c, Rp, Lp, q, g, V, tr(J), tr(G), quartic, profs[1]),
     ]
     return [quadratic(h, ends[0], params, target, K, data) for h in ends]
 

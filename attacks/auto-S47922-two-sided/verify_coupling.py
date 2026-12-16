@@ -135,8 +135,8 @@ def apply(data, prof, q, u, beta, orig):
 
 
 def coupled(a, c, z, Lp, Rp, q, g, U, V, J, G, profs):
-    L0, p = e.prepare(25, z / a, Lp, Rp, g, U, J, G, ZERO)
-    R0, r = e.prepare(24, z / c, Rp, Lp, g, V, tr(J), tr(G), ZERO)
+    L0, p = e.prepare(e.DL, z / a, Lp, Rp, g, U, J, G, ZERO)
+    R0, r = e.prepare(e.DR, z / c, Rp, Lp, g, V, tr(J), tr(G), ZERO)
     X, f, l0 = side(L0, p, LEFT)
     Y, h, r0 = side(R0, r, RIGHT)
     beta, u, v = improve(X, Y, J, f, h)

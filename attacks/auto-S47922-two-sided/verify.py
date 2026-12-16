@@ -415,7 +415,7 @@ FIXED_DIRECTIONS = [
 def fixed_profile(marked=MARKED):
     p = len(marked)
     # The constant monomial complements a word, changing (w,j) to (128-w,p-j).
-    require(len(set(marked))==p and p in (24,25) and min(marked)>=0 and max(marked)<128,"marks")
+    require(len(set(marked))==p and p in (23,24,25,26) and min(marked)>=0 and max(marked)<128,"marks")
     mask = sum(1<<i for i in marked)
     generators = [sum(1<<i for i in range(128) if i&z==z)
                   for z in range(1,128) if z.bit_count()<=2]
@@ -437,7 +437,7 @@ def fixed_profile(marked=MARKED):
     prof = {w:[a[w][j]+a[128-w][p-j] for j in range(p+1)]
             for w in range(129) if any(a[w]) or any(a[128-w])}
     require({w:sum(row) for w,row in prof.items()}==rm27(),"full weights")
-    require(prof[32][:3]==([0,12,178] if p==25 else [0,22,258]), "weight 32 check")
+    require(prof[32][:3]=={23:[0,36,335],24:[0,22,258],25:[0,12,178],26:[0,0,148]}[p], "weight 32 check")
     return prof
 
 
