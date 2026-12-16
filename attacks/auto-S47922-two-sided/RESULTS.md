@@ -1,8 +1,8 @@
 # Approximate lower bounds for T powers
 
-[S47948](#s47948) gives the strongest bound here. The proof uses the planar comparison from *Arithmetic tensor geometry*. Earlier cards record the intermediate exponents.
+[S47952](#s47952) gives the strongest bound here. The proof uses the planar comparison from *Arithmetic tensor geometry*. Earlier cards record the intermediate exponents.
 
-[Reconstruction](#reconstruction) · [Code constructions](#code-constructions) · [Matching and return positions](#matching-and-return-positions) · [Final estimate](#final-estimate)
+[Reconstruction](#reconstruction) · [Code constructions](#code-constructions) · [Matching and return positions](#matching-and-return-positions) · [Counting marked positions](#counting-marked-positions) · [Choosing both lists together](#choosing-both-lists-together)
 
 These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
 
@@ -392,7 +392,7 @@ Let $`r/k=8317/50000`$, $`G=[I_r\mid A\mid A]`$ over the binary field with $`(k-
 
 <!-- S47944 977cb6eba5c8743e -->
 
-## Final estimate
+## Counting marked positions
 
 ### S47945
 
@@ -463,3 +463,72 @@ For each fixed $`0\le\delta<1`$ the lower bound $`2^{0.00868381690n}`$ holds for
 [Ledger card](../../ledger/cards/S47948-biased-return-exponent.md) · [Proof](README.md) · [tilts](TILTS.md) · [matching](MATCHING.md)
 
 <!-- S47948 297a6ca4cbc72520 -->
+
+## Choosing both lists together
+
+### S47949
+
+**A common outer fold can charge word-dependent choices by relative entropy**
+
+In the outer cover of [S47936](#s47936) with relative width $`\alpha>0`$, let $`i`$ specify a pair of lists of blocks to send directly and a profile for the remaining blocks. Let $`Q`$ be a word-independent prior on these choices with nonzero masses at least $`2^{-O(m)}`$. Suppose the number of words is at most exponential in $`m`$ and their possible positive charges $`C_i`$ take only polynomially many values per word. For any word-dependent distribution $`K`$ on valid choices of positive prior mass, one can use the charge
+
+~~~math
+2^{\mathbb E_K \log_2 C_i+\alpha D_2(K\Vert Q)}
+~~~
+
+for that word up to a common polynomial factor, where $`D_2`$ denotes relative entropy in bits. Here a choice must work on every group assigned to it with factor $`C_i`$, before the final fold over choices.
+
+[Ledger card](../../ledger/cards/S47949-joint-cover.md) · [Proof](README.md) · [tilts](TILTS.md) · [average](AVERAGE.md)
+
+<!-- S47949 3e22484682b07008 -->
+
+### S47950
+
+**Two conditional means suffice to count the return positions**
+
+Use the uniform matching of [S47938](#s47938) and the conditional distributions of AVERAGE.md, Section 2. Retain matchings with at most $`\lceil\log m\rceil`$ vertices whose radius-two neighborhood is not a tree. They have probability $`1-o(1)`$. For fixed compatible words, reveal which right marks meet zero left blocks and let $`k`$ count them on each right block. For an edge to a zero right block the two conditional return probabilities are
+
+~~~math
+b_k^0=\mathbb E_{\mathrm{Bin}(k-1,\theta)}\beta_{ks},\qquad
+ b_k^1=\mathbb E_{\mathrm{Bin}(k,\theta)}\beta_{ks},
+~~~
+
+with $`b_0^0=0`$. With the monotonicities in (3), the expected left charge multiplied by the indicator of retention is bounded up to a polynomial by the product of binomial averages in (5) with means per trial (4). The expectation is over the remaining uniform permutations, before conditioning on retention.
+
+[Ledger card](../../ledger/cards/S47950-conditional-returns.md) · [Proof](README.md) · [tilts](TILTS.md) · [average](AVERAGE.md)
+
+<!-- S47950 db5b6c5b049681d1 -->
+
+### S47951
+
+**A two-coordinate correction for the cost of atypical returns**
+
+In the setting of [S47950](#s47950), use the counting polynomials and constants of AVERAGE.md, Sections 4–5, with $`\kappa_i l_i^2>B_i'`$ for both coordinates. The first moment on a joint row is controlled by the two polynomials at the anchor with a multiplier $`\exp(25m\Lambda)`$ up to polynomial factors. In particular the sufficient test for that row is
+
+~~~math
+\frac{L_*^{24}R(t)^{25}e^{25\Lambda}}{(1+t^2)^{600}}<2^{821-5072(\rho+d)} .
+~~~
+
+This test does not require independence between the two empirical means.
+
+[Ledger card](../../ledger/cards/S47951-two-return-means.md) · [Proof](README.md) · [tilts](TILTS.md) · [average](AVERAGE.md)
+
+<!-- S47951 b94a6f985a4e243c -->
+
+### S47952
+
+**Joint selection gives the fixed-error T lower exponent 0.00868412305**
+
+Under [S47912](../../ledger/cards/S47912-ATG-quantitative-stability-of-two-crossing-wires.md), put $`c=3262437233994228721/375678374673900000000`$. For every $`n\ge1`$, nonzero $`n`$-qubit vector $`v`$ and $`0\le\delta<1`$,
+
+~~~math
+\chi(v)\ge 2^{cn}\frac{|\langle T^{\otimes n},v\rangle|^2}{\|v\|^2},
+ \qquad
+ \chi_\delta(T^{\otimes n})\ge (1-\delta^2)2^{cn}.
+~~~
+
+At each fixed $`0\le\delta<1`$, rank is at least $`2^{0.00868412305n}`$ for all sufficiently large $`n`$ ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0040](../../ledger/cards/S0040-capture-and-approximate-rank.md)).
+
+[Ledger card](../../ledger/cards/S47952-joint-return-exponent.md) · [Proof](README.md) · [tilts](TILTS.md) · [average](AVERAGE.md)
+
+<!-- S47952 97ca0bd152cca78b -->
