@@ -496,6 +496,34 @@ def root_above(v, order):
     return r
 
 
+def cover_weights(h,l,i,j,t,x,yx):
+    u,yu = circle_pair(h,l)
+    require(0 < h < l, "positive inner direction")
+    W = 2*(u+yu)
+    lam = 4*(1-yu)/W
+    require(0 < lam < 1, "cover angle")
+    d = 4*(1-u*x-yu*yx)/W
+    A = B = Q(1)
+    p = Q(t,1000)
+    require(0<=p<1, "probability")
+    if p:
+        a,ya = circle_pair(i,j)
+        require(0 < i < j, "positive transport direction")
+        step = W/(8*(a+ya))
+        d += 4*step*(1-x*a-yx*ya)/W
+        s = root_above((u+step*a)**2+(yu+step*ya)**2,2)
+        # Lower g increases the zero-block weight. Round it down
+        # before the Taylor bound to keep denominators modest.
+        g = 412*(1+step-s)/W
+        require(g>0 and g<=103*d, "direct transport gain")
+        h0 = Q(int(4*g*2**42),2**42)
+        pwr = negpow(h0)[1]
+        A = root_above(1/(1-p+p/pwr),4)
+        B = root_above(1/(1-p),4)
+    q = Q(int(negpow(lam)[1]*2**38)+1,2**38)
+    return q, d, A, B
+
+
 def zero_blocks(prof):
     x,yx = circle_pair(103,360)
     b,yb = circle_pair(93,356)
@@ -510,30 +538,7 @@ def zero_blocks(prof):
     count = 0
     for (_,h,l,i,j,t),L,H in zip(COVER,edges,edges[1:]):
         require(L[0]*H[1]<H[0]*L[1], "cover endpoints")
-        u,yu = circle_pair(h,l)
-        require(0 < h < l, "positive inner direction")
-        W = 2*(u+yu)
-        lam = 4*(1-yu)/W
-        require(0 < lam < 1, "cover angle")
-        d = 4*(1-u*x-yu*yx)/W
-        A = B = Q(1)
-        p = Q(t,1000)
-        require(0<=p<1, "probability")
-        if p:
-            a,ya = circle_pair(i,j)
-            require(0 < i < j, "positive transport direction")
-            step = W/(8*(a+ya))
-            d += 4*step*(1-x*a-yx*ya)/W
-            s = root_above((u+step*a)**2+(yu+step*ya)**2,2)
-            # Lower g increases the zero-block weight. Round it down
-            # before the Taylor bound to keep denominators modest.
-            g = 412*(1+step-s)/W
-            require(g>0 and g<=103*d, "direct transport gain")
-            h0 = Q(int(4*g*2**42),2**42)
-            pwr = negpow(h0)[1]
-            A = root_above(1/(1-p+p/pwr),4)
-            B = root_above(1/(1-p),4)
-        q = Q(int(negpow(lam)[1]*2**38)+1,2**38)
+        q,d,A,B = cover_weights(h,l,i,j,t,x,yx)
         J = Q(int(206*(rho+d)*2**46)+1,2**46)
         threshold = Q(int(negpow(J)[0]*2**96),2**96)
         f = [sum(row[j]*q**(w-j)*(B if w else A)
@@ -549,6 +554,72 @@ def zero_blocks(prof):
     print("T, fixed error with zero blocks",c,float(c))
 
 
+
+# Section 13, same units as COVER.
+MIXED_COVER = [
+    (0,38,131,0,1,0), (1458,34,107,0,1,0), (2723,37,103,15,62,505),
+    (3851,12,31,25,101,374), (4918,56,137,21,82,270), (5844,57,134,24,91,194),
+    (6558,47,108,18,67,150), (7090,31,70,3,11,118), (7481,59,132,14,51,100),
+    (7692,57,127,27,98,93), (7790,58,129,8,29,89), (7835,9,20,37,134,88),
+    (7870,41,91,21,76,86), (7921,51,113,31,112,83), (8017,53,117,38,137,76),
+    (8205,31,68,12,43,65),
+]
+
+
+def affine_weight():
+    # Five marks are an affine basis, 0 and the four unit vectors.
+    marked = (0,1,2,4,8)
+    counts = Counter()
+    for word in range(32):
+        truth = [((i&word).bit_count() ^ (word>>4)) & 1 for i in range(16)]
+        counts[sum(truth),sum(truth[i] for i in marked)] += 1
+    require(counts == {(0,0):1, (16,5):1, **{(8,j):comb(5,j) for j in range(1,5)}},
+            "marked affine words")
+
+
+def integer_product(a,b):
+    c = [0]*(len(a)+len(b)-1)
+    for j,x in enumerate(a):
+        for k,y in enumerate(b):
+            c[j+k] += x*y
+    return c
+
+
+def mixture(prof):
+    affine_weight()
+    x,yx = circle_pair(145,504)
+    b,yb = circle_pair(31,118)
+    rho = Q(1612004,10**7)
+    c = ((1-b)*rho/2-2*(1-x*b-yx*yb))/(3*(1+b))
+    require(c>Q(867751,10**8), "rounded mixed rate")
+    edges = [(a,10000) for a,*_ in MIXED_COVER]+[(1,0)]
+    require(edges[0][0]==0, "mixture starts at zero")
+    count = 0
+    for (_,h,l,i,j,t),L,H in zip(MIXED_COVER,edges,edges[1:]):
+        require(L[0]*H[1]<H[0]*L[1], "mixed endpoints")
+        q,d,A,B = cover_weights(h,l,i,j,t,x,yx)
+        # Use unnormalized polynomials with rounded-up coefficients.
+        scale = 2**60
+        f = [int(scale*sum(row[j]*q**(w-j)*(B if w else A)
+                           for w,row in prof.items() if row[j]))+1 for j in range(26)]
+        h = [scale]+[int(scale*comb(5,j)*q**(8-j))+1 for j in range(1,5)]
+        h.append(int(scale*q**11)+1)
+        product = h
+        for _ in range(6):
+            product = integer_product(product,f)
+        lhs = integer_product(product,product)
+        # 358-155 = 203, from twelve 29-bit and two 5-bit distributions.
+        J = Q(int(1258*(rho+d)*2**46)+1,2**46)
+        bound = int(negpow(J)[0]*2**203*scale**14)
+        require(len(lhs)==311 and bound>0, "mixed degree and scale")
+        P = [(bound*comb(155,j//2) if j%2==0 else 0)-v for j,v in enumerate(lhs)]
+        count += certify_positive(pullback(P,L,H))
+    require(c==Q(794797649372329,91592778615000000), "mixed rate fraction")
+    require(len(MIXED_COVER)==16 and count==17, "mixed directions")
+    print("Mixed block cover, pieces",count)
+    print("T, fixed error with mixed blocks",c,float(c))
+
+
 if __name__ == "__main__":
     certificate()
     verify_mixed()
@@ -558,4 +629,5 @@ if __name__ == "__main__":
     prof = fixed_profile()
     fixed_marks(prof)
     zero_blocks(prof)
+    mixture(prof)
     print("PASS")

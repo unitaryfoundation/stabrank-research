@@ -8,14 +8,14 @@ Let $\psi_m$ consist of $m$ copies of $T$ or $m$ copies of CCZ. For every nonzer
 $$
  \chi(v) \ \ge\ 2^{cm}\frac{|\langle\psi_m,v\rangle|^2}{\|v\|_2^2}.
 $$
-Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\le\delta<1$. The exact fractions for T and CCZ appear in Sections 12 and 6, respectively. The following rounded-down constants also work without the prefactor for all sufficiently large $m$ at fixed $\delta$.
+Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\le\delta<1$. The exact fractions for T and CCZ appear in Sections 13 and 6, respectively. The following rounded-down constants also work without the prefactor for all sufficiently large $m$ at fixed $\delta$.
 
 | target | LR | proposed |
 |---|---:|---:|
-| T | 0.003403 | **0.00867617** |
+| T | 0.003403 | **0.00867751** |
 | CCZ | 0.013612 | **0.027226** |
 
-For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.00345230769\ldots$. [Section 12](#12-sending-zero-blocks-directly) gives the strongest fixed-error T estimate. [Section 11](#11-fixing-the-25-marked-positions) gives **0.00866523** without the covering argument. Section 8 gives **0.008523886** using just one inner rectangle for all swaps. Ordinary unpunctured $\mathrm{RM}(2,7)$ already gives **0.008465**. The CCZ argument alone and the four-T conversion in LR give **0.006806** for T, without any Reed–Muller code.
+For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.00345230769\ldots$. [Section 13](#13-one-short-block-for-every-six-long-blocks) gives the strongest fixed-error T estimate. [Section 12](#12-sending-zero-blocks-directly) gives **0.00867617** with one block size. [Section 11](#11-fixing-the-25-marked-positions) gives **0.00866523** without the covering argument. Section 8 gives **0.008523886** using just one inner rectangle for all swaps. Ordinary unpunctured $\mathrm{RM}(2,7)$ already gives **0.008465**. The CCZ argument alone and the four-T conversion in LR give **0.006806** for T, without any Reed–Muller code.
 
 [Section 9](#9-what-changes-when-the-error-decays-exponentially) treats smaller errors separately. It gives $0.0195865$ per T at error $2^{-0.0192m}$, and $0.0587595$ per CCZ at error $2^{-0.0576m}$.
 
@@ -571,6 +571,41 @@ $$
 Consequently every nonzero vector $v$ on $N$ qubits satisfies
 $\chi(v)\ge 2^{cN}|\langle T^{\otimes N},v\rangle|^2/\|v\|^2$. At any fixed error $\delta<1$ the lower bound $2^{0.00867617N}$ holds eventually.
 
+## 13. One short block for every six long blocks
+
+A small fraction of length-16 blocks improves the fixed-error T exponent to **0.00867751**. The extra words available in the short blocks help most when very few marked bits are one. The near equality in (15) at the other end of the range limits how many short blocks we can afford.
+
+Use an even number $m$ of batches. Each batch has six blocks from Section 11 and one copy of $\mathrm{RM}(1,4)$, the 32 affine functions on $\mathbb F_2^4$. On that last block mark the origin and the four unit vectors. A nonconstant affine function has weight 8. Its values on the five marks determine it, so the normalized polynomial for this block is
+$$
+     H(q,t)=2^{-5}\left(1+\sum_{j=1}^4\binom 5j q^{8-j}t^j+q^{11}t^5\right).
+$$
+The product of any three affine functions has degree at most three and has even weight on the 16 points. Both types of blocks therefore satisfy the triple condition and both lift uniquely after deleting the marks.
+
+Match all $N=155m$ marks in one uniform perfect matching, impose equality on its pairs and delete the marks. There are $k=629m$ retained coordinates. The marking variable $t$ counts all marked positions as in Section 10.2. Use the cover from Section 12 only on the $6m$ long blocks. When the cover selects $h$ blocks, $k-103h$ coordinates remain to be folded at the first rectangle, including all short blocks. The covering proof still applies, with $6m$ in the binomial coefficients of Section 12.2. The lower bound on each summand in (14) also holds since $103\cdot6m\le k$.
+
+Write $q=2^{-\lambda}$ and let $\widehat F$ be as in Section 12.3. The weighted moment before matching is now $(\widehat F(q,t)^6 H(q,t))^m$. Accordingly the test for a whole interval is
+$$
+ \frac{2^{155}\widehat F(q,t)^{12}H(q,t)^2}{(1+t^2)^{155}}
+          <2^{-1258(\rho+d)}.                                    \tag{16}
+$$
+Indeed, for each even marked weight $j$, the left side raised to $m/2$, times $N+1$, bounds the expected contribution to the moment before the factor $2^{kd}$. The argument of Section 10.2 then gives a suitable subcode.
+
+Use $X$ and $(b,y_b)$ from the pairs $(145,504)$ and $(31,118)$ respectively in the convention of Section 10.3. Take $\rho=0.1612004$. The rows use exactly the convention of Section 12.4.
+~~~text
+(0,38,131,0,1,0), (1458,34,107,0,1,0), (2723,37,103,15,62,505),
+(3851,12,31,25,101,374), (4918,56,137,21,82,270), (5844,57,134,24,91,194),
+(6558,47,108,18,67,150), (7090,31,70,3,11,118), (7481,59,132,14,51,100),
+(7692,57,127,27,98,93), (7790,58,129,8,29,89), (7835,9,20,37,134,88),
+(7870,41,91,21,76,86), (7921,51,113,31,112,83), (8017,53,117,38,137,76),
+(8205,31,68,12,43,65)
+~~~
+The verifier rounds the unnormalized coefficients of $2^{29}\widehat F$ and $2^5 H$ up to multiples of $2^{-60}$. It rounds the threshold for their squared product down. After clearing denominators the degree-310 comparison certifies all 16 intervals on 17 pieces. The resulting rate in (7) is
+$$
+ c=\frac{794797649372329}{91592778615000000}
+   =0.00867751433454\ldots .
+$$
+Under S47912 this gives $\chi(v)\ge 2^{cn}|\langle T^{\otimes n},v\rangle|^2/\|v\|_2^2$ for every nonzero $v$, by the same averaging as in Section 6.
+
 ## Reproduction
 
 From the research repository root run
@@ -579,10 +614,10 @@ From the research repository root run
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47922-two-sided/verify.py
 ~~~
 
-The verifier enumerates the marked weight distribution in Section 11, checks all three sets of rectangle choices, all finite numerical inequalities, the binary phase calculation on every three-bit fault, a small compressed syndrome example, and the character identity for error Gram matrices. The finite checks do not verify the asymptotic proof or the ATG inputs.
+The verifier enumerates the marked weight distribution in Section 11, checks all four sets of rectangle choices, all finite numerical inequalities, the binary phase calculation on every three-bit fault, a small compressed syndrome example, and the character identity for error Gram matrices. The finite checks do not verify the asymptotic proof or the ATG inputs.
 
 ## Scope and provenance
 
-This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7, S47925 in Section 6, S47926 in Section 8, S47927–S47929 in Section 9, S47930–S47931 in Section 10, S47932 in Section 11 and S47933–S47934 in Section 12. S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
+This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7, S47925 in Section 6, S47926 in Section 8, S47927–S47929 in Section 9, S47930–S47931 in Section 10, S47932 in Section 11, S47933–S47934 in Section 12 and S47935 in Section 13. S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
 
 For comparison I checked [Liu–Zhou on approximate rank](https://hexagonmath.org/pdf/2612.01733v1), [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1), [Labib–Russo](https://arxiv.org/abs/2612.22763) and the ledger through S47921 for fixed-error rank. The exact-rank lower exponent in the [Liu–Zhou appendix](https://arxiv.org/abs/2612.02236) remains stronger at zero error.
