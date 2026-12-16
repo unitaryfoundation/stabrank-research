@@ -1,6 +1,6 @@
 # Capture by triples and by stabilizers on small blocks
 
-Sections 1–5 address arbitrary triples. Sections 6–7 give exponential lower bounds for restricted decompositions of any length. Section 8 proves the sharp capture bound for any two choices per block, including all fifteen single-qubit pairs.
+Sections 1–5 address arbitrary triples. Sections 6–7 give exponential lower bounds for restricted decompositions of any length. Section 8 proves the sharp capture bound for any two choices per block, including all fifteen single-qubit pairs. Section 9 improves all three exponents from Section 7.
 
 **Proposed proof, 15 December 2026.** NORM-BASED. This resolves the three-dimensional case of S41673. Put $F=\cos^2(\pi/8)$. For every three-dimensional span $W$ of stabilizer states and every $n$,
 $$
@@ -435,3 +435,77 @@ Two closure rules extend the conclusion beyond pairs.
 For example, with $s_0=|0^m\rangle$, take letters with linear supports intersecting pairwise only at zero. One may include a letter $(|0^m\rangle+\lambda_x|x\rangle)/\sqrt2$ for every nonzero binary word $x$, for arbitrary individual fourth roots of unity $\lambda_x$. This gives $2^m$ letters, all mutually nonorthogonal. A term in (17) may select any one of them on this block. These constructions can also be iterated by taking tensor products of local representations.
 
 No common entangling Clifford can be inserted in (17) without a further argument, since it could alter the functional on the letters. The general question S41673 is still open.
+
+## 9. An extra projection in the six-outcome bound
+
+A seventh projection improves all three rates in Section 7. It suffices to use the T target itself, or $h$ in the coordinates of that section. On a product input every one-qubit contraction leaves the rest unchanged. On a GHZ factor this contraction can change the relative weights of the two summands. We allow those intermediate states explicitly.
+
+Keep (14) and the individual branch bounds for the six Pauli eigenstates. Also require that contraction with $\langle h|$ leaves a list of total cost at most the original cost, throughout the recursion. The statements about $K$ allow arbitrary unit vectors in the intermediate lists provided the recursion and its empty-state condition hold. With $p$ now the solution of
+$$
+     A+B+F^p=\tfrac52,\qquad A=(4F^2/3)^p,\quad B=2^{-p},            \tag{19}
+$$
+we have
+$$
+     \|P_V T^{\otimes n}\|^2\le F^n K^{1/p},\qquad
+     0.6842295239271<p<0.6842295239272 .                            \tag{20}
+$$
+At fixed Euclidean error the following exponents $r$ give lower bounds $(1-\delta^2)^p 2^{rn}$ on the number of terms.
+
+| Class | Section 7 | With the extra projection |
+| --- | ---: | ---: |
+| Products of arbitrary one-qubit stabilizers | 0.1508437738 | **0.15630997461** |
+| Products of one- and two-qubit stabilizers | 0.01932657 | **0.02479277170** |
+| Products of local-Clifford images of GHZ states | 0.00297489 | **0.00844109079** |
+
+The last two rows allow the partition to change from term to term. All three bounds are unconditional. They still impose restrictions on the stabilizers.
+
+### 9.1 Proof of (20)
+
+Use the induction in Section 7.2. With the same notation, a hypothetical failure also implies $q_h\ge|\langle h|u\rangle|^2=F$ by induction after projecting onto $h$. Since $|0\rangle\langle0|+|+\rangle\langle+|=(1-c)I+2c|h\rangle\langle h|$, we now have
+$$
+                  q_0+q_+\ge 1-c+2cF=\tfrac32,\qquad c=1/\sqrt2.  \tag{21}
+$$
+We show that (16) holds at this larger $p$ under (21).
+
+Use $x,y,v,R,J$ from Section 7.1, and $x'=1-t(c-y)$, $y'=c-y$. The endpoint cases $y=0,c$ are unchanged. In the $Z$ pair, dropping the imaginary parts costs at least $2pv^2$ in the direction of a lower bound. More precisely, since $r_1/(1-q_0)\le1$ and $q_0\ge x^2\ge1/2$,
+$$
+ \sum_{\sigma=0,1}(r_\sigma/q_\sigma)^p
+ \ge (x^2/q_0)^p+(y^2/(1-q_0))^p+2pv^2.
+$$
+The analogous estimate for the $X$ pair and the $Y$ estimate of Section 7.1 allow us to work with just the four real terms and $2R^p$. The real terms in each pair are nondecreasing as functions of $q_0$ or $q_+$ above $x^2$ or $(x')^2$ respectively, as proved in Section 7.1. We may therefore reduce these two probabilities to have sum $3/2$ while keeping them at least $x^2,(x')^2$. Indeed $x^2+(x')^2\le3/2$.
+
+Put $z=|2y/c-1|$. For $1/2\le z\le1$ use the coarser lower bound from Section 7.1. The function $b(y)^p+b(c-y)^p+2R^p$ is concave in $z^2$ by the same coefficient argument, since $1-p>tc(1+p)/(4-tc)$ still holds. It equals three at $z=1$ and is greater than $3.001$ at $z=1/2$. This suffices on that interval.
+
+For $0\le z\le1/2$ set $D=(1-F)/F$, $\nu=2p/(1+p)$ and
+$$
+ g(w)=\tfrac12\big((1+w)^\nu+(1-w)^\nu\big),\qquad S(w)=g(w)^{1+p}.
+$$
+Up to interchange, $x,x'$ are $F(1\pm Dz)$ and $y,y'$ are $(c/2)(1\mp z)$. By Hölder,
+$$
+ \frac{x^{2p}}{q_0^p}+\frac{(x')^{2p}}{q_+^p}
+ \ge \frac{(x^\nu+(x')^\nu)^{1+p}}{(3/2)^p}=2A S(Dz).
+$$
+The same bound for $y,y'$ uses denominators summing to $1/2$, giving $2B S(z)$. Thus half the sum in (16) is at least
+$$
+                A S(Dz)+B S(z)+F^p(1+Dz^2)^p .
+$$
+All nonconstant even coefficients of $(1+w)^\nu$ are negative. Hence on $[0,1/2]$,
+$$
+ g(w)\ge1-\eta w^2,\qquad \eta=4(1-g(1/2))<0.082,\qquad
+ S(w)\ge1-(1+p)\eta w^2 .
+$$
+Also $(1+Dz^2)^p\ge1+0.115 z^2$ by concavity in $z^2$ and the endpoint test. We have
+$$
+   0.115 F^p-(1+p)\eta(AD^2+B)>0.013 .
+$$
+By (19) this proves (16), completing the induction.
+
+### 9.2 The weights still work
+
+A one-qubit stabilizer of weight one gives five nonzero Pauli branches and the extra branch costs at most one. For GHZ factors use the weights $d_m=2-(4/5)^{m-1}$ from Section 7. In addition, allow intermediate factors of the form
+$$
+    \alpha |u_1\cdots u_m\rangle+\beta |u_1^\perp\cdots u_m^\perp\rangle
+$$
+in local Pauli bases with arbitrary normalized coefficients, at cost $d_{m+1}$. Products use the product of the costs. On such a generalized factor of size $m\ge2$, the two basis outcomes leave products of cost at most one. The four other Pauli outcomes leave factors of cost at most $d_m$. For $m=1$ all six outcomes cost at most one. So (14) follows from $5d_{m+1}=2+4d_m$. For the original local-Clifford GHZ factors the four other outcomes are again local-Clifford GHZ factors, as in Section 7. The new projection onto $h$ leaves at most a generalized factor of size $m-1$, costing $d_m$ for either type of parent. The one-site case leaves a scalar.
+
+The worst cost per qubit is $d_3^{1/3}$, and in a matching it is $d_2^{1/2}$. Subtract the binary logarithm of the respective cost from $p\log_2(1/F)$ for the table. A two-qubit stabilizer is either a product or a local-Clifford image of a Bell state. This follows by choosing two independent generators, which in the entangled case anticommute locally on both qubits and can be sent to $XX,ZZ$ by single-qubit Cliffords.

@@ -93,7 +93,7 @@ def check_two_top():
 def log_bounds(x):
     # ln x = 2 atanh((x-1)/(x+1)), round outwards to keep fractions small.
     u = (x - 1)/(x + 1)
-    check(abs(u) <= Q(3, 5), "log series domain")
+    check(abs(u) <= Q(7, 10), "log series domain")
     u2, term, total = u*u, u, Q(0)
     for j in range(60):
         total += 2*term/(2*j+1)
@@ -156,10 +156,43 @@ def block_bounds():
     print("Product, matching and GHZ inequalities passed")
 
 
+def seventh():
+    c = Q(70710678118654752440, 10**20)
+    u = c+Q(1,10**20)
+    check(c*c < Q(1,2) < u*u,"seventh projection c")
+    F,G = (1+c)/2,(1+u)/2
+    p,P = Q("0.6842295239271"),Q("0.6842295239272")
+    def root(y,j,k):
+        return sum(power_bounds(x,j)[k] for x in (4*y*y/3,Q(1,2),y))
+    check(root(F,p,0)>Q(5,2)>root(G,P,1),"root in (19)")
+    check(1-P>(1-c)/(3+c)*(1+P),"coefficient condition")
+    def bb(x):
+        t = 2*u-1
+        return x/(2*t-t*t*x)
+    end = sum(power_bounds(bb(j*c/4),P)[0] for j in (1,3))
+    end += 2*power_bounds((1+3*F)/4,P)[0]
+    check(end>Q("3.001"),"far endpoint")
+    d,D = (1-G)/G,(1-F)/F
+    a,b = 2*p/(1+p),2*P/(1+P)
+    h = (power_bounds(Q(1,2),b)[0]+power_bounds(Q(3,2),a)[0])/2
+    check(4*(1-h)<Q(".082"),"eta")
+    check(4*(power_bounds(1+d/4,p)[0]-1)>Q(".115"),"chord")
+    A,B = power_bounds(4*G*G/3,p)[1],power_bounds(Q(1,2),p)[1]
+    excess = Q(".115")*power_bounds(F,P)[0]-(1+P)*Q(".082")*(A*D*D+B)
+    check(excess>Q(".013"),"near-center coefficient")
+    rate = -p*log_bounds(G)[1]/log_bounds(Q(2))[1]
+    check(rate>Q("0.15630997461"),"new product")
+    for m,r in [(2,"0.02479277170"),(3,"0.00844109079")]:
+        penalty = log_bounds(2-Q(4,5)**(m-1))[1]/(m*log_bounds(Q(2))[0])
+        check(rate-penalty>Q(r),"new restricted rate")
+    print("Extra projection verified, product rate above",float(rate)-1.e-13)
+
+
 if __name__ == "__main__":
     constants()
     phase_cases()
     quadratic_averages()
     check_two_top()
     block_bounds()
+    seventh()
     print("PASS")
