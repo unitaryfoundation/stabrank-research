@@ -1,4 +1,4 @@
-"""Check Sections 20 and 21 from the word tables, using only integers and rationals."""
+"""Check Sections 20 to 22 from the word tables, using only integers and rationals."""
 from collections import Counter
 from fractions import Fraction as Q
 import json
@@ -110,7 +110,7 @@ def ints(x):
     return type(x) is int or type(x) is list and all(ints(y) for y in x)
 
 
-def capped(price):
+def capped(price, low="0.3945672618478", high="0.3945672618480"):
     # Directions on the first (23-site) path depend only on the second word.
     total = sum(n[w] for w in n if base.kind(base.rule32(25, w)) == 2)
     check(total == 171370725760, "general first-path directions")
@@ -131,12 +131,78 @@ def capped(price):
             lo = mid
     ll, lh = base.ln(Q(2))
     a, b = base.ln(lo)[0]/lh, base.ln(hi)[1]/ll
-    check(Q(3945672618478, 10**13) < a < b < Q(3945672618480, 10**13),
+    check(Q(low) < a < b < Q(high),
           "capped bound")
-    print(marked, "fixed-end terms, exponent below 0.394567261848")
+    print(marked, "fixed-end terms, exponent below", high)
+
+
+def flag_test():
+    # Pivots are the last nonzero coordinates. List all 256 profiles,
+    # counting reduced bases with a given profile by their free bits.
+    flag = [0, 3, 3, 3, 2, 2, 1, 0, 0]
+    F = [0, 0, 2, 5, 4, 4, 5, 4]
+    T = [0, 0, 39, 165, 165, 165, 165, 165]
+
+    def profiles(L):
+        rows = Counter()
+        for I in range(256):
+            piv = [b for b in range(8) if I >> b & 1]
+            dim = len(piv)
+            c = 1 << sum(b-j for j, b in enumerate(piv))
+            size = sum(L[b] << j for j, b in enumerate(piv))
+            k = next(i for i, a in enumerate(flag)
+                     if dim <= i+a and I % (1 << a) == (1 << a)-1)
+            rows[k, size] += c
+        check(sum(rows.values()) == 417199, "all subspaces")
+        return rows
+
+    log2lo = base.ln(Q(2))[0]
+
+    def exp_lo(x):
+        check(0 <= x < 24, "range for positive series")
+        # Terms of exp(x) through order 96, rounded down at each step.
+        unit = 1 << 104
+        term = total = unit
+        for j in range(1, 97):
+            term = term*x.numerator // (j*x.denominator)
+            total += term
+        return Q(total, unit)
+
+    def passes(C, b, L, n0, alpha, r):
+        N = sum(v << i for i, v in enumerate(L))
+        check(N == n0, "batch size")
+        # Round each summand up on a dyadic grid.
+        unit = 1 << 88
+        z = sum(1+int(c*unit*r**k / exp_lo((C-b)*(N-size)*log2lo))
+                for (k, size), c in profiles(L).items())
+        x = N*alpha*base.ln(1/r)[1]
+        check(0 < x < 6, "extrapolation parameter")
+        # Truncating exp(x) after term 64 leaves less than one last term.
+        t = s = Q(1)
+        for j in range(1, 65):
+            t *= x/j
+            s += t
+        check(z*(s+t) < unit, "strict improvement at a flag")
+
+    for C, a, w, f, r, t, v in (
+            map(Q, (".39521166", ".15768985", ".85413", ".00673262",
+                    ".504757", "0", "0")),
+            map(Q, (".39513749", ".15736939", ".849446", ".006710022",
+                    ".502124", ".000175294", ".502114"))):
+        check(6*a+8*f+12*t > 1, "total multiplicity")
+        check(base.ln(1+2*w)[1]/4+a*base.ln(1/w)[1] < C*log2lo, "axis")
+        passes(C, Q(".37330655"), F, 1072, f, r)
+        if t:
+            passes(C, Q(".394567261848"), T, 41076, t, v)
+        print("Symmetric bound via flags", float(C))
+
+    q1 = Q("1.31506809")
+    check(Q(".39513749")*base.ln(Q(2))[1] < base.ln(q1)[0], "new price")
+    return q1
 
 
 def verify():
+    global q
     data = json.loads(Path(__file__).with_name("nested.json").read_text())
     check(ints(data), "integer data")
     states, full = starting_point()
@@ -150,6 +216,13 @@ def verify():
     check(base.ln(upper/2**75)[1] < (192*c-75)*base.ln(Q(2))[0],
           "upper exponent")
     capped(upper)
+    q = flag_test()
+    states, full = starting_point()
+    ticks = pairs(data, m, states)
+    upper = full - Q(ticks*3**48, TICKS)
+    print("Savings with the new control price", ticks)
+    check(ticks == 2330740711, "flag savings")
+    capped(upper, "0.3945672486258", "0.3945672486259")
     print("PASS")
 
 
