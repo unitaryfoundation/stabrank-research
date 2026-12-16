@@ -1,8 +1,8 @@
 # Exact upper bounds for T powers and symmetric states
 
-[S48139](#s48139) gives the strongest bound on T powers here. The earlier estimates show which savings enter the final calculation.
+[S48142](#s48142) gives the strongest bound on T powers here. The earlier estimates show which savings enter the final calculation.
 
-[Magic cats](#magic-cats) · [Symmetric qubit states](#symmetric-qubit-states) · [Face states and repeated controls](#face-states-and-repeated-controls) · [Product inequalities](#product-inequalities) · [Projecting both endpoints](#projecting-both-endpoints) · [Corrections after fixing a prefix](#corrections-after-fixing-a-prefix) · [Changing the control coefficients](#changing-the-control-coefficients) · [Using the opposite word to choose a correction](#using-the-opposite-word-to-choose-a-correction) · [Grouping completions at the last site](#grouping-completions-at-the-last-site)
+[Magic cats](#magic-cats) · [Symmetric qubit states](#symmetric-qubit-states) · [Face states and repeated controls](#face-states-and-repeated-controls) · [Product inequalities](#product-inequalities) · [Projecting both endpoints](#projecting-both-endpoints) · [Corrections after fixing a prefix](#corrections-after-fixing-a-prefix) · [Changing the control coefficients](#changing-the-control-coefficients) · [Using the opposite word to choose a correction](#using-the-opposite-word-to-choose-a-correction) · [Grouping completions at the last site](#grouping-completions-at-the-last-site) · [Counting the surviving words in triples](#counting-the-surviving-words-in-triples)
 
 These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
 
@@ -710,3 +710,35 @@ The exact complex stabilizer rank exponent of $`T^{\otimes n}`$ satisfies $`c_T<
 [Ledger card](../../ledger/cards/S48139-last-letter-exact.md) · [last](LAST.md)
 
 <!-- S48139 7c70a03301a3a8ea -->
+
+## Counting the surviving words in triples
+
+### S48140
+
+**Price the surviving terms of a last-site power in triples**
+
+In the normalization of [S48137](#s48137), every triple of nonzero real coefficients has price at most $`3(1-304691/10^9)`$. For the ratio $`(2,1,3)`$ the price is at most $`3(1-520467/10^9)`$. The 635 estimates in offsets.json hold in the same normalization.
+
+[Ledger card](../../ledger/cards/S48140-three-counts.md) · [offsets](OFFSETS.md)
+
+<!-- S48140 b48043b407cc9496 -->
+
+### S48141
+
+**A final A permits grouping at the preceding site**
+
+Suppose the last site on a projected path is $`A`$. The normalized price of three completions that vary at the preceding site is bounded by the same single-site estimate as in [S48140](#s48140), using the three coefficients at that site.
+
+[Ledger card](../../ledger/cards/S48141-last-a.md) · [offsets](OFFSETS.md)
+
+<!-- S48141 2a2581816d50dc9c -->
+
+### S48142
+
+**Grouping the surviving words gives an exact T exponent below 0.394553781424**
+
+The exact complex stabilizer rank exponent of $`T^{\otimes n}`$ satisfies $`c_T<0.394553781424`$.
+
+[Ledger card](../../ledger/cards/S48142-remaining-exact.md) · [offsets](OFFSETS.md)
+
+<!-- S48142 0d9096ce640a79a9 -->

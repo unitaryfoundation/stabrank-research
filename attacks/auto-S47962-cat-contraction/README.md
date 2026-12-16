@@ -1,6 +1,6 @@
 # A smaller exact upper bound from a magic cat decomposition
 
-**Proposed proof, 15–16 December 2026.** **$c_T<0.394553997863$ and $c_{\rm sym}<0.39513629$** follow from the two identities in Section 1 and Sections 8–25 and 27–34, including the [common price argument](PRICES.md), the [product of two savings](QUADRATIC.md), the [two projections](OPEN.md), the [prefix corrections](PREFIX.md), the [change of control coefficients](BALANCE.md), the [44 masks](MASKS23.md), the [choice of correction on each word](CROSS.md) and the [grouping at the last site](LAST.md). Sections 16.1 and 19.1 prove **$c_F\le(\log_2 3945)/32<0.37330655$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
+**Proposed proof, 15–16 December 2026.** **$c_T<0.394553781424$ and $c_{\rm sym}<0.39513629$** follow from the two identities in Section 1 and Sections 8–25 and 27–35, including the [common price argument](PRICES.md), the [product of two savings](QUADRATIC.md), the [two projections](OPEN.md), the [prefix corrections](PREFIX.md), the [change of control coefficients](BALANCE.md), the [44 masks](MASKS23.md), the [choice of correction on each word](CROSS.md), the [grouping at the last site](LAST.md) and the [second count of surviving words](OFFSETS.md). Sections 16.1 and 19.1 prove **$c_F\le(\log_2 3945)/32<0.37330655$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
 
 The construction uses the six-qubit decomposition of [Qassim, Pashayan and Gosset](https://arxiv.org/abs/2106.07740) (QPG). It saves 682,417,152 terms out of $3^{27}$ in their expansion of the magic cat on 110 qubits. In particular,
 ~~~math
@@ -1496,4 +1496,12 @@ Fix every letter except the last. If all three completions survive, their coeffi
 
 ~~~sh
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47962-cat-contraction/verify_last.py
+~~~
+
+## 35. A second count on the surviving words
+
+Three different counts of the letters can sometimes be cancelled by one correction. For the ratio $(2,1,3)$ the three points all satisfy $X+Y/2=1$. After making the correction, group the remaining terms into triples again. [OFFSETS.md](OFFSETS.md) gives the example, accounts for the earlier masks and proves **$c_T<0.394553781424$**. It also shows how to move the projection back one site when the last letter is $A$.
+
+~~~sh
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47962-cat-contraction/verify_offsets.py
 ~~~

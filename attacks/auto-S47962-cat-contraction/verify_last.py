@@ -290,6 +290,7 @@ def verify():
     print("Total", price)
     print("Exact T exponent below 0.394553997863")
     print("PASS")
+    return data, prefixes
 
 
 if __name__ == "__main__":
