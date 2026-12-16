@@ -1465,8 +1465,54 @@ GROUPS = [
 ]
 
 
-def across_copies(revised=False, face=False, grouped=False):
-    q = Q(13153747 if face else 13154461 if revised else 13160741,10**7)
+def span_groups():
+    # Count ordered bases and divide by the number of bases per space.
+    counts = []
+    for d in range(8):
+        a = prod(128-2**i for i in range(d))
+        b = prod(2**d-2**i for i in range(d))
+        quotient,rem = divmod(a,b)
+        check(not rem, "subspace count")
+        counts.append(quotient)
+    check(counts==[1,127,2667,11811,11811,2667,127,1], "Gaussian binomials")
+
+    def decay(s):
+        # Upper bound for 2^(-s). Underestimate the exponential denominator.
+        x = s*ln(Q(2))[0]
+        k = int(x)
+        t = x/(k+1)
+        a = term = Q(1)
+        for i in range(1,20):
+            term *= t/i
+            a += term
+        return Q(int(2**64/a**(k+1))+1,2**64)
+
+    def check_flat(C,alpha,L,r,b):
+        # For r^(127 L alpha) one needs a lower bound.
+        x = 127*L*alpha*ln(1/r)[1]
+        check(0<x<4, "exponent for Taylor test")
+        total = term = Q(1)
+        for i in range(1,41):
+            term *= x/i
+            total += term
+        upper = total+term/8  # ratio <= 4/41 throughout this tail
+        z = sum(N*r**d*decay((C-b)*L*(128-2**d)) for d,N in enumerate(counts))
+        check(z*upper<1, "subspace price strictly below threshold")
+
+    for C,a,w,f,t in [
+            (Q(".3953141"),Q(".1581516"),Q(".861"),Q(".00638636"),0),
+            (Q(".3952347"),Q(".1577916"),Q(".8556"),Q(".0063675"),Q(".0001926"))]:
+        check(6*a+8*f+12*t>1, "subspace coverage")
+        check(ln(1+2*w)[1]/4+a*ln(1/w)[1] < C*ln(Q(2))[0], "axis coefficients")
+        check_flat(C,f,8,Q(".617"),Q(".37358"))
+        if t:
+            check_flat(C,t,259,Q(".616"),Q(".3945807"))
+    check(Q(".3952347")*ln(Q(2))[1] < ln(Q("1.3151567"))[0], "new price")
+    print("Grouping by subspaces, symmetric exponent below 0.3952347")
+
+
+def across_copies(revised=False, face=False, grouped=False, planes=False):
+    q = Q(13151567 if planes else 13153747 if face else 13154461 if revised else 13160741,10**7)
     if not revised:
         check(q**4 > 3, "control bound")
     price = (0,1,q)
@@ -1530,11 +1576,11 @@ def across_copies(revised=False, face=False, grouped=False):
         check(len(GROUPS) == 44 and len(used) == 46, "group sizes")
         check(sum(used.values()) == 39858604466 and
               all(used[z] <= m[z] for z in used), "enough distinct words")
-        check(sum(rounded) == (2158669261 if face else 2158267677), "group savings")
+        check(sum(rounded) == (2158781101 if planes else 2158669261 if face else 2158267677), "group savings")
         print("Saved in units of 3^48/10^12", sum(rounded))
         ceiling = base - Q(sum(rounded)*3**48,10**12)
         print("T exponent with 44 pairs for display only", log2(ceiling)/192)
-        check(ln(ceiling/2**75)[1] < (192*Q(394580563 if face else 394580694,10**9)-75)*ln(Q(2))[0],
+        check(ln(ceiling/2**75)[1] < (192*Q(394580523 if planes else 394580563 if face else 394580694,10**9)-75)*ln(Q(2))[0],
               "T exponent with 44 pairs")
         return
 
@@ -1604,4 +1650,6 @@ if __name__ == "__main__":
     across_copies(True, True)
     across_copies(False, False, True)
     across_copies(True, True, True)
+    span_groups()
+    across_copies(True,True,True,True)
     print("PASS")

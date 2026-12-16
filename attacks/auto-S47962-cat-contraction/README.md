@@ -1,6 +1,6 @@
 # A smaller exact upper bound from a magic cat decomposition
 
-**Proposed proof, 15 December 2026.** **$c_T<0.394580563$ and $c_{\rm sym}<0.3954738$** follow from the two identities in Section 1 and Sections 8–17. Section 16.1 proves **$c_F\le(\log_2 63)/16<0.37358$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
+**Proposed proof, 15 December 2026.** **$c_T<0.394580523$ and $c_{\rm sym}<0.3952347$** follow from the two identities in Section 1 and Sections 8–18. Section 16.1 proves **$c_F\le(\log_2 63)/16<0.37358$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
 
 The construction uses the six-qubit decomposition of [Qassim, Pashayan and Gosset](https://arxiv.org/abs/2106.07740) (QPG). It saves 682,417,152 terms out of $3^{27}$ in their expansion of the magic cat on 110 qubits. In particular,
 $$
@@ -922,3 +922,61 @@ The factor $2^{44}$ in Section 14.1 is independent of the length. No rounding of
 For a shorter proof, start with $q=13160741/10^7$ from Section 13.1. The **same groups** give a total of 2,158,267,677 units and $c_T<0.394580694$, without any use of Sections 15 and 16. This is already strong enough to use directly as input to the second row of Section 16.2. Thus only the bound on the face state in Section 16.1 and one interpolation are needed for the last step.
 
 To find the groups, we generated candidate pairs as in Section 14.2. Once the two changes of a candidate are fixed, introduce a variable $h\ge0$ for the cost matched on each side. Each endpoint uses $h/a$ or $h/b$ words. Maximize the sum of $h(1-J/(ab))$ subject to the word budgets, then round down the counts and recheck. Only the resulting integer table enters the proof.
+
+## 18. Grouping the Taylor coefficients by linear span
+
+We obtain
+$$
+                c_{\rm sym}<0.3952347,\qquad c_T<0.394580523.
+$$
+The change from Section 15 is in the count at the face and T lines. The new count at the face lines alone, with the six stabilizer lines, gives $c_{\rm sym}<0.3953141$.
+
+### 18.1. The counting lemma
+
+Keep the notation of Section 15. Let $v$ be a qubit state with $c_v\le b<C$. Fix $L\ge1$, $0<r<1$, $0<\alpha<1$. For $0\le d\le7$ let $N_d$ be the number of $d$-dimensional linear subspaces of $\mathbb F_2^7$. Counting ordered bases gives
+$$
+ N_d=\prod_{j=0}^{d-1}\frac{128-2^j}{2^d-2^j},
+ \qquad (N_0,\ldots,N_7)=(1,127,2667,11811,11811,2667,127,1).
+$$
+If $c=c_{\rm sym}\ge C$, the first $\lfloor\alpha n\rfloor+1$ Taylor coefficients at $v$ have spanning exponent strictly less than $c$ whenever
+$$
+ \sum_{d=0}^7 N_d r^d 2^{-(C-b)L(128-2^d)}
+                  < r^{127 L\alpha}.                              \tag{20}
+$$
+
+Partition the qubits into batches of $127L$, leaving a bounded remainder. Within a batch give each nonzero $x\in\mathbb F_2^7$ one block of $L$ qubits. Write $u=v+sw$. For each subspace $P$ let $A_P$ put $u^{\otimes L}$ on the nonzero indices of $P$ and $v^{\otimes L}$ on the rest. Define $B_P$ by
+$$
+                         A_P=\sum_{Q\le P} B_Q .
+$$
+In detail, expand $u^{\otimes L}=v^{\otimes L}+(u^{\otimes L}-v^{\otimes L})$ on each block. Put into $B_Q$ the terms in which the indices carrying differences have linear span exactly $Q$. Every such term has at least $\dim Q$ differences. Hence $B_Q$ is divisible by $s^{\dim Q}$. Also, by subtraction in increasing dimension, $B_Q$ is a linear combination of the $A_P$ with $P\le Q$.
+
+In the product of the batches, expand each $A_{\mathbb F_2^7}$ as a sum of $B_Q$. Drop terms with total dimension greater than $\lfloor\alpha n\rfloor$, then re-expand the rest in the $A_P$. The total dimension can only decrease. Count each tuple of subspaces $(P_1,\ldots,P_l)$ just once. Its product is, up to permutation, $u^{\otimes p}\otimes v^{\otimes(n-p)}$, including the remainder among the $p$ qubits, where
+$$
+                    n-p=L\sum_{i=1}^l(128-2^{\dim P_i}).
+$$
+As in Section 15.3, one set of at most $K_\epsilon 2^{(c+\epsilon)n-(C-b)(n-p)}$ stabilizers spans all its coefficients. The constant $K_\epsilon$ is independent of the tuple. In particular there is only **one** symmetric spanning cost on the union of active blocks.
+
+Sum over tuples using $1\le r^{\sum_i\dim P_i-\alpha n}$ on the surviving terms. The total cost is at most
+$$
+ K_\epsilon 2^{(c+\epsilon)n} r^{-\alpha n}
+        \left(\sum_{d=0}^7 N_d r^d 2^{-(C-b)L(128-2^d)}\right)^l.
+$$
+Now $l/n\to1/(127L)$. By (20) a sufficiently small positive $\epsilon$ gives a strict saving in the exponent. This proves the lemma.
+
+### 18.2. Parameters
+
+In each row use (18) at stabilizer lines and (20) at the other lines. Take $b_F=0.37358$ from Section 16.1. For the last row take $b_T=0.3945807$ from Section 17 with the original control price.
+
+| $C$ | Stabilizer $(\alpha,r)$ | Face $(\alpha,L,r)$ | T $(\alpha,L,r)$ |
+| ---: | ---: | ---: | ---: |
+| 0.3953141 | $(0.1581516,0.861)$ | $(0.00638636,8,0.617)$ | omitted |
+| 0.3952347 | $(0.1577916,0.8556)$ | $(0.0063675,8,0.617)$ | $(0.0001926,259,0.616)$ |
+
+With the multiplicities $6,8,12$ the fractions sum to $1.00000048$ and $1.0000008$, respectively. If $c\ge C$, all the coefficient spaces in that row have exponent strictly below $c$ and together span the entire symmetric subspace by (17). This contradicts the definition of $c$.
+
+We may therefore use $q=13151567/10^7>2^{0.3952347}$ in Section 17. The same 44 pairs now give savings of 2,158,781,101 units, rounding down as before. With
+$$
+ B_{18}=62100497942464676189443+1540529742949037530176q
+             -2158781101\cdot3^{48}/10^{12}
+$$
+this gives $c_T\le\log_2(B_{18})/192=0.39458052239529\ldots <0.394580523$.
