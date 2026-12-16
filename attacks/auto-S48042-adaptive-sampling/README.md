@@ -9,7 +9,7 @@
  &\sigma=0.134307035\ldots,\qquad \gamma=0.188582033\ldots .
 \end{aligned}
 ~~~
-The [basis construction](BASIS.md) proves this form by removing many short words with the last parity check. Sections 1–4 below give the simpler saving with $n^{-0.270472655\ldots}$ in place of $n^\gamma$. The leading exponent remains $\kappa$. The new term measures the number of summands saved relative to independent sampling followed by rescaling. This is an unconditional bound on rank. No running-time guarantee is claimed.
+The [basis construction](BASIS.md) proves this form by removing many short words with the last parity check. A [biased parity check](RADIAL.md) increases the asymptotic number of terms saved by at least **32%** over the optimized basis estimate at the same list size. At error $1/2$ it gives existence bounds through 256 copies. Sections 1–4 below give the simpler saving with $n^{-0.270472655\ldots}$ in place of $n^\gamma$. The leading exponent remains $\kappa$. The new term measures the number of summands saved relative to independent sampling followed by rescaling. This is an unconditional bound on rank. No running-time guarantee is claimed.
 
 There is also a converse for the specific products used here. Let $R_n(\delta)$ count the fewest products of $|+\rangle$ and $|+i\rangle$ whose complex span contains an approximant at error $\delta$. Even for arbitrary complex coefficients,
 ~~~math
@@ -222,7 +222,7 @@ The adaptive estimate applies too. Sort the $2^n-1$ numbers $|y_z|^2$ in nonincr
 
 The starting points are the random subspaces of [Bravyi and Gosset](https://arxiv.org/abs/1601.07601), the extent upper bound of [Bravyi et al.](https://arxiv.org/abs/1808.00128), and S41670. Correlated sampling also appears in [Kocia and Tulloch](https://arxiv.org/abs/2202.01233). The quantity studied here is the Euclidean error of a single vector after optimal rescaling. An algorithm estimating outcome probabilities from an ensemble has a different error criterion.
 
-S48043 proves (2)–(5), S48044 gives the exponential additive saving, S48045 gives the converse (6)–(8), and S48046 records the finite examples. S48047 extends the sampling argument to all stabilizer spans. S48048 and S48049 improve the restricted converse with a family of matrices. S48050–S48052 improve the weighted construction and the finite estimates in [BASIS.md](BASIS.md). S48053 gives the weighted lists through 80 copies. S48054–S48055 improve the restricted converse with a finite family of binomial matrices. S48056 reduces the lengths at 35, 45 and 60 copies. S48057 gives the rule for extending a partially prescribed matrix, and S48058 gives the explicit lists through 150 copies. S48042 asks for the growth rate of the saving and remains open between the two exponents. This does not settle the unrestricted question S41673.
+S48043 proves (2)–(5), S48044 gives the exponential additive saving, S48045 gives the converse (6)–(8), and S48046 records the finite examples. S48047 extends the sampling argument to all stabilizer spans. S48048 and S48049 improve the restricted converse with a family of matrices. S48050–S48052 improve the weighted construction and the finite estimates in [BASIS.md](BASIS.md). S48053 gives the weighted lists through 80 copies. S48054–S48055 improve the restricted converse with a finite family of binomial matrices. S48056 reduces the lengths at 35, 45 and 60 copies. S48057 gives the rule for extending a partially prescribed matrix, and S48058 gives the explicit lists through 150 copies. S48059–S48063 give the optimized comparison with the earlier estimate and the larger finite bounds in [RADIAL.md](RADIAL.md). S48042 asks for the growth rate of the saving and remains open between the two exponents. This does not settle the unrestricted question S41673.
 
 Run from the root of the research repository. The programs use the Python standard library. The large examples use a C++20 helper by default. Pass `--python` to `verify_long.py` to run without the helper.
 
@@ -231,6 +231,8 @@ python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S48042-adaptive
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S48042-adaptive-sampling/verify_balls.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S48042-adaptive-sampling/verify_basis.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S48042-adaptive-sampling/verify_binomial.py
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S48042-adaptive-sampling/verify_radial_rate.py
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S48042-adaptive-sampling/verify_radial.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S48042-adaptive-sampling/verify_long.py
 ~~~
 

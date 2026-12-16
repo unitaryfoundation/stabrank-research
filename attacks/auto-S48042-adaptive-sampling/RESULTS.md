@@ -1,8 +1,8 @@
 # Approximate upper bounds for T powers
 
-[S48051](#s48051) gives the asymptotic saving and [S48058](#s48058) gives the largest explicit examples. The lower bounds in [S48045](#s48045) and [S48055](#s48055) apply to products with factors $|+\rangle$ or $|+i\rangle$.
+[S48051](#s48051) gives the asymptotic saving and [S48058](#s48058) gives the largest explicit examples. [S48062](#s48062) increases the asymptotic saving by at least 32% over the optimized basis estimate. [S48063](#s48063) gives existence bounds at 180, 200 and 256 copies. The lower bounds in [S48045](#s48045) and [S48055](#s48055) apply to products with factors $|+\rangle$ or $|+i\rangle$.
 
-[Independent sampling and its limits](#independent-sampling-and-its-limits) · [Hamming balls](#hamming-balls) · [Choosing the last check](#choosing-the-last-check) · [Bounds on savings](#bounds-on-savings) · [Explicit examples](#explicit-examples)
+[Independent sampling and its limits](#independent-sampling-and-its-limits) · [Hamming balls](#hamming-balls) · [Choosing the last check](#choosing-the-last-check) · [Bounds on savings](#bounds-on-savings) · [Explicit examples](#explicit-examples) · [Biasing the last parity check](#biasing-the-last-parity-check)
 
 These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
 
@@ -263,3 +263,86 @@ At Euclidean error $`1/2`$ the unrestricted approximate rank of $`T^{\otimes n}`
 [Ledger card](../../ledger/cards/S48058-large-binary-lists.md) · [Proof](README.md) · [long](LONG.md)
 
 <!-- S48058 d5d41608520a0b09 -->
+
+## Biasing the last parity check
+
+### S48059
+
+**The best full-list saving from the even-sum estimate on a basis**
+
+Take $`t=3-2\sqrt2`$, $`\xi=1+t`$, $`w(x)=t^{|x|}`$ for $`x\ne0`$ and $`w(0)=0`$. Let $`L=2^r=\Theta(\xi^n)`$, $`p=2/L`$, $`h_2(u)=\log_2\xi`$ with $`0<u<1/2`$, and $`B=\ln(2/\xi)+u\ln t`$. Define
+
+~~~math
+H_n=\max\left\{\sum_{x\ne0}a_x w(x):0\le a_x\le1,\quad p\sum a_x\le Bn\right\}.
+~~~
+
+The supremum over proposal probabilities of the certificate $`\sum a_x w(x)-(D_1+D_2)/p`$ with $`D_1`$ as in [S48050](#s48050) and $`0\le D_2\le D_1`$ is $`(1+o(1))H_n`$.
+
+[Ledger card](../../ledger/cards/S48059-basis-optimum.md) · [radial](RADIAL.md) · [basis](BASIS.md)
+
+<!-- S48059 def5795a95335b5d -->
+
+### S48060
+
+**A square of sign monomials bounds the gain from a last parity check**
+
+Let $`K`$ be a binary subspace with nonnegative weights $`w`$ vanishing at zero. Label positions by distinct nonzero words of $`K`$ and allow additional dummy positions. Take nonnegative coefficients $`v(S)`$ indexed by subsets of the positions, with $`\sum_S v(S)^2\le1`$. Assume that between any two indices with positive coefficients the real words in the symmetric difference are independent. For a set $`D`$ of real positions put $`f(D)=\sum_S v(S)v(S\triangle D)`$. Then
+
+~~~math
+\max_y\sum_{x\in K}-(-1)^{y\cdot x}w(x)
+ \ \ge\sum_{D\ne\emptyset}(-1)^{|D|+1}f(D)\,w\left(\sum_{i\in D}x_i\right)
+~~~
+
+with the sum over real positions only.
+
+[Ledger card](../../ledger/cards/S48060-square-row.md) · [radial](RADIAL.md)
+
+<!-- S48060 0ca138749b3a5124 -->
+
+### S48061
+
+**Two entropy inequalities suffice for biasing several shells at once**
+
+Under the hypotheses of RADIAL.md Section 4 on a fixed number of classes of shells with proposal probabilities $`a_{ix}`$ and means $`\mu_i=p\sum_x a_{ix}`$, use $`B,C,s,p`$ there. Assign the three parameters $`(B_i,C_i,\beta_i)`$ of that section to each class. If
+
+~~~math
+\sum_i\mu_i B_i\le (B-\epsilon)n,\qquad
+ \sum_i\mu_i C_i\le (C-\epsilon)n
+~~~
+
+for some fixed $`\epsilon>0`$, some binary matrix $`G`$ with $`r`$ rows satisfies
+
+~~~math
+\sum_x w(x)-2^r\sum_{Gx=0} w(x)\ \ge\ \sum_{i,x} a_{ix}\beta_i w(x)-o(nt^s/p).
+~~~
+
+[Ledger card](../../ledger/cards/S48061-bias-budgets.md) · [radial](RADIAL.md)
+
+<!-- S48061 6525940c34c5c267 -->
+
+### S48062
+
+**A biased parity check saves at least 32 percent more terms than the optimized basis estimate**
+
+Use $`H_n,L`$ from [S48059](#s48059), $`Z=\xi^n-1`$ and $`a=(1-\delta^2)/\delta^2`$ with fixed $`0<\delta<1`$. For $`L\ge aZ`$ and all sufficiently large $`n`$, a binary list of length $`L`$ has saving $`S\ge1.3235H_n`$. Hence
+
+~~~math
+\chi_\delta(T^{\otimes n})\le
+ \left\lceil\frac{a(Z+1.3235H_n/(L-1))}{1+1.3235aH_n/(L-1)}\right\rceil .
+~~~
+
+The saving over rescaled independent samples is eventually at least $`1.32`$ times that from the optimized certificate in [S48059](#s48059) with the same $`L`$ and thinning rule.
+
+[Ledger card](../../ledger/cards/S48062-bias-factor.md) · [radial](RADIAL.md) · [Proof](README.md)
+
+<!-- S48062 89934a6792575a28 -->
+
+### S48063
+
+**Approximate T rank at 180, 200 and 256 copies from a biased parity check**
+
+At Euclidean error $`1/2`$ the unrestricted approximate rank of $`T^{\otimes n}`$ is at most $`7\,171\,111\,108\,703`$, $`170\,208\,146\,884\,614`$ and $`1\,207\,992\,009\,365\,908\,747`$ for $`n=180,200,256`$, respectively.
+
+[Ledger card](../../ledger/cards/S48063-bias-finite.md) · [radial](RADIAL.md) · [basis](BASIS.md)
+
+<!-- S48063 4a09d4d65d85b399 -->
