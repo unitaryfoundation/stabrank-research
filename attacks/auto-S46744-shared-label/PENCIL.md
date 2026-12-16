@@ -146,6 +146,55 @@ $$
 $$
 In particular, at $n=2,l=3$ one cannot take three pieces of size $(4,2)$ and two of size $(4,3)$. The input and output counts would match exactly, since $3\cdot2+2\cdot3=12$ and $3\cdot5+2\cdot6=27$. But the right side of (4) is three and the left side is zero. This test concerns this full-input construction only. It leaves open degenerations that discard input dimensions, mix orientations or change the pieces.
 
+## 4. A wire exchange and a barrier for exact catalysts
+
+There is a second natural candidate. All three dimensions match at $(4,8,18)$ in the following comparison.
+$$
+            S=P_2^{\otimes2}\otimes E_{BC}(2),\qquad
+            T=P_8\otimes E_{AC}(2).                              \tag{5}
+$$
+The target is two multiplications of lengths $(2,8)$ sharing the length-eight input. A spectral inequality $\phi(S)\ge\phi(T)$ **at the Liu–Zhou point alone** would give a lower exponent strictly greater than $0.07231488$. We have no proof of that inequality. We can rule out an exact degeneration, even on arbitrary equal powers with an arbitrary common nonzero catalyst.
+
+### 4.1. What the inequality would buy
+
+Put $X=\phi(P_2)^{1/t}/2^{u/t}$ at the point in Section 2. Then $\phi(S)\ge\phi(T)$ would imply
+$$
+ 2X^2\ge g_8/g_1\ge X+6K/g_1=X+4
+$$
+by the slope bound of Section 1. In particular $X\ge(1+\sqrt{33})/4$. The estimate in Section 2 would give
+$$
+ \gamma_\phi\ge u+t\log_2(1+X)-1-t\ \ge\
+ u+t\log_2((5+\sqrt{33})/4)-1-t
+ = 0.0723148826858\ldots .
+$$
+The argument only needs an inequality at one point. A degeneration would impose it at every point.
+
+### 4.2. A multiplicative invariant
+
+Regard $R$ as a bilinear map $A\times B\to C$ and put
+$$
+ \mathcal E(R)=\{(U,V)\in\operatorname{End}(B)\times\operatorname{End}(C):
+                   R(a,Ub)=V R(a,b)\text{ for all }a,b\},\qquad
+ e(R)=\dim\mathcal E(R).
+$$
+For fixed dimensions of $B,C$, $e$ cannot decrease under degeneration. Changes of basis preserve it, a map on the first leg only removes conditions and a singular map on either of the other legs is a limit of invertible maps. The dimension inequality is closed since the defining equations are linear in $(U,V)$ with coefficients linear in $R$.
+
+If $R$ has full flattening ranks on $B,C$, the two maps from the endomorphism spaces into the space of bilinear maps are injective. Thus $e(R)$ is the dimension of the intersection of their images. For two tensors with this property,
+$$
+                       e(R\otimes R')=e(R)e(R').                 \tag{6}
+$$
+Indeed each image for the product is the tensor product of the corresponding images, since the endomorphisms of a tensor product are spanned by product endomorphisms. Intersections commute with these products. In each factor choose a basis for the intersection and extend it separately to bases of the two spaces. The resulting union is independent, so the assertion reduces to intersections of coordinate subspaces.
+
+For $P_n$ one has $e(P_n)=1$. Taking the first polynomial to be $1$ gives $V(b)=U(b)$. Taking it to be the indeterminate $z$ now gives $U(z^i)=zU(z^{i-1})$ for $1\le i<n$. Since $U(z^{n-1})$ has degree below $n$, $U(1)$ is constant. The products span all outputs, so both maps are the same scalar. Also $e(E_{BC}(l))=l^2$ since $B\to C$ is the identity, while $e(E_{AC}(l))=1$ since $B$ has dimension one. These tensors are all concise.
+
+Consequently $e(S)=4$ and $e(T)=1$. For every $N\ge1$ and every nonzero tensor $J$, the degeneration
+$$
+              S^{\otimes N}\otimes J\ \unrhd\ T^{\otimes N}\otimes J
+$$
+is impossible. We may always first compress $J$ to its flattening supports, since a restriction can insert its original zero coordinates and another can remove them. The left side has invariant $4^Ne(J)$, strictly larger than $e(J)$ on the right because the scalar pair always belongs to $\mathcal E(J)$. This argument concerns unchanged dimensions at $B,C$. It does not exclude an asymptotic restriction with subexponential overhead.
+
+There is also a one-copy obstruction to changing the identifications on the shared input. If $T'$ consists of any two multiplications of lengths $(2,8)$ with separate invertible identifications on $B$, then taking the length-two input inside either summand shows that $V$ preserves its output summand. The same scalar argument forces $U$ to be scalar and $V$ to be that scalar on both summands. Thus $e(T')=1$ as well. The product argument applies without change.
+
 ## Checks
 
-The [verifier](verify_pencil.py) enumerates the cycle cuts, checks the companion construction over the integers, checks sample symmetrizer dimensions, and encloses the constants by rational interval arithmetic. The proof of (1) does not require numerical optimization.
+The [verifier](verify_pencil.py) enumerates the cycle cuts, checks the companion construction over the integers, checks sample symmetrizer and endomorphism dimensions, and encloses the constants by rational interval arithmetic. The proof of (1) does not require numerical optimization.

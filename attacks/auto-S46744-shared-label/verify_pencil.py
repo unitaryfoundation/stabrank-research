@@ -74,6 +74,43 @@ def symmetrizers():
     print("202 symmetrizer dimensions passed")
 
 
+def commutant(size_b, size_c, table):
+    # Each input pair maps to one output coordinate.
+    rows = {}
+    n = size_b**2
+    for line in table:
+        for j, z in enumerate(line):
+            by_output = [{n+y*size_c+z: -1} for y in range(size_c)]
+            for i, y in enumerate(line):
+                by_output[y][i*size_b+j] = 1
+            for row in by_output:
+                while row:
+                    k = min(row)
+                    value = row[k]
+                    if k not in rows:
+                        inv = pow(value, -1, 101)
+                        rows[k] = {i: v*inv % 101 for i, v in row.items()}
+                        break
+                    for i, v in rows[k].items():
+                        row[i] = (row.get(i, 0)-value*v) % 101
+                        if not row[i]:
+                            del row[i]
+    return n+size_c**2-len(rows)
+
+
+def exchange():
+    # S = P_2^2 times a BC wire, T = P_8 times an AC wire
+    src = [[9*h+3*(a+j)+b+k for h in range(2) for j in range(2) for k in range(2)]
+           for a in range(2) for b in range(2)]
+    tgt = [[9*h+a+j for j in range(8)] for h in range(2) for a in range(2)]
+    check(commutant(8, 18, src) == 4, "source invariant")
+    check(commutant(8, 18, tgt) == 1, "target invariant")
+    for n in range(1, 25):
+        p = [list(range(n)), list(range(1, n+1))]
+        check(commutant(n, n+1, p) == 1, "pencil invariant")
+    print("Wire exchange dimensions 4 and 1 passed")
+
+
 S = 10**25
 
 
@@ -130,6 +167,13 @@ def constants():
     compare(Q(12777366101, 10**10), Q(7, 100), True)
     compare(Q(1278, 1000), Q(701650963, 10**10), True)
     compare(Q(1278, 1000), Q(701650964, 10**10), False)
+    # log_2((5+sqrt(33))/4) = 1 + log_2((5+sqrt(33))/8)
+    r = Q(57445626465380286, 10**16)
+    check(r*r < 33 < (r+Q(1, 10**16))**2, "root bounds")
+    z0 = bits((5+r)/8)[0]
+    z1 = bits((5+r+Q(1, 10**16))/8)[1]
+    check(Q(7231488268, 10**11) < u0+t0*z0-1 < u1+t1*z1-1 < Q(7231488269, 10**11),
+          "conditional exchange threshold")
     print("Pencil thresholds and sufficient rate passed")
 
 
@@ -141,4 +185,5 @@ if __name__ == "__main__":
             cut(q, i)
     print("448 companion restrictions and 3081 cuts passed")
     symmetrizers()
+    exchange()
     constants()

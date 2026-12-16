@@ -200,6 +200,8 @@ $$
 $$
 The [pencil proof](PENCIL.md) shows that the threshold is $\log_2\phi(P_2)>1.2707486468\ldots$ and a bound of $1.278$ would suffice to exceed $0.07$ per T. It also gives an equivalent test over all $2\times b\times c$ tensors and a finite obstruction to one proposed split of the square of $P_2$. Establishing the strict bound remains open.
 
+Section 4 of that note shows that $\phi(P_2^{\otimes2}\otimes E_{BC}(2))\ge\phi(P_8\otimes E_{AC}(2))$ at this one point would give an exponent above $0.07231488$. The map-pair invariant rules out proving this by an exact degeneration at equal powers, even with a common catalyst. The comparison at one point is open.
+
 ## Checks and status
 
 Run the adjacent script from the repository root.
