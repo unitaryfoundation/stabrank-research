@@ -2,7 +2,7 @@
 
 These results study the scope of specific methods. They leave the best lower exponent for unrestricted T powers unchanged.
 
-[Configurations and shared labels](#configurations-and-shared-labels) · [Small blocks](#small-blocks) · [Pencils](#pencils) · [Products of pencils](#products-of-pencils) · [Mixed flattenings](#mixed-flattenings) · [Four input qubits](#four-input-qubits) · [One input and three parties](#one-input-and-three-parties) · [Stabilizer maps on two or more inputs](#stabilizer-maps-on-two-or-more-inputs)
+[Configurations and shared labels](#configurations-and-shared-labels) · [Small blocks](#small-blocks) · [Pencils](#pencils) · [Products of pencils](#products-of-pencils) · [Mixed flattenings](#mixed-flattenings) · [Four input qubits](#four-input-qubits) · [One input and three parties](#one-input-and-three-parties) · [Stabilizer maps on two or more inputs](#stabilizer-maps-on-two-or-more-inputs) · [Five inputs with a qubit output](#five-inputs-with-a-qubit-output)
 
 These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
 
@@ -506,3 +506,45 @@ When $`\gamma\ge h/2`$ the best asymptotic exponent in this class equals $`\gamm
 [Ledger card](../../ledger/cards/S48121-paired-input-reduction.md) · [joint](JOINT.md)
 
 <!-- S48121 3097f6b09f40ff7c -->
+
+## Five inputs with a qubit output
+
+### S48162
+
+**A missing evaluation direction forces a missing dimension at every larger cut**
+
+For an isomorphism from qubits to two outputs let $`r_S`$ be the mixed rank from [S48110](#s48110), and let $`a_S`$ be the generic evaluation rank from $`W_{Si}`$ to $`W_S`$ at a site $`i`$ outside $`R`$, with $`S`$ contained in $`R`$. Put $`d=2^{|R|-|S|}`$. Then $`r_R-a_R\ge\lceil(r_S-a_S)/d\rceil`$ and $`r_{Ri}-a_R\le d(r_{Si}-a_S)`$.
+
+[Ledger card](../../ledger/cards/S48162-mixed-evaluation-transfer.md) · [transfer](TRANSFER.md) · [fibers](FIBERS.md) · [mixed](MIXED.md)
+
+<!-- S48162 7618c79323249130 -->
+
+### S48163
+
+**A tight evaluation on a triple forces a large complementary rank**
+
+For five input qubits with output dimensions 2 and 16, let $`S`$ be a pair, $`i`$ another site and $`T`$ their union. Take ranks from the two-dimensional output. If $`r_S=8`$, $`r_T=7`$ and the generic evaluation at $`i`$ from $`W_T`$ to $`W_S`$ has rank 5, then $`r_{\bar i}\ge11`$ or $`r_{\bar S}\ge15`$.
+
+[Ledger card](../../ledger/cards/S48163-tight-mixed-pencil.md) · [transfer](TRANSFER.md) · [fibers](FIBERS.md) · [mixed](MIXED.md)
+
+<!-- S48163 9978188ffc14857b -->
+
+### S48164
+
+**Five qubits with output dimensions two and sixteen have mixed rank sum at least 243**
+
+For every complex linear isomorphism from five qubits to outputs of dimensions 2 and 16 the sum of the 32 mixed flattening ranks is at least $`3^5=243`$. Equality holds for the ordinary placement of the input wires.
+
+[Ledger card](../../ledger/cards/S48164-five-input-mixed.md) · [transfer](TRANSFER.md) · [fibers](FIBERS.md) · [mixed](MIXED.md)
+
+<!-- S48164 0ef465b7dba0e4c3 -->
+
+### S48165
+
+**Five-qubit product columns give at most 32m over 243 full pieces of shape two by sixteen**
+
+Under the product-column condition of [S48113](#s48113), $`m`$ columns on five qubits give at most $`32m/243`$ full pieces with independent spaces on the last two sides and output dimensions 2 and 16 in either order. The estimate $`m(2/3)^n`$ holds for products of groups of up to four qubits and groups of five with this output split.
+
+[Ledger card](../../ledger/cards/S48165-five-input-pieces.md) · [transfer](TRANSFER.md) · [fibers](FIBERS.md) · [mixed](MIXED.md)
+
+<!-- S48165 57efb4aa882a1d8e -->
