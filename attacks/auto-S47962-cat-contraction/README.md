@@ -1,6 +1,6 @@
 # A smaller exact upper bound from a magic cat decomposition
 
-**Proposed proof, 15–16 December 2026.** **$c_T<0.394556967152$ and $c_{\rm sym}<0.39513749$** follow from the two identities in Section 1 and Sections 8–25 and 27–28, including the [common price argument](PRICES.md), the [product of two savings](QUADRATIC.md) and the [two projections](OPEN.md). Sections 16.1 and 19.1 prove **$c_F\le(\log_2 3945)/32<0.37330655$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
+**Proposed proof, 15–16 December 2026.** **$c_T<0.394556772404$ and $c_{\rm sym}<0.39513629$** follow from the two identities in Section 1 and Sections 8–25 and 27–29, including the [common price argument](PRICES.md), the [product of two savings](QUADRATIC.md) and the [two projections](OPEN.md). Sections 16.1 and 19.1 prove **$c_F\le(\log_2 3945)/32<0.37330655$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
 
 The construction uses the six-qubit decomposition of [Qassim, Pashayan and Gosset](https://arxiv.org/abs/2106.07740) (QPG). It saves 682,417,152 terms out of $3^{27}$ in their expansion of the magic cat on 110 qubits. In particular,
 ~~~math
@@ -1371,4 +1371,89 @@ The logarithm divided by 192 is strictly between $0.394556967151$ and $0.3945569
 
 ~~~sh
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47962-cat-contraction/verify_pairs730.py
+~~~
+
+## 29. Choosing a direction for each mask
+
+We get **$c_T<0.394556772404$** and **$c_{\rm sym}<0.39513629$**. Section 28 used one direction per first-block label. We now allow different masks on the same label to use different directions. This matters when several masks are contained in the same set of $A$ positions. The vector sum of their directions determines whether a coefficient vanishes.
+
+### 29.1. The control price
+
+First take the bound $b_T=0.394556967152$ already proved in Section 28. Repeat [Section 22](#22-a-different-grouping-for-each-taylor-order) with $C=0.39513629$ and $b_F=0.37330655$. Keep the same flag. Use these lengths and parameters.
+
+| Lines | Block lengths | Batch | $\alpha$ | $r$ |
+| --- | --- | ---: | ---: | ---: |
+| Stabilizer | Section 15.2 | — | 0.15736430 | 0.849372 |
+| Face | 0, 0, 2, 5, 4, 4, 5, 4 | 1072 | 0.006709653 | 0.502081 |
+| T | 0, 0, 38, 162, 163, 162, 163, 162 | 40408 | 0.000178091 | 0.501661 |
+
+Inequalities (18) and (21) pass, and the sum of the three fractions with multiplicities $6,8,12$ is $1.000000116$. Thus $c_{\rm sym}<C$ and we may charge $q=1.31506699>2^C$ for a general control. This step uses only the earlier T bound.
+
+### 29.2. What happens where masks overlap
+
+Use [OPEN.md](OPEN.md) again with this $q$. Write $x=p(T)=2^{c_T}$. For the rest of this section assume $x\ge r=1.3145388$. The smaller value of $r$ is needed because the new bound is below the old cutoff.
+
+Fix a first-block label $z$. For a second word let $Z$ be its set of $A$ positions and let $w$ be its label. Use unscaled labels as in Section 13.2. Before adding the masks its residual multiplier is
+~~~math
+ R_z(w)=1-\tfrac12\operatorname{Re}((1-i)z\bar w)-F(z)\cdot w-z\cdot G(w).
+~~~
+Attach direction $d_E$ to mask $E$. By Section 23 its correction contributes exactly when $E\subseteq Z$. The new zero condition is
+~~~math
+          R_z(w)=w\cdot\sum_{E\subseteq Z}d_E,                         \tag{24}
+~~~
+where the sum ranges over the masks chosen for $z$.
+
+For example, at $z=(0,-1/2)$ take the union of the masks `000066d` and `0001b60` as $Z$. These are the only two masks on this label contained in $Z$. They contribute
+~~~math
+     (24,-12)/32+(18,-6)/32=(42,-18)/32 .
+~~~
+Only one coefficient is tested, using that sum. Counting the hits of each mask separately would also miss coefficients that were zero before we changed the directions.
+
+### 29.3. A finite count
+
+For each $s$ let $H_s(d)$ count second words satisfying $R_z(w)=d\cdot w$ for one fixed $Z$ of size $s$. This does not depend on the positions of $Z$ since at each of the other sites the two letters give the same two possible multipliers. Equivalently take the entries of the label histogram with squared norm $2^{s+1}$ in the integer units of the verifier and divide their counts by $\binom{25}{s}$.
+
+For a function $f$ put $\Delta_a f(d)=f(d+a)-f(d)$. The net number of extra zeros is
+~~~math
+ N_z=\sum_{\varnothing\ne I\subseteq\mathcal M_z}
+        \sum_{s\ge l_I}\binom{25-l_I}{s-l_I}
+        \left(\prod_{E\in I}\Delta_{d_E}\right) H_s(0),
+ \qquad l_I=\left|\bigcup_{E\in I}E\right|.                            \tag{25}
+~~~
+Indeed for given $Z$ apply $\prod_{E\subseteq Z}(1+\Delta_{d_E})$ to $H_s$ at zero. The empty product in the expansion accounts for the old zeros. Every other term occurs once per $Z$ containing its union. Equation (25) follows on summing. To prune a size, check that $H_s(d)=H_s(0)$ for all sums of the directions with multiplicities between zero and their list counts. All nonempty differences at that size vanish.
+
+The [mask table](directions.json) gives each label times 16, followed by triples of a hexadecimal mask and two direction coordinates times 32. Bit zero means the first site. The masks leave alternating signs. If $k=25-|E|$, a special direction costs $P_k$. A general direction costs
+~~~math
+             Q_k=q\left(P_k-(1-1/r)P_{k-1}\right)
+~~~
+by the endpoint argument in Section 28. These four lists **replace** all earlier masks.
+
+| $z$ | Multiplicity $m_z$ | Masks | Net extra zeros $N_z$ | Mask cost $C_z$ |
+| --- | ---: | ---: | ---: | ---: |
+| $(2,0)$ | 3399510400 | 33 | 4944618688 | $33Q_{19}$ |
+| $(0,-1/2)$ | 2205220864 | 45 | 4928144368 | $25Q_{19}+19Q_{18}+Q_{17}$ |
+| $(0,-1)$ | 4016652288 | 29 | 171816272 | $29P_{16}$ |
+| $(-1,-1)$ | 3985272192 | 35 | 210061328 | $35P_{16}$ |
+
+### 29.4. The final sum
+
+The four labels occur in none of the [730 pairs](pairs730.json). Recheck the same product inequalities and multipliers with the new prices. The last test gives a lower bound above $2467350000$ units under the assumption that the saving is smaller, so we can keep that deduction. We do not add any earlier product savings.
+
+Write $B=62100497942464676189443+1540529742949037530176q$ and $h=q(1-1/r)$. The fixed-end deductions use $hP_{22}$ on the first path and $\Delta=10^{-8}\lfloor10^8 hP_{24}\rfloor$ on the second, as in OPEN.md. Then
+~~~math
+ \begin{aligned}
+ x^{192}
+ &\le B+\frac{P_{22}P_{24}}{r^2}
+   -171370725760\, h P_{22}-21749089984\,\Delta\\[2pt]
+ &\quad-2467350000\,\frac{3^{48}}{10^{12}}
+    -\sum_z m_z(N_z-C_z)\\[2pt]
+ &=\frac{68853202534898409839527037651028157408449257}{1080007660440900000000}.
+ \end{aligned}
+~~~
+The base-two logarithm divided by 192 lies between $0.394556772403$ and $0.394556772404$. Also $\log_2 r<0.394556772404$, so the result covers $x<r$.
+
+The verifier checks the control price, every overlap count, the disjointness from all product identities and the logarithm comparison. It takes no optimizer as input.
+
+~~~sh
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47962-cat-contraction/verify_directions.py
 ~~~

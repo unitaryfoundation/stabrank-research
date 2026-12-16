@@ -10,7 +10,7 @@ R = Q(1314539,1000000)
 GOAL = 2457876000
 
 
-def costs(roots):
+def costs(roots,R=R):
     P = v.base.branch_cost
     for k in (23,25):
         free,fixed = 1,0

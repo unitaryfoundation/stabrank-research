@@ -136,7 +136,7 @@ def capped(price, low="0.3945672618478", high="0.3945672618480"):
     print(marked, "fixed-end terms, exponent below", high)
 
 
-def flag_test():
+def flag_test(feedback=False):
     # Pivots are the last nonzero coordinates. List all 256 profiles,
     # counting reduced bases with a given profile by their free bits.
     flag = [0, 3, 3, 3, 2, 2, 1, 0, 0]
@@ -183,6 +183,20 @@ def flag_test():
             t *= x/j
             s += t
         check(z*(s+t) < unit, "strict improvement at a flag")
+
+    if feedback:
+        # Section 29 uses the already established Section 28 T bound.
+        C, a, w, f, t = map(Q, (".39513629", ".15736430", ".849372",
+                                 ".006709653", ".000178091"))
+        T = [0, 0, 38, 162, 163, 162, 163, 162]
+        check(6*a+8*f+12*t>1, "total multiplicity")
+        check(base.ln(1+2*w)[1]/4+a*base.ln(1/w)[1]<C*log2lo, "axis")
+        passes(C, Q(".37330655"), F, 1072, f, Q(".502081"))
+        passes(C, Q(".394556967152"), T, 40408, t, Q(".501661"))
+        q1=Q("1.31506699")
+        check(C*base.ln(Q(2))[1]<base.ln(q1)[0], "control price")
+        print("Symmetric bound via flags",float(C))
+        return q1
 
     for C, a, w, f, r, t, v in (
             map(Q, (".39521166", ".15768985", ".85413", ".00673262",

@@ -1,6 +1,6 @@
 # Exact upper bounds for T powers and symmetric states
 
-[S48123](#s48123) gives the strongest bound on T powers here. The earlier estimates show which savings enter the final calculation.
+[S48126](#s48126) gives the strongest bound on T powers here. The earlier estimates show which savings enter the final calculation.
 
 [Magic cats](#magic-cats) · [Symmetric qubit states](#symmetric-qubit-states) · [Face states and repeated controls](#face-states-and-repeated-controls) · [Product inequalities](#product-inequalities) · [Projecting both endpoints](#projecting-both-endpoints)
 
@@ -523,3 +523,42 @@ The exact complex stabilizer rank exponent of $`T^{\otimes n}`$ satisfies $`c_T<
 [Ledger card](../../ledger/cards/S48123-exact-T-with-projected-masks.md) · [Proof](README.md) · [open](OPEN.md)
 
 <!-- S48123 86164f3a19b6a5cb -->
+
+### S48124
+
+**The two-endpoint T bound gives a symmetric spanning exponent below 0.39513629**
+
+The exponent $`c_{\rm sym}`$ of the stabilizer spanning number of the symmetric subspace satisfies $`c_{\rm sym}<0.39513629`$. Thus a general single-qubit state costs at most $`1.31506699`$ under any admissible price from [S47994](#s47994).
+
+[Ledger card](../../ledger/cards/S48124-control-price-from-two-endpoints.md) · [Proof](README.md)
+
+<!-- S48124 64869fdd2f22a868 -->
+
+### S48125
+
+**Each mask can use a separate direction on the same label**
+
+Fix a first-block label in the two-path construction of [S48123](#s48123). Let $`\mathcal M`$ be a finite list of masks leaving alternating signs, each with its own direction $`d_E`$. Write $`H_s(d)`$ for the number of second words satisfying $`R_z(w)=d\cdot w`$ for a specified exact set of $`s`$ sites carrying $`A`$, and $`\Delta_a f(u)=f(u+a)-f(u)`$. The net number of extra zeros is
+
+~~~math
+\sum_{\varnothing\ne I\subseteq\mathcal M}
+     \sum_{s\ge l_I}\binom{25-l_I}{s-l_I}
+          \left(\prod_{E\in I}\Delta_{d_E}\right)H_s(0),
+  \qquad l_I=\left|\bigcup_{E\in I}E\right|.
+~~~
+
+Each mask has its individual cost from [S48122](#s48122).
+
+[Ledger card](../../ledger/cards/S48125-different-mask-directions.md) · [Proof](README.md)
+
+<!-- S48125 5e2d00655185d6d9 -->
+
+### S48126
+
+**Four mask lists give an exact T exponent below 0.394556772404**
+
+The exact complex stabilizer rank exponent of $`T^{\otimes n}`$ satisfies $`c_T<0.394556772404`$.
+
+[Ledger card](../../ledger/cards/S48126-exact-T-four-mask-lists.md) · [Proof](README.md)
+
+<!-- S48126 02c894a2eebbe488 -->
