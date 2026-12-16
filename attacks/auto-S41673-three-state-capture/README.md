@@ -4,6 +4,8 @@ Sections 1–5 address arbitrary triples. Sections 6–7 give exponential lower 
 
 [CHECKS.md](CHECKS.md) bounds stabilizer fidelity after projecting a magic product onto the common eigenspace of up to six Pauli checks. [FIVE.md](FIVE.md) extends its sharp capture bound to **five** independent Hadamard masks on any stabilizer. With full support in the Y basis, **six** are covered by CHECKS.md. [ORBITS.md](ORBITS.md) has a separate argument through three masks and handles arbitrarily many masks if the starting fidelity exceeds $0.4437 F^n$.
 
+**Two-qubit tests.** [ERASURE.md](ERASURE.md) raises the lower exponent for products of arbitrary one-qubit stabilizers from 0.15630997461 in Section 9 to **0.16216436625**. It counts exactly how often testing both sites kills the same word twice.
+
 **Further results.** [GENERATORS.md](GENERATORS.md) treats arbitrary overlapping bounded-weight generators and improves the matching and GHZ rates to 0.0609573476 and 0.0430199686. It includes an unconditional capture bound for stabilizer lists whose members may be entangled across every cut.
 
 **Proposed proof, 15 December 2026.** NORM-BASED. This resolves the three-dimensional case of S41673. Put $F=\cos^2(\pi/8)$. For every three-dimensional span $W$ of stabilizer states and every $n$,
@@ -464,6 +466,8 @@ At fixed Euclidean error the following exponents $r$ give lower bounds $(1-\delt
 | Products of arbitrary one-qubit stabilizers | 0.1508437738 | **0.15630997461** |
 | Products of one- and two-qubit stabilizers | 0.01932657 | **0.02479277170** |
 | Products of local-Clifford images of GHZ states | 0.00297489 | **0.00844109079** |
+
+[ERASURE.md](ERASURE.md) improves the first row to **0.16216436625**. [GENERATORS.md](GENERATORS.md) improves the other two to **0.0609573476** and **0.0430199686**.
 
 The last two rows allow the partition to change from term to term. All three bounds are unconditional. They still impose restrictions on the stabilizers.
 

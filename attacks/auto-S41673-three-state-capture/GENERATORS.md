@@ -18,7 +18,7 @@ All restrictions are **per term**. Neither the axes nor the groups of qubits nee
 | At least $\gamma n$ factors | $`0.0952188817\,\gamma`$ | $p_*$ | $C_*$ |
 | At least $\gamma n$ independent generators of weight at most $w$ | $`\gamma\,r_w`$ | $p_*$ | $C_*$ |
 
-The last row allows arbitrary entanglement and generator overlap. We have $r_w>0$ for each fixed $w$, for example $r_3>0.00094839$. This resolves the polynomial capture question in this class. It does not prove the conjectured sharp prefactor in S41673 or an unrestricted exponential bound. For one-qubit products Section 9 of [the companion argument](README.md) is stronger, giving 0.15630997461.
+The last row allows arbitrary entanglement and generator overlap. We have $r_w>0$ for each fixed $w$, for example $r_3>0.00094839$. This resolves the polynomial capture question in this class. It does not prove the conjectured sharp prefactor in S41673 or an unrestricted exponential bound. For one-qubit products the two-site argument in [ERASURE.md](ERASURE.md) gives **0.16216436625**, improving the one-site estimate of 0.15630997461 in [Section 9](README.md#9-an-extra-projection-in-the-six-outcome-bound).
 
 ## 1. Charging the largest child
 
