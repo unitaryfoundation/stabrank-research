@@ -2,7 +2,7 @@
 
 These results study the scope of specific methods. They leave the best lower exponent for unrestricted T powers unchanged.
 
-[Configurations and shared labels](#configurations-and-shared-labels) · [Small blocks](#small-blocks) · [Pencils](#pencils) · [Products of pencils](#products-of-pencils) · [Mixed flattenings](#mixed-flattenings) · [Four input qubits](#four-input-qubits) · [One input and three parties](#one-input-and-three-parties)
+[Configurations and shared labels](#configurations-and-shared-labels) · [Small blocks](#small-blocks) · [Pencils](#pencils) · [Products of pencils](#products-of-pencils) · [Mixed flattenings](#mixed-flattenings) · [Four input qubits](#four-input-qubits) · [One input and three parties](#one-input-and-three-parties) · [Stabilizer maps on two or more inputs](#stabilizer-maps-on-two-or-more-inputs)
 
 These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
 
@@ -422,3 +422,87 @@ The two triangle tensors in [S48115](#s48115) are each equivalent under invertib
 [Ledger card](../../ledger/cards/S48116-weighted-multiplication-and-cycles.md) · [lifts](LIFTS.md)
 
 <!-- S48116 d86012666e304e57 -->
+
+## Stabilizer maps on two or more inputs
+
+### S48117
+
+**A binary comparison space counts GHZ triples after any logical stabilizer input**
+
+Let $`S`$ be the stabilizer check space of a code encoding $`k`$ qubits into three sites with no local checks. Work with binary Pauli labels. Write $`V=S^\perp/S`$ and $`W_i\subset V`$ for the logical subspace supported on site $`i`$. In the space $`X`$ of triples of local labels $`(p_A,p_B,p_C)`$ whose pair sums lie in $`S^\perp`$, define $`Y_A=[p_B+p_C]`$ and cyclically. Let $`Q`$ be the image of $`(Y_A,Y_B)`$, and $`g_0`$ its kernel dimension.
+
+Then $`\dim Q=2k`$ and the two components of every pair in $`Q`$ commute. For any logical Lagrangian $`L`$ the number $`s_i`$ of pure bits at site $`i`$ is $`\dim(W_i\cap L)`$ and the number $`g`$ of GHZ triples of the encoded stabilizer satisfies
+
+~~~math
+g+\sum_i s_i=g_0+\dim(Q\cap (L\oplus L)).
+~~~
+
+[Ledger card](../../ledger/cards/S48117-logical-syndromes.md) · [joint](JOINT.md)
+
+<!-- S48117 e41d4cd5f74d6910 -->
+
+### S48118
+
+**Worst stabilizer cost of any three-party stabilizer map within one bit and exactly on powers**
+
+Let $`D`$ be a nonzero map with stabilizer Choi vector and three output sites. Reduce to a stabilizer isometry of $`k`$ logical qubits, removing projected input bits and local pure output bits. Let the remaining site sizes be $`n_i`$. In [S48117](#s48117) put $`w_i=\dim W_i`$ and let $`r_A,r_B,r_C`$ be the dimensions in $`Q`$ of the subspaces of pairs of forms $`(0,v),(v,0),(v,v)`$ respectively. Write $`e_i=(w_i-k)_+`$ and $`d_0=(\max_i r_i-k)_+`$, where $`x_+=\max(x,0)`$.
+
+Take a tripartite spectral point $`\phi`$ with pair distances $`a_i+a_j`$ and $`h=\sum_i a_i-1\ge0`$. For $`K(D)=\max_\sigma\phi(D\sigma)`$ over all stabilizers put
+
+~~~math
+B=\sum_i a_i n_i-h(g_0+d_0)-\sum_i(a_i-h)e_i.
+~~~
+
+Then $`B-1\le\log_2 K(D)\le B`$ and $`\lim_{m\to\infty}m^{-1}\log_2 K(D^{\otimes m})=B`$. The quantity $`B`$ is superadditive on products with outputs grouped by site.
+
+[Ledger card](../../ledger/cards/S48118-joint-stabilizer-cost.md) · [joint](JOINT.md)
+
+<!-- S48118 10a331a83cf97180 -->
+
+### S48119
+
+**A necessary dimension gap for three-party stabilizer maps at a common center**
+
+Assume the log prices of [S48118](#s48118) extend to a fourth site at distances $`a_i`$ from the three sites, allowing a common positive scaling of the extended log prices. Then every input $`v`$ with $`Dv\ne0`$ satisfies
+
+~~~math
+\log_2\phi(Dv)\le B+h\left(d_0-\sum_i e_i\right).
+~~~
+
+In particular if every $`r_i\le k`$, the ratio $`\phi(Dv)/K(D)`$ is at most two, independently of the number of inputs.
+
+[Ledger card](../../ledger/cards/S48119-joint-target-cap.md) · [joint](JOINT.md)
+
+<!-- S48119 1ba96702f27d7ab8 -->
+
+### S48120
+
+**A full comparison kernel forces a Pauli configuration on the logical inputs**
+
+Use the notation of [S48117](#s48117) and [S48118](#s48118) with $`k>0`$. If $`r_A=2k`$, the isometry on the logical inputs, up to fixed stabilizer factors, a logical input Clifford and invertible local output maps, has the form
+
+~~~math
+\psi\longmapsto\sum_{y\in\mathbb F_2^{2k-w_A}}P_y\psi\otimes |y\rangle_B|y\rangle_C
+~~~
+
+for Paulis $`P_y`$ at $`A`$. The same holds with the sites permuted.
+
+[Ledger card](../../ledger/cards/S48120-full-comparison-kernel.md) · [joint](JOINT.md)
+
+<!-- S48120 5fb59dee09771875 -->
+
+### S48121
+
+**A common center reduces pairwise stabilizer maps above h over two to the full Pauli price**
+
+Fix a tripartite spectral point $`\phi`$ as in [S48119](#s48119). For the full single-input Pauli maps $`L_i`$ in [S46740](../../ledger/cards/S46740-the-Pauli-configuration-of-a-product-state-is-a-cut-of-a-power-of-one-2x4x4-tensor-and-the-value-window-of-L-T.md) define $`\gamma`$ as the maximum of zero and $`\log_2\phi(L_i(T))-1-d_\phi(j,\ell)`$ over the three choices of $`i`$, with $`j,\ell`$ the other two sites. Let $`D`$ be a product of stabilizer maps on disjoint blocks of one or two inputs, with outputs grouped at the three sites. For $`n`$ total inputs,
+
+~~~math
+\log_2\frac{\phi(DT^{\otimes n})}{K(D)}\le n\max(\gamma,h/2)+1.
+~~~
+
+When $`\gamma\ge h/2`$ the best asymptotic exponent in this class equals $`\gamma`$.
+
+[Ledger card](../../ledger/cards/S48121-paired-input-reduction.md) · [joint](JOINT.md)
+
+<!-- S48121 3097f6b09f40ff7c -->

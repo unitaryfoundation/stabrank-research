@@ -2,6 +2,8 @@
 
 **Research note, 15–16 December 2026.** This gives a proposed resolution of CUT (S46744) and a barrier for the exact T exponent goal S43105. Sections 1–3 use only [Li's untwisting lemma, Theorem 2.1](https://arxiv.org/abs/2611.04175) beyond standard spectral properties. Sections 4–5 state the additional, unchecked rectangular exponent inputs they need. Sections 6–7 are elementary restrictions on finite degenerations. The best exact lower exponent in the literature remains $0.0656263017\ldots$.
 
+[JOINT.md](JOINT.md) computes the asymptotic cost of the worst stabilizer on a general map. At spectral points with a common center it reduces the search for a better two-input exponent to the full Pauli maps, assuming the square matrix multiplication upper bound. [LIFTS.md](LIFTS.md) treats one input at arbitrary spectral points.
+
 For a three-party spectral point $\phi$ write $t=d_\phi(B,C)$, so $\phi(E_{BC}(m))=m^t$ for the shared label $E_{BC}(m)=\sum_{j=1}^m|j\rangle_B|j\rangle_C$. We use $0\le t\le1$, monotonicity under local maps, multiplicativity and ordinary direct-sum additivity. The last property gives subadditivity for ordinary sums by folding. When the pieces share the $A$ space but have independent direct-sum spaces at $B,C$, Li gives
 ~~~math
  \phi\left(\boxplus_A T_i\right)^{1/t}\ \ge\ \sum_i\phi(T_i)^{1/t}
@@ -224,6 +226,8 @@ python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-l
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_products.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_mixed.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_fibers.py
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_lifts.py
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_joint.py --all
 ~~~
 
 The scripts test the shared-label partition, finite collision counts, the constants by rational intervals and the small flattenings. The analytical proofs do not require numerical optimization. The rectangular exponent formulas above are preprint inputs. No part of Sections 1–3 or 6–7 needs the rectangular formula.
