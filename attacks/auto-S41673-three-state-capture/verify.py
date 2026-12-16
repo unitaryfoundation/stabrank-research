@@ -1,4 +1,4 @@
-"""Finite checks for the three-state capture argument. Python 3.10+."""
+"""Finite checks for the capture arguments. Python 3.10+."""
 from fractions import Fraction as Q
 from itertools import combinations, product
 
@@ -85,9 +85,77 @@ def check_two_top():
     print("Two-top identity checked by rational interpolation")
 
 
+
+def log_bounds(x):
+    # ln x = 2 atanh((x-1)/(x+1)), round outwards to keep fractions small.
+    u = (x - 1)/(x + 1)
+    check(abs(u) <= Q(3, 5), "log series domain")
+    u2, term, total = u*u, u, Q(0)
+    for j in range(60):
+        total += 2*term/(2*j+1)
+        term *= u2
+    tail = 2*abs(term)/(121*(1-u2))
+    scale = 10**23
+    return Q((total-tail)*scale//1, scale), Q((total+tail)*scale//1+1, scale)
+
+
+def power_bounds(x, a):
+    lo, hi = log_bounds(x)
+    check(a > 0 and max(abs(a*lo), abs(a*hi)) <= 2, "exp domain")
+    def exp_bound(t, sign):
+        term, total = Q(1), Q(1)
+        for i in range(1, 40):
+            term *= t/i
+            total += term
+        # omitted terms from number 40, ratio <= 2/41
+        y = total + sign * abs(term*t/40)*2
+        return Q(y*10**22//1 + (sign == 1), 10**22)
+    return exp_bound(a*lo, -1), exp_bound(a*hi, 1)
+
+
+def block_bounds():
+    c = Q(70710678118654752440, 10**20)
+    u = c+Q(1, 10**20)
+    check(c*c < Q(1, 2) < u*u, "c")
+    F, H = (1+c)/2, (1+u)/2
+    log2 = lambda x: log_bounds(x)[1]/log_bounds(Q(2))[0]
+    rate = -log_bounds(H)[1]/log_bounds(Q(2))[1]
+    low = (c/2, 1-u, 2*c-1)
+    for m, lim in zip(low, (783, 882, 724)):
+        check(-log_bounds(2*m*(1-m))[0] < Q(lim, 1000), "uniform alpha")
+    for d, alpha, r in [(1,"1.286","0.0888206"), (2,"2.04915","0.0557418"),
+                        (4,"3.61003","0.0316405"), (8,"6.738","0.0169521"),
+                        (16,"13","0.0087864")]:
+        a = Q(alpha)
+        beta = 2/(2*a+1)
+        def fmax(x):
+            s = power_bounds(x, beta)[0]+power_bounds(1-x, beta)[0]
+            return 2-power_bounds(s, 1/(a*beta))[0]
+        b, x, y = map(fmax, low)
+        check((d+1)*b < 1 and x+d*y < 1, "(13)")
+        check(rate/(2*a) > Q(r), "block rate")
+        print("D", d, "alpha", alpha, "both endpoints below", float(max((d+1)*b,x+d*y))+1e-12)
+
+    p, P = Q("0.6603018384"), Q("0.6603018385")
+    b0 = lambda x: 1/(8*(1-x*x))
+    check(power_bounds(b0(F),p)[0]+power_bounds(F,p)[0] > Q(3,2), "p lower")
+    check(power_bounds(b0(H),P)[1]+power_bounds(H,P)[1] < Q(3,2), "p upper")
+    check(1-P > (1-c)/(3+c)*(1+P), "signs of odd coefficients")
+    check(1/F < 2*c, "imaginary component")
+    check(rate*p > Q("0.1508437738"), "product rate")
+    check(rate*p-log2(Q(6,5))/2 > Q("0.01932657"), "matching rate")
+    ghz = lambda m: 2-Q(4,5)**(m-1)
+    check(ghz(3)**7 > 8, "GHZ tail")
+    for m in (1,2,4,5,6):
+        check(ghz(m)**3 < ghz(3)**m, "GHZ finite")
+    check(rate*p-log2(ghz(3))/3 > Q("0.00297489"), "GHZ rate")
+    print("Product, matching and GHZ inequalities passed")
+
+
 if __name__ == "__main__":
     constants()
     phase_cases()
     quadratic_averages()
     check_two_top()
+    block_bounds()
     print("PASS")

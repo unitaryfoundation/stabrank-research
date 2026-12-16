@@ -1,4 +1,6 @@
-# Three stabilizer states capture at most three times the best single fidelity
+# Capture by triples and by stabilizers on small blocks
+
+Sections 1–5 address arbitrary triples. Sections 6–7 are independent of them and give exponential lower bounds for restricted decompositions of any length.
 
 **Proposed proof, 15 December 2026.** NORM-BASED. This resolves the three-dimensional case of S41673. Put $F=\cos^2(\pi/8)$. For every three-dimensional span $W$ of stabilizer states and every $n$,
 $$
@@ -184,3 +186,189 @@ python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S41673-three-st
 ~~~
 
 **Scope.** This attack uses S48002–S48041, the next block after the pending drafts at the time of opening. I checked the existing work through S47921 and searched the literature on capture by three stabilizer states. The general conjecture S41673 and the rate in S41671 remain open. The new deductions have not been independently refereed.
+## 6. Polynomial extent on a common partition
+
+**15 December 2026.** NORM-BASED. For arbitrary list sizes I asked whether the recursion of S43860 and S43900 could prove a polynomial version of S41673. Here the new step is to reconstruct a vector from two *anticommuting* Pauli projections. It removes the factor $\log(n+1)$ in the exponent of S43861 and gives a positive answer to S45263. Section 7 uses the specific target to get a better rate when the stabilizers are products in the original coordinates.
+
+Write $\Lambda(v)$ for the least sum of coefficient magnitudes in a decomposition into unit stabilizer states, so $\xi(v)=\Lambda(v)^2$. Fix a partition into blocks of at most $b$ qubits. For a stabilizer state $s$, let $e_B(s)$ denote the entropy in bits of its reduced state on $B$, and set
+$$
+ L(s)=\prod_B\frac{3}{2+2^{-e_B(s)}} ,\qquad K=\sum_{i=1}^k L(s_i).
+$$
+For $D=2^b$ use any $\alpha$ from the following table.
+
+| $D$ | $\alpha$ | lower exponent for T when $K=k$ |
+|---:|---:|---:|
+| 2 | 2.04915 | 0.0557418 |
+| 4 | 3.61003 | 0.0316405 |
+| 8 | 6.738 | 0.0169521 |
+| 16 | 13 | 0.0087864 |
+| any $D\ge2$ | $0.783(D+1)$ | $\log_2(1/F)/(1.566(D+1))$ |
+
+**Theorem.** For a single Clifford $C$ and $V=\operatorname{span}\{Cs_1,\ldots,Cs_k\}$,
+$$
+ \xi(v)\le K^{2\alpha}\|v\|^2\quad(v\in V),\qquad
+ \|P_V T^{\otimes n}\|^2\le K^{2\alpha} F^n.                     \tag{10}
+$$
+In particular $K=k$ for block products, and $K\le k(6/5)^W$ if the sum of block entropies of each term is at most $W$. At fixed $b$ the extent bound stays polynomial for $W=O(\log k)$. S44100 and S44180 gave quasi-polynomial extent via frames in these regimes. We make no claim about the conditioning of a frame. For block products the proof even bounds the coefficient sum using only products over the same blocks, before applying $C$.
+
+The Clifford can be removed for the first inequality. The second follows since S4550 bounds every individual squared fidelity by $F^n$. Thus if capture is at least $1-\delta^2$, then
+$$
+ \log_2 K\ \ge\ \frac{n\log_2(1/F)+\log_2(1-\delta^2)}{2\alpha}.
+$$
+
+### 6.1 Projections and their costs
+
+Induct on the number of qubits, starting with scalars. Take $C=I$, $v\ne0$ and a nonempty block of dimension $d\le D$. For a signed nonidentity Hermitian Pauli $P$ on this block write $v_P=(I-P)v/2$. Thus the states fixed by $P$ disappear. After a Clifford within this block we can drop the now fixed qubit. The stabilizer list after projection uses the nonzero normalized images, retaining repetitions. Write its new total weight as $K_P$ and put
+$$
+ w_P=1-K_P/K,\quad s_P=\|v_P\|/\|v\|,\quad
+ z_P=(1-w_P)^\alpha s_P,\quad W(P)=w_P+w_{-P}.
+$$
+By induction $\Lambda(v_P)\le z_P K^\alpha\|v\|$. Inserting a fixed stabilizer qubit and applying a Clifford preserve this upper bound. Below, $P$ in a sum over axes stands for the pair of signs.
+
+The weights never increase. Indeed, let $U$ be the space of unsigned stabilizers of one input $s$ supported on the chosen block. Its order is $l=d/2^e$ with $e=e_B(s)$, since the reduced state is the normalized projector for $U$. In the binary symplectic space of Pauli axes let $U^\perp$ denote the commutant. For the contribution of $s$ to $W(P)$, in units of $L(s)/K$, we have the following lower bounds.
+
+| Position of $P$ | Lower bound | Reason |
+|---|---:|---|
+| $U$ | 1 | one sign kills the term |
+| $U^\perp\setminus U$ | $1/(2^e+1)$ | both outcomes reduce $e$ by one |
+| outside $U^\perp$ | 0 | the block entropy cannot increase |
+
+For the middle row the new block stabilizer space adds $P$, then the fixed qubit is removed. The weight ratio per outcome is at most $(2+2^{-e})/(2+2^{1-e})=1-1/(2(2^e+1))$. Across any block cut a single branch is a local linear map on one side, so Schmidt rank cannot increase. Each stabilizer entropy is the log of this rank, as in S43900.
+
+For every axis $P$ we obtain
+$$
+  1\ \le\ W(P)+\frac2d\sum_{Q:\,PQ=-QP}W(Q).                       \tag{11}
+$$
+To check this for a single term, set $r=2^e$. It holds immediately for $P\in U$. Otherwise exactly half of the $dr$ elements of $U^\perp$ anticommute with $P$, since $P\notin(U^\perp)^\perp$. If $P$ belongs to $U^\perp$, none of these is in $U$ and the bound is $(1+r)/(1+r)=1$. Otherwise $l/2$ of them are in $U$, giving $1/r+(r-1/r)/(r+1)=1$. Average with weights $L(s_i)/K$. There are $d^2/2$ axes in the sum, so the sum of their multipliers is $d$.
+
+### 6.2 Two ways to reconstruct a vector
+
+Suppose $\Lambda(v)> K^\alpha\|v\|$. Opposite signs give $z_P+z_{-P}>1$. For anticommuting $P,Q$ we also have, with $c=1/\sqrt2$,
+$$
+ z_P+z_Q>c,\qquad z_P+c(z_Q+z_{-Q})>1.                            \tag{12}
+$$
+Indeed a block Clifford takes $P,Q$ to $Z_1,X_1$. Write $v=|0\rangle u+|1\rangle w$. The projections give $w$ and $(u\mp w)/\sqrt2$. Use
+$$
+ v=|0\rangle(u-w)+\sqrt2|+\rangle w
+$$
+for the first inequality, and recover $u$ by adding the two $X$ projections after stripping their first qubit and multiplying by $c$ for the second. This uses only the triangle inequality and one-qubit stabilizer preparations.
+
+Set $\beta=2/(2\alpha+1)$ and
+$$
+ B(x,y)=2-(x^\beta+y^\beta)^{1/(\alpha\beta)},\qquad f(x)=B(x,1-x).
+$$
+Hölder's inequality with $\alpha\beta+\beta/2=1$ and $s_P^2+s_{-P}^2=1$ gives
+$$
+  W(P)\le B(z_P,z_{-P}).
+$$
+The function $B$ decreases in both arguments and is convex on the nonnegative quadrant. Indeed $(x^\beta+y^\beta)^{1/\beta}$ is concave there by the reverse triangle inequality for positive vectors at $0<\beta<1$ (normalize the vectors and use concavity of $t^\beta$). Raising it to $1/\alpha\le1$ preserves concavity. In particular $f$ decreases on $[0,1/2]$.
+
+Choose the smallest $m=z_P$ over all signed axes. If $m\ge c/2$, every axis $R$ has $W(R)\le f(c/2)$, by the sum bound $z_R+z_{-R}>1$ and symmetry and convexity. Otherwise $W(P)< f(m)$, and for each anticommuting $Q$, both $z_{\pm Q}$ exceed $c-m$ while their sum exceeds $s=\max(1,\sqrt2(1-m))$. Hence $W(Q)\le B(c-m,s-c+m)$ by symmetry and convexity on a line of constant sum, decreasing coordinates first if needed. Here $2(c-m)\le s$.
+
+By (11), to rule out the failure it suffices that
+$$
+ (D+1)f(c/2)<1,\qquad f(1-c)+D f(2c-1)<1.                         \tag{13}
+$$
+Indeed $f(m)+D B(c-m,s-c+m)$ is convex separately on $[0,1-c]$ and $[1-c,c/2]$. At zero its value is $1$ because $B(c,c)=0$, and the inequality for $W(P)$ is strict. The other two endpoints give (13).
+
+For all $D\ge2$ the uniform row follows from
+$$
+ f(x)\le2-2(2x(1-x))^{1/(2\alpha)}\le-\log(2x(1-x))/\alpha
+$$
+by AM–GM, with natural logarithm. At $c/2,1-c,2c-1$ the three numerators are below $0.783,0.882,0.724$ respectively. The verifier checks (13) directly for each small row.
+
+### 6.3 Two variants and the hitting-family question
+
+If each block carries at most $A\ge2$ distinct letters across the list of block products, use $D=A$ regardless of block size. This is preserved by the local projections. For (11), cover the letters not fixed up to sign by $P$ by selecting, for each such letter, one anticommuting stabilizer axis $Q$ of that letter. Such a $Q$ exists since $U=U^\perp$ for a pure letter. With coefficient one on each selected axis we have a sum of at most $A$ coefficients. The proof now goes through with the uniform row of (13). This gives exponential fixed-error growth for every fixed alphabet size in S4544.
+
+For qubit products where each position uses at most **two Pauli axes**, take just those two axes at that position, adding a second one if necessary. Equation (11) becomes $W(P)+W(Q)\ge1$. Condition (13) holds for $D=1,\alpha=1.286$. We obtain $\xi(v)\le k^{2.572}\|v\|^2$.
+
+In S45263, let $Z$ be the nonempty complement of $a$ disjoint subcubes $T_i$. The identity
+$$
+ 1_Z=1_{\{0,1\}^n}-\sum_{i=1}^a 1_{T_i}
+$$
+writes the indicator as a sum of $a+1$ products over $|0\rangle,|1\rangle,|+\rangle$, allowing scalar coefficients. It follows that
+$$
+ \xi(1_Z/\sqrt{|Z|})\le(a+1)^{2.572}.
+$$
+This is uniform in the number of variables and in the density of the complement.
+
+## 7. A stronger bound for T in the original coordinates
+
+Here we use the actual product structure of the target. We allow a different decomposition into tensor factors for each stabilizer and use **no** common entangling Clifford. Let $p$ be the unique positive root
+$$
+ F^p+b_0^p=3/2,\qquad b_0=\frac{1}{8(1-F^2)}.
+$$
+It lies between $0.6603018384$ and $0.6603018385$.
+
+Assign positive weights $L(s)$ to unit stabilizer rays, with the empty state of weight one. At each step contract the first qubit against the six unit Pauli eigenstates $\sigma$. Let $s_\sigma$ denote the normalized remainder on a nonzero branch and give zero branches weight zero. Assume throughout the recursion that each branch weight is at most its parent's and that
+$$
+             \sum_{\sigma} L(s_\sigma)\le 5 L(s).                 \tag{14}
+$$
+For a list with $K=\sum_i L(s_i)$ the span satisfies
+$$
+       \|P_V T^{\otimes n}\|^2\le F^n K^{1/p}.                     \tag{15}
+$$
+Weights may also be carried along with each term and its history. In particular:
+
+* Unit weights work for product stabilizer states. At fixed error this gives $k\ge(1-\delta^2)^p 2^{0.1508437738 n}$.
+* Let $j(s)$ be the number of tensor factors in a specified factorization of $s$ into nonempty stabilizer factors. Take $L(s)=(6/5)^{n-j(s)}$. A singleton has one zero outcome. For a larger factor all surviving branches decrease $n-j(s)$ by at least one. Thus (14) holds. In particular arbitrary products of one- and two-qubit stabilizers on **term-dependent matchings** require $k\ge(1-\delta^2)^p 2^{0.01932657 n}$.
+* Tensor products of arbitrary local-Clifford images of GHZ states, with sizes and supports varying between terms, admit the product of weights $d_m=2-(4/5)^{m-1}$ on their factors of size $m$. For $m\ge2$ two outcomes give products and four give smaller GHZ states, so $5d_m=2+4d_{m-1}$. Here $\max_{m\ge1}(\log_2 d_m)/m$ occurs at three, by checking $m\le6$ and using $d_m<2$ thereafter. The resulting exponent is at least $0.00297489$ without a spectral assumption.
+
+### 7.1 A one-qubit inequality
+
+Use the local Clifford frame of Section 1, with $a=(1,t)$ and $t=\sqrt2-1$. Let $u\in\mathbb C^2$ satisfy $\langle a|u\rangle=1$. Suppose that for each signed Pauli eigenstate $\sigma$,
+$$
+ r_\sigma=|\langle\sigma|u\rangle|^2\le q_\sigma,\qquad
+ q_\sigma+q_{\sigma^\perp}=1,\qquad q_\sigma\ge0.
+$$
+We claim that, with $0/0$ counted as zero,
+$$
+                   \sum_\sigma (r_\sigma/q_\sigma)^p\ge5.        \tag{16}
+$$
+
+Write $u=(x-itv,y+iv)$ for real $x,y,v$ with $x=1-ty$. We have $\|u\|^2\le1$, so $0\le y\le c=1/\sqrt2$. Applying the Hadamard changes $y$ to $c-y$ and $v$ to $-v$ (it fixes $a$). Put $R=x^2+y^2\ge F$, $J=1+t^2=1/F$. For $0<y<c$, define $b(y)=y/(2t-t^2 y)$, so $b(c/2)=b_0$.
+
+For the $Z$ pair, use $q=q_0\ge x^2$ and minimize
+$$
+    (x^2/q)^p+\big((y^2+v^2)/(1-q)\big)^p.
+$$
+This convex function increases from its left endpoint $q=x^2$. Its derivative there is nonnegative since $xy\ge1-x^2$ (expand $x(x+y)$ on $[0,c]$), $y^2\le1-x^2$ and $p\le1$. The value is therefore at least
+$$
+ 1+\big(b(y)+v^2/(1-x^2)\big)^p \ \ge\ 1+b(y)^p+2pv^2.
+$$
+For the last inequality the base is at most one, and $x^2\ge1/2$. For $X$ use the same bound at $c-y$.
+
+For the $Y$ pair, AM–GM and $q_+q_-\le1/4$ give at least
+$$
+ 2\,|(x-itv)^2+(y+iv)^2|^p
+ \ \ge\ 2(R-Jv^2)^p
+ \ \ge\ 2R^p-2p(J/c)v^2 .
+$$
+Here $R-Jv^2\ge2F-1=c$ and $J/c<2$, so the two positive corrections cover the loss. At the endpoints $y=0,c$ we have $v=0$ and $u$ is a unit Pauli eigenstate, giving (16) directly.
+
+It remains to show $b(y)^p+b(c-y)^p+2R^p\ge3$. Write $h=tc/(4-tc)$ and $z=(2y/c-1)^2$. Then $R=F+(1-F)z$, and the first two terms equal
+$$
+ b_0^p\big[g(\sqrt z)+g(-\sqrt z)\big],
+ \qquad g(w)=\left(\frac{1+w}{1-hw}\right)^p.
+$$
+This is concave in $z$. In fact, in
+$$
+ g'(w)=p(1+h)(1+w)^{-(1-p)}(1-hw)^{-(1+p)}
+$$
+every odd coefficient is nonpositive. To see it, write the last two factors as $\sum_i(-1)^i a_i w^i$ and $\sum_i b_i w^i$ with positive coefficients. Then $a_{i+1}/a_i\ge1-p\ge h(1+p)\ge b_{j+1}/b_j$ for all $i,j$. In an odd coefficient pair every positive term $a_{2i}b_{2j+1}$ with $-a_{2i+1}b_{2j}$. Thus each even nonconstant coefficient of $g$ is nonpositive. The series proves concavity for $0\le z<1$, and continuity includes one. The term $2R^p$ is concave as well. At $z=0$ the total equals three by the equation for $p$. At $z=1$ it is $0+1+2$. This proves (16).
+
+### 7.2 Induction for (15)
+
+For every nonzero $f$ in the span, prove
+$$
+    |\langle a^{\otimes n}|f\rangle|^2\le K^{1/p}\|f\|^2.
+$$
+The scalar case is clear. If the left hand side is nonzero, set
+$$
+ u=\frac{(I\otimes\langle a^{\otimes(n-1)}|)f}{\langle a^{\otimes n}|f\rangle},
+ \qquad q_\sigma=\|(\langle\sigma|\otimes I)f\|^2/\|f\|^2 .
+$$
+Let $K_\sigma$ be the cost of the projected list. By (14) and the branch bound, $\sum_\sigma K_\sigma\le5K$ and each $K_\sigma\le K$. If the inequality for $f$ fails, induction gives $r_\sigma\le q_\sigma$ and $(r_\sigma/q_\sigma)^p\le K_\sigma/K$, strictly wherever $r_\sigma>0$. Summing contradicts (16). Multiplication by $F^n$ and maximization over $f$ prove (15).
+
+These restricted bounds give no improvement for unrestricted lists consisting of highly entangled states with no useful common partition. The proof of (15) uses coordinates matched to the T target. Applying a common entangling Clifford to the list can invalidate that hypothesis.
