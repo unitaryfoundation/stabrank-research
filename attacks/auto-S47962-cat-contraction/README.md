@@ -1,6 +1,6 @@
 # A smaller exact upper bound from a magic cat decomposition
 
-**Proposed proof, 15 December 2026.** **$c_T<0.394580523$ and $c_{\rm sym}<0.3952347$** follow from the two identities in Section 1 and Sections 8–18. Section 16.1 proves **$c_F\le(\log_2 63)/16<0.37358$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
+**Proposed proof, 15 December 2026.** **$c_T<0.394580520$ and $c_{\rm sym}<0.395219$** follow from the two identities in Section 1 and Sections 8–19. Sections 16.1 and 19.1 prove **$c_F\le(\log_2 3945)/32<0.37330655$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
 
 The construction uses the six-qubit decomposition of [Qassim, Pashayan and Gosset](https://arxiv.org/abs/2106.07740) (QPG). It saves 682,417,152 terms out of $3^{27}$ in their expansion of the magic cat on 110 qubits. In particular,
 $$
@@ -980,3 +980,68 @@ $$
              -2158781101\cdot3^{48}/10^{12}
 $$
 this gives $c_T\le\log_2(B_{18})/192=0.39458052239529\ldots <0.394580523$.
+
+## 19. A second 24-word identity
+
+Combining the next identity with Bevins's gives a further reduction from $63^2=3969$ terms to $3945$ per 32 extra face states. In particular
+$$
+             c_F\le\frac{\log_2 3945}{32}
+                  =0.37330654952815\ldots <0.37330655 .
+$$
+Only Section 16.1 is needed to read Section 19.1. The [separate search note](FACE_RANK.md) explains how the identity was found. The upper bound can be checked directly from the table below.
+
+### 19.1. Two middle substitutions
+
+Keep $a,b,c=a+b,z,v$ as in Section 16.1. Multiply each word in the right column by the coefficient on the left and sum. The result is $v^{\otimes6}$.
+
+| Coefficient | Words |
+| ---: | --- |
+| $-1-z$ | aaaaaa |
+| $z$ | aaaabb, aabbaa |
+| $1-2z$ | aabbbb |
+| $z-2$ | abcccc, cacccc |
+| $1-z$ | abbcbc, abcbcb, babccb, bacbbc, ccbbcc, ccccbb |
+| $1$ | acacca, accaac, caacac, cacaca |
+| $1+z$ | bbaaaa |
+| $-1$ | bbaacc, bbccaa |
+| $-z$ | bcabab, bcbaba, cbabba, cbbaab |
+| $2z-1$ | ccbbbb |
+
+One direct check is to take each $x\in\{a,b\}^6$ and sum over the words that agree with $x$ outside their $c$ positions. Using $z^2=z-1$, the 64 sums equal $z^{\# b(x)}$. The verifier does these integer additions.
+
+Group by the first letter as $a\otimes A+b\otimes B+c\otimes C$. Write $U=v^{\otimes5}$. We have $A+C=U$ and $B+C=zU$. This time take
+$$
+                 D(a)=z^5 B,\qquad D(b)=z^4 C,\qquad D(c)=A .
+$$
+The sum of the first two images is $z^5(zU-C)+z^4C=U-C=A$. Also $D(a)+zD(b)=z^5(B+C)=U$. Thus $D$ is linear and takes $v$ to $U$.
+
+The **first remaining letter** in $D$ is the second letter in the table. Counts for this letter, in order $a,b,c$, give a matrix whose rows correspond to inputs $a,b,c$. Since the inputs use $B,C,A$ in this order, the matrix is
+$$
+                 P=\begin{pmatrix}2&3&2\\3&2&3\\4&3&2\end{pmatrix}.
+$$
+Apply $E_1$ from Section 16.1, follow its last letter by $D$, follow the first letter of that $D$ by another $D$, and finally apply $E_6$ to the first letter of the second $D$. Read the costs backwards from $E_6$.
+$$
+ \begin{pmatrix}6\\9\\9\end{pmatrix}
+ \ \xrightarrow{P}\ \begin{pmatrix}57\\63\\69\end{pmatrix}
+ \ \xrightarrow{P}\ \begin{pmatrix}441\\504\\555\end{pmatrix},
+ \qquad 3\cdot441+3\cdot504+2\cdot555=3945 .
+$$
+All three inputs of $E_1$ have the same last-letter counts $(3,3,2)$. The composite takes $v$ to $v^{\otimes17}$, with at most 3945 words per input. Substituting into one slot gives $R_{j+16}\le3945R_j$ for $j\ge1$. Starting with $R_2\le3$ gives $\chi(F^{\otimes(4+32l)})\le3\cdot3945^l$. Projecting away excess qubits gives the stated exponent.
+
+### 19.2. Updated symmetric and T bounds
+
+In Section 18.2 take $b_F=0.37330655$ from Section 19.1. For the last row take $b_T=0.3945807$ as before.
+
+| $C$ | Stabilizer $(\alpha,r)$ | Face $(\alpha,L,r)$ | T $(\alpha,L,r)$ |
+| ---: | ---: | ---: | ---: |
+| 0.3952977 | $(0.1580762,0.85982)$ | $(0.00644294,8,0.6163)$ | omitted |
+| 0.395219 | $(0.15772217,0.8546)$ | $(0.00642630,8,0.6163)$ | $(0.00018807,265,0.6163)$ |
+
+The sums with multiplicities are $1.00000072$ and $1.00000026$. The verifier checks (18) and (20) with strict inequalities. Thus $c_{\rm sym}<0.3952977$ without the T lines and $c_{\rm sym}<0.395219$ with them.
+
+Use $q=1.3151424>2^{0.395219}$ to price the controls in Section 17. The 44 pairs save 2,158,788,435 units after rounding down each saving. With
+$$
+ B_{19}=62100497942464676189443+1540529742949037530176q
+             -2158788435\cdot3^{48}/10^{12}
+$$
+this gives $c_T\le\log_2(B_{19})/192=0.39458051973829\ldots <0.394580520$.

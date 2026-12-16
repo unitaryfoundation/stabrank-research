@@ -1014,6 +1014,35 @@ def face_bounds():
     face = Q(37358,10**5)
     check(ln(Q(63,32))[1] < (16*face-5)*lo, "face exponent")
 
+    # The second six-letter identity, Section 19. The coefficients x+y*z
+    # include the signs for the literal letter c=a+b.
+    new = {}
+    for val, words in [
+            ((-1,-1), "aaaaaa"), ((0,1), "aaaabb aabbaa"),
+            ((1,-2), "aabbbb"), ((-2,1), "abcccc cacccc"),
+            ((1,-1), "abbcbc abcbcb babccb bacbbc ccbbcc ccccbb"),
+            ((1,0), "acacca accaac caacac cacaca"),
+            ((1,1), "bbaaaa"), ((-1,0), "bbaacc bbccaa"),
+            ((0,-1), "bcabab bcbaba cbabba cbbaab"), ((-1,2), "ccbbbb")]:
+        for w in words.split():
+            new[w] = val
+    check(len(new)==24, "second identity")
+    tensor_power(new,6)
+    # D(a)=z^5 B, D(b)=z^4 C, D(c)=A.
+    middle = {u: {w[1:]:mul(y,power(e)) for w,y in new.items() if w[0]==tag}
+              for u,tag,e in [("a","b",5),("b","c",4),("c","a",0)]}
+    valid(middle,5)
+    def through(sub,j,x):
+        return [sum(x["abc".index(w[j])] for w in sub[u]) for u in "abc"]
+    x = [len(last[u]) for u in "abc"]
+    for y in [[57,63,69],[441,504,555]]:
+        x = through(middle,0,x)
+        check(x==y, "middle grouping")
+    check(through(first,-1,x)==[3945]*3, "3945 branches")
+    check(ln(Q(3945,2048))[1] < (32*Q(".37330655")-11)*lo,
+          "second face exponent")
+    print("3945 branches for 32 extra face states")
+
     def interpolate(C,r,a,b,d=0):
         check(6*a+8*b+12*d>1, "sum of orders")
         check(ln(1+2*r)[1]/4+a*ln(1/r)[1] < C*lo, "stabilizer orders")
@@ -1511,8 +1540,20 @@ def span_groups():
     print("Grouping by subspaces, symmetric exponent below 0.3952347")
 
 
-def across_copies(revised=False, face=False, grouped=False, planes=False):
-    q = Q(13151567 if planes else 13153747 if face else 13154461 if revised else 13160741,10**7)
+    for C,a,w,f,t in [
+            (Q(".3952977"),Q(".1580762"),Q(".85982"),Q(".00644294"),0),
+            (Q(".395219"),Q(".15772217"),Q(".8546"),Q(".00642630"),Q(".00018807"))]:
+        check(6*a+8*f+12*t>1, "improved subspace coverage")
+        check(ln(1+2*w)[1]/4+a*ln(1/w)[1] < C*ln(Q(2))[0], "axis coefficients")
+        check_flat(C,f,8,Q(".6163"),Q(".37330655"))
+        if t:
+            check_flat(C,t,265,Q(".6163"),Q(".3945807"))
+    check(Q(".395219")*ln(Q(2))[1] < ln(Q("1.3151424"))[0], "second identity price")
+    print("New face identity, symmetric exponent below 0.395219")
+
+
+def across_copies(revised=False, face=False, grouped=False, planes=False, middle=False):
+    q = Q(13151424 if middle else 13151567 if planes else 13153747 if face else 13154461 if revised else 13160741,10**7)
     if not revised:
         check(q**4 > 3, "control bound")
     price = (0,1,q)
@@ -1576,11 +1617,11 @@ def across_copies(revised=False, face=False, grouped=False, planes=False):
         check(len(GROUPS) == 44 and len(used) == 46, "group sizes")
         check(sum(used.values()) == 39858604466 and
               all(used[z] <= m[z] for z in used), "enough distinct words")
-        check(sum(rounded) == (2158781101 if planes else 2158669261 if face else 2158267677), "group savings")
+        check(sum(rounded) == (2158788435 if middle else 2158781101 if planes else 2158669261 if face else 2158267677), "group savings")
         print("Saved in units of 3^48/10^12", sum(rounded))
         ceiling = base - Q(sum(rounded)*3**48,10**12)
         print("T exponent with 44 pairs for display only", log2(ceiling)/192)
-        check(ln(ceiling/2**75)[1] < (192*Q(394580523 if planes else 394580563 if face else 394580694,10**9)-75)*ln(Q(2))[0],
+        check(ln(ceiling/2**75)[1] < (192*Q(394580520 if middle else 394580523 if planes else 394580563 if face else 394580694,10**9)-75)*ln(Q(2))[0],
               "T exponent with 44 pairs")
         return
 
@@ -1652,4 +1693,5 @@ if __name__ == "__main__":
     across_copies(True, True, True)
     span_groups()
     across_copies(True,True,True,True)
+    across_copies(True,True,True,True,True)
     print("PASS")
