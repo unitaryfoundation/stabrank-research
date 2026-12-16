@@ -15,6 +15,7 @@ proofs: [attacks/auto-S48042-adaptive-sampling/README.md]
 referees: []
 superseded_by:
 tags: [T-state, approximate-rank, sparsification, upper-bound]
+statement_sha: 89d5d54aa3a45e6b
 ---
 
 ## Statement
