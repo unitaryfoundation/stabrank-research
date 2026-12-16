@@ -163,19 +163,19 @@ The two columns on the right are also upper bounds on **unrestricted** approxima
 | 28 | 135 | 250 | 225 | 175 |
 | 30 | 192 | 344 | 318 | 239 |
 | 32 | 274 | 474 | 436 | 349 |
-| 35 | 465 | 763 | 719 | 579 |
+| 35 | 465 | 763 | 719 | **576** |
 | 40 | 1,114 | 1,688 | 1,615 | **1,363** |
-| 45 | 2,613 | 3,728 | 3,609 | **3,107** |
+| 45 | 2,613 | 3,728 | 3,609 | **3,094** |
 | 50 | 6,004 | 8,231 | 8,086 | **7,099** |
-| 60 | 31,005 | 40,110 | 39,713 | **36,849** |
+| 60 | 31,005 | 40,110 | 39,713 | **36,844** |
 | 80 | 823,844 | 952,061 | 949,027 | **922,436** |
-| 100 | 20,667,700 | 22,597,064 | 22,582,172 | |
-| 128 | 1,817,092,977 | 1,903,674,526 | 1,903,453,989 | |
-| 150 | 60,288,049,817 | 62,017,960,262 | 62,016,306,984 | |
+| 100 | 20,667,700 | 22,597,064 | 22,582,172 | **22,370,698** |
+| 128 | 1,817,092,977 | 1,903,674,526 | 1,903,453,989 | **1,900,381,471** |
+| 150 | 60,288,049,817 | 62,017,960,262 | 62,016,306,984 | **61,988,712,377** |
 
 For (5) take the least power of two at least as large as the independent count. For (8) try $c=(F^n/a+\sum_{|z|\ge j}p(z)^2)/\sum_{|z|\ge j}p(z)$ at a few $j$ near $\theta n$ with rational rounding. Each choice is valid.
 
-For each explicit list the table `WEIGHTED` in `verify.py` gives $R$ and $n$ integers $v_i$ encoding binary columns. For $j=0,\ldots,R-1$ take $x_j$ with bit $i$ equal to the parity of the bitwise AND of $v_i$ and $j$. The products are $s_{x_j}$ from Section 1. Choose the coefficients by the following recursion and project the target onto the line of the resulting sum.
+For the explicit lists through 80 copies, the table `WEIGHTED` in `verify.py` gives $R$ and $n$ integers $v_i$ encoding binary columns. For 100, 128 and 150 copies the [larger examples](LONG.md) use `CASES` in `verify_long.py` with the same convention. For $j=0,\ldots,R-1$ take $x_j$ with bit $i$ equal to the parity of the bitwise AND of $v_i$ and $j$. The products are $s_{x_j}$ from Section 1. Choose the coefficients by the following recursion and project the target onto the line of the resulting sum.
 
 Let $m=2^b$. Write $U_b$ for the mean of the first $m$ products and $V_b=\|U_b\|^2$. Then
 $$
@@ -188,7 +188,7 @@ Write $R=m+r$ with $0\le r<m$. For $r=0$ use $U_b$. Otherwise take the recursive
 $$
               p^2 V_b+2p(1-p)W_b+(1-p)^2\|Y\|^2.
 $$
-The verifier uses upper bounds from replacing $\rho$ by its rational upper enclosure. At each step take $p$ nearest to the minimizer of the upper quadratic on the grid of multiples of $2^{-48}$, breaking ties to even. All chosen numerators lie between zero and $2^{48}$. The verifier computes $n-2|x_j|$ by one Walsh transform of the frequency table of the columns. Finally, if the certified squared norm is $D$, then $3D<4F^n$ gives the claimed error. This calculation is independent of the adaptive estimate.
+The verifier uses upper bounds from replacing $\rho$ by its rational upper enclosure. At each step take $p$ nearest to the minimizer of the upper quadratic on the grid of multiples of $2^{-48}$, breaking ties to even. All chosen numerators lie between zero and $2^{48}$. Through 80 copies the verifier computes $n-2|x_j|$ by one Walsh transform of the frequency table of the columns. For 100 copies and up it streams the Hamming weights in Gray order within each shell. Finally, if the certified squared norm is $D$, then $3D<4F^n$ gives the claimed error. This calculation is independent of the adaptive estimate.
 
 The original uniform lists of S48046 remain in `CODES`. For those lists two Walsh transforms yield exact autocorrelations, giving the multiplicity of each difference.
 
@@ -221,15 +221,16 @@ The adaptive estimate applies too. Sort the $2^n-1$ numbers $|y_z|^2$ in nonincr
 
 The starting points are the random subspaces of [Bravyi and Gosset](https://arxiv.org/abs/1601.07601), the extent upper bound of [Bravyi et al.](https://arxiv.org/abs/1808.00128), and S41670. Correlated sampling also appears in [Kocia and Tulloch](https://arxiv.org/abs/2202.01233). The quantity studied here is the Euclidean error of a single vector after optimal rescaling. An algorithm estimating outcome probabilities from an ensemble has a different error criterion.
 
-S48043 proves (2)–(5), S48044 gives the exponential additive saving, S48045 gives the converse (6)–(8), and S48046 records the finite examples. S48047 extends the sampling argument to all stabilizer spans. S48048 and S48049 improve the restricted converse with a family of matrices. S48050–S48052 improve the weighted construction and the finite estimates in [BASIS.md](BASIS.md). S48053 gives the weighted lists through 80 copies. S48054–S48055 improve the restricted converse with a finite family of binomial matrices. S48042 asks for the growth rate of the saving and remains open between the two exponents. This does not settle the unrestricted question S41673.
+S48043 proves (2)–(5), S48044 gives the exponential additive saving, S48045 gives the converse (6)–(8), and S48046 records the finite examples. S48047 extends the sampling argument to all stabilizer spans. S48048 and S48049 improve the restricted converse with a family of matrices. S48050–S48052 improve the weighted construction and the finite estimates in [BASIS.md](BASIS.md). S48053 gives the weighted lists through 80 copies. S48054–S48055 improve the restricted converse with a finite family of binomial matrices. S48056 reduces the lengths at 35, 45 and 60 copies. S48057 gives the rule for extending a partially prescribed matrix, and S48058 gives the explicit lists through 150 copies. S48042 asks for the growth rate of the saving and remains open between the two exponents. This does not settle the unrestricted question S41673.
 
-Run from the root of the research repository. Each program needs only the Python standard library.
+Run from the root of the research repository. The programs use the Python standard library. The large examples use a C++20 helper by default. Pass `--python` to `verify_long.py` to run without the helper.
 
 ~~~sh
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S48042-adaptive-sampling/verify.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S48042-adaptive-sampling/verify_balls.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S48042-adaptive-sampling/verify_basis.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S48042-adaptive-sampling/verify_binomial.py
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S48042-adaptive-sampling/verify_long.py
 ~~~
 
 **15 December log.** Checked the dossier for S41673 and the approximate-rank indexes of S0001 and S0040. I chose S48042 to quantify the gap left by S41670. Conditioning just the last row removes a single short character. Making the same choice at every row gives (2). The matrix calculation then improves the control of the opposite end of this gap. All arguments here await independent review.
