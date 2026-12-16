@@ -126,7 +126,7 @@ def exterior(data, profs, endpoints, j=None, sgn=0, limit=None):
         require(cost < target, ("outside", j, sgn, cost - target))
 
 
-def vertex_data(a1, a2, c, z, Lp, Rp, q, g, U, V, J, G, profs, coupled):
+def vertex_data(a1, a2, c, z, Lp, Rp, q, g, U, V, J, G, profs, coupled, *, cache=None):
     """Normalize the pooled reference seen from an edge between zero blocks."""
     a = FREQ[0] * a1 + FREQ[1] * a2
     total = sum(sum(map(abs, r)) for r in J)
@@ -164,6 +164,8 @@ def vertex_data(a1, a2, c, z, Lp, Rp, q, g, U, V, J, G, profs, coupled):
             f * (-k * t / (1 - phi)).exp()
             for k, (f, t) in enumerate(zip(data[2], [ZERO] + adj, strict=True))
         ]
+        if cache is not None:
+            cache.append((data[3], coef, data[1]))
         result.append(
             e.finish(
                 (*data[:2], coef, *data[3:]),
@@ -177,7 +179,20 @@ def vertex_data(a1, a2, c, z, Lp, Rp, q, g, U, V, J, G, profs, coupled):
     return result, beta
 
 
-def quadratic(end, hcap, params, target, K, data, beta, sel):
+def quadratic(
+    end,
+    hcap,
+    params,
+    target,
+    K,
+    data,
+    beta,
+    sel,
+    *,
+    reserve=ZERO,
+    adjust=None,
+    return_matrix=False,
+):
     """Majorize the cost minus threshold, divided by h, by a quadratic."""
     a1, a2, c, z, _h0 = params
     a = FREQ[0] * a1 + FREQ[1] * a2
@@ -284,7 +299,10 @@ def quadratic(end, hcap, params, target, K, data, beta, sel):
         omega = ZERO
         for r0 in zip(*(item[-1] for item in blocks), strict=True):
             j, g, y = r0[0][:3]
-            g = mx([ZERO, g - INC / (capD * mx([y, hcap * hi]))])
+            if adjust is None:
+                g = mx([ZERO, g - INC / (capD * mx([y, hcap * hi]))])
+            else:
+                g = adjust(g, y, hcap * hi, capD)
             bx = mx(D * row[7] ** 2 for (D, *_), row in zip(blocks, r0, strict=True))
             bn = mx(row[8] ** 2 / D for (D, *_), row in zip(blocks, r0, strict=True))
             omega += (hcap * hi * g * bx + j * bn / (s - DS)) / 4
@@ -304,7 +322,8 @@ def quadratic(end, hcap, params, target, K, data, beta, sel):
                 )
             )
             res.append((j, g, Mlhs, N, dx, dn))
-        omega /= 1 - frac
+        require(0 <= reserve < 1 - frac, "unspent divergence")
+        omega /= 1 - frac - reserve
         require(omega < 1, ("divergence", omega))
         for j, g, M0, N0, dx, dn in res:
             f = g / (2 * (1 - omega))
@@ -314,6 +333,8 @@ def quadratic(end, hcap, params, target, K, data, beta, sel):
             add(f * (1 + 1 / eps) * h * dx, V)
             add(7 * l * (s + DT) / lo, N0)
             add(l * 7 * dn / (6 * lo), V)
+    if return_matrix:
+        return M
     # Eliminate the four free variables then check the constant.
     for i in (4, 3, 2, 1):
         require(M[i][i] < 0, ("quadratic pivot", i, M[i][i]))
@@ -323,7 +344,7 @@ def quadratic(end, hcap, params, target, K, data, beta, sel):
     return -M[0][0]
 
 
-def check_row(left, row, profs, coupling=None):
+def check_row(left, row, profs, coupling=None, *, refine=None):
     right, mode = row[:2]
     require(left < right and mode in (0, 1), "interval")
     ends = [1 / (1 + (A(t) / 10**6) ** 2) for t in (left, right)]
@@ -352,6 +373,8 @@ def check_row(left, row, profs, coupling=None):
 
     q, g, target = charge(angles, STEPS)
     K, J, G, U, V = priors(dec(Lp[0]), dec(Rp[0]), dec(Lp[1]), dec(Rp[1]), z * h0)
+    if coupling and refine is not None:
+        return refine(ends, params, angles, Lp, Rp, q, g, target, K, J, G, U, V, profs)
     data, beta = vertex_data(a1, a2, c, z, Lp, Rp, q, g, U, V, J, G, profs, coupling)
     return [
         quadratic(h, ends[0], params, target, K, data, beta, sel)

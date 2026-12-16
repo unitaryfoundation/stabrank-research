@@ -1,8 +1,8 @@
 # Approximate lower bounds for T powers
 
-[S48206](#s48206) gives the strongest bound here. The proof uses the planar comparison from *Arithmetic tensor geometry*. Earlier cards record the intermediate exponents.
+[S48210](#s48210) gives the strongest bound here. The proof uses the planar comparison from *Arithmetic tensor geometry*. Earlier cards record the intermediate exponents.
 
-[Reconstruction](#reconstruction) · [Code constructions](#code-constructions) · [Matching and return positions](#matching-and-return-positions) · [Counting marked positions](#counting-marked-positions) · [Choosing both lists together](#choosing-both-lists-together) · [Counting the selection steps](#counting-the-selection-steps) · [Choosing neighboring blocks together](#choosing-neighboring-blocks-together) · [Matching 26 marks to 23](#matching-26-marks-to-23) · [One matching for three block sizes](#one-matching-for-three-block-sizes)
+[Reconstruction](#reconstruction) · [Code constructions](#code-constructions) · [Matching and return positions](#matching-and-return-positions) · [Counting marked positions](#counting-marked-positions) · [Choosing both lists together](#choosing-both-lists-together) · [Counting the selection steps](#counting-the-selection-steps) · [Choosing neighboring blocks together](#choosing-neighboring-blocks-together) · [Matching 26 marks to 23](#matching-26-marks-to-23) · [One matching for three block sizes](#one-matching-for-three-block-sizes) · [Selecting blocks that contain swaps](#selecting-blocks-that-contain-swaps)
 
 These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
 
@@ -738,3 +738,66 @@ For each fixed $`0\le\delta<1`$ the approximate rank is at least $`2^{0.00868510
 [Ledger card](../../ledger/cards/S48206-mixed-left-t-exponent.md) · [Proof](README.md) · [entropy](ENTROPY.md) · [coupling](COUPLING.md) · [split](SPLIT.md) · [mixture](MIXTURE.md)
 
 <!-- S48206 b786dba31b4832b4 -->
+
+## Selecting blocks that contain swaps
+
+### S48207
+
+**A selected block may contain swaps**
+
+Use the nested rectangles of [S47936](#s47936) with decreasing ratios of first to second coordinates of the corners $`V_i`$, starting with $`V_0=U`$. In the information bound of [S47953](#s47953) a block of retained length $`n`$ and retained weight $`H`$ may take any positive label $`i`$, with saving in nats
+
+~~~math
+n g_i-H\frac{4\ln 2}{W_U}(1-\|P_i\|_2),\qquad
+ P_i=\frac{U_y}{V_{i,y}}V_i .
+~~~
+
+Here $`g_i=4(\ln 2)(s_i-\|V_i\|_2)/W_U`$ and $`W_U=2(U_x+U_y)`$. The disclosure term is unchanged.
+
+[Ledger card](../../ledger/cards/S48207-nonzero-block-path.md) · [Proof](README.md) · [entropy](ENTROPY.md) · [coupling](COUPLING.md) · [split](SPLIT.md) · [mixture](MIXTURE.md) · [nonzero](NONZERO.md)
+
+<!-- S48207 c10594eb2d9d2b89 -->
+
+### S48208
+
+**A conditional mark count for selected nonzero blocks**
+
+Use the uniform matching of [S48204](#s48204) and the paths in [S48207](#s48207). Impose the total variation and probability bounds of NONZERO.md, Sections 2–3. For nonzero blocks drawn independently given the word, with label law depending only on degree and retained weight, the word count bound holds with the following replacement for each nonzero monomial of degree $`j`$ and retained weight $`H`$.
+
+~~~math
+q^H t^j\exp\left(-A_H-(D-j)\xi_-\sum_i p_i r_i\right).
+~~~
+
+Here $`D`$ is the block degree, $`p_i`$ its positive label probabilities, and $`A_H,\xi_-,r_i`$ are given by (4)–(6) and the mark fraction in Section 3. Use the revised marginal coefficients in Section 2 of NONZERO.md.
+
+[Ledger card](../../ledger/cards/S48208-nonzero-mark-average.md) · [Proof](README.md) · [entropy](ENTROPY.md) · [coupling](COUPLING.md) · [split](SPLIT.md) · [mixture](MIXTURE.md) · [nonzero](NONZERO.md)
+
+<!-- S48208 6c93eab54af5bf8e -->
+
+### S48209
+
+**An admissible swap rate of 0.162464455 at a new direction**
+
+Use the three block sizes of [S48205](#s48205) with $`X`$ from $`(1099,3798)`$ in the circle parametrization of [S47936](#s47936). For every sufficiently large $`m`$ there is a code satisfying the triple condition of length $`k=7678m`$ and dimension $`\lfloor 0.162464455 k\rfloor`$. The signed sum of nonzero partial swaps has uniform planar price at most $`4k-\Omega(k)`$ at $`X`$, and the nonzero trace sum $`\sum_{z\ne0}2^{-|z|}`$ tends to zero.
+
+[Ledger card](../../ledger/cards/S48209-nonzero-swap-rate.md) · [Proof](README.md) · [entropy](ENTROPY.md) · [coupling](COUPLING.md) · [split](SPLIT.md) · [mixture](MIXTURE.md) · [nonzero](NONZERO.md)
+
+<!-- S48209 a4f2196a1de110ed -->
+
+### S48210
+
+**Allowing swaps in selected blocks gives a fixed-error T lower exponent of 0.00868523623**
+
+Under [S47912](../../ledger/cards/S47912-ATG-quantitative-stability-of-two-crossing-wires.md), put $`c=1346489565969950784091/155032002617664048000000`$. For every $`n\ge1`$, nonzero $`n`$-qubit vector $`v`$ and $`0\le\delta<1`$,
+
+~~~math
+\chi(v)\ge 2^{cn}\frac{|\langle T^{\otimes n},v\rangle|^2}{\|v\|_2^2},
+ \qquad
+ \chi_\delta(T^{\otimes n})\ge(1-\delta^2)\,2^{cn}.
+~~~
+
+For fixed $`0\le\delta<1`$ the approximate rank is at least $`2^{0.00868523623n}`$ for all sufficiently large $`n`$ ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0040](../../ledger/cards/S0040-capture-and-approximate-rank.md)).
+
+[Ledger card](../../ledger/cards/S48210-nonzero-t-exponent.md) · [Proof](README.md) · [entropy](ENTROPY.md) · [coupling](COUPLING.md) · [split](SPLIT.md) · [mixture](MIXTURE.md) · [nonzero](NONZERO.md)
+
+<!-- S48210 6e5193eeb1999f2f -->
