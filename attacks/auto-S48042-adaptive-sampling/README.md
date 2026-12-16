@@ -151,7 +151,7 @@ One can evaluate this bound with $n+1$ distinct diagonal values. The choice $c=F
 
 ## 6. Finite bounds at Euclidean error $1/2$
 
-The [basis construction](BASIS.md#examples-at-euclidean-error-12) lowers the upper bounds at 60 through 150 copies. For example it gives 39,328 at 60 and 22,541,515 at 100. The [Hamming ball argument](BALLS.md) strengthens all 15 lower bounds below. For instance, at 50 copies it gives $6296\le R_{50}(1/2)\le7106$.
+The [basis construction](BASIS.md#examples-at-euclidean-error-12) lowers the upper bounds at 60 through 150 copies. For example it gives 39,328 at 60 and 22,541,515 at 100. The [Hamming ball argument](BALLS.md) strengthens all 15 lower bounds below. For instance, at 50 copies it gives $6296\le R_{50}(1/2)\le7099$.
 
 The two columns on the right are also upper bounds on **unrestricted** approximate rank. Only the lower bound is restricted to the two nearest products. The middle column gives an explicit comparison with rescaled independent samples. These are certificates of upper and lower bounds, with no optimality claim for any individual entry.
 
@@ -160,26 +160,39 @@ The two columns on the right are also upper bounds on **unrestricted** approxima
 | 16 | 17 | 35 | 31 | 20 |
 | 20 | 34 | 69 | 61 | 42 |
 | 24 | 69 | 132 | 120 | 87 |
-| 28 | 135 | 250 | 225 | 176 |
-| 30 | 192 | 344 | 318 | 243 |
-| 32 | 274 | 474 | 436 | 351 |
-| 35 | 465 | 763 | 719 | 587 |
-| 40 | 1,114 | 1,688 | 1,615 | **1,373** |
-| 45 | 2,613 | 3,728 | 3,609 | 3,116 |
-| 50 | 6,004 | 8,231 | 8,086 | **7,106** |
-| 60 | 31,005 | 40,110 | 39,713 | |
-| 80 | 823,844 | 952,061 | 949,027 | |
+| 28 | 135 | 250 | 225 | 175 |
+| 30 | 192 | 344 | 318 | 239 |
+| 32 | 274 | 474 | 436 | 349 |
+| 35 | 465 | 763 | 719 | 579 |
+| 40 | 1,114 | 1,688 | 1,615 | **1,363** |
+| 45 | 2,613 | 3,728 | 3,609 | **3,107** |
+| 50 | 6,004 | 8,231 | 8,086 | **7,099** |
+| 60 | 31,005 | 40,110 | 39,713 | **36,849** |
+| 80 | 823,844 | 952,061 | 949,027 | **922,436** |
 | 100 | 20,667,700 | 22,597,064 | 22,582,172 | |
 | 128 | 1,817,092,977 | 1,903,674,526 | 1,903,453,989 | |
 | 150 | 60,288,049,817 | 62,017,960,262 | 62,016,306,984 | |
 
 For (5) take the least power of two at least as large as the independent count. For (8) try $c=(F^n/a+\sum_{|z|\ge j}p(z)^2)/\sum_{|z|\ge j}p(z)$ at a few $j$ near $\theta n$ with rational rounding. Each choice is valid.
 
-For each explicit list the table `CODES` in `verify.py` gives a length $R$ and $n$ integers $v_i$ encoding binary columns. For $j=0,\ldots,R-1$ take the word with bit $i$ equal to the parity of the bitwise AND of $v_i$ and $j$. Sum the $R$ stabilizers with weight one and project the target onto that line. The check uses the Gram kernel in Section 1, independently of the adaptive estimate. In particular it suffices to verify
+For each explicit list the table `WEIGHTED` in `verify.py` gives $R$ and $n$ integers $v_i$ encoding binary columns. For $j=0,\ldots,R-1$ take $x_j$ with bit $i$ equal to the parity of the bitwise AND of $v_i$ and $j$. The products are $s_{x_j}$ from Section 1. Choose the coefficients by the following recursion and project the target onto the line of the resulting sum.
+
+Let $m=2^b$. Write $U_b$ for the mean of the first $m$ products and $V_b=\|U_b\|^2$. Then
 $$
-       3\sum_{i,j<R} \rho^{|x_i+x_j|} < 4 R^2 F^n.
+ W_b=\frac1m\sum_{j=m}^{2m-1}\rho^{|x_j|},\qquad
+ V_0=1,\qquad V_{b+1}=(V_b+W_b)/2.
 $$
-The search made single-column changes, minimizing the total weighted sum of the squared character averages. The verifier only uses the resulting columns. It computes the number of ordered pairs with each possible label difference by two Walsh transforms and uses rational bounds for the square roots. It also checks the conditional moments for every kernel, pivot of minimum weight and radius through four bits. The logarithmic constants are enclosed by rational series.
+Indeed averaging over the first $m$ labels against any fixed label in the next $m$ gives exactly $W_b$, since their pairwise differences run through the second interval once. Translation by $m$ in binary coordinates preserves all inner products within the first interval. These facts give the recurrence and the following rule for any prefix.
+
+Write $R=m+r$ with $0\le r<m$. For $r=0$ use $U_b$. Otherwise take the recursively weighted mean for $r$, translated to labels $m,\ldots,m+r-1$, and call it $Y$. Its norm is unchanged by translation. All coefficients are nonnegative and sum to one. Consequently $\langle U_b,Y\rangle=W_b$. The convex combination $pU_b+(1-p)Y$ has squared norm
+$$
+              p^2 V_b+2p(1-p)W_b+(1-p)^2\|Y\|^2.
+$$
+The verifier uses upper bounds from replacing $\rho$ by its rational upper enclosure. At each step take $p$ nearest to the minimizer of the upper quadratic on the grid of multiples of $2^{-48}$, breaking ties to even. All chosen numerators lie between zero and $2^{48}$. The verifier computes $n-2|x_j|$ by one Walsh transform of the frequency table of the columns. Finally, if the certified squared norm is $D$, then $3D<4F^n$ gives the claimed error. This calculation is independent of the adaptive estimate.
+
+The original uniform lists of S48046 remain in `CODES`. For those lists two Walsh transforms yield exact autocorrelations, giving the multiplicity of each difference.
+
+The search changed single columns to lower the weighted sum of squared character averages and reordered the binary coordinates by choosing nested hyperplanes of low kernel mass. The verification needs only the final columns. The script also checks the conditional moments for every kernel, pivot of minimum weight and radius through four bits. The logarithmic constants are enclosed by rational series.
 
 ## 7. Starting with any stabilizer span
 
@@ -208,7 +221,7 @@ The adaptive estimate applies too. Sort the $2^n-1$ numbers $|y_z|^2$ in nonincr
 
 The starting points are the random subspaces of [Bravyi and Gosset](https://arxiv.org/abs/1601.07601), the extent upper bound of [Bravyi et al.](https://arxiv.org/abs/1808.00128), and S41670. Correlated sampling also appears in [Kocia and Tulloch](https://arxiv.org/abs/2202.01233). The quantity studied here is the Euclidean error of a single vector after optimal rescaling. An algorithm estimating outcome probabilities from an ensemble has a different error criterion.
 
-S48043 proves (2)–(5), S48044 gives the exponential additive saving, S48045 gives the converse (6)–(8), and S48046 records the finite examples. S48047 extends the sampling argument to all stabilizer spans. S48048 and S48049 improve the restricted converse with a family of matrices. S48050–S48052 improve the weighted construction and the finite estimates in [BASIS.md](BASIS.md). S48042 asks for the growth rate of the saving and remains open between the two exponents. This does not settle the unrestricted question S41673.
+S48043 proves (2)–(5), S48044 gives the exponential additive saving, S48045 gives the converse (6)–(8), and S48046 records the finite examples. S48047 extends the sampling argument to all stabilizer spans. S48048 and S48049 improve the restricted converse with a family of matrices. S48050–S48052 improve the weighted construction and the finite estimates in [BASIS.md](BASIS.md). S48053 gives the weighted lists through 80 copies. S48042 asks for the growth rate of the saving and remains open between the two exponents. This does not settle the unrestricted question S41673.
 
 Run from the root of the research repository. Each program needs only the Python standard library.
 
