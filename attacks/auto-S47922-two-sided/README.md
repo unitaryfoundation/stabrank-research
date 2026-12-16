@@ -8,14 +8,14 @@ Let $\psi_m$ consist of $m$ copies of $T$ or $m$ copies of CCZ. For every nonzer
 $$
  \chi(v) \ \ge\ 2^{cm}\frac{|\langle\psi_m,v\rangle|^2}{\|v\|_2^2}.
 $$
-Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\le\delta<1$. The exact fractions for T and CCZ appear in Sections 17 and 6, respectively. The following rounded-down constants also work without the prefactor for all sufficiently large $m$ at fixed $\delta$.
+Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\le\delta<1$. The exact fractions for T and CCZ appear in Sections 18 and 6, respectively. The following rounded-down constants also work without the prefactor for all sufficiently large $m$ at fixed $\delta$.
 
 | target | LR | proposed |
 |---|---:|---:|
-| T | 0.003403 | **0.00868312829** |
+| T | 0.003403 | **0.00868362120** |
 | CCZ | 0.013612 | **0.027226** |
 
-For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.00345230769\ldots$. [Section 17](#17-using-the-neighbors-of-selected-blocks) uses the neighbors of selected zero blocks to give the strongest fixed-error T estimate. [Section 16](#16-matching-between-types) gives **0.00868020028** by matching between the two block types. [Section 15](#15-twelve-steps-with-separate-probabilities) gives **0.0086801805** with unrestricted matching. Section 14 gives **0.008680069** with four steps. Section 13 gives **0.00867751** with just one covering step. [Section 12](#12-sending-zero-blocks-directly) gives **0.00867617** with one block size. [Section 11](#11-fixing-the-25-marked-positions) gives **0.00866523** without the covering argument. Section 8 gives **0.008523886** using just one inner rectangle for all swaps. Ordinary unpunctured $\mathrm{RM}(2,7)$ already gives **0.008465**. The CCZ argument alone and the four-T conversion in LR give **0.006806** for T, without any Reed–Muller code.
+For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.00345230769\ldots$. [Section 18](#18-returning-known-zeros-to-the-left) uses a second round of information about the matching to obtain the strongest fixed-error T estimate. Section 17 gives **0.00868312829** using one round. [Section 16](#16-matching-between-types) gives **0.00868020028** by matching between the two block types. [Section 15](#15-twelve-steps-with-separate-probabilities) gives **0.0086801805** with unrestricted matching. Section 14 gives **0.008680069** with four steps. Section 13 gives **0.00867751** with just one covering step. [Section 12](#12-sending-zero-blocks-directly) gives **0.00867617** with one block size. [Section 11](#11-fixing-the-25-marked-positions) gives **0.00866523** without the covering argument. Section 8 gives **0.008523886** using just one inner rectangle for all swaps. Ordinary unpunctured $\mathrm{RM}(2,7)$ already gives **0.008465**. The CCZ argument alone and the four-T conversion in LR give **0.006806** for T, without any Reed–Muller code.
 
 [Section 9](#9-what-changes-when-the-error-decays-exponentially) treats smaller errors separately. It gives $0.0195865$ per T at error $2^{-0.0192m}$, and $0.0587595$ per CCZ at error $2^{-0.0576m}$.
 
@@ -820,6 +820,68 @@ $$
 $$
 for all $n\ge1$ and $0\le\delta<1$. The corresponding squared-fidelity bound holds for every nonzero approximant.
 
+## 18. Returning known zeros to the left
+
+Once the right cover has selected a zero block, the matching tells us that some more positions on the left must be zero. We use them to choose a second cover of the remaining left blocks. The number available depends on the words. We bound the cost separately when too few positions are available.
+
+### 18.1. Selecting the right blocks
+
+Retain Section 17's two widths, band $[l,u]$, left selection $S$, $e=l\theta$ and $J=\lfloor eT_0\rfloor$, where $T_0=N-j$ counts the marked zeros on each side. Write $a_s$ for the number of zero right blocks of type $s$. At the second width select exactly $h_s=\lceil\beta_s a_s\rceil$ such blocks, with the following choice of $\beta_s$. For a type with probabilities $p_1,p_2$ let $A_1,B_1$ be its step-one bounds from (17). Take
+$$
+ 0<C_s\le(1-p_2)A_1^{-1/\alpha_2},\qquad
+ 0\le D_s\le p_2\,2^{g_2(104)/\alpha_2},\qquad
+ \beta_s=D_s/(C_s+D_s).
+$$
+These choices allow rational rounding. The proof of (20) at length 104 gives valid right factors
+$$
+ A_s^R=(C_s+D_s)^{-\alpha_2},\qquad
+ B_s^R=B_1(1-p_2)^{-\alpha_2}.
+$$
+Indeed replace the two weights in (20) by $1-\beta_s,\beta_s$. The two bases of the weighted geometric mean are bounded above by $((1-\beta_s)/C_s)^{\alpha_2}$ and $(\beta_s/D_s)^{\alpha_2}$, respectively. Omit a term of weight zero. The ceiling costs at most a polynomial as in Section 17.1.
+
+Choose the right covering families and the assignment within them by fixed rules using the designated positions and the right zero set. In particular, the choice ignores the remaining bijection. The selected right blocks contain
+$$
+ K=\sum_{s=0}^{24}(24-s)h_s
+$$
+zero marks outside the first designation. Set $J'=\lfloor y(T_0-J)\rfloor$ for $0\le y<1$.
+
+### 18.2. Two bounds for the remaining left blocks
+
+**If $K\ge J'$**, take the first $J'$ of those $K$ positions in a fixed order. Call their partners on the left the return positions. For each left block outside $S$ let $s$ be the number of return positions in it. Use both steps of (17) at length 103, independently for each type $s$, to get $A_s^L,B_s^L$.
+
+For a fixed matching, the right types are known from $S$, and the return positions are known once the right selection is fixed. Only the counts of zeros by type have to be specified in addition to the cover indices. These counts have polynomially many possibilities. All three selections at the outer step use **the same width**. First sum over the outer covers of the remaining left blocks within each fixed pair of selections, then over the right selections within each $S$, then over $S$. Each time use the inequality of Section 14.1 with exponent $1/(1+\alpha_2)$. Equivalently, form all three selections before doing the inner step. This charges each family its own count to power $\alpha_2$, with the count evaluated inside the group where the family is used. Each selected identity block is supplied only once.
+
+Now fix both words and condition on matching equality and on the first $J$ images. The residual zero bijection is uniform. Both the event $K\ge J'$ and the choice of the $J'$ positions on the right are already determined. Thus the return positions are a uniform $J'$-subset of the $T_0-J$ unused left zeros. Replace this by independent choices with probability $y$ as in Section 17.2 at polynomial cost, ignoring returns inside $S$. Every zero mark outside $S$ was unused. In (20) replace $A_1$ and the nonzero factor $B_1$ for a word of marked weight $z$ by
+$$
+ \overline A=\mathbb E_{\mathrm{Bin}(25,y)} A_s^L,\qquad
+ \overline B_z=\mathbb E_{\mathrm{Bin}(25-z,y)} B_s^L .
+$$
+In particular, take the average **before** the power $1-\theta$. The product over the $a-h$ unselected zero blocks averages to $\overline A^{a-h}$, independent of their identities. This proves the replacement by the counting argument for (20).
+
+**If $K<J'$**, use only the original inner step on the left outside $S$, hence the original (20). For $H\ge0$, multiply the summand in the counting bound by
+$$
+  2^{H y}\,2^{H[y(1-e)T_0-\sum_s(24-s)\beta_s a_s]} \ \ge\ 1.
+$$
+Indeed $\sum_s(24-s)\beta_s a_s\le K<J'\le y[(1-e)T_0+1]$. Discard the constant $2^{Hy}$ at polynomial cost. In (21) this amounts to multiplying each right block by $2^{Hy(1-e)(24-z)}$, and additionally multiplying a zero right block of type $s$ by $2^{-H(24-s)\beta_s}$ inside its expectation.
+
+In each case we can now drop the condition on $K$ by nonnegativity. Average the first designation as in Section 17.2, then use the same tilt on the left and opposite powers of $v$ as in (21). It suffices to check (22) for each case. All multipliers for discarding conditions were introduced only in the first moment. The transport and trace estimates use the original factors from (17) and (20), which respect the lower bounds of Section 14.1. The remaining selection of a matching and a subcode is unchanged.
+
+### 18.3. Certificate
+
+Use $(1010,3503)$ for $X$, $(451,1713)$ for $(b,y_b)$ and $\rho=0.16173101$. The tails of `verify_returns.py` use Section 16. Each middle row of `backedges.json` extends the format in Section 17.3 by a list of left probability pairs for the return types (repeat the last through $s=25$), then $10^5y,10^5H$. The original $p_1$ on the left is used only when $K<J'$.
+
+The verifier bounds the unnormalized polynomials $F=2^{29}P_L,G=2^{29}P_R$ coefficientwise. For $L=F^2/(1+t^2)^{25}$ and $R=G^2/(1+t^2)^{24}$ the squared test is $L^{24}R^{25}<2^{1642-10144(\rho+d)}$. On each interval choose positive integers $a,b$ in the approximate ratio of the two values at an interior point. The weighted arithmetic-geometric mean inequality gives
+$$
+ L^{24}R^{25}\le a^{24}b^{25}\left(\frac{24bL+25aR}{49ab}\right)^{49}.
+$$
+The verifier clears the common denominator $(1+t^2)^{25}$ and uses Section 16's coefficient comparison. The choice of $a,b$ affects only the tightness. All 20 bands and both tails pass on 373 pieces. Thus by (7) and Section 6, under S47912,
+$$
+ \chi_\delta(T^{\otimes n})\ge(1-\delta^2)2^{cn},\qquad
+ c=\frac{81071435371455282449}{9336132175749600000000}
+   =0.0086836212090095\ldots
+$$
+for every $n\ge1$ and $0\le\delta<1$, with the same squared-fidelity version as before.
+
 ## Reproduction
 
 From the research repository root run
@@ -827,12 +889,13 @@ From the research repository root run
 ~~~sh
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47922-two-sided/verify.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47922-two-sided/verify_neighbors.py
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47922-two-sided/verify_returns.py
 ~~~
 
-The first verifier enumerates the two marked weight distributions in Sections 11 and 14, checks all seven sets of rectangle choices, all finite numerical inequalities, the binary phase calculation on every three-bit fault, a small compressed syndrome example, and the character identity for error Gram matrices. The second verifier enumerates the same two distributions and checks the conditional covers of Section 17. The finite checks do not verify the asymptotic proof or the ATG inputs.
+The first verifier enumerates the two marked weight distributions in Sections 11 and 14, checks all seven sets of rectangle choices, all finite numerical inequalities, the binary phase calculation on every three-bit fault, a small compressed syndrome example, and the character identity for error Gram matrices. The second verifier enumerates the same two distributions and checks the conditional covers of Section 17. The third checks both cases of Section 18. The finite checks do not verify the asymptotic proof or the ATG inputs.
 
 ## Scope and provenance
 
-This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7, S47925 in Section 6, S47926 in Section 8, S47927–S47929 in Section 9, S47930–S47931 in Section 10, S47932 in Section 11, S47933–S47934 in Section 12, S47935 in Section 13, S47936 in Section 14, S47937 in Section 15, S47938 in Section 16 and S47939 in Section 17. S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
+This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7, S47925 in Section 6, S47926 in Section 8, S47927–S47929 in Section 9, S47930–S47931 in Section 10, S47932 in Section 11, S47933–S47934 in Section 12, S47935 in Section 13, S47936 in Section 14, S47937 in Section 15, S47938 in Section 16, S47939 in Section 17 and S47940–S47941 in Section 18. S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
 
 For comparison I checked [Liu–Zhou on approximate rank](https://hexagonmath.org/pdf/2612.01733v1), [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1), [Labib–Russo](https://arxiv.org/abs/2612.22763) and the ledger through S47921 for fixed-error rank. The exact-rank lower exponent in the [Liu–Zhou appendix](https://arxiv.org/abs/2612.02236) remains stronger at zero error.
