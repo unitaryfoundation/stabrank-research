@@ -188,12 +188,18 @@ Each skew piece has rank three because its projected vectors span $A'$, and exch
 
 We obtain $3x+6y\le 2k$. Add a third of this inequality to the first one to get $6(x+y)\le8k/3$, as claimed. The power of the three-letter split in Section 6 meets both inequalities. In particular five square pieces and two skew pieces cost at least $18$ by the Koszul inequality alone, regardless of the seven identifications. $\square$
 
+## 8. Three qubits and the CONF threshold
+
+The [finite block proof](SMALL.md) extends the obstruction through three qubits, allowing each piece to use just part of the first register. It uses a quadratic form that vanishes on the product columns and survives a changing basis. The proof also applies the square Landsberg–Ottaviani bound to rule out the specific witness S43146 through twelve qubits. The [unequal-price estimate](ASYMMETRIC.md) uses the rectangular upper bound of Section 4. It covers all one-, two- and three-qubit configurations with at most $4^b$ labels on $b$ qubits.
+
 ## Checks and status
 
 Run the adjacent script from the repository root.
 
 ~~~sh
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify.py
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_small.py
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_asymmetric.py
 ~~~
 
 The script tests the shared-label partition, finite collision counts, the constants by rational intervals and the small flattenings. The analytical proofs do not require numerical optimization. The rectangular exponent formulas above are preprint inputs. No part of Sections 1–3 or 6–7 needs the rectangular formula.
