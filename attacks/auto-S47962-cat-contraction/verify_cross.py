@@ -1,7 +1,7 @@
 """Verify Section 33 without a search or a numerical optimizer."""
 from collections import Counter, defaultdict
 from fractions import Fraction as Q
-from math import comb, gcd
+from math import comb, gcd, lcm
 from pathlib import Path
 import json
 
@@ -13,10 +13,11 @@ GOAL = 2609775000
 PRICE = Q(140985247715595591140434445204940398438901,2211851313800000000)
 UNIT = 1<<27
 # An exact denominator for all the single-path charges.
-DEN = R.numerator * G
+R_CONTROLS = Q("1.31453608")
+DEN = lcm(R.numerator,R_CONTROLS.numerator)*G
 
 
-def left_action(recipe, tables):
+def left_action(recipe, tables, cutoff=R):
     if len(recipe)==1 and recipe[0][0]==-1:
         u,g,r,k,x,y = recipe[0]
         check((g,r,k)==(0,0,-1) and (x,y)!=b.Z,"whole direction")
@@ -44,7 +45,7 @@ def left_action(recipe, tables):
             else:
                 size,trims,copies,hist = tables[k]
             check(size==25-h,"suffix length")
-            fee += mult*copies*p.cost(size-trims,v.base.kind((x,y)),R)
+            fee += mult*copies*p.cost(size-trims,v.base.kind((x,y)),cutoff)
             for a,row in enumerate(hist):
                 for z,reps in p.counts(g,r,a):
                     value = v.dot(z,(x,y))
@@ -61,12 +62,12 @@ def left_action(recipe, tables):
     return None,int(fee*DEN),count
 
 
-def options():
+def options(cutoff=R):
     templates,actions,indices,tests = json.loads(
         Path(__file__).with_name("cross.json").read_text())
     check(v.ints([templates,actions,indices,tests]),"integer input")
     tables = [p.template(*u) for u in templates]
-    bank = [left_action(a,tables) for a in actions]
+    bank = [left_action(a,tables,cutoff) for a in actions]
     out = {}
     nc = nr = 0
     for j,cols in indices:
@@ -198,7 +199,7 @@ def support(plans):
     return frozenset(k for _,change in plans for k in change)
 
 
-def credits(tasks,templates):
+def credits(tasks,templates,cutoff=R):
     need = defaultdict(list)
     for j,columns in tasks.items():
         keys = frozenset(k for plans in columns.values() for k in support(plans))
@@ -248,8 +249,9 @@ def credits(tasks,templates):
                     check(n[t]==17972236800 and amount*a==42299456532480000000*DEN,
                           "row 31 example")
                 if j==178 and t==(-32,-32):
-                    check(a==8128 and example=={(0,2,48301952):2742339,
-                          (1,1,16704001965):510303,(2,3,48301952):16017,
+                    u,e = (48301952,16704001965) if cutoff==R else (48301629,16703988363)
+                    check(a==8128 and example=={(0,2,u):2742339,
+                          (1,1,e):510303,(2,3,u):16017,
                           (3,0,0):101},"row 178 example")
                     print("Row 178",dict(example))
                 out[j] += amount*a
@@ -271,17 +273,18 @@ def deduct(data,values):
     return out,old_prices,lower
 
 
-def verify():
+def build(cutoff=R, controls=None):
+    check(cutoff in (R,R_CONTROLS),"certified cutoff")
     v.q = v.flag_test(feedback=True)
     check(G*v.q==131506699,"control price")
     roots,base = v.starting_point()
-    cut,change = old.op.costs(roots,R)
+    cut,change = old.op.costs(roots,cutoff)
     rows = json.loads(Path(__file__).with_name("pairs730.json").read_text())[0]
     check(v.ints(rows) and len(rows)==730,"product rows")
     recipes,tables,jobs,_ = p.inputs()
     matrices,moves,_ = b.inputs()
     masks = json.loads(Path(__file__).with_name("prefix.json").read_text())[0]
-    requests,groups = options()
+    requests,groups = options(cutoff)
     tasks = {}
     selected = matrices.keys()|moves.keys()
     reserved = {tuple(k) for row in rows for k in row[:2]}
@@ -292,13 +295,15 @@ def verify():
         if k in jobs:
             track = k[0] in moves and k not in reserved
             shifts = {t:Counter({0:n[t]}) for t in n} if track else None
-            prices[k] = p.recipe(recipes[jobs[k]],tables,residual,R,shifts)
+            prices[k] = p.recipe(recipes[jobs[k]],tables,residual,cutoff,shifts)
             if track:
                 check(all(min(c.values())>=0 and sum(c.values())==n[t]
                           for t,c in shifts.items()),"complete shift histogram")
                 dist[k] = shifts
 
     def reprice(j,*args):
+        if controls is not None:
+            controls(j,args,matrices,moves,requests)
         if j in requests:
             tasks[j] = gains(j,requests[j],args,matrices,moves,masks,recipes,jobs)
         if j not in selected:
@@ -313,20 +318,26 @@ def verify():
     data = w.products(rows,roots,cut,observe,reprice)
     check(done==selected and prices.keys()==jobs.keys(),"all corrections applied")
     check(tasks.keys()==requests.keys(),"rows")
-    changes = credits(tasks,masks)
+    changes = credits(tasks,masks,cutoff)
     table,values,lower = p.strengthen(deduct(data,changes),prices)
-    w.verify_tests(table,values,lower,groups,GOAL)
     direct = {k[1:]:price for k,price in prices.items() if k[0]==0 and k not in values}
     extra = sum(m[z]*a for z,a in direct.items())
-    check(len(direct)==30 and extra==6406766382033655,"separate prefix saving")
+    expected = 6406766382033655 if cutoff==R else 6406756785267535
+    check(len(direct)==30 and extra==expected,"separate prefix saving")
     used = set(direct)
     for x,y,masks in json.loads(Path(__file__).with_name("directions.json").read_text()):
         z = x,y
         check(z in roots and z not in used and (0,)+z not in values,"separate root")
-        extra += old.saving(z,masks,roots[z][1],R)
+        extra += old.saving(z,masks,roots[z][1],cutoff)
         used.add(z)
+    return (table,values,lower),prices,base+change-extra,groups
+
+
+def verify():
+    data,prices,initial,groups = build()
+    w.verify_tests(*data,groups,GOAL)
     mask.verify()
-    total = base+change-Q(GOAL*3**48,10**12)-extra-mask.SAVING
+    total = initial-Q(GOAL*3**48,10**12)-mask.SAVING
     check(total==PRICE,"final exact price")
     rate = Q("0.394555395762")
     two = v.base.ln(Q(2))
@@ -337,7 +348,7 @@ def verify():
     print("Budget",total)
     print("Exact T exponent below 0.394555395762")
     print("PASS")
-    return (table,values,lower),prices
+    return data,prices
 
 
 if __name__=="__main__":

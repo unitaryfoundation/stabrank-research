@@ -150,12 +150,13 @@ def grids(R, loss, first=ENDPOINTS):
     )
 
 
-def verify():
+def verify(return_counts=False):
     data, prefixes = last.verify()
     old.EXTRA.update(old.catalogue())
     direct, products, single = old.all_savings(grids)
     check(direct == Q(10002537225716963362563787971, DEN), "outside")
     check(set(single) == set(data[1]) and len(products) == 730, "coverage")
+    uncombined = single.copy()
     for ref in single:
         single[ref] += prefixes.get(ref, 0)
     groups = inputs("both")
@@ -180,6 +181,8 @@ def verify():
     print("Final price", price)
     print("Exact T exponent below 0.394553768798")
     print("PASS")
+    if return_counts:
+        return direct, products, uncombined
     return data, products, single
 
 

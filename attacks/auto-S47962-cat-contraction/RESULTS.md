@@ -1,8 +1,8 @@
 # Exact upper bounds for T powers and symmetric states
 
-[S48145](#s48145) gives the strongest bound on T powers here. The earlier estimates show which savings enter the final calculation.
+[S48148](#s48148) gives the strongest bound on T powers here. The earlier estimates show which savings enter the final calculation.
 
-[Magic cats](#magic-cats) · [Symmetric qubit states](#symmetric-qubit-states) · [Face states and repeated controls](#face-states-and-repeated-controls) · [Product inequalities](#product-inequalities) · [Projecting both endpoints](#projecting-both-endpoints) · [Corrections after fixing a prefix](#corrections-after-fixing-a-prefix) · [Changing the control coefficients](#changing-the-control-coefficients) · [Using the opposite word to choose a correction](#using-the-opposite-word-to-choose-a-correction) · [Grouping completions at the last site](#grouping-completions-at-the-last-site) · [Counting the surviving words in triples](#counting-the-surviving-words-in-triples) · [Factoring a grid and choosing which path to group](#factoring-a-grid-and-choosing-which-path-to-group)
+[Magic cats](#magic-cats) · [Symmetric qubit states](#symmetric-qubit-states) · [Face states and repeated controls](#face-states-and-repeated-controls) · [Product inequalities](#product-inequalities) · [Projecting both endpoints](#projecting-both-endpoints) · [Corrections after fixing a prefix](#corrections-after-fixing-a-prefix) · [Changing the control coefficients](#changing-the-control-coefficients) · [Using the opposite word to choose a correction](#using-the-opposite-word-to-choose-a-correction) · [Grouping completions at the last site](#grouping-completions-at-the-last-site) · [Counting the surviving words in triples](#counting-the-surviving-words-in-triples) · [Factoring a grid and choosing which path to group](#factoring-a-grid-and-choosing-which-path-to-group) · [Grouping corrections with a common direction](#grouping-corrections-with-a-common-direction)
 
 These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
 
@@ -774,3 +774,35 @@ The exact complex stabilizer rank exponent of $`T^{\otimes n}`$ satisfies $`c_T<
 [Ledger card](../../ledger/cards/S48145-both-paths.md) · [both](BOTH.md) · [offsets](OFFSETS.md)
 
 <!-- S48145 87c4c60e8b70d67c -->
+
+## Grouping corrections with a common direction
+
+### S48146
+
+**Three collinear corrections have a common factor**
+
+On two separately projected paths, suppose the three completions of a fixed prefix have nonzero correction directions $`af,bf,cf`$ on the other path. If $`L`$ is the common price allowance for those corrections and $`\eta`$ is a fractional last-site saving for $`(a,b,c)`$, the three terms together cost at most $`3L(1-\eta)`$.
+
+[Ledger card](../../ledger/cards/S48146-control-triples.md) · [controls](CONTROLS.md) · [offsets](OFFSETS.md)
+
+<!-- S48146 56aeecf338b75d2d -->
+
+### S48147
+
+**A product of masked corrections can lower the price of a control list**
+
+For words with label $`z`$ meeting $`j`$ masks, changing a correction direction $`D_z`$ to $`D_z-j(f\cdot z)d`$ and adding one product $`H_E(f)\otimes H(d)`$ per mask preserves every literal coefficient in a two-path expansion. On prefixes avoiding all these masks the original collinear triples remain available.
+
+[Ledger card](../../ledger/cards/S48147-masked-control-lists.md) · [controls](CONTROLS.md)
+
+<!-- S48147 5c6265ac9c997eca -->
+
+### S48148
+
+**Grouping corrections gives an exact T exponent below 0.394553725728**
+
+The exact complex stabilizer rank exponent of $`T^{\otimes n}`$ satisfies $`c_T<0.394553725728`$.
+
+[Ledger card](../../ledger/cards/S48148-control-bound.md) · [controls](CONTROLS.md) · [both](BOTH.md) · [offsets](OFFSETS.md)
+
+<!-- S48148 2d0d09bcdfc25365 -->
