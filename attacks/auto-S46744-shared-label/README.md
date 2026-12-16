@@ -202,6 +202,8 @@ The [pencil proof](PENCIL.md) shows that the threshold is $\log_2\phi(P_2)>1.270
 
 Section 4 of that note shows that $\phi(P_2^{\otimes2}\otimes E_{BC}(2))\ge\phi(P_8\otimes E_{AC}(2))$ at this one point would give an exponent above $0.07231488$. The map-pair invariant rules out proving this by an exact degeneration at equal powers, even with a common catalyst. The comparison at one point is open.
 
+The [product formula](PRODUCTS.md) gives another obstruction that permits reductions of the dimensions at the second and third legs. It treats arbitrary products of two pencils at all sizes. For example the projected Koszul ranks in the comparison above are 22 and 24. Even if we change the common input identifications in the two output summands, the second rank stays 24.
+
 ## Checks and status
 
 Run the adjacent script from the repository root.
@@ -211,6 +213,7 @@ python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-l
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_small.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_asymmetric.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_pencil.py
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_products.py
 ~~~
 
 The script tests the shared-label partition, finite collision counts, the constants by rational intervals and the small flattenings. The analytical proofs do not require numerical optimization. The rectangular exponent formulas above are preprint inputs. No part of Sections 1–3 or 6–7 needs the rectangular formula.
