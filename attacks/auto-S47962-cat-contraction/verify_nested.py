@@ -1,4 +1,4 @@
-"""Check Sections 20 to 22 from the word tables, using only integers and rationals."""
+"""Check Sections 20 to 23 from the word tables, using only integers and rationals."""
 from collections import Counter
 from fractions import Fraction as Q
 import json
@@ -201,6 +201,75 @@ def flag_test():
     return q1
 
 
+PATCHES = (
+    ((32, 0), (24, -24), """
+        0000db0 0003181 000c186 000c660 0030061 003600c 0060318 00c0066
+        00c0c01 01803c0 0300019 0301806 0603600 066c000 0c00007 0c01818
+        0c18300 0d86000 100060c 1006030 1019800 11e0000 16000c0"""),
+    ((0, -8), (24, -12), """
+        00018cd 0006619 000c360 001b00c 0030319 0030c06 0066181 00c0c30
+        00d80c0 01806c1 0183003 0300198 030c007 0318031 0360301 0606061
+        06c000c 0c00037 0c01b00 0c0cc01 0c300c1 1000336 10018f0 1003780
+        10060c6 1018183 1036030 1060063 118006c 11bc000 1306c00 1601803
+        1618600 180060d 1863000 1c0c018 1d80180"""))
+
+
+def extra_masks(rows, states):
+    # The outer pair labels are in units of 1/16. Mask directions
+    # are in units of 1/32. Count all hits using finite differences.
+    in_use = {tuple(c[:2]) for row in rows for c in row[:2]}
+    total = 0
+    for label, direction, text in PATCHES:
+        check(label not in in_use, "unused first-block label")
+        masks = [int(t, 16) for t in text.split()]
+        rate = (0, 1, q)[base.kind(direction)]
+        cost = 0
+        for mask in masks:
+            check(0 < mask < 1 << 25, "mask range")
+            keep = [j for j in range(25) if not (mask >> j & 1)]
+            check(keep and all((i-j) % 2 for i, j in zip(keep, keep[1:])),
+                  "alternating signs after deletion")
+            cost += rate*base.branch_cost(len(keep))
+
+        gains = {}
+        for s in range(26):
+            # Fix one s-subset as the exact set of A positions.
+            h = 25-s
+            # At fixed weight h, the only labels have squared modulus 2^(26-h).
+            row = [(w, c//comb(25, s)) for w, c in n.items()
+                   if dot(w,w) == 1 << (26-h)]
+            check(sum(c for w,c in row) == 1 << h, "fixed-weight multiplicities")
+            r = states[label][1]
+            values = [sum(c for w,c in row if r[w] == t*dot(w, direction))
+                      for t in range(len(masks)+1)]
+            if max(values) != min(values):
+                diff = [0]
+                while len(values) > 1:
+                    values = [b-a for a,b in zip(values, values[1:])]
+                    diff.append(values[0])
+                gains[s] = diff
+
+        def visit(first, union, k):
+            v = 0
+            for j in range(first, len(masks)):
+                u = union | masks[j]
+                l = u.bit_count()
+                if l > max(gains):
+                    continue
+                v += sum(comb(25-l,s-l)*d[k] for s,d in gains.items() if s>=l)
+                v += visit(j+1,u,k+1)
+            return v
+
+        more = visit(0, 0, 1)
+        expected = {(32,0): (23, 3399510400, 4577046752, 4009486975),
+                    (0,-8): (37, 2205220864, 3258896816, 2078722113)}
+        check((len(masks), m[label], more, cost/rate) == expected[label],
+              "mask savings")
+        print(label, len(masks), "masks add", more, "zeros at price", cost)
+        total += m[label]*(more-cost)
+    return total
+
+
 def verify():
     global q
     data = json.loads(Path(__file__).with_name("nested.json").read_text())
@@ -223,6 +292,10 @@ def verify():
     print("Savings with the new control price", ticks)
     check(ticks == 2330740711, "flag savings")
     capped(upper, "0.3945672486258", "0.3945672486259")
+    upper -= extra_masks(data, states)
+    check(upper == Q(63937396866779374871052847036730329, TICKS),
+          "two unused labels")
+    capped(upper, "0.3945668852107", "0.3945668852108")
     print("PASS")
 
 

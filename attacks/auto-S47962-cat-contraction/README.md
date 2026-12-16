@@ -1,6 +1,6 @@
 # A smaller exact upper bound from a magic cat decomposition
 
-**Proposed proof, 15–16 December 2026.** **$c_T<0.394567248626$ and $c_{\rm sym}<0.39513749$** follow from the two identities in Section 1 and Sections 8–22. Sections 16.1 and 19.1 prove **$c_F\le(\log_2 3945)/32<0.37330655$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
+**Proposed proof, 15–16 December 2026.** **$c_T<0.394566885211$ and $c_{\rm sym}<0.39513749$** follow from the two identities in Section 1 and Sections 8–23. Sections 16.1 and 19.1 prove **$c_F\le(\log_2 3945)/32<0.37330655$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
 
 The construction uses the six-qubit decomposition of [Qassim, Pashayan and Gosset](https://arxiv.org/abs/2106.07740) (QPG). It saves 682,417,152 terms out of $3^{27}$ in their expansion of the magic cat on 110 qubits. In particular,
 $$
@@ -1217,3 +1217,65 @@ $$
           -2330740711\cdot3^{48}/10^{12}
 $$
 in Section 21. The count $D$ is unchanged. The verifier encloses the base-two logarithm of the new root between $0.3945672486258$ and $0.3945672486259$.
+
+## 23. Correcting two unused labels
+
+The upper exponent drops to **$c_T<0.394566885211$**. This change affects just two sets of terms in Section 20. Neither first-block label occurs among the 43 outer pairs in [nested.json](nested.json). Thus the entire saving of Section 22.3 survives.
+
+### 23.1. The two lists
+
+Use unscaled directions and labels as in Section 13.2. Fix a word of the 23-site block with label $z$. In the corresponding 25-site state $V_z$, keep the $F(z)$ correction. For each indicated mask $E$, add one further correction on the 25 sites and subtract its coefficients from the residual.
+
+As in Section 10, replace the factors of the alternating product on $E$ by $4A$ before pairing with the mirror. The first bit of each mask refers to site 0, with the integer written in hexadecimal, least significant bit first in site order. The mask correction for a direction $d$ has relative coefficient $d\cdot w$ if $E$ lies in the set $Z$ of positions carrying $A$ in the second word. It has coefficient zero otherwise. Indeed $H_+$ and $H_-$ both have $4A$ as their first term.
+
+All the signs left after deleting a mask alternate. Each $4A$ costs one stabilizer and transmits a fixed bit unchanged. A free input is counted as free at its output. Since $JA=A$ and conjugation takes $A$ to a Pauli translate, the pairing proof still works. The cost is $P_{25-|E|}$ times the ordinary direction price even if the first remaining sign is negative.
+
+For $z=(2,0)$ take $d=(3/4,-3/4)$ on each of the following 23 masks.
+
+~~~text
+0000db0 0003181 000c186 000c660 0030061 003600c 0060318 00c0066
+00c0c01 01803c0 0300019 0301806 0603600 066c000 0c00007 0c01818
+0c18300 0d86000 100060c 1006030 1019800 11e0000 16000c0
+~~~
+
+For $z=(0,-1/2)$ take $d=(3/4,-3/8)$ on these 37 masks.
+
+~~~text
+00018cd 0006619 000c360 001b00c 0030319 0030c06 0066181 00c0c30
+00d80c0 01806c1 0183003 0300198 030c007 0318031 0360301 0606061
+06c000c 0c00037 0c01b00 0c0cc01 0c300c1 1000336 10018f0 1003780
+10060c6 1018183 1036030 1060063 118006c 11bc000 1306c00 1601803
+1618600 180060d 1863000 1c0c018 1d80180
+~~~
+
+### 23.2. Accounting for overlaps
+
+Let $s=|Z|$ and $h=25-s$. For fixed $Z$ define the function
+$$
+ b_s(t)=\sum_{j=0}^h\binom hj
+     [r_z(w_j)=t\,d\cdot w_j],\qquad
+ w_j=512\,2^{-h/2}\zeta^{2j-h}.
+$$
+We identify $w_j$ with its real and imaginary parts. The residual is the one from Section 20 before the new corrections. If $t(Z)$ masks are contained in $Z$, the net number of extra cancellations for this $Z$ is $b_s(t(Z))-b_s(0)$. This counts any earlier zeros lost in the change.
+
+For a nonempty subfamily $\mathcal F$ write $l=|\bigcup_{E\in\mathcal F}E|$ and $k=|\mathcal F|$. The net number of extra cancellations per first word is
+$$
+     \sum_{\mathcal F\ne\varnothing}\sum_{s=l}^{25}
+                         \binom{25-l}{s-l}\Delta^k b_s(0).
+$$
+Indeed expand $b_s(t)$ in the binomial basis as in Section 11, then count all $s$-sets containing the indicated union. The verifier stops a branch of the sum when the union exceeds every size with nonconstant $b_s$. The two answers use $q=1.31506809$.
+
+| $z$ | First words | Net new zeros per word | Added price per word |
+| --- | ---: | ---: | ---: |
+| $(2,0)$ | $3\,399\,510\,400$ | $4\,577\,046\,752$ | $4\,009\,486\,975$ |
+| $(0,-1/2)$ | $2\,205\,220\,864$ | $3\,258\,896\,816$ | $2\,078\,722\,113q$ |
+
+Subtract from the price in Section 22.3 the first-word counts times the difference between the last two columns. This gives
+$$
+      B_{23}=63937396866779374871052847036730329/10^{12}.
+$$
+Both changes affect corrections on the second block and the residual words. Neither uses any of the separate first-block corrections priced in Section 21. Thus $D$ stays unchanged and
+$$
+                    x^{193}\le x(B_{23}-qD)+qD .
+$$
+The verifier [verify_nested.py](verify_nested.py) encloses the logarithm of the positive root between $0.3945668852107$ and $0.3945668852108$.
