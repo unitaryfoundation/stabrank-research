@@ -208,6 +208,8 @@ The [product formula](PRODUCTS.md) gives another obstruction that permits reduct
 
 For the target of S43146 each half of the first register has $P$ qubits. The output basis matters. Averaged over the input labels, the first map must produce Schmidt rank at least $2^{27P/32}$ across these halves in the specified target basis. The [mixed flattening proof](MIXED.md) gives a condition even for pricing sums of stabilizer tensors, with independent Clifford changes on the first leg of every piece. It reduces the simultaneous bounds on all cuts to choosing suitable pairs of binary coordinates.
 
+[Four input qubits](FIBERS.md) extends the rank-sum obstruction to arbitrary isomorphisms from up to four qubits to a rectangular matrix space. The 16 mixed ranks on four inputs sum to at least 81. For product columns this gives at most $16m/81$ full pieces, allowing a separate complex identification on every piece. The result multiplies over disjoint groups of up to four inputs.
+
 In the cycle basis there is a different obstruction allowing **arbitrary first maps** at every length. If both other maps are monomial, one can obtain at most $m(2/3)^n$ disjoint full rectangular blocks with independent vectors in each, from a product of cycles with $m$ rows. This gives a sharp bound on three-letter powers. Section 4 of [MIXED.md](MIXED.md) also treats unequal prices and products of paths.
 
 ## Checks and status
@@ -221,6 +223,7 @@ python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-l
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_pencil.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_products.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_mixed.py
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_fibers.py
 ~~~
 
 The scripts test the shared-label partition, finite collision counts, the constants by rational intervals and the small flattenings. The analytical proofs do not require numerical optimization. The rectangular exponent formulas above are preprint inputs. No part of Sections 1–3 or 6–7 needs the rectangular formula.
