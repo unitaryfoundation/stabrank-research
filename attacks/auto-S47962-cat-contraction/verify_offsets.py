@@ -438,7 +438,7 @@ def shield():
     return column, opts
 
 
-def all_savings():
+def all_savings(grid_count=all_grids):
     bases = inputs("pairs730")[0]
     roots = {(0,) + z: a for z, a in v.starting_point()[0].items()}
     stream = tracking()
@@ -484,7 +484,7 @@ def all_savings():
             row = {t: z for t, z in after.items() if z and t not in void}
             if row:
                 grid[w] = row
-        total, _, trial = all_grids(grid, lost)
+        total, _, trial = grid_count(grid, lost)
         alt = column(j, side, original)
         savings[j] = (total + extra) // DEN + alt // DEN
         back += trial
@@ -512,7 +512,7 @@ def all_savings():
     for k, row in outside.items():
         sup[k], gift = stream((0,) + k, row, row)
         extra += m[k] * 3 * gift
-    total, base, previous_site = all_grids(outside, sup, triples(23, m))
+    total, base, previous_site = grid_count(outside, sup, triples(23, m))
     print("Outside", base, previous_site, extra)
     print("Second site, changed rows and separate columns", back, affected, covered)
     print("Product and state savings", sum(savings.values()), sum(adjustments.values()))

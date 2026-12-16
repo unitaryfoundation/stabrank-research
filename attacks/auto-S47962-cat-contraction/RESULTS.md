@@ -1,8 +1,8 @@
 # Exact upper bounds for T powers and symmetric states
 
-[S48142](#s48142) gives the strongest bound on T powers here. The earlier estimates show which savings enter the final calculation.
+[S48145](#s48145) gives the strongest bound on T powers here. The earlier estimates show which savings enter the final calculation.
 
-[Magic cats](#magic-cats) · [Symmetric qubit states](#symmetric-qubit-states) · [Face states and repeated controls](#face-states-and-repeated-controls) · [Product inequalities](#product-inequalities) · [Projecting both endpoints](#projecting-both-endpoints) · [Corrections after fixing a prefix](#corrections-after-fixing-a-prefix) · [Changing the control coefficients](#changing-the-control-coefficients) · [Using the opposite word to choose a correction](#using-the-opposite-word-to-choose-a-correction) · [Grouping completions at the last site](#grouping-completions-at-the-last-site) · [Counting the surviving words in triples](#counting-the-surviving-words-in-triples)
+[Magic cats](#magic-cats) · [Symmetric qubit states](#symmetric-qubit-states) · [Face states and repeated controls](#face-states-and-repeated-controls) · [Product inequalities](#product-inequalities) · [Projecting both endpoints](#projecting-both-endpoints) · [Corrections after fixing a prefix](#corrections-after-fixing-a-prefix) · [Changing the control coefficients](#changing-the-control-coefficients) · [Using the opposite word to choose a correction](#using-the-opposite-word-to-choose-a-correction) · [Grouping completions at the last site](#grouping-completions-at-the-last-site) · [Counting the surviving words in triples](#counting-the-surviving-words-in-triples) · [Factoring a grid and choosing which path to group](#factoring-a-grid-and-choosing-which-path-to-group)
 
 These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
 
@@ -742,3 +742,35 @@ The exact complex stabilizer rank exponent of $`T^{\otimes n}`$ satisfies $`c_T<
 [Ledger card](../../ledger/cards/S48142-remaining-exact.md) · [offsets](OFFSETS.md)
 
 <!-- S48142 0d9096ce640a79a9 -->
+
+## Factoring a grid and choosing which path to group
+
+### S48143
+
+**Two final triples can be used together on a rank-one grid**
+
+On two separately projected paths, suppose the real multipliers of the nine last-letter coefficients have rank one and are all nonzero. If the savings per letter on rows and columns are $`h,v`$ in parts per billion as in [S48140](#s48140), the normalized price of all nine terms is at most $`9(1-h/10^9)(1-v/10^9)`$.
+
+[Ledger card](../../ledger/cards/S48143-two-last-sites.md) · [both](BOTH.md) · [offsets](OFFSETS.md)
+
+<!-- S48143 712c079808d16a78 -->
+
+### S48144
+
+**Either path can supply a group one site earlier**
+
+In a block with both two-letter suffixes free of mask hits, one can add $`\max(E_L,E_R)`$ to the sum of the nine grid savings, in the units and notation of BOTH.md, Section 2. Here $`E_L,E_R`$ are the separate increases from moving either projection past a final $`A`$.
+
+[Ledger card](../../ledger/cards/S48144-either-projection.md) · [both](BOTH.md) · [offsets](OFFSETS.md)
+
+<!-- S48144 655cdcd9b26f2ed7 -->
+
+### S48145
+
+**Using both paths gives an exact T exponent below 0.394553768798**
+
+The exact complex stabilizer rank exponent of $`T^{\otimes n}`$ satisfies $`c_T<0.394553768798`$.
+
+[Ledger card](../../ledger/cards/S48145-both-paths.md) · [both](BOTH.md) · [offsets](OFFSETS.md)
+
+<!-- S48145 87c4c60e8b70d67c -->

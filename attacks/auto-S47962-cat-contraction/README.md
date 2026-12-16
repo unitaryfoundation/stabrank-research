@@ -1,6 +1,6 @@
 # A smaller exact upper bound from a magic cat decomposition
 
-**Proposed proof, 15–16 December 2026.** **$c_T<0.394553781424$ and $c_{\rm sym}<0.39513629$** follow from the two identities in Section 1 and Sections 8–25 and 27–35, including the [common price argument](PRICES.md), the [product of two savings](QUADRATIC.md), the [two projections](OPEN.md), the [prefix corrections](PREFIX.md), the [change of control coefficients](BALANCE.md), the [44 masks](MASKS23.md), the [choice of correction on each word](CROSS.md), the [grouping at the last site](LAST.md) and the [second count of surviving words](OFFSETS.md). Sections 16.1 and 19.1 prove **$c_F\le(\log_2 3945)/32<0.37330655$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
+**Proposed proof, 15–16 December 2026.** **$c_T<0.394553768798$ and $c_{\rm sym}<0.39513629$** follow from the two identities in Section 1 and Sections 8–25 and 27–36, including the [common price argument](PRICES.md), the [product of two savings](QUADRATIC.md), the [two projections](OPEN.md), the [prefix corrections](PREFIX.md), the [change of control coefficients](BALANCE.md), the [44 masks](MASKS23.md), the [choice of correction on each word](CROSS.md), the [grouping at the last site](LAST.md) the [second count of surviving words](OFFSETS.md) and the [factorization of the remaining grids](BOTH.md). Sections 16.1 and 19.1 prove **$c_F\le(\log_2 3945)/32<0.37330655$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
 
 The construction uses the six-qubit decomposition of [Qassim, Pashayan and Gosset](https://arxiv.org/abs/2106.07740) (QPG). It saves 682,417,152 terms out of $3^{27}$ in their expansion of the magic cat on 110 qubits. In particular,
 ~~~math
@@ -1504,4 +1504,12 @@ Three different counts of the letters can sometimes be cancelled by one correcti
 
 ~~~sh
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47962-cat-contraction/verify_offsets.py
+~~~
+
+## 36. Factoring a grid of nine coefficients
+
+Vary the last letter of both paths. If the nine coefficients form a rank-one matrix, they give a tensor product and we can use the saving on both triples. We can also choose either path for the earlier group when the final letter is $A$. [BOTH.md](BOTH.md) gives the disjoint groups and the calculation proving **$c_T<0.394553768798$**.
+
+~~~sh
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47962-cat-contraction/verify_both.py
 ~~~
