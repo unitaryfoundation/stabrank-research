@@ -1,6 +1,6 @@
 # Two-sided reconstruction for approximate stabilizer rank
 
-**Proposed proof, 15 December 2026.** This is a direct modification of [Labib–Russo, arXiv:2612.22763](https://arxiv.org/abs/2612.22763) (LR). It uses the same planar stability input from *Arithmetic tensor geometry*. In particular the conclusion is conditional on the external results used for the planar comparison in LR. For three antipodal wires in Section 9 we apply the same external theorems directly. The argument requires neither the rectangular matrix multiplication formula nor a stability assertion about arbitrary spectral points.
+**Proposed proof, 15–16 December 2026.** This is a direct modification of [Labib–Russo, arXiv:2612.22763](https://arxiv.org/abs/2612.22763) (LR). It uses the same planar stability input from *Arithmetic tensor geometry*. In particular the conclusion is conditional on the external results used for the planar comparison in LR. For three antipodal wires in Section 9 we apply the same external theorems directly. The argument requires neither the rectangular matrix multiplication formula nor a stability assertion about arbitrary spectral points.
 
 ## Result
 
@@ -8,14 +8,14 @@ Let $\psi_m$ consist of $m$ copies of $T$ or $m$ copies of CCZ. For every nonzer
 $$
  \chi(v) \ \ge\ 2^{cm}\frac{|\langle\psi_m,v\rangle|^2}{\|v\|_2^2}.
 $$
-Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\le\delta<1$. The exact fractions for T and CCZ appear in Sections 15 and 6, respectively. The following rounded-down constants also work without the prefactor for all sufficiently large $m$ at fixed $\delta$.
+Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\le\delta<1$. The exact fractions for T and CCZ appear in Sections 16 and 6, respectively. The following rounded-down constants also work without the prefactor for all sufficiently large $m$ at fixed $\delta$.
 
 | target | LR | proposed |
 |---|---:|---:|
-| T | 0.003403 | **0.0086801805** |
+| T | 0.003403 | **0.00868020028** |
 | CCZ | 0.013612 | **0.027226** |
 
-For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.00345230769\ldots$. [Section 15](#15-twelve-steps-with-separate-probabilities) gives the strongest fixed-error T estimate. Section 14 gives **0.008680069** with four steps. Section 13 gives **0.00867751** with just one covering step. [Section 12](#12-sending-zero-blocks-directly) gives **0.00867617** with one block size. [Section 11](#11-fixing-the-25-marked-positions) gives **0.00866523** without the covering argument. Section 8 gives **0.008523886** using just one inner rectangle for all swaps. Ordinary unpunctured $\mathrm{RM}(2,7)$ already gives **0.008465**. The CCZ argument alone and the four-T conversion in LR give **0.006806** for T, without any Reed–Muller code.
+For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.00345230769\ldots$. [Section 16](#16-matching-between-types) gives the strongest fixed-error T estimate by matching between the two block types. [Section 15](#15-twelve-steps-with-separate-probabilities) gives **0.0086801805** with unrestricted matching. Section 14 gives **0.008680069** with four steps. Section 13 gives **0.00867751** with just one covering step. [Section 12](#12-sending-zero-blocks-directly) gives **0.00867617** with one block size. [Section 11](#11-fixing-the-25-marked-positions) gives **0.00866523** without the covering argument. Section 8 gives **0.008523886** using just one inner rectangle for all swaps. Ordinary unpunctured $\mathrm{RM}(2,7)$ already gives **0.008465**. The CCZ argument alone and the four-T conversion in LR give **0.006806** for T, without any Reed–Muller code.
 
 [Section 9](#9-what-changes-when-the-error-decays-exponentially) treats smaller errors separately. It gives $0.0195865$ per T at error $2^{-0.0192m}$, and $0.0587595$ per CCZ at error $2^{-0.0576m}$.
 
@@ -709,11 +709,45 @@ Use $(934,3239)$ for $X$, $(415,1576)$ for $(b,y_b)$ and $\rho=0.161694886$. All
 The computation rounds $g_j(n)/\alpha_j$ down and $A_j,B_j$ up. For the update of $A$, lower bound $A_{j-1}^{-34/j}$ by rounding a $j$-th root down. Use this and a lower bound on $2^{g_j/\alpha_j}$ in the sum in (17). Raise the result to the $j$-th power, round the 34th root down and take the reciprocal. For $B$ round the 34th root of $(1-p_j)^j$ down before dividing. All these roots use a $2^{-56}$ grid and integer comparisons.
 
 The same test (18) now passes on 24 pieces covering the 19 intervals. Substitution in (7) gives
-$
+$$
  c=\frac{1173015548044327122431}{135137229808911000000000}
    =0.00868018050764407\ldots .
-$
+$$
 Section 6 then gives the claimed bound for every length with the squared-fidelity factor. The only external comparison needed for this refinement is still S47912.
+
+## 16. Matching between types
+
+The strongest T rate here is **0.00868020028**. We match a block with 25 marks only to blocks with 24 marks, and conversely. This forces the marked weight to be equal on the two sides. We can then evaluate the two polynomials at different points. The change matters most near zero marked weight.
+
+Take $24m$ copies of the 25-mark block on the left and $25m$ copies of the 24-mark block on the right, with the two sets of positions in Sections 11 and 14.2. Each side has $N=600m$ marks. Use a uniform bijection between the marks, require agreement on each pair and delete the marks. Now $k=(24\cdot103+25\cdot104)m=5072m$. The triple condition and unique lifting hold as before. The dimension after imposing all equalities is at least $29\cdot49m-N$.
+
+Let $j$ be the number of marked ones on each side, $t=\sqrt{j/(N-j)}$. Use limits for $j=0,N$. Each interval of $t$ specifies the geometry of Section 15 and an additional rational number $v>0$. Write $d$ for the transport cost there and $P_n(z)=\widehat F_n(2^{-\lambda},z)$ as in Section 14.2. The sufficient test on that interval is
+$$
+ \frac{2^{600}P_{103}(vt)^{24}P_{104}(t/v)^{25}}
+      {(1+t^2)^{600}}<2^{-5072(\rho+d)}.                                \tag{19}
+$$
+
+Indeed, before the equalities, words with $j$ marked ones on each side satisfy all of them with probability $1/\binom Nj$. Each equality costs at most one bit of dimension. Thus the expected contribution at $j$ to the weighted moment of a uniform word of the matched code is at most
+$$
+ \frac{2^N}{\binom Nj}\big([z^j]P_{103}(z)^{24m}\big)
+                       \big([z^j]P_{104}(z)^{25m}\big).
+$$
+Bound the first coefficient by evaluating at $vt$ and dividing by $(vt)^j$. Use $t/v$ on the right. The product of the divisors is $t^{2j}$. The type bound
+$\binom Nj\ge(1+t^2)^N t^{-2j}/(N+1)$ gives at most $N+1$ times the left side of (19) to power $m$. Strictness on each closed interval, including the limit at infinity, gives uniform slack. Multiply by $2^{r+kd}$ and sum over $j$ as in Section 10.2. The resulting first moment gives a code satisfying the cover estimate and trace bound of Section 14.1.
+
+### Certificate
+
+Use $(473,1640)$ for $X$, $(64,243)$ for $(b,y_b)$ and $\rho=0.161731813$. In the verifier the rows of `BIPARTITE` list $10^5$ times the left endpoint, the pair specifying $U$, the step list and $20000v$. Lists zero through ten are from Section 15. The extra list is `BIPARTITE_EXTRA`. Every interval is checked including both endpoints.
+
+For each $n$ bound $P_n(t')^2/(1+t^2)^{128-n}$ separately, where $t'=vt$ or $t/v$ as appropriate. Use the same rounding of $\lambda$ through $2^{-\lambda}$ and the same upper bounds on $A,B$ as in Section 15. Round the coefficients of $2^{29}P_n(t')$ up in units of $2^{-60}$. For an interval from $a/b$ to $c/d_0$, substitute $t=(a+cz)/(b+d_0z)$ and clear the common denominator. The maximum of the coefficient ratios bounds the ratio for every $z\ge0$ since all denominator coefficients are positive. Multiply these two bounds to powers 24 and 25 and test the square of (19), subdividing if necessary. The factor from normalization on the right after squaring is $2^{2\cdot29\cdot49-1200}=2^{1642}$.
+
+All 20 intervals pass on 40 pieces. Equations (7) and (19), followed by the last paragraph of Section 6, give for every $n\ge1$ and $0\le\delta<1$
+$$
+ \chi_\delta(T^{\otimes n})\ \ge\ (1-\delta^2)2^{cn},
+ \qquad c=\frac{4766790054119239519}{549156689842000000000}
+             =0.00868020028216484\ldots .
+$$
+The planar comparison S47912 remains an unchecked input.
 
 ## Reproduction
 
@@ -723,10 +757,10 @@ From the research repository root run
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47922-two-sided/verify.py
 ~~~
 
-The verifier enumerates the two marked weight distributions in Sections 11 and 14, checks all six sets of rectangle choices, all finite numerical inequalities, the binary phase calculation on every three-bit fault, a small compressed syndrome example, and the character identity for error Gram matrices. The finite checks do not verify the asymptotic proof or the ATG inputs.
+The verifier enumerates the two marked weight distributions in Sections 11 and 14, checks all seven sets of rectangle choices, all finite numerical inequalities, the binary phase calculation on every three-bit fault, a small compressed syndrome example, and the character identity for error Gram matrices. The finite checks do not verify the asymptotic proof or the ATG inputs.
 
 ## Scope and provenance
 
-This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7, S47925 in Section 6, S47926 in Section 8, S47927–S47929 in Section 9, S47930–S47931 in Section 10, S47932 in Section 11, S47933–S47934 in Section 12, S47935 in Section 13, S47936 in Section 14 and S47937 in Section 15. S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
+This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7, S47925 in Section 6, S47926 in Section 8, S47927–S47929 in Section 9, S47930–S47931 in Section 10, S47932 in Section 11, S47933–S47934 in Section 12, S47935 in Section 13, S47936 in Section 14, S47937 in Section 15 and S47938 in Section 16. S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
 
 For comparison I checked [Liu–Zhou on approximate rank](https://hexagonmath.org/pdf/2612.01733v1), [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1), [Labib–Russo](https://arxiv.org/abs/2612.22763) and the ledger through S47921 for fixed-error rank. The exact-rank lower exponent in the [Liu–Zhou appendix](https://arxiv.org/abs/2612.02236) remains stronger at zero error.

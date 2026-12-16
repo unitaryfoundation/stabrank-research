@@ -797,15 +797,15 @@ def root_floor(v, m):
     return Q(lo,d)
 
 
-def deep_factors(a,c,row,x,yx):
-    require(0<a<c and 0<=row<len(DEEP_STEPS), "deep direction")
+def deep_factors(a,c,row,x,yx,steps=DEEP_STEPS):
+    require(0<a<c and 0<=row<len(steps), "deep direction")
     u,yu = circle_pair(a,c)
     W = 2*(u+yu)
     lam = 4*(1-yu)/W
     require(0<lam<1, "deep lambda")
     v,w,s = u,yu,1
     A,B = [Q(1),Q(1)],[Q(1),Q(1)]
-    for j,(i,l,p1,p2) in enumerate(DEEP_STEPS[row],1):
+    for j,(i,l,p1,p2) in enumerate(steps[row],1):
         require(0<i<l and j<=12, "step")
         h,yh = circle_pair(i,l)
         step = W/(68*(h+yh))
@@ -857,6 +857,98 @@ def deep(prof,prof24):
     print("Deep cover, pieces",count)
     print("T, twelve steps",c,float(c))
 
+
+BIPARTITE = [
+    (0, 9, 31, 0, 24140),
+    (11837, 21, 67, 0, 21200),
+    (24239, 128, 371, 1, 20000),
+    (35315, 163, 431, 2, 20000),
+    (45498, 215, 532, 2, 20000),
+    (54796, 126, 299, 3, 20000),
+    (62638, 100, 231, 4, 20000),
+    (68506, 73, 166, 5, 20000),
+    (72311, 155, 348, 5, 20000),
+    (74559, 122, 273, 6, 20000),
+    (75849, 211, 471, 7, 19989),
+    (76457, 201, 448, 7, 19989),
+    (76755, 92, 205, 11, 19989),
+    (76935, 97, 216, 11, 19989),
+    (77111, 31, 69, 8, 19989),
+    (77325, 76, 169, 8, 19989),
+    (77693, 248, 551, 9, 20000),
+    (78534, 245, 542, 9, 20000),
+    (80594, 237, 520, 10, 20000),
+    (85675, 157, 338, 10, 20000)
+]
+BIPARTITE_EXTRA = (
+    (97, 355, 27, 26),
+    (26, 95, 34, 33),
+    (116, 423, 43, 41),
+    (58, 211, 52, 51),
+    (94, 341, 64, 62),
+    (13, 47, 78, 76),
+    (123, 443, 95, 93),
+    (53, 190, 116, 114),
+    (122, 435, 144, 141),
+    (94, 333, 181, 178),
+    (33, 116, 234, 231),
+    (27, 94, 89, 119)
+)
+
+
+def match_bound(f, L, H):
+    # Bound the squared numerator / (1+t^2)^p times 2^60.
+    # The input coefficients already carry a factor 2^60.
+    p = len(f)-1
+    num = pullback(integer_product(f, f), L, H)
+    den = pullback([comb(p,j//2) if j%2==0 else 0 for j in range(2*p+1)], L, H)
+    require(min(den)>0, "strictly positive denominator")
+    return max((s*2**60)//t+1 for s,t in zip(num,den))
+
+
+def prove_pair(fs, bound, L, H, depth=0):
+    M, N = [match_bound(f, L, H) for f in fs]
+    if M**24*N**25 < bound:
+        return 1
+    require(depth<26, ("bipartite failed",L,H))
+    middle = tuple(a+b for a,b in zip(L,H))
+    L, H = tuple(2*a for a in L), tuple(2*a for a in H)
+    return (prove_pair(fs, bound, L, middle, depth+1)
+            + prove_pair(fs, bound, middle, H, depth+1))
+
+
+def bipartite(prof, prof24):
+    x,yx = circle_pair(473,1640)
+    b,yb = circle_pair(64,243)
+    rho = Q(161731813,10**9)
+    c = ((1-b)*rho/2-2*(1-x*b-yx*yb))/(3*(1+b))
+    require(c>Q(86802,10**7), "bipartite rounded rate")
+    edges = [(a,100000) for a,*_ in BIPARTITE]+[(100000,0)]
+    require(edges[0][0]==0, "bipartite start")
+    total = 0
+    steps = DEEP_STEPS+[BIPARTITE_EXTRA]
+    for (_,u,v,row,h),L,H in zip(BIPARTITE,edges,edges[1:]):
+        require(L[0]*H[1]<H[0]*L[1] and h>0, "ordered intervals")
+        q,d,A,B = deep_factors(u,v,row,x,yx,steps)
+        scale = 2**60
+        fs = []
+        for a,bnd,p,pr,t in zip(A,B,[25,24],[prof,prof24],[Q(h,20000),Q(20000,h)]):
+            f = [int(scale*t**j*sum(r[j]*q**(w-j)*(bnd if w else a)
+                         for w,r in pr.items() if r[j]))+1 for j in range(p+1)]
+            fs.append(f)
+        # After squaring, 2*29*49 - 2*600 = 1642 and 2k/m = 10144.
+        # Each maximum contributes three factors of scale from rounding.
+        J = Q(int(10144*(rho+d)*2**46)+1,2**46)
+        bound = int(negpow(J)[0]*2**1642*scale**(3*49))
+        require(bound>0, "scale")
+        count = prove_pair(fs, bound, L, H)
+        total += count
+    require(len(BIPARTITE)==20 and total==40, "bipartite piece count")
+    require(c==Q(4766790054119239519,549156689842000000000), "bipartite fraction")
+    print("Bipartite cover, pieces",total)
+    print("T, matched between types",c,float(c))
+
+
 if __name__ == "__main__":
     certificate()
     verify_mixed()
@@ -870,4 +962,5 @@ if __name__ == "__main__":
     prof24 = fixed_profile(MARKED_24)
     nested(prof,prof24)
     deep(prof,prof24)
+    bipartite(prof,prof24)
     print("PASS")
