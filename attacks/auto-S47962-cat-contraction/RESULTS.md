@@ -1,8 +1,8 @@
 # Exact upper bounds for T powers and symmetric states
 
-[S48136](#s48136) gives the strongest bound on T powers here. The earlier estimates show which savings enter the final calculation.
+[S48139](#s48139) gives the strongest bound on T powers here. The earlier estimates show which savings enter the final calculation.
 
-[Magic cats](#magic-cats) · [Symmetric qubit states](#symmetric-qubit-states) · [Face states and repeated controls](#face-states-and-repeated-controls) · [Product inequalities](#product-inequalities) · [Projecting both endpoints](#projecting-both-endpoints) · [Corrections after fixing a prefix](#corrections-after-fixing-a-prefix) · [Changing the control coefficients](#changing-the-control-coefficients) · [Using the opposite word to choose a correction](#using-the-opposite-word-to-choose-a-correction)
+[Magic cats](#magic-cats) · [Symmetric qubit states](#symmetric-qubit-states) · [Face states and repeated controls](#face-states-and-repeated-controls) · [Product inequalities](#product-inequalities) · [Projecting both endpoints](#projecting-both-endpoints) · [Corrections after fixing a prefix](#corrections-after-fixing-a-prefix) · [Changing the control coefficients](#changing-the-control-coefficients) · [Using the opposite word to choose a correction](#using-the-opposite-word-to-choose-a-correction) · [Grouping completions at the last site](#grouping-completions-at-the-last-site)
 
 These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
 
@@ -674,3 +674,39 @@ The exact complex stabilizer rank exponent of $`T^{\otimes n}`$ satisfies $`c_T<
 [Ledger card](../../ledger/cards/S48136-cross-exact.md) · [cross](CROSS.md) · [masks23](MASKS23.md) · [balance](BALANCE.md) · [prefix](PREFIX.md)
 
 <!-- S48136 358cef5e4e700646 -->
+
+## Grouping completions at the last site
+
+### S48137
+
+**Three nonzero coefficients at the last site admit a common saving**
+
+Let $`A=|0^6\rangle-i|1^6\rangle`$, let $`B`$ be the indicator of even strings on six bits and let $`K`$ equal $`(-1)^{|y|/2}`$ on even strings and zero elsewhere. Put $`\alpha=(-1+i)/2`$ and apply $`\pi=\langle0|+e^{-i\pi/4}\langle1|`$ to one bit. If $`a,b,c`$ are nonzero real numbers and $`p`$ is an admissible price attaining $`x=p(T)=2^{c_T}`$, then for $`s=\max(x,1.3145375)`$
+
+~~~math
+p(\pi(2aA+\alpha bB+\bar\alpha cK))/s < 3(1-300011/10^9).
+~~~
+
+[Ledger card](../../ledger/cards/S48137-last-letter-power.md) · [last](LAST.md) · [Proof](README.md)
+
+<!-- S48137 42d91d9f0871fcb9 -->
+
+### S48138
+
+**Extra savings when the last coefficients satisfy a relation**
+
+Under the hypotheses of [S48137](#s48137), if $`a^2=2bc`$ and either $`a`$ or $`a/2`$ is among $`b,c`$, the upper estimate improves to $`3(1-2993497/10^9)`$.
+
+[Ledger card](../../ledger/cards/S48138-last-letter-equalities.md) · [last](LAST.md) · [Proof](README.md)
+
+<!-- S48138 637c3fd05733cbed -->
+
+### S48139
+
+**Grouping completions at the last site gives an exact T exponent below 0.394553997863**
+
+The exact complex stabilizer rank exponent of $`T^{\otimes n}`$ satisfies $`c_T<0.394553997863`$.
+
+[Ledger card](../../ledger/cards/S48139-last-letter-exact.md) · [last](LAST.md)
+
+<!-- S48139 7c70a03301a3a8ea -->

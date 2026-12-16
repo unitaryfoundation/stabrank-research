@@ -337,6 +337,7 @@ def verify():
     print("Budget",total)
     print("Exact T exponent below 0.394555395762")
     print("PASS")
+    return (table,values,lower),prices
 
 
 if __name__=="__main__":
