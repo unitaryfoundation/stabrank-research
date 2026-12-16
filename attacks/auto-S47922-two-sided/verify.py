@@ -717,6 +717,146 @@ def nested(prof,prof24):
     print("Nested cover, pieces",count)
     print("T, fixed error with nested covers",c,float(c))
 
+# Section 15. The probabilities can depend on block length.
+DEEP_NESTED = [
+    (0,9,31,0), (12868,6,19,0), (25128,17,49,1), (36046,46,121,2),
+    (46299,119,293,2), (55512,96,227,3), (63194,105,242,4), (68995,119,270,5),
+    (72763,4,9,6), (74802,161,360,6), (76043,13,29,7), (76655,189,421,7),
+    (76911,22,49,8), (77120,31,69,8), (77343,143,318,8), (77648,175,389,9),
+    (78235,162,359,9), (79678,83,183,10), (82479,193,421,10),
+]
+DEEP_STEPS = [(),
+    (
+        (61,281,6176,5427), (62,215,0,0), (62,215,0,0), (62,215,0,0),
+        (62,215,0,0), (62,215,0,0), (62,215,0,0), (62,215,0,0),
+        (62,215,0,0), (62,215,0,0), (62,215,0,0), (62,215,0,0),
+    ),
+    (
+        (71,290,68,67), (59,240,86,83), (62,251,107,105), (40,161,135,132),
+        (1,4,173,169), (82,325,227,223), (64,251,314,310), (53,205,496,490),
+        (43,163,2642,2286), (79,274,14,0), (62,215,0,0), (62,215,0,0),
+    ),
+    (
+        (75,292,46,44), (77,299,57,56), (77,298,71,69), (76,293,88,85),
+        (80,307,108,106), (49,187,135,133), (67,254,171,168), (67,252,222,219),
+        (29,108,304,300), (65,239,469,463), (77,278,1115,1059), (19,66,106,0),
+    ),
+    (
+        (75,283,35,34), (81,305,44,43), (86,323,55,53), (47,176,67,66),
+        (67,250,83,81), (88,327,101,99), (56,207,125,123), (43,158,157,154),
+        (54,197,200,197), (73,264,266,262), (26,93,384,379), (21,74,458,424),
+    ),
+    (
+        (78,289,30,29), (63,233,38,37), (42,155,47,46), (47,173,58,56),
+        (88,323,71,69), (61,223,87,85), (25,91,106,104), (66,239,131,128),
+        (5,18,163,160), (75,268,209,206), (24,85,280,276), (2,7,251,266),
+    ),
+    (
+        (46,169,28,27), (3,11,35,34), (50,183,44,43), (43,157,54,52),
+        (89,324,66,64), (43,156,80,78), (75,271,98,96), (52,187,120,118),
+        (92,329,149,147), (67,238,189,186), (21,74,247,243), (43,150,134,167),
+    ),
+    (
+        (3,11,28,27), (44,161,35,34), (89,325,43,42), (14,51,53,51),
+        (49,178,65,63), (79,286,79,77), (33,119,96,94), (56,201,118,115),
+        (72,257,146,143), (86,305,184,181), (27,95,239,235), (64,223,101,138),
+    ),
+    (
+        (85,311,27,26), (72,263,34,33), (79,288,42,41), (80,291,52,51),
+        (67,243,64,62), (83,300,78,76), (5,18,95,92), (89,319,116,113),
+        (85,303,143,140), (24,85,180,177), (68,239,233,230), (79,275,76,116),
+    ),
+    (
+        (77,281,27,26), (73,266,33,32), (11,40,41,40), (78,283,51,50),
+        (76,275,62,61), (61,220,76,74), (27,97,92,90), (85,304,113,111),
+        (52,185,139,137), (71,251,175,172), (57,200,226,222), (21,73,40,84),
+    ),
+    (
+        (51,185,25,24), (82,297,32,31), (13,47,39,38), (28,101,48,47),
+        (87,313,59,58), (75,269,72,70), (61,218,88,86), (77,274,107,104),
+        (37,131,131,129), (77,271,163,160), (93,325,160,188), (49,170,0,21),
+    ),
+]
+
+
+def root_floor(v, m):
+    # The largest multiple of 2^(-56) at most v^(1/m).
+    require(v>0 and m>=1, "deep radical")
+    d = 2**56
+    w = int(v*d**m)
+    lo,hi = 0,2*d
+    while hi**m<=w:
+        hi *= 2
+    while hi>lo+1:
+        a = (hi+lo)//2
+        if a**m<=w:
+            lo = a
+        else:
+            hi = a
+    require(lo**m <= w < hi**m, "deep enclosure")
+    return Q(lo,d)
+
+
+def deep_factors(a,c,row,x,yx):
+    require(0<a<c and 0<=row<len(DEEP_STEPS), "deep direction")
+    u,yu = circle_pair(a,c)
+    W = 2*(u+yu)
+    lam = 4*(1-yu)/W
+    require(0<lam<1, "deep lambda")
+    v,w,s = u,yu,1
+    A,B = [Q(1),Q(1)],[Q(1),Q(1)]
+    for j,(i,l,p1,p2) in enumerate(DEEP_STEPS[row],1):
+        require(0<i<l and j<=12, "step")
+        h,yh = circle_pair(i,l)
+        step = W/(68*(h+yh))
+        v,w,s = v+step*h,w+step*yh,s+step
+        require(2*(v+w)==(1+Q(j,34))*W, "width")
+        z = 4*(s-root_above(v*v+w*w,2))/W
+        require(0<=z<=4*(s-x*v-yx*w)/W, "saving")
+        for r,(n,t) in enumerate([(103,p1),(104,p2)]):
+            require(0<=t<10000, "cover probability")
+            p = Q(t,10000)
+            lower = Q(int(Q(34,j)*n*z*2**42),2**42)
+            value = (1-p)*root_floor(1/A[r]**34,j)+p/negpow(lower)[1]
+            # A[r] is an upper bound. Thus value bounds the inner sum
+            # from below. A positive reciprocal reverses the inequality.
+            A[r] = 1/root_floor(value**j,34)
+            B[r] /= root_floor((1-p)**j,34)
+    d = 4*(s-x*v-yx*w)/W
+    q = Q(int(negpow(lam)[1]*2**38)+1,2**38)
+    return q,d,A,B
+
+
+def deep(prof,prof24):
+    x,yx = circle_pair(934,3239)
+    b,yb = circle_pair(415,1576)
+    rho = Q(161694886,10**9)
+    c = ((1-b)*rho/2-2*(1-x*b-yx*yb))/(3*(1+b))
+    require(c>Q(868018,10**8), "rounded deep rate")
+    edges = [(a,100000) for a,*_ in DEEP_NESTED]+[(100000,0)]
+    require(edges[0][0]==0, "deep start")
+    count = 0
+    for (_,u,v,row),L,H in zip(DEEP_NESTED,edges,edges[1:]):
+        require(L[0]*H[1]<H[0]*L[1], "deep endpoints")
+        q,d,A,B = deep_factors(u,v,row,x,yx)
+        scale = 2**60
+        product = [1]
+        for a,bound_b,p,pr in zip(A,B,[25,24],[prof,prof24]):
+            f = [int(scale*sum(r[j]*q**(w-j)*(bound_b if w else a)
+                           for w,r in pr.items() if r[j]))+1 for j in range(p+1)]
+            product = integer_product(product,f)
+        lhs = integer_product(product,product)
+        # Two blocks of dimension 29, squared, then subtract 49 marks.
+        J = Q(int(414*(rho+d)*2**46)+1,2**46)
+        bound = int(negpow(J)[0]*2**67*scale**4)
+        require(len(lhs)==99 and bound>0, "deep degree and scale")
+        P = [(bound*comb(49,j//2) if j%2==0 else 0)-v for j,v in enumerate(lhs)]
+        count += certify_positive(pullback(P,L,H))
+    require(len(DEEP_NESTED)==19 and count==24, "deep cover subintervals")
+    require(c==Q(1173015548044327122431,135137229808911000000000), "deep cover fraction")
+    print("Deep cover, pieces",count)
+    print("T, twelve steps",c,float(c))
+
 if __name__ == "__main__":
     certificate()
     verify_mixed()
@@ -727,5 +867,7 @@ if __name__ == "__main__":
     fixed_marks(prof)
     zero_blocks(prof)
     mixture(prof)
-    nested(prof,fixed_profile(MARKED_24))
+    prof24 = fixed_profile(MARKED_24)
+    nested(prof,prof24)
+    deep(prof,prof24)
     print("PASS")

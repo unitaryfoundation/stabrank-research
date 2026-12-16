@@ -8,14 +8,14 @@ Let $\psi_m$ consist of $m$ copies of $T$ or $m$ copies of CCZ. For every nonzer
 $$
  \chi(v) \ \ge\ 2^{cm}\frac{|\langle\psi_m,v\rangle|^2}{\|v\|_2^2}.
 $$
-Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\le\delta<1$. The exact fractions for T and CCZ appear in Sections 14 and 6, respectively. The following rounded-down constants also work without the prefactor for all sufficiently large $m$ at fixed $\delta$.
+Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\le\delta<1$. The exact fractions for T and CCZ appear in Sections 15 and 6, respectively. The following rounded-down constants also work without the prefactor for all sufficiently large $m$ at fixed $\delta$.
 
 | target | LR | proposed |
 |---|---:|---:|
-| T | 0.003403 | **0.008680069** |
+| T | 0.003403 | **0.0086801805** |
 | CCZ | 0.013612 | **0.027226** |
 
-For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.00345230769\ldots$. [Section 14](#14-nested-covers) gives the strongest fixed-error T estimate. Section 13 gives **0.00867751** with just one covering step. [Section 12](#12-sending-zero-blocks-directly) gives **0.00867617** with one block size. [Section 11](#11-fixing-the-25-marked-positions) gives **0.00866523** without the covering argument. Section 8 gives **0.008523886** using just one inner rectangle for all swaps. Ordinary unpunctured $\mathrm{RM}(2,7)$ already gives **0.008465**. The CCZ argument alone and the four-T conversion in LR give **0.006806** for T, without any Reed–Muller code.
+For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.00345230769\ldots$. [Section 15](#15-twelve-steps-with-separate-probabilities) gives the strongest fixed-error T estimate. Section 14 gives **0.008680069** with four steps. Section 13 gives **0.00867751** with just one covering step. [Section 12](#12-sending-zero-blocks-directly) gives **0.00867617** with one block size. [Section 11](#11-fixing-the-25-marked-positions) gives **0.00866523** without the covering argument. Section 8 gives **0.008523886** using just one inner rectangle for all swaps. Ordinary unpunctured $\mathrm{RM}(2,7)$ already gives **0.008465**. The CCZ argument alone and the four-T conversion in LR give **0.006806** for T, without any Reed–Muller code.
 
 [Section 9](#9-what-changes-when-the-error-decays-exponentially) treats smaller errors separately. It gives $0.0195865$ per T at error $2^{-0.0192m}$, and $0.0587595$ per CCZ at error $2^{-0.0576m}$.
 
@@ -697,6 +697,24 @@ $$
 $$
 Applying Section 6 gives the stated fidelity inequality and the fixed-error lower bound for all lengths, conditional on S47912.
 
+## 15. Twelve steps with separate probabilities
+
+This gives **0.0086801805**. Use the two sets of marks and the matching from Section 14.2. At each step choose a separate $p_j(n)$ for $n=103$ and $104$. In Section 14.1 the binomial expectation and the choice of $h$ were taken separately for each type, so (17) holds with these choices. The cost of taking the product of the two covers is already included in that proof.
+
+Use $(934,3239)$ for $X$, $(415,1576)$ for $(b,y_b)$ and $\rho=0.161694886$. All directions use the parametrization in Section 10.3. The two tables in `verify.py` are part of the certificate.
+
+* In `DEEP_NESTED` the first entry gives the left endpoint in units of $10^{-5}$, followed by the two integers giving $U$ and the step list number. The first endpoint is zero and the last interval continues to infinity.
+* Row zero of `DEEP_STEPS` is empty. Every other row has twelve quadruples. The first pair of integers gives $C_j$. Divide the last two by $10^4$ to obtain $p_j(103)$ and $p_j(104)$ respectively. Take $l_j=W_u/(34 W_{C_j})$. Thus $\alpha_j=j/34$.
+
+The computation rounds $g_j(n)/\alpha_j$ down and $A_j,B_j$ up. For the update of $A$, lower bound $A_{j-1}^{-34/j}$ by rounding a $j$-th root down. Use this and a lower bound on $2^{g_j/\alpha_j}$ in the sum in (17). Raise the result to the $j$-th power, round the 34th root down and take the reciprocal. For $B$ round the 34th root of $(1-p_j)^j$ down before dividing. All these roots use a $2^{-56}$ grid and integer comparisons.
+
+The same test (18) now passes on 24 pieces covering the 19 intervals. Substitution in (7) gives
+$
+ c=\frac{1173015548044327122431}{135137229808911000000000}
+   =0.00868018050764407\ldots .
+$
+Section 6 then gives the claimed bound for every length with the squared-fidelity factor. The only external comparison needed for this refinement is still S47912.
+
 ## Reproduction
 
 From the research repository root run
@@ -705,10 +723,10 @@ From the research repository root run
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47922-two-sided/verify.py
 ~~~
 
-The verifier enumerates the two marked weight distributions in Sections 11 and 14, checks all five sets of rectangle choices, all finite numerical inequalities, the binary phase calculation on every three-bit fault, a small compressed syndrome example, and the character identity for error Gram matrices. The finite checks do not verify the asymptotic proof or the ATG inputs.
+The verifier enumerates the two marked weight distributions in Sections 11 and 14, checks all six sets of rectangle choices, all finite numerical inequalities, the binary phase calculation on every three-bit fault, a small compressed syndrome example, and the character identity for error Gram matrices. The finite checks do not verify the asymptotic proof or the ATG inputs.
 
 ## Scope and provenance
 
-This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7, S47925 in Section 6, S47926 in Section 8, S47927–S47929 in Section 9, S47930–S47931 in Section 10, S47932 in Section 11, S47933–S47934 in Section 12, S47935 in Section 13 and S47936 in Section 14. S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
+This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7, S47925 in Section 6, S47926 in Section 8, S47927–S47929 in Section 9, S47930–S47931 in Section 10, S47932 in Section 11, S47933–S47934 in Section 12, S47935 in Section 13, S47936 in Section 14 and S47937 in Section 15. S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
 
 For comparison I checked [Liu–Zhou on approximate rank](https://hexagonmath.org/pdf/2612.01733v1), [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1), [Labib–Russo](https://arxiv.org/abs/2612.22763) and the ledger through S47921 for fixed-error rank. The exact-rank lower exponent in the [Liu–Zhou appendix](https://arxiv.org/abs/2612.02236) remains stronger at zero error.
