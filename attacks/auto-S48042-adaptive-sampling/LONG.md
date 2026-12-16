@@ -13,22 +13,22 @@ The comparison columns are from [Section 6](README.md#6-finite-bounds-at-euclide
 ## 1. Choosing the next rows of a matrix
 
 Let $G$ be a binary $d\times n$ matrix and write $L=2^d$, $K=\ker G$. Give each word $z$ a weight $w_z\ge0$, with $w_0=0$ and $Z=\sum_z w_z$. For uniform samples of the form $G^{\mathsf T}j$, the sum of squared character averages with these weights is $E(G)=\sum_{z\in K} w_z$. Define
-$$
+~~~math
                      S(G)=Z-L E(G).
-$$
+~~~
 We want to increase $S(G)$. For a single new row $y$ the exact increase is
-$$
+~~~math
              S\binom{G}{y}-S(G)
              =-L\sum_{z\in K} w_z(-1)^{y\cdot z}.                 \tag{1}
-$$
+~~~
 Indeed the new indicator on the old kernel is $(1+(-1)^{y\cdot z})/2$, and the new list length is $2L$.
 
 **Completion rule.** Fix a subspace $A\le K$ and a linear map $f:A\to\mathbb F_2^s$. There is a matrix $Y$ of $s$ additional rows with $Y|_A=f$ and
-$$
-            S\binom{G}{Y}-S(G)\ \ge\
+~~~math
+            S\binom{G}{Y}-S(G)\ \ge\;
                 L\left(\sum_{z\in A} w_z
                         -2^s\sum_{z\in A\cap\ker f} w_z\right).      \tag{2}
-$$
+~~~
 Choose a uniform linear extension of $f$ to the whole space. For $z\in K\setminus A$, $Yz$ is uniform by extending a basis of $A$ through $z$. Its expected contribution to the difference is zero. The terms on $A$ are fixed. This proves (2), including for dependent prescriptions that give a well-defined $f$. It also works if $G$ already has redundant rows.
 
 For the magic-state lists $w_z=t^{|z|}$ away from zero, where $t=3-2\sqrt2$. The short words have the largest weights. With a single row, minimizing the signed sum in (1) before multiplication by $-L$ amounts to choosing a parity that hits many heavy words. Equation (2) can certify a choice on a small span if one sums every weight in that span. In our search we instead scored a selection of short words, then verified the resulting matrices on the whole space. Summing just the selected terms need not give a bound.
@@ -38,10 +38,10 @@ For example, to search for short words, tabulate syndromes $Gz$ of words support
 ## 2. Verifying all terms with small memory
 
 For the columns $g_i$ of $G$, the product with index $j$ uses the binary string $x_j=G^{\mathsf T}j$. Use ordinary binary indexing starting at zero. Write $\rho=1/\sqrt2$ and $F=(1+\rho)/2$. For $0\le b<d$, the only shell data required by the prefix recursion are
-$$
+~~~math
   h_{b,k}=\#\{j:2^b\le j<2^{b+1},\ |x_j|=k\},\qquad
   W_b=2^{-b}\sum_{k=0}^n h_{b,k}\rho^k .
-$$
+~~~
 The Gray permutation $j\mapsto j\mathbin{\mathrm{xor}}\lfloor j/2\rfloor$ preserves every shell because it preserves the highest set bit and is invertible. At successive indices its images differ at exactly the position of the least significant one of the new index. Thus one pass with one current $n$-bit word and the $d$ rows of $G$ suffices to count all shells. This counts exactly $2^d-1$ nonzero indices, including any whose image is zero.
 
 The [C++20 helper](shells.cpp) tabulates the images of the low 13 bits in ordinary order. It applies the Gray permutation only to the upper bits. This still preserves every shell, since the bottom shells are unchanged and each later shell has its highest set bit in the upper part. The largest image table uses 192 KiB. The largest test visits $2^{36}-1$ indices, so the running time is exponential. The Python alternative uses the Gray permutation on all bits.
