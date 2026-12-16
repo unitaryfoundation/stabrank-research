@@ -210,7 +210,8 @@ def span(v):
     return mx(v) + mx(-x for x in v)
 
 
-def vertex(D, s0, par, other, q, g, U, J, G, quartic, prof):
+def prepare(D, s0, par, other, g, U, J, G, quartic):
+    """Per-block coefficients before the optional coupling correction."""
     P, mu = dec(par[0]), dec(par[1])
     lam, w = dec(par[2:])
     X0 = revsum(P)
@@ -220,6 +221,7 @@ def vertex(D, s0, par, other, q, g, U, J, G, quartic, prof):
     field = [dot(row, nu) for row in J]
     coef = []
     cols = []
+    laws = []
     for k in range(D + 1):
         p = posterior(D, g, P, X0, U, field, k)
         x = revsum(p)
@@ -237,7 +239,17 @@ def vertex(D, s0, par, other, q, g, U, J, G, quartic, prof):
         )
         coef.append((c + lam * k).exp() * comb(D, k))
         cols.append(x)
+        laws.append(p)
+    return (D, s0, coef, cols, mu, lam, w, R, gamma, X0), laws
 
+
+def vertex(D, s0, par, other, q, g, U, J, G, quartic, prof):
+    data, _ = prepare(D, s0, par, other, g, U, J, G, quartic)
+    return finish(data, q, prof)
+
+
+def finish(data, q, prof, frac=ZERO, orig=ONE):
+    D, s0, coef, cols, mu, lam, w, R, gamma, X0 = data
     weights = [a * T**k * (1 - T) ** (D - k) for k, a in enumerate(coef)]
     H = sum(weights, Poly([]))
     H0 = H(s0)
@@ -247,6 +259,12 @@ def vertex(D, s0, par, other, q, g, U, J, G, quartic, prof):
     require(0 < sL < sU < 1, "range")
     h1 = H.derivative()
     curvature = polymax(h1.derivative() * H - h1 * h1, H * H, sL, sU, 2 * D) / 2
+    if frac != 0:
+        # COUPLING.md, the two log normalizers and the binary divergence.
+        require(0 < frac < 1 and sU < ONE / 2, "coupling parameters")
+        const = (1 - frac) * const + frac * (ln(orig) - D * lam * s0)
+        slope = (1 - frac) * slope - frac * D * lam
+        curvature = (1 - frac) * curvature + frac * D / (2 * sL * (1 - sL))
     z = Poly([s0, 1])
 
     def secant(V):
@@ -282,12 +300,12 @@ def vertex(D, s0, par, other, q, g, U, J, G, quartic, prof):
         2 * D,
     )
     require(variance < 8, "variance")
-    return const, slope, curvature, bounds, w, ln(F0), mean
+    return frac, const, slope, curvature, bounds, w, ln(F0), mean
 
 
 def quadratic(end, hcap, params, target, K, data):
     """Majorize the cost minus threshold, divided by h, by a quadratic."""
-    a, c, z, _ = params
+    a, c, z, _h0 = params
     h = end
     one, B, C, Z = [[A(int(i == j)) for i in range(4)] for j in range(4)]
     M = [[ZERO] * 4 for _ in range(4)]
@@ -341,7 +359,7 @@ def quadratic(end, hcap, params, target, K, data):
         add(f * (1 / eps - 1) * (z / (a * c) + abs(gamma) * bound) ** 2 * DA**2 / 2, y)
 
     for D, b, E, info in zip((25, 24), (a, c), (B, C), data, strict=True):
-        const, slope, curve, rows, w, lF, m = info
+        frac, const, slope, curve, rows, w, lF, m = info
         s = z / b
         lo, hi = b - DA, b + DA
         V = [x - s * y for x, y in zip(Z, E)]
@@ -373,6 +391,7 @@ def quadratic(end, hcap, params, target, K, data):
             cap = mx([ZERO, g - INC / (D * mx([y, hcap * hi]))])
             r += (D * hcap * hi * cap * bx**2 + j * bn**2 / (D * (s - DS))) / 4
             caps.append(cap)
+        r /= 1 - frac
         require(r < 1, "divergence")
         for row, cap in zip(rows, caps, strict=True):
             j, g, y, x, n, dx, dn, bx, bn = row
@@ -395,7 +414,7 @@ def quadratic(end, hcap, params, target, K, data):
     return -M[0][0]
 
 
-def check_row(left, row, profs):
+def check_row(left, row, profs, coupling=None):
     right, mode = row[:2]
     require(left < right and mode in (0, 1), "interval")
     ends = [1 / (1 + (A(t) / 10**6) ** 2) for t in (left, right)]
@@ -423,6 +442,9 @@ def check_row(left, row, profs):
 
     q, g, target = charge(angles, STEPS)
     K, J, G, U, V = priors(dec(Lp[0]), dec(Rp[0]), dec(Lp[1]), dec(Rp[1]), z * h0)
+    if coupling is not None:
+        data = coupling(a, c, z, Lp, Rp, q, g, U, V, J, G, profs)
+        return [quadratic(h, ends[0], params, target, K, data) for h in ends]
     total = sum(sum(map(abs, r)) for r in J)
     quartic = total * total.exp() / 4
     data = [

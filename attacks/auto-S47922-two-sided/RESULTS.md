@@ -1,8 +1,8 @@
 # Approximate lower bounds for T powers
 
-[S47957](#s47957) gives the strongest bound here. The proof uses the planar comparison from *Arithmetic tensor geometry*. Earlier cards record the intermediate exponents.
+[S47961](#s47961) gives the strongest bound here. The proof uses the planar comparison from *Arithmetic tensor geometry*. Earlier cards record the intermediate exponents.
 
-[Reconstruction](#reconstruction) · [Code constructions](#code-constructions) · [Matching and return positions](#matching-and-return-positions) · [Counting marked positions](#counting-marked-positions) · [Choosing both lists together](#choosing-both-lists-together) · [Counting the selection steps](#counting-the-selection-steps)
+[Reconstruction](#reconstruction) · [Code constructions](#code-constructions) · [Matching and return positions](#matching-and-return-positions) · [Counting marked positions](#counting-marked-positions) · [Choosing both lists together](#choosing-both-lists-together) · [Counting the selection steps](#counting-the-selection-steps) · [Choosing neighboring blocks together](#choosing-neighboring-blocks-together)
 
 These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
 
@@ -606,3 +606,59 @@ For each fixed $`0\le\delta<1`$ the approximate rank is at least $`2^{0.00868438
 [Ledger card](../../ledger/cards/S47957-prefix-t-exponent.md) · [Proof](README.md) · [entropy](ENTROPY.md)
 
 <!-- S47957 ac63b05ddd22376e -->
+
+## Choosing neighboring blocks together
+
+### S47958
+
+**Making neighboring zero blocks more likely to be chosen together**
+
+In the matched code of [S47954](#s47954) use the conditional law of Section 1 of COUPLING.md, with scores in $`[0,1]`$ and parameters satisfying (8). For each word, the marginal law at every block stays unchanged. On a set of matchings of probability tending to one, the upper bound on the charge of [S47953](#s47953) per edge obtained from (2)–(4) of ENTROPY.md can be reduced by
+
+~~~math
+hz\,\mathbb E_P D_{kl}
+~~~
+
+up to $`o(1)`$, with $`D_{kl}`$ from (9) of COUPLING.md. This holds uniformly over distributions on subsets of each word class. Here the independent-label bound uses (4) with the last divergence discarded and the same reference tables.
+
+[Ledger card](../../ledger/cards/S47958-neighbor-labels.md) · [Proof](README.md) · [entropy](ENTROPY.md) · [coupling](COUPLING.md)
+
+<!-- S47958 843616fd7de8b354 -->
+
+### S47959
+
+**Controlling the dependence cost for all neighbor count distributions**
+
+Use [S47958](#s47958) inside the boxes of ENTROPY.md, Section 6. Choose the signed table $`L`$ and the bound $`\beta`$ of Section 3 of COUPLING.md. Suppose $`0<\eta=D\beta<1`$ on each side and $`\omega/(1-\eta)<1`$. Then (7) of ENTROPY.md with the replacements of Section 4 of COUPLING.md gives a valid per-side bound in the estimate for [S47953](#s47953), keeping $`K_0`$ and the binary information penalty once. The signed table replaces the fourth-power term in (5) of ENTROPY.md.
+
+[Ledger card](../../ledger/cards/S47959-centered-label-cost.md) · [Proof](README.md) · [entropy](ENTROPY.md) · [coupling](COUPLING.md)
+
+<!-- S47959 d0399e429271f8f9 -->
+
+### S47960
+
+**An admissible swap rate of 0.161730805 at a new direction**
+
+For the uniform matching of [S47938](#s47938), take $`X`$ from $`(6242,21651)`$ in the circle parametrization of [S47936](#s47936) and $`\rho=0.161730805`$. For every sufficiently large $`m`$ there is a triple code of length $`k=5072m`$ and dimension $`\lfloor\rho k\rfloor`$ for which the nonidentity signed swap sum has a uniform linear saving in all the compatible planar systems at $`X`$. The trace sum $`\sum_{z\ne0}2^{-|z|}`$ is exponentially small in $`k`$.
+
+[Ledger card](../../ledger/cards/S47960-coupled-swap-rate.md) · [Proof](README.md) · [entropy](ENTROPY.md) · [coupling](COUPLING.md)
+
+<!-- S47960 51f559a6950a857b -->
+
+### S47961
+
+**Neighboring choices give the fixed-error T lower exponent 0.00868451234**
+
+Under [S47912](../../ledger/cards/S47912-ATG-quantitative-stability-of-two-crossing-wires.md), put $`c=23546147355444207215353/2711280314177876400000000`$. For each $`n\ge1`$, nonzero $`n`$-qubit vector $`v`$ and $`0\le\delta<1`$,
+
+~~~math
+\chi(v)\ge 2^{cn}\frac{|\langle T^{\otimes n},v\rangle|^2}{\|v\|^2},
+ \qquad
+ \chi_\delta(T^{\otimes n})\ge (1-\delta^2)2^{cn}.
+~~~
+
+For each fixed $`0\le\delta<1`$ the approximate rank is at least $`2^{0.00868451234n}`$ for all sufficiently large $`n`$ ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0040](../../ledger/cards/S0040-capture-and-approximate-rank.md)).
+
+[Ledger card](../../ledger/cards/S47961-coupled-t-exponent.md) · [Proof](README.md) · [entropy](ENTROPY.md) · [coupling](COUPLING.md)
+
+<!-- S47961 6cac7bdfff78eaad -->

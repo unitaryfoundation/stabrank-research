@@ -8,14 +8,40 @@ Let $\psi_m$ consist of $m$ copies of $T$ or $m$ copies of CCZ. For every nonzer
 ~~~math
  \chi(v) \ \ge\ 2^{cm}\frac{|\langle\psi_m,v\rangle|^2}{\|v\|_2^2}.
 ~~~
-Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\le\delta<1$. The exact fractions for T and CCZ appear in [ENTROPY.md](ENTROPY.md) and Section 6, respectively. The following rounded-down constants also work without the prefactor for all sufficiently large $m$ at fixed $\delta$.
+Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\le\delta<1$. The exact fractions for T and CCZ appear in [COUPLING.md](COUPLING.md) and Section 6, respectively. The following rounded-down constants also work without the prefactor for all sufficiently large $m$ at fixed $\delta$.
 
 | target | LR | proposed |
 |---|---:|---:|
-| T | 0.003403 | **0.00868438653** |
+| T | 0.003403 | **0.00868451234** |
 | CCZ | 0.013612 | **0.027226** |
 
-For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.00345230769\ldots$. [ENTROPY.md](ENTROPY.md) gives the strongest fixed-error T estimate. It counts the pairs of lists that the matching permits at each of eight steps. [AVERAGE.md](AVERAGE.md) gives **0.00868412305** by selecting zero blocks on both sides together. The cover pays an explicit cost for preferring right blocks that reveal more of the zeros on the left. [MATCHING.md](MATCHING.md) gives **0.00868381690** by making the least favorable pairs of marks less frequent. [TILTS.md](TILTS.md) gives **0.00868381401** for uniform matching. It uses all marks of the selected blocks in the central bands and several cutoffs on the number of returns. [Section 18](#18-returning-known-zeros-to-the-left) gives **0.00868362120** with one cutoff. Section 17 gives **0.00868312829** using one round. [Section 16](#16-matching-between-types) gives **0.00868020028** by matching between the two block types. [Section 15](#15-twelve-steps-with-separate-probabilities) gives **0.0086801805** with unrestricted matching. Section 14 gives **0.008680069** with four steps. Section 13 gives **0.00867751** with just one covering step. [Section 12](#12-sending-zero-blocks-directly) gives **0.00867617** with one block size. [Section 11](#11-fixing-the-25-marked-positions) gives **0.00866523** without the covering argument. Section 8 gives **0.008523886** using just one inner rectangle for all swaps. Ordinary unpunctured $\mathrm{RM}(2,7)$ already gives **0.008465**. The CCZ argument alone and the four-T conversion in LR give **0.006806** for T, without any Reed–Muller code.
+For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.00345230769\ldots$. Two independent reconstructions give **0.008523886** with one rectangle for the swaps. The rest of the gain comes from identifying blocks on which every swap acts as the identity.
+
+**Shortest path to the T bound.** Read Sections 1–7 and 10–16 for the construction. [ENTROPY.md](ENTROPY.md) counts the pairs of lists that the matching permits at each of eight steps. [COUPLING.md](COUPLING.md) lets each right block see when its neighbors on the left were selected. This increases the chance that selected blocks meet without changing the probability of selecting any one block.
+
+<details>
+<summary>Intermediate T exponents and where they come from</summary>
+
+| Per T | Change in the argument |
+|---:|---|
+| 0.006806 | The CCZ estimate and the four-T conversion in LR |
+| 0.008465 | Use unpunctured $\mathrm{RM}(2,7)$ |
+| 0.008523886 | Mix eight and nine marked coordinates in Section 8 |
+| 0.00866523 | [Fix the marked coordinates](#11-fixing-the-25-marked-positions) |
+| 0.00867617 | [Send identity wires directly](#12-sending-zero-blocks-directly) |
+| 0.00867751 | Mix two block sizes in Section 13 |
+| 0.008680069 | Use four covering steps in Section 14 |
+| 0.0086801805 | [Use twelve steps](#15-twelve-steps-with-separate-probabilities) |
+| 0.00868020028 | [Match the two types](#16-matching-between-types) |
+| 0.00868312829 | Use the visible zeros once in Section 17 |
+| 0.00868362120 | [Send information back to the left](#18-returning-known-zeros-to-the-left) |
+| 0.00868381401 | [Count every mark of the selected blocks](TILTS.md) |
+| 0.00868381690 | [Bias the matching](MATCHING.md) |
+| 0.00868412305 | [Choose the two lists jointly on a uniform matching](AVERAGE.md) |
+| 0.00868438653 | [Count the selection steps using independent labels](ENTROPY.md) |
+| 0.00868451234 | [Let the right labels depend on the left labels](COUPLING.md) |
+
+</details>
 
 [A separate argument](COLLISION.md) allows arbitrary measured codes at fixed error. The triangle estimate loses the collision entropy of the residual phase. One family improves strictly over every triple subcode at the same directions. The strongest numerical estimate uses the triple condition.
 
@@ -911,12 +937,13 @@ python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47922-two-side
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47922-two-sided/verify_matching.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47922-two-sided/verify_average.py
 uv run --with python-flint python -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47922-two-sided/verify_entropy.py
+uv run --with python-flint python -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47922-two-sided/verify_coupling.py
 ~~~
 
-The first verifier enumerates the two marked weight distributions in Sections 11 and 14, checks all seven sets of rectangle choices, all finite numerical inequalities, the binary phase calculation on every three-bit fault, a small compressed syndrome example, and the character identity for error Gram matrices. The second verifier enumerates the same two distributions and checks the conditional covers of Section 17. The third checks both cases of Section 18. The fourth checks the finite formulas in COLLISION.md. The fifth checks the four-step certificate in TILTS.md. The sixth uses a C++20 compiler to count signed marks and checks all 726 pieces in MATCHING.md. The seventh checks all 833 pieces in AVERAGE.md. The eighth checks 334 exterior tests and 82 quadratic forms with python-flint, plus 17 tail pieces with rational arithmetic. The finite checks do not verify the asymptotic proof or the ATG inputs.
+The first verifier enumerates the two marked weight distributions in Sections 11 and 14, checks all seven sets of rectangle choices, all finite numerical inequalities, the binary phase calculation on every three-bit fault, a small compressed syndrome example, and the character identity for error Gram matrices. The second verifier enumerates the same two distributions and checks the conditional covers of Section 17. The third checks both cases of Section 18. The fourth checks the finite formulas in COLLISION.md. The fifth checks the four-step certificate in TILTS.md. The sixth uses a C++20 compiler to count signed marks and checks all 726 pieces in MATCHING.md. The seventh checks all 833 pieces in AVERAGE.md. The eighth checks 334 exterior tests and 82 quadratic forms with python-flint, plus 17 tail pieces with rational arithmetic. The ninth repeats those tests with the new directions and 18 rows of dependent labels. The new tail calculation takes 19 pieces. The finite checks do not verify the asymptotic proof or the ATG inputs.
 
 ## Scope and provenance
 
-This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7, S47925 in Section 6, S47926 in Section 8, S47927–S47929 in Section 9, S47930–S47931 in Section 10, S47932 in Section 11, S47933–S47934 in Section 12, S47935 in Section 13, S47936 in Section 14, S47937 in Section 15, S47938 in Section 16, S47939 in Section 17, S47940–S47941 in Section 18, S47942–S47944 in [COLLISION.md](COLLISION.md), S47945–S47946 in [TILTS.md](TILTS.md), S47947–S47948 in [MATCHING.md](MATCHING.md), S47949–S47952 in [AVERAGE.md](AVERAGE.md) and S47953–S47957 in [ENTROPY.md](ENTROPY.md). S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
+This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7, S47925 in Section 6, S47926 in Section 8, S47927–S47929 in Section 9, S47930–S47931 in Section 10, S47932 in Section 11, S47933–S47934 in Section 12, S47935 in Section 13, S47936 in Section 14, S47937 in Section 15, S47938 in Section 16, S47939 in Section 17, S47940–S47941 in Section 18, S47942–S47944 in [COLLISION.md](COLLISION.md), S47945–S47946 in [TILTS.md](TILTS.md), S47947–S47948 in [MATCHING.md](MATCHING.md), S47949–S47952 in [AVERAGE.md](AVERAGE.md), S47953–S47957 in [ENTROPY.md](ENTROPY.md) and S47958–S47961 in [COUPLING.md](COUPLING.md). S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
 
 For comparison I checked [Liu–Zhou on approximate rank](https://hexagonmath.org/pdf/2612.01733v1), [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1), [Labib–Russo](https://arxiv.org/abs/2612.22763) and the ledger through S47921 for fixed-error rank. The exact-rank lower exponent in the [Liu–Zhou appendix](https://arxiv.org/abs/2612.02236) remains stronger at zero error.
