@@ -1,6 +1,6 @@
 # A smaller exact upper bound from a magic cat decomposition
 
-**Proposed proof, 15–16 December 2026.** **$c_T<0.394578909$ and $c_{\rm sym}<0.395219$** follow from the two identities in Section 1 and Sections 8–20. Sections 16.1 and 19.1 prove **$c_F\le(\log_2 3945)/32<0.37330655$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
+**Proposed proof, 15–16 December 2026.** **$c_T<0.394567261848$ and $c_{\rm sym}<0.395219$** follow from the two identities in Section 1 and Sections 8–21. Sections 16.1 and 19.1 prove **$c_F\le(\log_2 3945)/32<0.37330655$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
 
 The construction uses the six-qubit decomposition of [Qassim, Pashayan and Gosset](https://arxiv.org/abs/2106.07740) (QPG). It saves 682,417,152 terms out of $3^{27}$ in their expansion of the magic cat on 110 qubits. In particular,
 $$
@@ -1115,3 +1115,38 @@ $$
 ~~~sh
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47962-cat-contraction/verify_nested.py
 ~~~
+
+## 21. Using the fixed end to absorb the last T
+
+We obtain **$c_T<0.394567261848$**. We use the very same tables as Section 20. The change is to apply one more bra before charging the one-qubit states.
+
+Set $x=2^{c_T}$, $q=1.3151424$ as in Section 19, and let $B_{20}$ be the price from Section 20. On one of the uncontracted qubits at the **outside end of the 23-site path**, apply
+$$
+                        L=\langle0|+\zeta^{-1}\langle1|.
+$$
+This takes $C_{194}$ to $T^{\otimes193}$ exactly. At any fixed string of length 193 the missing bit is determined by parity, and the bra cancels its phase. The bra $L$ can be implemented with one T and a stabilizer operation, by applying $S^\dagger$ to the T and contracting with $\langle00|+\langle11|$. Thus a direct price bound would be $x B_{20}$, with a limiting interpretation given below.
+
+Focus on the terms consisting of a fixed 25-site word of label $w$ and the 23-site correction with direction $G(w)$. These are separate from all products optimized in Section 20. We only need the $171\,370\,725\,760$ words for which $G(w)$ has charge $q$ in Section 13.2. Expand the 23 sites by Section 9, starting at the junction with the 25-site path and ending at the port on which $L$ will act. Alternation is preserved under reversal. Use that port as the designated outgoing bit of the final site. Of the $P_{23}$ branches, exactly $g_{23}=P_{22}=1\,836\,311\,903$ are designated fixed there.
+
+For such a branch write $v$ and $J_{23}v$ for the two terms before pairing. Their outgoing bits are $b$ and $1-b$ for a fixed $b$. If the coefficients before applying $L$ are $\mu,\bar\mu$, replace them by
+$$
+                    \zeta^{-b}\mu,\qquad \zeta^{-(1-b)}\bar\mu .
+$$
+Then apply $\langle0|+\langle1|$ at that port. This gives exactly the same contraction. The ratio of the two new coefficients is still just one one-qubit input, since the two branches are Pauli translates up to a fourth root as in Section 8.2. The finite list of new inputs has price $q$ by Section 19. We have therefore replaced the cost $qx$ by $q$ on each of
+$$
+ D=171\,370\,725\,760\cdot1\,836\,311\,903
+   =314\,690\,103\,538\,836\,721\,280
+$$
+terms. All other terms keep their former preparation and use one T per copy of the block.
+
+To justify the use of the unknown exponent, submultiplicativity makes each $x+\epsilon$ for $\epsilon>0$ a price for T in the sense of Section 20.1. The expansion there gives price at most $B_{20}-qD$ for the remaining sum before $L$, by deleting the $D$ designated branches from the separate 23-site corrections. No word budget or matched group changes. The ratio update on the designated branches and addition of prices now give
+$$
+                 x^{193}\le (x+\epsilon)(B_{20}-qD)+qD .
+$$
+Let $\epsilon$ tend to zero. Since $x^{192}$ increases and $B_{20}-qD+qD/x$ decreases on $x>0$, the unique positive root of
+$$
+                 X^{192}=B_{20}-qD+qD/X
+$$
+bounds $x$ from above. The verifier for Section 20 bisects this equation with rational arithmetic and encloses the logarithm of the root between $0.3945672618478$ and $0.3945672618480$.
+
+This argument does not assume that T has a bounded price exactly at the infimum. The input $q$ was already established from the earlier T bound, before the present improvement.

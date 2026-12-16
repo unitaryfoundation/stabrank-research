@@ -1,4 +1,4 @@
-"""Check Section 20 from the word tables, using only integers and rationals."""
+"""Check Sections 20 and 21 from the word tables, using only integers and rationals."""
 from collections import Counter
 from fractions import Fraction as Q
 import json
@@ -110,6 +110,32 @@ def ints(x):
     return type(x) is int or type(x) is list and all(ints(y) for y in x)
 
 
+def capped(price):
+    # Directions on the first (23-site) path depend only on the second word.
+    total = sum(n[w] for w in n if base.kind(base.rule32(25, w)) == 2)
+    check(total == 171370725760, "general first-path directions")
+    free, fixed = 1, 0
+    for _ in range(23):
+        free, fixed = 2*free+fixed, free+fixed
+    check(free+fixed == base.branch_cost(23) and fixed == 1836311903, "fixed end")
+    marked = fixed*total
+    check(marked == 314690103538836721280, "absorbed controls")
+    # x^192 <= price - q*marked + q*marked/x. Enclose the unique root
+    # by rational bisection, then bound log2 using the base verifier.
+    lo, hi = Q(1), Q(2)
+    for _ in range(46):
+        mid = (lo+hi)/2
+        if mid**192 > price-q*marked+q*marked/mid:
+            hi = mid
+        else:
+            lo = mid
+    ll, lh = base.ln(Q(2))
+    a, b = base.ln(lo)[0]/lh, base.ln(hi)[1]/ll
+    check(Q(3945672618478, 10**13) < a < b < Q(3945672618480, 10**13),
+          "capped bound")
+    print(marked, "fixed-end terms, exponent below 0.394567261848")
+
+
 def verify():
     data = json.loads(Path(__file__).with_name("nested.json").read_text())
     check(ints(data), "integer data")
@@ -123,6 +149,7 @@ def verify():
     c = Q(394578909, 10**9)
     check(base.ln(upper/2**75)[1] < (192*c-75)*base.ln(Q(2))[0],
           "upper exponent")
+    capped(upper)
     print("PASS")
 
 
