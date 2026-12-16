@@ -1,6 +1,6 @@
 # Approximate lower bounds for T powers
 
-[S47946](#s47946) gives the strongest bound here. The proof uses the planar comparison from *Arithmetic tensor geometry*. Earlier cards record the intermediate exponents.
+[S47948](#s47948) gives the strongest bound here. The proof uses the planar comparison from *Arithmetic tensor geometry*. Earlier cards record the intermediate exponents.
 
 [Reconstruction](#reconstruction) · [Code constructions](#code-constructions) · [Matching and return positions](#matching-and-return-positions) · [Final estimate](#final-estimate)
 
@@ -429,3 +429,37 @@ For fixed $`\delta<1`$ the lower bound $`2^{0.00868381401n}`$ holds at all suffi
 [Ledger card](../../ledger/cards/S47946-tilted-return-exponent.md) · [Proof](README.md) · [tilts](TILTS.md)
 
 <!-- S47946 0094101a13992baf -->
+
+### S47947
+
+**Opposite tags suppress agreement at small marked weights**
+
+Use the two sets of marks in [S47938](#s47938). Give the first and last twelve marks in each block tags $`-1`$ and $`+1`$ in the orders in marks.cpp, with tag zero on a remaining mark. For the two lists $`u,v`$ give the matching $`\pi`$ probability proportional to $`\prod_i(1-\gamma u_i v_{\pi(i)})`$, where $`\gamma=19/500`$. Revealing the sets of ones, designations, returns and remaining zeros in [S47945](#s47945) costs at most a polynomial factor times
+
+~~~math
+\exp\left(-\gamma\sum_i S_iT_i/n_i\right)
+~~~
+
+relative to the uniform matching, where $`S_i,T_i`$ are the two tag sums in a nonempty class of size $`n_i`$. Use exchangeable orders within blocks for partial selections. For the unselected tails of [S47946](#s47946) with $`0.016\le t\le0.03`$ the tilted marked-weight sum at $`j=600mt^2/(1+t^2)`$ is bounded, up to a polynomial, by the uniform polynomial majorant times $`\exp(-jD)`$, with $`D>0`$ given by (5) in MATCHING.md.
+
+[Ledger card](../../ledger/cards/S47947-matching-bias.md) · [Proof](README.md) · [tilts](TILTS.md) · [matching](MATCHING.md)
+
+<!-- S47947 f4f59f8e6162bbbe -->
+
+### S47948
+
+**Biased matching gives the fixed-error T lower exponent 0.00868381690**
+
+Under [S47912](../../ledger/cards/S47912-ATG-quantitative-stability-of-two-crossing-wires.md), put $`c=6263396905471127139373/721272336322200000000000`$. For every $`n\ge1`$, nonzero $`n`$-qubit vector $`v`$ and $`0\le\delta<1`$,
+
+~~~math
+\chi(v)\ge 2^{cn}\frac{|\langle T^{\otimes n},v\rangle|^2}{\|v\|^2},
+ \qquad
+ \chi_\delta(T^{\otimes n})\ge (1-\delta^2)2^{cn}.
+~~~
+
+For each fixed $`0\le\delta<1`$ the lower bound $`2^{0.00868381690n}`$ holds for all sufficiently large $`n`$ ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0040](../../ledger/cards/S0040-capture-and-approximate-rank.md)).
+
+[Ledger card](../../ledger/cards/S47948-biased-return-exponent.md) · [Proof](README.md) · [tilts](TILTS.md) · [matching](MATCHING.md)
+
+<!-- S47948 297a6ca4cbc72520 -->

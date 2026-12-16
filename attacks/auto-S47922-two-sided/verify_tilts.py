@@ -73,7 +73,7 @@ def factors(n,profile,g):
     return out+[out[-1]]*(129-n-len(out))
 
 
-def one_row(row,lo,hi,exact,prof,prof24):
+def one_row(row,lo,hi,exact,prof,prof24,with_trials=False):
     _,angles,J,V,N,R,profile,levels = row
     theta,v,p,r = Q(J,400),Q(V,U),Q(N,U),Q(R,U)
     require(0<theta<1 and 0<p<1 and v>0 and levels,"first selection")
@@ -118,7 +118,10 @@ def one_row(row,lo,hi,exact,prof,prof24):
         for k in range(25):
             h0 = right[k]*prior.avg(24-k,e,M)+(prior.avg(24,e,Z) if k==0 else 0)
             z.append(h0*pow2(price*(24-k))/v**k)
-        yield [l,z],d
+        if with_trials:
+            yield [l,z],d,q,[(y,D),(e,M)]
+        else:
+            yield [l,z],d
         prev = y
     require(prev==0,"last return level")
 
