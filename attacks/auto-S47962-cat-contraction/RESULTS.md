@@ -1,8 +1,8 @@
 # Exact upper bounds for T powers and symmetric states
 
-[S48132](#s48132) gives the strongest bound on T powers here. The earlier estimates show which savings enter the final calculation.
+[S48136](#s48136) gives the strongest bound on T powers here. The earlier estimates show which savings enter the final calculation.
 
-[Magic cats](#magic-cats) · [Symmetric qubit states](#symmetric-qubit-states) · [Face states and repeated controls](#face-states-and-repeated-controls) · [Product inequalities](#product-inequalities) · [Projecting both endpoints](#projecting-both-endpoints) · [Corrections after fixing a prefix](#corrections-after-fixing-a-prefix) · [Changing the control coefficients](#changing-the-control-coefficients)
+[Magic cats](#magic-cats) · [Symmetric qubit states](#symmetric-qubit-states) · [Face states and repeated controls](#face-states-and-repeated-controls) · [Product inequalities](#product-inequalities) · [Projecting both endpoints](#projecting-both-endpoints) · [Corrections after fixing a prefix](#corrections-after-fixing-a-prefix) · [Changing the control coefficients](#changing-the-control-coefficients) · [Using the opposite word to choose a correction](#using-the-opposite-word-to-choose-a-correction)
 
 These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
 
@@ -626,3 +626,51 @@ The exact complex stabilizer rank exponent of $`T^{\otimes n}`$ satisfies $`c_T<
 [Ledger card](../../ledger/cards/S48132-reprice-control-products.md) · [balance](BALANCE.md) · [prefix](PREFIX.md) · [Proof](README.md)
 
 <!-- S48132 abdfe9a1f6833cd0 -->
+
+## Using the opposite word to choose a correction
+
+### S48133
+
+**One product of corrections pays for a change on every matching word**
+
+Use the integer labels $`z,w=(u,v)`$ of Section 13.2 and $`32G(w/16)=(a,b)`$. Let $`E`$ be a set of sites on the 25-site path whose complement is nonempty and retains alternating signs. On all words having $`A`$ on $`E`$, replace $`(a,b)`$ by $`(a+9u/4,b)`$. One product of corrections costing at most $`P_{23}P_{25-|E|}`$ restores every coefficient. No other term of the expansion has to change.
+
+[Ledger card](../../ledger/cards/S48133-mask-first-control.md) · [masks23](MASKS23.md) · [Proof](README.md) · [balance](BALANCE.md)
+
+<!-- S48133 0d81f3d1b1a03b66 -->
+
+### S48134
+
+**Forty-four masks on the opposite path give an exact T exponent below 0.394555428721**
+
+The exact complex stabilizer rank exponent of $`T^{\otimes n}`$ satisfies $`c_T<0.394555428721`$.
+
+[Ledger card](../../ledger/cards/S48134-masks23-exact.md) · [masks23](MASKS23.md) · [Proof](README.md) · [balance](BALANCE.md)
+
+<!-- S48134 0665dddc7ed0f099 -->
+
+### S48135
+
+**A correction on the left may depend on the complete word on the right**
+
+Fix the corrections and the reserved children of a product in Section 31. For a right word $`s`$, let $`C_w(s)`$ be the remaining literal coefficient at left label $`w`$. An option on the left with shift $`D(l)`$ on word $`l`$ and extra correction cost $`F`$ saves
+
+~~~math
+-F+\sum_l \left(\mathbf 1\{C_{w(l)}(s)=D(l)\}-\mathbf 1\{C_{w(l)}(s)=0\}\right).
+~~~
+
+One may take the largest saving including zero separately for each $`s`$ and add the results.
+
+[Ledger card](../../ledger/cards/S48135-other-word-columns.md) · [cross](CROSS.md) · [masks23](MASKS23.md) · [balance](BALANCE.md) · [prefix](PREFIX.md)
+
+<!-- S48135 f1198c3bb2b94ab2 -->
+
+### S48136
+
+**Choosing corrections on both paths gives an exact T exponent below 0.394555395762**
+
+The exact complex stabilizer rank exponent of $`T^{\otimes n}`$ satisfies $`c_T<0.394555395762`$.
+
+[Ledger card](../../ledger/cards/S48136-cross-exact.md) · [cross](CROSS.md) · [masks23](MASKS23.md) · [balance](BALANCE.md) · [prefix](PREFIX.md)
+
+<!-- S48136 358cef5e4e700646 -->
