@@ -1,6 +1,6 @@
 # A smaller exact upper bound from a magic cat decomposition
 
-**Proposed proof, 15 December 2026.** **$c_T<0.394580520$ and $c_{\rm sym}<0.395219$** follow from the two identities in Section 1 and Sections 8–19. Sections 16.1 and 19.1 prove **$c_F\le(\log_2 3945)/32<0.37330655$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
+**Proposed proof, 15–16 December 2026.** **$c_T<0.394578909$ and $c_{\rm sym}<0.395219$** follow from the two identities in Section 1 and Sections 8–20. Sections 16.1 and 19.1 prove **$c_F\le(\log_2 3945)/32<0.37330655$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
 
 The construction uses the six-qubit decomposition of [Qassim, Pashayan and Gosset](https://arxiv.org/abs/2106.07740) (QPG). It saves 682,417,152 terms out of $3^{27}$ in their expansion of the magic cat on 110 qubits. In particular,
 $$
@@ -1045,3 +1045,73 @@ $$
              -2158788435\cdot3^{48}/10^{12}
 $$
 this gives $c_T\le\log_2(B_{19})/192=0.39458051973829\ldots <0.394580520$.
+
+## 20. A second round of pairings
+
+The joint expansion in Section 14.2 introduces new sums of 25-site paths. Pairing these in turn gives
+$$
+                         c_T<0.394578909.
+$$
+The certificate consists of the [integer table](nested.json) and its [verifier](verify_nested.py). We use $q=1.3151424$ from Section 19.2.
+
+### 20.1. Repeated preparations
+
+Call $a\ge0$ a price for a state $V$ when $\chi(V^{\otimes k})\le C_V a^k$ for all positive $k$, with a constant $C_V\ge1$ independent of $k$. We can always use the ordinary rank. Prices multiply for tensor products. They add for sums because
+$$
+ \chi((V+W)^{\otimes k})\le
+ C_V C_W\sum_{j=0}^k\binom kj a^j b^{k-j}= C_V C_W(a+b)^k
+$$
+when $V,W$ have prices $a,b$. Permuting tensor factors and applying the contraction on every copy preserve the bound. In particular Section 13.1 gives price $P_{25}p(f)$ to $H(f)$.
+
+The pairing inequality in Section 14.1 works with these prices too. If the groups occur $h,k$ times with $h\ge k$ and have respective prices $x,y$ and the joint product has price $J'=\lambda xy$, prepare $k$ joint products and $h-k$ copies of the first group. The cost is at most $C_{\rm joint} C_1 x^h y^k\lambda^k$. A symmetric estimate holds for $h<k$. There are only finitely many groups so all these factors contribute one bounded prefactor after expanding any number of copies. Thus one can subtract $(1-\lambda)\min(x,y)$ from the sum of the two prices if $0<\lambda<1$. The same conclusion applies if some of the groups were themselves prepared using this argument.
+
+### 20.2. Collect the residual terms
+
+As in Section 17, the two groups consist of $i,j$ disjoint first words of labels $z,t$ and reduced second-block states
+$$
+                 L(r)+H(f),\qquad L(s)+H(g).
+$$
+Here $f=F(z),g=F(t)$, and we take $r,s$ after the omissions in Section 17.1. Write $a,b$ for the prices of the reduced states alone. Two labels may now coincide. Their demands must still use disjoint words.
+
+Consider their joint preparation. For each 25-site label $w$ define
+$$
+\begin{aligned}
+ f'_w &= r(w)g+D(w),\\
+ r'_w(v) &= r(w)s(v)-D(w)\cdot v-E(v)\cdot w,\\
+ V'_w &= L(r'_w)+H(f'_w).
+\end{aligned}
+$$
+Write $A_w$ for the sum of the original second-block words of label $w$, including their coefficients. This costs at most $n_w$. The joint expansion in Section 14.2 is exactly
+$$
+ H(f)\otimes H(g)
+ +\sum_v H(s(v)f+E(v))\otimes A_v
+ +\sum_w A_w\otimes V'_w .
+$$
+Indeed its multiplier on $(w,v)$ is $(r(w)+f\cdot w)(s(v)+g\cdot v)$. Therefore no hypothesis on the residuals or changes is needed.
+
+The final sum has the same form as the one we started with. Split the $n_w$ words into disjoint groups and apply the same procedure to $V'_w$, using $f'_w$ in place of $F(z)$ and $r'_w$ in place of $r_z$. The inner pairing uses only the words within this outer product. Its budget is local to that product. The prices of the first two summands are unchanged.
+
+Write $J$ for the resulting joint price. Including the two outer groups of first words, the individual prices are $ia,jb$ and the joint price is $ijJ$. The outer saving is thus
+$$
+                  (1-J/(ab))\min(ia,jb).
+$$
+This argument applies before joining the ends of the paths, as in Section 14.1.
+
+### 20.3. Integer table
+
+Each row is $[[z_1,z_2,i],[t_1,t_2,j],D,E,\text{inner rows}]$. A direction table consists of entries $[w_1,w_2,d_1,d_2]$ with unlisted values zero. All label coordinates, including the arguments of the direction tables, are stored multiplied by 16. At each level write $d$ for the denominator of the residual and $d/16$ for the denominator of the control direction. Then $D,E$ have denominator $d^2/16$ and $r'_w$ has denominator $d^2$. Start at $d=512$. Thus the outer changes use denominator $2^{14}$ and the inner changes $2^{32}$.
+
+We found the rows by alternating the two direction tables to reduce the count of surviving words and the price of the controls. Each candidate gives two demands on word counts and a saving. We chose allocations by a linear program as in Section 17.2, rounded down and checked the resulting integers. Inside an outer pair either path can supply the new labels. The first group in the stored row is the chosen side.
+
+The verifier checks 43 outer pairs and 454 inner pairs. Round each inner saving down to units of $3^{50}/10^{12}$ and each outer saving down to units of $3^{48}/10^{12}$. The total outer saving in these last units is 2330697335. Using the starting price of Section 14 gives
+$$
+\begin{aligned}
+ B_{20}&=62100497942464676189443+1540529742949037530176q
+             -2330697335\cdot3^{48}/10^{12},\\
+ c_T&\le \log_2(B_{20})/192=0.39457890846722\ldots <0.394578909.
+\end{aligned}
+$$
+
+~~~sh
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47962-cat-contraction/verify_nested.py
+~~~
