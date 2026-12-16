@@ -1,6 +1,6 @@
 # A smaller exact upper bound from a magic cat decomposition
 
-**Proposed proof, 15–16 December 2026.** **$c_T<0.3945663948352$ and $c_{\rm sym}<0.39513749$** follow from the two identities in Section 1 and Sections 8–25, including the [common price argument](PRICES.md) and the [product of two savings](QUADRATIC.md). Sections 16.1 and 19.1 prove **$c_F\le(\log_2 3945)/32<0.37330655$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
+**Proposed proof, 15–16 December 2026.** **$c_T<0.394562728796$ and $c_{\rm sym}<0.39513749$** follow from the two identities in Section 1 and Sections 8–26, including the [common price argument](PRICES.md), the [product of two savings](QUADRATIC.md) and the [placement of the last phase](JUNCTION.md). Sections 16.1 and 19.1 prove **$c_F\le(\log_2 3945)/32<0.37330655$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
 
 The construction uses the six-qubit decomposition of [Qassim, Pashayan and Gosset](https://arxiv.org/abs/2106.07740) (QPG). It saves 682,417,152 terms out of $3^{27}$ in their expansion of the magic cat on 110 qubits. In particular,
 $$
@@ -1297,4 +1297,14 @@ In the first estimate for each pair we dropped a nonnegative product. A pair of 
 
 ~~~sh
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47962-cat-contraction/verify_quadratic.py
+~~~
+
+## 26. Putting the last phase at the join
+
+Move the projected bit to the final site of the first path, next to the other path. If the last letter is $A$, that bit agrees with the bit entering the second path. So either path can absorb the phase on the appropriate branches. To keep track of the saving through the product identities, use an average of two prices. For a product of two states take the two averages independently.
+
+The [proof and calculation](JUNCTION.md) use the same tables as Section 25 and give **$c_T<0.394562728796$**. The projection still yields 193 T states.
+
+~~~sh
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47962-cat-contraction/verify_junction.py
 ~~~

@@ -17,15 +17,17 @@ L = 10**16
 TARGET = 2382970000  # units of 3^48/10^12
 
 
-def norm(f):
-    return int(G*v.norm(f))
+def norm(f, discount=0):
+    # In Section 26 a direction of kind 2 can use a cheaper control.
+    return int(G*v.norm(f))-(discount if v.base.kind(f)==2 else 0)
 
 
-def single(f, r):
-    return norm(f)+G*sum(n[w] for w in n if r[w])
+def single(f, r, discount=0):
+    return norm(f, discount)+G*sum(n[w] for w in n if r[w])
 
 
-def products(rows, roots):
+def products(rows, roots, discounts=None):
+    cut = Counter() if discounts is None else dict(discounts)
     states = {(0,)+z: item for z, item in roots.items()}
     refs = {tuple(t) for row in rows for t in row[:2]}
     check(all((0,)+z not in refs for z,_,_ in v.PATCHES), "masks separate")
@@ -38,20 +40,21 @@ def products(rows, roots):
         g,q = states[k]
         d,e = v.table(dx),v.table(dy)
         r,s = v.trim(p,d,e),v.trim(q,e,d)
-        a,b = single(f,r),single(g,s)
-        joint = norm(f)*norm(g)+G*sum(
-            n[t]*norm(v.times(s[t],f,e.get(t,v.ZERO))) for t in n)
+        a,b = single(f,r,cut[l]),single(g,s,cut[k])
+        joint = norm(f,cut[l])*norm(g,cut[k])+G*sum(
+            n[t]*norm(v.times(s[t],f,e.get(t,v.ZERO)),cut[l]) for t in n)
         children = {}
         for w in n:
             change = d.get(w,v.ZERO)
             h = v.times(r[w],g,change)
             y = {t:r[w]*s[t]-v.dot(change,t)-v.dot(e.get(t,v.ZERO),w)
                  for t in n}
-            joint += G*n[w]*single(h,y)
+            joint += G*n[w]*single(h,y,cut[k])
             child = (j,)+w
             if child in refs:
                 check(l[0]==k[0]==0, "children of roots only")
                 states[child] = h,y
+                cut[child] = cut[k]  # the child is on the second path
                 children[child] = G*n[w]
         if l==k:
             rad = (a-b)**2+4*joint
@@ -60,12 +63,12 @@ def products(rows, roots):
         table.append((l,k,a,b,a*b-joint,children))
     print(len(rows),"products",len(refs),"states",len({k[0] for k in refs})-1,
           "parents",sum(x>0 for x in lower.values()),"positive initial bounds")
-    return table,{k:single(*states[k]) for k in refs},lower
+    return table,{k:single(*states[k],cut[k]) for k in refs},lower
 
 
-def verify_tests(table,values,lower,groups):
+def verify_tests(table,values,lower,groups,goal=TARGET):
     budget = {k:9*L*G*m[k[1:]] if k[0]==0 else 0 for k in values}
-    target = 9*L*G**2*3**48*TARGET//10**12
+    target = 9*L*G**2*3**48*goal//10**12
     pool = [[0]*len(table)]
     for step,group in enumerate(groups):
         # All tests of a stage use the bounds from the preceding stage.
@@ -105,7 +108,7 @@ def verify_tests(table,values,lower,groups):
                 check(rhs-loss>=target, "certified contradiction")
                 print("Final test in units of 3^48/10^12",
                       float(Q((rhs-loss)*10**12,9*L*G**2*3**48)))
-                print("Certified saving",TARGET)
+                print("Certified saving",goal)
                 return
         print("Stage",step+1,len(group),"tests",sum(result[k]>lower[k] for k in values),"increases")
         lower = result
