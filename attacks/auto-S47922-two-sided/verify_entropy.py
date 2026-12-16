@@ -256,7 +256,7 @@ def vertex(D, s0, par, other, q, g, U, J, G, quartic, prof):
     return finish(data, q, prof)
 
 
-def finish(data, q, prof, frac=ZERO, orig=ONE):
+def finish(data, q, prof, frac=ZERO, orig=ONE, anchor=None):
     D, s0, coef, cols, mu, lam, w, R, gamma, X0 = data
     weights = [a * T**k * (1 - T) ** (D - k) for k, a in enumerate(coef)]
     H = sum(weights, Poly([]))
@@ -286,11 +286,13 @@ def finish(data, q, prof, frac=ZERO, orig=ONE):
     for i, v in enumerate(tr(cols)):
         x0, B = secant(sum((f * y for f, y in zip(weights, v, strict=True)), Poly([])))
         dx2 = polymax(B * B, H * H, sL, sU, 2 * D)
-        a = [k * (y - v[-1]) for k, y in enumerate(v)]
+        # Two degrees on the same side must use one common reference.
+        ref = v[-1] if anchor is None else anchor[i]
+        a = [k * (y - ref) for k, y in enumerate(v)]
         shifted = sum((f * y for f, y in zip(weights, a, strict=True)), Poly([]))
         require(shifted[0].contains(0), "multiple of s")
         w0, E = secant(Poly([shifted[k] / D for k in range(1, D + 1)]))
-        n0 = w0 + v[-1] - mu[i]
+        n0 = w0 + ref - mu[i]
         dn2 = polymax(T * E * E, H * H, sL, sU, 2 * D)
         bounds.append((R[i], gamma[i], X0[i], x0, n0, dx2, dn2, span(v), span(a)))
 

@@ -1,8 +1,8 @@
 # Approximate lower bounds for T powers
 
-[S48203](#s48203) gives the strongest bound here. The proof uses the planar comparison from *Arithmetic tensor geometry*. Earlier cards record the intermediate exponents.
+[S48206](#s48206) gives the strongest bound here. The proof uses the planar comparison from *Arithmetic tensor geometry*. Earlier cards record the intermediate exponents.
 
-[Reconstruction](#reconstruction) · [Code constructions](#code-constructions) · [Matching and return positions](#matching-and-return-positions) · [Counting marked positions](#counting-marked-positions) · [Choosing both lists together](#choosing-both-lists-together) · [Counting the selection steps](#counting-the-selection-steps) · [Choosing neighboring blocks together](#choosing-neighboring-blocks-together) · [Matching 26 marks to 23](#matching-26-marks-to-23)
+[Reconstruction](#reconstruction) · [Code constructions](#code-constructions) · [Matching and return positions](#matching-and-return-positions) · [Counting marked positions](#counting-marked-positions) · [Choosing both lists together](#choosing-both-lists-together) · [Counting the selection steps](#counting-the-selection-steps) · [Choosing neighboring blocks together](#choosing-neighboring-blocks-together) · [Matching 26 marks to 23](#matching-26-marks-to-23) · [One matching for three block sizes](#one-matching-for-three-block-sizes)
 
 These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
 
@@ -692,3 +692,49 @@ For each fixed $`0\le\delta<1`$ the approximate rank is at least $`2^{0.00868469
 [Ledger card](../../ledger/cards/S48203-split-t-exponent.md) · [Proof](README.md) · [entropy](ENTROPY.md) · [coupling](COUPLING.md) · [split](SPLIT.md)
 
 <!-- S48203 23d3511768f41732 -->
+
+## One matching for three block sizes
+
+### S48204
+
+**The entropy of zero blocks pays for the degree seen on a matched edge**
+
+In the history bound of [S47953](#s47953) allow positive fractions $`w_D`$ of the left edges to come from blocks of different degrees $`D`$. Write $`D_{\max}=\max D`$ and $`p_D`$ for the fraction of degree-$`D`$ blocks that are zero. Let $`p=\sum_D w_D p_D>0`$ and $`r_D=w_Dp_D/p`$. Use strictly interior references $`p_D^0`$ and the corresponding $`p^0,r^0`$. The loss per edge on replacing the tangents to the binary entropies by the entropies themselves is at least
+
+~~~math
+\frac{D_{\rm bin}(p\Vert p^0)+p\mathcal D(r\Vert r^0)}{D_{\max}}.
+~~~
+
+Thus for $`\beta D_{\max}<1`$ the conditional label estimate of [S47959](#s47959) on types that include the degree can use a common fraction $`\beta D_{\max}`$ of each count divergence. It requires only a pooled mean for the fraction of zero neighbors.
+
+[Ledger card](../../ledger/cards/S48204-zero-block-degree-cost.md) · [Proof](README.md) · [entropy](ENTROPY.md) · [coupling](COUPLING.md) · [split](SPLIT.md) · [mixture](MIXTURE.md)
+
+<!-- S48204 b5dcb5eebac2e175 -->
+
+### S48205
+
+**A mixture of 25 and 26 marks gives an admissible swap rate of 0.162464497**
+
+Use $`22m`$ blocks with 26 marks and $`13m`$ with 25 on the left and $`39m`$ with 23 on the right as in MIXTURE.md. All blocks are copies of $`\mathrm{RM}(2,7)`$. Take $`X`$ from $`(11138,38491)`$ in the parametrization of [S47936](#s47936). For all sufficiently large $`m`$ this construction yields a code satisfying the triple condition of length $`k=7678m`$ and dimension $`\lfloor 0.162464497k\rfloor`$. The signed sum of the nonidentity swaps admits a uniform linear saving in the compatible planar systems at $`X`$, and the trace sum $`\sum_{z\ne0}2^{-|z|}`$ is exponentially small in $`k`$.
+
+[Ledger card](../../ledger/cards/S48205-mixed-left-swap-code.md) · [Proof](README.md) · [entropy](ENTROPY.md) · [coupling](COUPLING.md) · [split](SPLIT.md) · [mixture](MIXTURE.md)
+
+<!-- S48205 2bfaa6a55172aa34 -->
+
+### S48206
+
+**Mixed block sizes give a fixed-error T lower exponent of 0.00868510330**
+
+Under [S47912](../../ledger/cards/S47912-ATG-quantitative-stability-of-two-crossing-wires.md), put $`c=27658945958538723061529/3184642139502061680000000`$. For each $`n\ge1`$, nonzero $`n`$-qubit vector $`v`$ and $`0\le\delta<1`$,
+
+~~~math
+\chi(v)\ge 2^{cn}\frac{|\langle T^{\otimes n},v\rangle|^2}{\|v\|^2},
+ \qquad
+ \chi_\delta(T^{\otimes n})\ge (1-\delta^2)2^{cn}.
+~~~
+
+For each fixed $`0\le\delta<1`$ the approximate rank is at least $`2^{0.00868510330n}`$ for all sufficiently large $`n`$ ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0040](../../ledger/cards/S0040-capture-and-approximate-rank.md)).
+
+[Ledger card](../../ledger/cards/S48206-mixed-left-t-exponent.md) · [Proof](README.md) · [entropy](ENTROPY.md) · [coupling](COUPLING.md) · [split](SPLIT.md) · [mixture](MIXTURE.md)
+
+<!-- S48206 b786dba31b4832b4 -->
