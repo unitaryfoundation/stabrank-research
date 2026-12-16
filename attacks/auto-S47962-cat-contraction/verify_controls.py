@@ -91,30 +91,37 @@ def collinear(controls, prices, ends=ENDPOINTS, skip=None):
     return total
 
 
-def outside():
+def outside(omit=excluded, expected=2468636515451225534400921600000000):
     fee, counts, _ = mask.totals()
     costs = [0, P(23), Q23]
     gain = sum(h * (costs[i] - costs[j]) for (i, j), h in counts.items()) - fee * P(23)
     check(gain == Q(8022137626066556707605182840439, 25674532812500), "23-site masks")
     right = {t: v.base.rule32(25, t) for t in n}
-    a = collinear(right, SHORT, skip=excluded(mask.MASKS))
+    a = collinear(right, SHORT, skip=omit(mask.MASKS))
     refs = {tuple(k) for row in inputs("pairs730")[0] for k in row[:2]}
     left = {z: v.base.rule32(23, z) for z in m if (0,) + z not in refs}
     d = collinear(left, LONG, triples(23, m))
     check(
-        a == 2468636515451225534400921600000000
-        and d == 30691529301073110738659100000000,
+        a == expected and d == 30691529301073110738659100000000,
         "direct terms",
     )
     print("Control triples outside products", a, d)
     return gain, SHARE * Q(a + d, G * DEN)
 
 
-def replace(controls, action, tables):
+def uniform_table(ms):
+    _, size, copies, hist = p.template(25, ms)
+    fees = (0, *(copies * p.cost(25 - size, i, R) for i in (1, 2)))
+    return hist, excluded(ms), fees
+
+
+def replace(controls, action, tables, general=False):
     dx, dy, a, b0, k = action
-    check(0 <= k < len(tables) and kind((dx, dy)) == 1 and (a or b0), "mask direction")
-    (_, size, copies, hist), drop = tables[k]
-    cost = G * P(25) * copies * p.cost(25 - size, kind((a, b0)), R)
+    dk = kind((dx, dy))
+    check(0 <= k < len(tables) and dk and (a or b0), "mask direction")
+    check(general or dk == 1, "Section 37 uses an axis or diagonal")
+    hist, drop, fees = tables[k]
+    cost = LONG[dk] * fees[kind((a, b0))]
     net = 0
     for z in n:
         dot = a * z[0] + b0 * z[1]
@@ -134,14 +141,8 @@ def replace(controls, action, tables):
     return net - cost + SHARE * Q(remaining, DEN)
 
 
-def rebuild():
-    masks, changes, tests = inputs("controls")
-    check(v.ints([masks, changes, tests]), "integer certificate")
-    check(len(masks) == 64 and len(changes) == 356, "mask actions")
-    check(
-        list(map(len, tests)) == [29, 34, 32, 28, 27, 28, 28, 28, 1], "auxiliary stages"
-    )
-    tables = [(p.template(25, ms), excluded(ms)) for ms in masks]
+def rebuild(masks, changes, table_for, expected, general=False):
+    tables = [table_for(ms) for ms in masks]
     plan = {(j, i): u for j, i, *u in changes}
     check(len(plan) == len(changes), "distinct control lists")
     savings = Counter()
@@ -165,7 +166,7 @@ def rebuild():
             plain += value
             if (j, i) in plan:
                 before = value
-                value = replace(controls, plan.pop((j, i)), tables)
+                value = replace(controls, plan.pop((j, i)), tables, general)
                 check(value > before, "profitable mask")
             total += value
             savings[j] += int(value / G)
@@ -173,18 +174,25 @@ def rebuild():
     data, prefixes, initial, _ = cross.build(R, price)
     check(not plan and len(savings) == 730, "control coverage")
     check(
-        int(plain / G) == 4251134557571494489140
-        and int(total / G) == 9717851381591194957203,
+        int(plain / G) == 4251134557571494489140 and int(total / G) == expected,
         "correction savings",
     )
     print("Product control deductions", sum(savings.values()))
-    return data, prefixes, initial, tests, savings
+    return data, prefixes, initial, savings
 
 
 def verify():
     direct, rows, states = both.verify(return_counts=True)
     discounts()
-    data, prefixes, initial, tests, savings = rebuild()
+    masks, changes, tests = inputs("controls")
+    check(v.ints([masks, changes, tests]), "integer certificate")
+    check(len(masks) == 64 and len(changes) == 356, "mask actions")
+    check(
+        list(map(len, tests)) == [29, 34, 32, 28, 27, 28, 28, 28, 1], "auxiliary stages"
+    )
+    data, prefixes, initial, savings = rebuild(
+        masks, changes, uniform_table, 9717851381591194957203
+    )
     masks, controls = outside()
     check(
         initial - masks

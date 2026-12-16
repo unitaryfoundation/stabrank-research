@@ -1,8 +1,8 @@
 # Exact upper bounds for T powers and symmetric states
 
-[S48148](#s48148) gives the strongest bound on T powers here. The earlier estimates show which savings enter the final calculation.
+[S48151](#s48151) gives the strongest bound on T powers here. The earlier estimates show which savings enter the final calculation.
 
-[Magic cats](#magic-cats) · [Symmetric qubit states](#symmetric-qubit-states) · [Face states and repeated controls](#face-states-and-repeated-controls) · [Product inequalities](#product-inequalities) · [Projecting both endpoints](#projecting-both-endpoints) · [Corrections after fixing a prefix](#corrections-after-fixing-a-prefix) · [Changing the control coefficients](#changing-the-control-coefficients) · [Using the opposite word to choose a correction](#using-the-opposite-word-to-choose-a-correction) · [Grouping completions at the last site](#grouping-completions-at-the-last-site) · [Counting the surviving words in triples](#counting-the-surviving-words-in-triples) · [Factoring a grid and choosing which path to group](#factoring-a-grid-and-choosing-which-path-to-group) · [Grouping corrections with a common direction](#grouping-corrections-with-a-common-direction)
+[Magic cats](#magic-cats) · [Symmetric qubit states](#symmetric-qubit-states) · [Face states and repeated controls](#face-states-and-repeated-controls) · [Product inequalities](#product-inequalities) · [Projecting both endpoints](#projecting-both-endpoints) · [Corrections after fixing a prefix](#corrections-after-fixing-a-prefix) · [Changing the control coefficients](#changing-the-control-coefficients) · [Using the opposite word to choose a correction](#using-the-opposite-word-to-choose-a-correction) · [Grouping completions at the last site](#grouping-completions-at-the-last-site) · [Counting the surviving words in triples](#counting-the-surviving-words-in-triples) · [Factoring a grid and choosing which path to group](#factoring-a-grid-and-choosing-which-path-to-group) · [Grouping corrections with a common direction](#grouping-corrections-with-a-common-direction) · [General directions and overlapping masks](#general-directions-and-overlapping-masks)
 
 These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
 
@@ -806,3 +806,38 @@ The exact complex stabilizer rank exponent of $`T^{\otimes n}`$ satisfies $`c_T<
 [Ledger card](../../ledger/cards/S48148-control-bound.md) · [controls](CONTROLS.md) · [both](BOTH.md) · [offsets](OFFSETS.md)
 
 <!-- S48148 2d0d09bcdfc25365 -->
+
+## General directions and overlapping masks
+
+### S48149
+
+**A masked change of a control list can use any real direction**
+
+In the product expansion of [S48147](#s48147), the direction $`d`$ on the unmasked path can be any nonzero real pair. The masks may have different sizes as long as each leaves a nonempty alternating path. Price each added product by multiplying the price for $`d`$ on 25 sites by the price for $`f`$ on that mask's remaining sites.
+
+[Ledger card](../../ledger/cards/S48149-general-control-directions.md) · [mixed masks](MIXED_MASKS.md) · [controls](CONTROLS.md) · [prefix](PREFIX.md) · [balance](BALANCE.md)
+
+<!-- S48149 1f564738bc2739ba -->
+
+### S48150
+
+**Counting prefixes that avoid every masked change**
+
+For any list in [S48149](#s48149), delete the final position from each mask. The eligible prefixes for the mask exclusion in [S48146](#s48146) are precisely the prefixes on which none of these shortened masks is met.
+
+[Ledger card](../../ledger/cards/S48150-eligible-control-triples.md) · [mixed masks](MIXED_MASKS.md) · [controls](CONTROLS.md)
+
+<!-- S48150 5f1bd8f740fe573a -->
+
+### S48151
+
+**The exact T exponent is below 0.394553642332**
+
+The exact stabilizer rank exponent of the qubit $`T`$ state satisfies
+~~~math
+  c_T=\lim_{n\to\infty}\frac{\log_2\chi(T^{\otimes n})}{n}<0.394553642332.
+~~~
+
+[Ledger card](../../ledger/cards/S48151-exact-t-mixed-masks.md) · [mixed masks](MIXED_MASKS.md) · [controls](CONTROLS.md) · [both](BOTH.md) · [offsets](OFFSETS.md)
+
+<!-- S48151 3c0bcdd0b532aa38 -->
