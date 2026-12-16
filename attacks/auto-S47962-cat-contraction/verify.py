@@ -926,8 +926,110 @@ def taylor_bounds():
     print("Symmetric spanning exponent below 0.3955521")
 
 
-def across_copies(revised=False):
-    q = Q(13154461 if revised else 13160741,10**7)
+def face_bounds():
+    """Check Bevins's identity and two substitutions in Z[z], z^2=z-1."""
+    def power(n):
+        return [(1,0), (0,1), (-1,1), (-1,0), (0,-1), (1,-1)][n % 6]
+
+    def add(x,y):
+        return x[0]+y[0], x[1]+y[1]
+
+    def mul(x,y):
+        a,b = x
+        c,d = y
+        return a*c-b*d, a*d+b*c+b*d
+
+    # Equation (8) in Bevins, arXiv:2610.17500.
+    p = {"aaaaa":(-1,-1), "bbbbb":(-1,2), "ccccc":(-2,1),
+         "aabba":(0,1), "bbaaa":(0,1), "abbab":(0,-1), "baabb":(0,-1)}
+    p.update({w:power(0) for w in "acaca cacaa accac caacc".split()})
+    p.update({w:power(-1) for w in "bbccc ccbbc bcbcb cbcbb".split()})
+
+    def evaluate(P,x):
+        r = (0,0)
+        for w,y in P.items():
+            if all(u in (v,"c") for u,v in zip(w,x)):
+                r = add(r,y)
+        return r
+
+    def tensor_power(P,n):
+        check(all(len(w)==n for w in P), "word length")
+        for x in product("ab",repeat=n):
+            check(evaluate(P,x)==power(x.count("b")), "face identity")
+
+    tensor_power(p,5)
+    # Multiply the second expansion by z before merging the common words.
+    rot = {}
+    for w,y in p.items():
+        s = ""
+        scalar = power(1)
+        for j,u in enumerate(w):
+            for _ in range(1+int(j==4)):
+                if u != "a":
+                    scalar = mul(scalar, power(3))
+                u = {"a":"b", "b":"c", "c":"a"}[u]
+            s += u
+        rot[s] = mul(y,scalar)
+    table = {}
+    for w in p.keys() | rot.keys():
+        if w in p and w in rot:
+            check(p[w] == rot[w], "merge equal coefficients")
+            table[w+"c"] = p[w]
+        elif w in p:
+            table[w+"a"] = p[w]
+        else:
+            table[w+"b"] = rot[w]
+    check(len(table)==24, "Bevins Table I")
+    tensor_power(table,6)
+
+    def substitution(j):
+        return {u: {w[:j]+w[j+1:]:mul(y,power(e)) for w,y in table.items()
+                    if w[j]==tag}
+                for u,tag,e in [("a","c",0),("b","a",-1),("c","b",4)]}
+
+    def valid(sub,n):
+        for x in product("ab",repeat=n):
+            a,b,c = [evaluate(sub[t],x) for t in "abc"]
+            check(add(a,b)==c, "substitution linear")
+            check(add(a,mul(b,power(1)))==power(x.count("b")),
+                  "substitution on the face state")
+
+    first, last = substitution(0), substitution(5)
+    valid(first,5)
+    valid(last,5)
+    check([len(last[t]) for t in "abc"]==[6,9,9], "last grouping")
+    composed = {}
+    for u,A in first.items():
+        check(Counter(w[-1] for w in A)==Counter(a=3,b=3,c=2),
+              "joint counts")
+        C = {}
+        for w,y in A.items():
+            for t,r in last[w[-1]].items():
+                key = w[:-1]+t
+                C[key] = add(C.get(key,(0,0)),mul(y,r))
+        check(len(C)==63 and all(v!=(0,0) for v in C.values()), "63 branches")
+        composed[u] = C
+    valid(composed,9)
+    lo, hi = ln(Q(2))
+    face = Q(37358,10**5)
+    check(ln(Q(63,32))[1] < (16*face-5)*lo, "face exponent")
+
+    def interpolate(C,r,a,b,d=0):
+        check(6*a+8*b+12*d>1, "sum of orders")
+        check(ln(1+2*r)[1]/4+a*ln(1/r)[1] < C*lo, "stabilizer orders")
+        for L,f,v in [(91,b,face),(2256,d,Q(39458716,10**8))]:
+            if f:
+                check(0<L*f<1 and (1-L*f)*(C-v)>Q(1,L), "block sizes")
+
+    interpolate(Q(395554,10**6),Q(29,33),Q(159344,10**6),Q(54934,10**7))
+    C = Q(3954738,10**7)
+    interpolate(C,Q(349,400),Q(15892559,10**8),Q(547336,10**8),Q(22165,10**8))
+    check(C*hi<ln(Q(13153747,10**7))[0], "new control price")
+    print("63 branches. Face and symmetric exponents below 0.37358 and 0.3954738")
+
+
+def across_copies(revised=False, face=False):
+    q = Q(13153747 if face else 13154461 if revised else 13160741,10**7)
     if not revised:
         check(q**4 > 3, "control bound")
     price = (0,1,q)
@@ -987,14 +1089,14 @@ def across_copies(revised=False):
     # Round each saving down before the last power test.
     if revised:
         floors = [int(s*10**10/3**48) for s in savings]
-        check(sum(floors) == 14567174, "new cross-copy saving")
+        check(sum(floors) == (14567364 if face else 14567174), "new cross-copy saving")
         ceiling = base - Q(sum(floors)*3**48,10**10)
         print("Pair savings in units of 3^48/10^10", floors)
         print("Updated T exponent for display only", log2(ceiling)/192)
-        # Compare the rational ceiling to 2^(192*0.39458716)
+        # Use the certified upper exponent appropriate to the control price
         # using the same rational bounds for logs as in Section 15.
         x = ceiling/2**75
-        check(ln(x)[1] < (192*Q(39458716,10**8)-75)*ln(Q(2))[0],
+        check(ln(x)[1] < (192*Q(39458714 if face else 39458716,10**8)-75)*ln(Q(2))[0],
               "updated exact upper exponent")
         return
     floors = [int(s*10**8/3**48) for s in savings]
@@ -1021,4 +1123,6 @@ if __name__ == "__main__":
     across_copies()
     taylor_bounds()
     across_copies(True)
+    face_bounds()
+    across_copies(True, True)
     print("PASS")

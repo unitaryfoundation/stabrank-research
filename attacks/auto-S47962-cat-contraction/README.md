@@ -1,6 +1,6 @@
 # A smaller exact upper bound from a magic cat decomposition
 
-**Proposed proof, 15 December 2026.** **$c_T<0.39458716$ and $c_{\rm sym}<0.3955521$** follow from the two identities in Section 1 and Sections 8–15. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
+**Proposed proof, 15 December 2026.** **$c_T<0.39458714$ and $c_{\rm sym}<0.3954738$** follow from the two identities in Section 1 and Sections 8–16. Section 16.1 proves **$c_F\le(\log_2 63)/16<0.37358$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
 
 The construction uses the six-qubit decomposition of [Qassim, Pashayan and Gosset](https://arxiv.org/abs/2106.07740) (QPG). It saves 682,417,152 terms out of $3^{27}$ in their expansion of the magic cat on 110 qubits. In particular,
 $$
@@ -809,3 +809,71 @@ $$
 $$
 
 All logarithm comparisons in this section use rational bounds. For $x>1$ put $y=(x-1)/(x+1)$. The sum $2\sum_{j=1,3,\ldots,47}y^j/j$ lies below $\ln x$ and the remainder is bounded by $2y^{49}/[49(1-y^2)]$. The log of $B''$ is evaluated after dividing by $2^{75}$. The verifier also checks the collected coefficient counts through 24 blocks and evaluates the five-output recursion on all outputs through 13 qubits at one integer value of $s$.
+
+## 16. Saving one of 64 branches for the face state
+
+This section stands on its own through the end of Section 16.1. The only input from [Samuel Bevins, arXiv:2610.17500](https://arxiv.org/abs/2610.17500) is the 24-word identity in Table I, which the verifier reconstructs and checks. We use the first and last letters of that table in different ways. The result is
+$$
+ c_F\le\frac{\log_2 63}{16}=0.37357999521874\ldots < 3/8.
+$$
+Here $F$ denotes the **face state** (called $T$ in that paper). In the rest of this note $T$ denotes the equatorial state.
+
+### 16.1. Two groupings of the same table
+
+Use the notation of S4315. For $z=e^{i\pi/3}$ put
+$$
+ a=(i,i,i,-i),\quad b=(1-i,0,0,1+i),\quad c=a+b=(1,i,i,1),\quad v=a+zb .
+$$
+The three letters are unnormalized two-qubit stabilizers. Up to nonzero factors, $a$ is $\mathrm{CZ}|++\rangle$, $b$ is $|00\rangle+i|11\rangle$ and $c$ is $S^{\otimes2}\mathrm{CZ}|++\rangle$ for $S=\operatorname{diag}(1,i)$. Direct substitution gives $v\propto F^{\otimes 2}$ where $F=(1+\sqrt3,1+i)$. Let $R_j$ be the fewest words of length $j$ on these three letters whose linear combination is $v^{\otimes j}$.
+
+Group the identity for $v^{\otimes6}$ by any one letter position, moving that slot to the front. Write it as
+$$
+ a\otimes A+b\otimes B+c\otimes C,\qquad A+C=v^{\otimes5},\quad B+C=zv^{\otimes5}.
+$$
+The linear substitution used by Bevins sends
+$$
+ E(a)=C,\qquad E(b)=(1-z)A,\qquad E(c)=-zB .
+$$
+Indeed $E(a)+E(b)=-zB$ and $E(a)+z E(b)=v^{\otimes5}$ by $z(1-z)=1$. This works for **any** chosen slot. Call the first-slot and last-slot maps $E_1,E_6$, retaining the order of the other letters.
+
+Here are the counts in Table I, including the joint distribution needed for composition.
+
+| First letter | Last $a$ | Last $b$ | Last $c$ |
+| --- | ---: | ---: | ---: |
+| $a$ | 3 | 3 | 2 |
+| $b$ | 3 | 3 | 2 |
+| $c$ | 3 | 3 | 2 |
+| Total | 9 | 9 | 6 |
+
+Each $E_1$ image therefore consists of eight words, of which three end in $a$, three in $b$ and two in $c$. The costs of $E_6(a),E_6(b),E_6(c)$ are at most $6,9,9$, respectively. Apply $E_6$ to the **last** letter of each $E_1$ output. The composite sends $v$ to $v^{\otimes9}$ and each letter to at most
+$$
+                   3\cdot6+3\cdot9+2\cdot9=63
+$$
+words. Thus $R_{j+8}\le63R_j$ for $j\ge1$. Two applications of the first-slot rule alone would cost 64.
+
+For example $v^{\otimes2}=(1-z)aa-bb+zcc$ gives
+$$
+      \chi(F^{\otimes(4+16l)})\le R_{2+8l}\le 3\cdot63^l .
+$$
+Projecting any excess qubits onto $\langle0|$ proves the exponent bound for all lengths. Only the dictionary expansion is iterated. No assertion about expanding arbitrary physical stabilizers in these three letters is required.
+
+The verifier starts at Bevins's equation (8), builds Table I by the order-three transformation (9)–(12) and verifies the full identity in the $a,b$ basis. It checks both linear maps and the composite on every coordinate over $\mathbb Z[z]$.
+
+### 16.2. Consequences for the symmetric subspace and T
+
+Use (17)–(19) with the following parameters. Each row sets a proposed strict upper bound $C$ on $c_{\rm sym}$. Use $b_F=0.37358$ and $L_F=91$ in both rows. For the second row use S47977, $b_T=0.39458716$ and $L_T=2256$.
+
+| $C$ | $r$ in (18) | $\alpha$ at each stabilizer | $\alpha$ at each face | $\alpha$ at each T |
+| ---: | ---: | ---: | ---: | ---: |
+| 0.395554 | $29/33$ | 0.159344 | 0.0054934 | omitted |
+| 0.3954738 | $349/400$ | 0.15892559 | 0.00547336 | 0.00022165 |
+
+In each row the six stabilizer contributions together with the eight face contributions and, where present, the twelve T contributions sum to more than one. The verifier checks (18) is less than $C$ and $(1-L\alpha)(C-b)>1/L$ for the other contributions. The contradiction in Section 15.4 gives both strict bounds. The first row is independent of the new T constructions.
+
+The improved bound on $c_{\rm sym}$ permits $q=13153747/10^7$ in Section 15.5. The fourteen savings now sum, after rounding down separately, to $14567364$ in units of $3^{48}/10^{10}$. Consequently
+$$
+ \begin{aligned}
+ B_{16}&=62100497942464676189443+1540529742949037530176q-14567364\cdot 3^{48}/10^{10},\\
+ c_T&\le\log_2(B_{16})/192=0.39458713836974\ldots <0.39458714 .
+ \end{aligned}
+$$
