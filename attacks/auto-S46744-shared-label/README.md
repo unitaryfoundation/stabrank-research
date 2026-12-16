@@ -210,6 +210,8 @@ The [product formula](PRODUCTS.md) gives another obstruction that permits reduct
 
 For the target of S43146 each half of the first register has $P$ qubits. The output basis matters. Averaged over the input labels, the first map must produce Schmidt rank at least $2^{27P/32}$ across these halves in the specified target basis. The [mixed flattening proof](MIXED.md) gives a condition even for pricing sums of stabilizer tensors, with independent Clifford changes on the first leg of every piece. It reduces the simultaneous bounds on all cuts to choosing suitable pairs of binary coordinates.
 
+[Six inputs with a binary output](SIX-BINARY.md) gives a sharp lower bound of 729 on the sum of 64 ranks for the 2 by 32 split. The argument also gives a quantitative bound on the input kernel when a restriction of one output makes the map lose rank. The number of full pieces under the product-column assumption is at most $64m/729$ for this split. The other nontrivial six-input splits are 4 by 16 and 8 by 8.
+
 [All five input qubits](FIVE-INPUTS.md) completes the case of arbitrary five-qubit isomorphisms. The 32 mixed ranks sum to at least 243 for every output split. The new case has output dimensions 4 and 8. The proof gives a simultaneous restriction using polynomial relations and checks a finite list of rank constraints. The main verifier needs a C++17 compiler. A second check uses OR-Tools. For $m$ product columns, even with unrelated identifications on the pieces, the bound is $32m/243$ full pieces on five inputs and $m(2/3)^n$ on products of groups of at most five.
 
 [Five inputs with a qubit output](TRANSFER.md) proves that all 32 mixed ranks sum to at least 243 for the 2 by 16 split. The proof counts the dimensions lost when a generic evaluation misses part of its target. The new inequality on evaluations holds for any number of inputs.
@@ -220,7 +222,7 @@ In the cycle basis there is a different obstruction allowing **arbitrary first m
 
 ## Checks and status
 
-Run the checks from the repository root. [FIVE-INPUTS.md](FIVE-INPUTS.md#exhaustion-and-reproduction) also has instructions for the independent check.
+Run the checks from the repository root. [FIVE-INPUTS.md](FIVE-INPUTS.md#exhaustion-and-reproduction) and [SIX-BINARY.md](SIX-BINARY.md#reproduction) give instructions for the independent checks.
 
 ~~~sh
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify.py
@@ -232,6 +234,7 @@ python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-l
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_fibers.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_transfer.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_five_inputs.py
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_six_binary.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_lifts.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_joint.py --all
 ~~~

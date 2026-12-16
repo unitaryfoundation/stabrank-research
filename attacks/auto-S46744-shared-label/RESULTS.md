@@ -2,7 +2,7 @@
 
 These results study the scope of specific methods. They leave the best lower exponent for unrestricted T powers unchanged.
 
-[Configurations and shared labels](#configurations-and-shared-labels) · [Small blocks](#small-blocks) · [Pencils](#pencils) · [Products of pencils](#products-of-pencils) · [Mixed flattenings](#mixed-flattenings) · [Four input qubits](#four-input-qubits) · [One input and three parties](#one-input-and-three-parties) · [Stabilizer maps on two or more inputs](#stabilizer-maps-on-two-or-more-inputs) · [Five inputs with a qubit output](#five-inputs-with-a-qubit-output) · [The other five-input split and the general count](#the-other-five-input-split-and-the-general-count)
+[Configurations and shared labels](#configurations-and-shared-labels) · [Small blocks](#small-blocks) · [Pencils](#pencils) · [Products of pencils](#products-of-pencils) · [Mixed flattenings](#mixed-flattenings) · [Four input qubits](#four-input-qubits) · [One input and three parties](#one-input-and-three-parties) · [Stabilizer maps on two or more inputs](#stabilizer-maps-on-two-or-more-inputs) · [Five inputs with a qubit output](#five-inputs-with-a-qubit-output) · [The other five-input split and the general count](#the-other-five-input-split-and-the-general-count) · [Six inputs with a binary output](#six-inputs-with-a-binary-output)
 
 These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
 
@@ -590,3 +590,49 @@ Under the product-column condition of [S48113](#s48113), $`m`$ columns on five q
 [Ledger card](../../ledger/cards/S48169-all-five-input-pieces.md) · [five-inputs](FIVE-INPUTS.md) · [transfer](TRANSFER.md) · [fibers](FIBERS.md) · [mixed](MIXED.md)
 
 <!-- S48169 450595577a485c51 -->
+
+## Six inputs with a binary output
+
+### S48170
+
+**Disjoint relations force kernel dimensions after an output restriction**
+
+Let $`U:X\otimes Y\to B\otimes C`$ be any complex linear map with $`\dim B=2`$, $`\dim X=A`$, $`\dim Y=D`$. If its mixed ranks on $`B,X^*`$ and $`B,Y^*`$ are at most $`P\le2A`$ and $`f\le2D`$, then
+
+~~~math
+\dim\ker U\ge(2D-f)\min(A-P,(2A-P)/4).
+~~~
+
+[Ledger card](../../ledger/cards/S48170-loss-disjoint-relations.md) · [six-binary](SIX-BINARY.md) · [five-inputs](FIVE-INPUTS.md) · [transfer](TRANSFER.md) · [fibers](FIBERS.md) · [mixed](MIXED.md)
+
+<!-- S48170 bc858de65e6994af -->
+
+### S48171
+
+**A binary kernel projected onto triples gives ten simultaneous bounds**
+
+For an isomorphism from six qubits to outputs of dimensions 2 and 32, let $`m`$ be the kernel dimension of a generic evaluation at $`i`$ on the full support $`W_F`$ of [S48110](#s48110). Let $`k_T`$ be the kernel dimension on $`W_{T\cup\{i\}}`$ for triples $`T`$ omitting $`i`$. For $`m=10,\ldots,15`$, respectively, the sum of $`\min(m,k_T)`$ over all ten triples is at least $`47,50,51,54,55,56`$.
+
+[Ledger card](../../ledger/cards/S48171-kernel-projection-triples.md) · [six-binary](SIX-BINARY.md) · [five-inputs](FIVE-INPUTS.md) · [transfer](TRANSFER.md) · [fibers](FIBERS.md) · [mixed](MIXED.md)
+
+<!-- S48171 3e1e22d0eef8eac2 -->
+
+### S48172
+
+**Six input qubits with output dimensions two and 32 have mixed rank sum at least 729**
+
+For every complex isomorphism from six qubits to outputs of dimensions 2 and 32, the sum of the 64 mixed ranks is at least $`3^6=729`$. Ordinary placement of wires attains equality.
+
+[Ledger card](../../ledger/cards/S48172-six-binary-sum.md) · [six-binary](SIX-BINARY.md) · [five-inputs](FIVE-INPUTS.md) · [transfer](TRANSFER.md) · [fibers](FIBERS.md) · [mixed](MIXED.md)
+
+<!-- S48172 7cae86879dd0df89 -->
+
+### S48173
+
+**A limit on full pieces for six inputs with a binary output**
+
+Under the product-column assumption of [S48113](#s48113), $`M`$ columns on six inputs give at most $`64M/729`$ full pieces with output dimensions 2 and 32 in either order. Each piece may use its own complex isomorphism. The bound $`M(2/3)^n`$ also holds for pieces that factor on disjoint groups, each of at most five qubits or of six with this output split, with the grouping allowed to vary among pieces.
+
+[Ledger card](../../ledger/cards/S48173-six-binary-pieces.md) · [six-binary](SIX-BINARY.md) · [five-inputs](FIVE-INPUTS.md) · [transfer](TRANSFER.md) · [fibers](FIBERS.md) · [mixed](MIXED.md)
+
+<!-- S48173 dcea4c7dc6d78335 -->
