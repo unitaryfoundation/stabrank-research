@@ -71,12 +71,12 @@ def template(n, masks):
 
 
 @lru_cache(None)
-def cost(ell, kind):
+def cost(ell, kind, cutoff=R):
     P = v.base.branch_cost
     check(ell>0 and kind in (1,2), "nonempty correction")
     if kind==1:
         return Q(P(ell))
-    return v.q*(P(ell)-(1-1/R)*P(ell-1))
+    return v.q*(P(ell)-(1-1/cutoff)*P(ell-1))
 
 
 @lru_cache(None)
@@ -87,7 +87,7 @@ def counts(g, r, h):
     return tuple(z.items())
 
 
-def unit_saving(g,r,dx,dy,residual,template,n):
+def unit_saving(g,r,dx,dy,residual,template,n,cutoff=R,record=None):
     if template is None:
         k, copies, table = 0,1,histogram(n,[0])
     else:
@@ -102,17 +102,21 @@ def unit_saving(g,r,dx,dy,residual,template,n):
             a = v.dot(z,(dx,dy))
             if not a:
                 continue
+            if record is not None:
+                for j,number in enumerate(row,1):
+                    if number:
+                        record(z,j*a,b*number)
             q,t = divmod(residual[z]*SCALE,a)
             if q==0 and t==0:
                 net -= b*missed
             elif t==0 and 1<=q<=copies:
                 net += b*row[q-1]
-    gain = net-copies*cost(n-k,v.base.kind((dx,dy)))
+    gain = net-copies*cost(n-k,v.base.kind((dx,dy)),cutoff)
     check(gain>0, "profitable correction")
     return gain
 
 
-def recipe(rules, tables, raw):
+def recipe(rules, tables, raw, cutoff=R, shifts=None):
     # Use the first nonzero entry in v.n order to fix the overall sign.
     d = gcd(*(raw[z] for z in v.n))
     check(d>0, "nonzero residual")
@@ -131,7 +135,13 @@ def recipe(rules, tables, raw):
             if key in ruleset:
                 j,x,y = ruleset.pop(key)
                 check(0<=j<len(tables), "template ID")
-                gain += a*unit_saving(g,r,x,y,residual,tables[j],25-p)
+                def record(z,shift,count):
+                    # The caller uses units of 1/SCALE in the original table.
+                    shifts[z][d*shift] += a*count
+                    shifts[z][0] -= a*count
+
+                gain += a*unit_saving(g,r,x,y,residual,tables[j],25-p,cutoff,
+                                      record if shifts is not None else None)
                 continue
             for t,u in [(0,0),(1,0),(1,1)]:
                 children[p+1,g+t,(r+u)%4] += a

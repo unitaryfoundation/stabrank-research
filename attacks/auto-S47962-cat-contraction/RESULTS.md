@@ -1,8 +1,8 @@
 # Exact upper bounds for T powers and symmetric states
 
-[S48129](#s48129) gives the strongest bound on T powers here. The earlier estimates show which savings enter the final calculation.
+[S48132](#s48132) gives the strongest bound on T powers here. The earlier estimates show which savings enter the final calculation.
 
-[Magic cats](#magic-cats) · [Symmetric qubit states](#symmetric-qubit-states) · [Face states and repeated controls](#face-states-and-repeated-controls) · [Product inequalities](#product-inequalities) · [Projecting both endpoints](#projecting-both-endpoints) · [Corrections after fixing a prefix](#corrections-after-fixing-a-prefix)
+[Magic cats](#magic-cats) · [Symmetric qubit states](#symmetric-qubit-states) · [Face states and repeated controls](#face-states-and-repeated-controls) · [Product inequalities](#product-inequalities) · [Projecting both endpoints](#projecting-both-endpoints) · [Corrections after fixing a prefix](#corrections-after-fixing-a-prefix) · [Changing the control coefficients](#changing-the-control-coefficients)
 
 These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
 
@@ -594,3 +594,35 @@ The exact complex stabilizer rank exponent of $`T^{\otimes n}`$ satisfies $`c_T<
 [Ledger card](../../ledger/cards/S48129-prefix-bound.md) · [prefix](PREFIX.md) · [Proof](README.md)
 
 <!-- S48129 c7b9b1e6034ea01a -->
+
+## Changing the control coefficients
+
+### S48130
+
+**A rank-one update can preserve the entire residual table of a pair of paths**
+
+For labels $`w,t`$ and control terms $`w^{\mathsf T}Mt+L_w\cdot t+R_t\cdot w`$, replace $`M,L_w,R_t`$ by $`M+U+V,L_w-U^{\mathsf T}w,R_t-Vt`$. Every coefficient is unchanged. If the new matrix has rank at most one, the new bilinear term needs at most one product of directional corrections.
+
+[Ledger card](../../ledger/cards/S48130-move-control-coefficients.md) · [balance](BALANCE.md) · [prefix](PREFIX.md) · [Proof](README.md)
+
+<!-- S48130 f821c2dfe6a37f7a -->
+
+### S48131
+
+**Changing an axis in product 7 replaces 95123922560 general controls by stabilizer controls**
+
+In product 7 take $`f=(-48,-48)`$, replace $`g=(0,160)`$ by $`g'=(80,0)`$ and subtract $`f((g'-g)\cdot t)`$ from $`R_t`$. The joint control price stays fixed. At $`q=1.31506699`$, $`r=1.3145375`$ and with the discount rounded down as in [S48129](#s48129), the individual control prices decrease in total by $`3028079812671550562585439/6250`$.
+
+[Ledger card](../../ledger/cards/S48131-control-change-row-seven.md) · [balance](BALANCE.md) · [prefix](PREFIX.md) · [Proof](README.md)
+
+<!-- S48131 101c385dc2d4566c -->
+
+### S48132
+
+**Changing control coefficients gives an exact T exponent below 0.394555465554**
+
+The exact complex stabilizer rank exponent of $`T^{\otimes n}`$ satisfies $`c_T<0.394555465554`$.
+
+[Ledger card](../../ledger/cards/S48132-reprice-control-products.md) · [balance](BALANCE.md) · [prefix](PREFIX.md) · [Proof](README.md)
+
+<!-- S48132 abdfe9a1f6833cd0 -->

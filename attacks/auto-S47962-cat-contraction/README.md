@@ -1,6 +1,6 @@
 # A smaller exact upper bound from a magic cat decomposition
 
-**Proposed proof, 15–16 December 2026.** **$c_T<0.394555972143$ and $c_{\rm sym}<0.39513629$** follow from the two identities in Section 1 and Sections 8–25 and 27–30, including the [common price argument](PRICES.md), the [product of two savings](QUADRATIC.md) the [two projections](OPEN.md) and the [prefix corrections](PREFIX.md). Sections 16.1 and 19.1 prove **$c_F\le(\log_2 3945)/32<0.37330655$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
+**Proposed proof, 15–16 December 2026.** **$c_T<0.394555465554$ and $c_{\rm sym}<0.39513629$** follow from the two identities in Section 1 and Sections 8–25 and 27–31, including the [common price argument](PRICES.md), the [product of two savings](QUADRATIC.md), the [two projections](OPEN.md), the [prefix corrections](PREFIX.md) and the [change of control coefficients](BALANCE.md). Sections 16.1 and 19.1 prove **$c_F\le(\log_2 3945)/32<0.37330655$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
 
 The construction uses the six-qubit decomposition of [Qassim, Pashayan and Gosset](https://arxiv.org/abs/2106.07740) (QPG). It saves 682,417,152 terms out of $3^{27}$ in their expansion of the magic cat on 110 qubits. In particular,
 ~~~math
@@ -1464,4 +1464,12 @@ A correction can act only on words with a chosen prefix. The prefix itself is a 
 
 ~~~sh
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47962-cat-contraction/verify_prefix.py
+~~~
+
+## 31. Changing the control coefficients
+
+In a product of two paths the same coefficient can come from a joint correction or from an individual correction on either path. Moving part of it from one to the other can turn a general control into a stabilizer control. [BALANCE.md](BALANCE.md) works out this change for product 7, including the cost of new controls. In 304 products we also change individual directions and count the zeros again. This gives **$c_T<0.394555465554$**.
+
+~~~sh
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47962-cat-contraction/verify_balance.py
 ~~~

@@ -26,7 +26,7 @@ def single(f, r, discount=0):
     return norm(f, discount)+G*sum(n[w] for w in n if r[w])
 
 
-def products(rows, roots, discounts=None, observe=None):
+def products(rows, roots, discounts=None, observe=None, reprice=None):
     cut = Counter() if discounts is None else dict(discounts)
     states = {(0,)+z: item for z, item in roots.items()}
     refs = {tuple(t) for row in rows for t in row[:2]}
@@ -41,8 +41,10 @@ def products(rows, roots, discounts=None, observe=None):
         d,e = v.table(dx),v.table(dy)
         r,s = v.trim(p,d,e),v.trim(q,e,d)
         a,b = single(f,r,cut[l]),single(g,s,cut[k])
+        left = {}
+        right = {t:v.times(s[t],f,e.get(t,v.ZERO)) for t in n}
         joint = norm(f,cut[l])*norm(g,cut[k])+G*sum(
-            n[t]*norm(v.times(s[t],f,e.get(t,v.ZERO)),cut[l]) for t in n)
+            n[t]*norm(right[t],cut[l]) for t in n)
         children = {}
         for w in n:
             change = d.get(w,v.ZERO)
@@ -50,6 +52,8 @@ def products(rows, roots, discounts=None, observe=None):
             y = {t:r[w]*s[t]-v.dot(change,t)-v.dot(e.get(t,v.ZERO),w)
                  for t in n}
             joint += G*n[w]*single(h,y,cut[k])
+            if reprice is not None:
+                left[w] = h,y
             child = (j,)+w
             if observe is not None:
                 observe(child,y)
@@ -58,6 +62,10 @@ def products(rows, roots, discounts=None, observe=None):
                 states[child] = h,y
                 cut[child] = cut[k]  # the child is on the second path
                 children[child] = G*n[w]
+        if reprice is not None:
+            check(cut[l]==cut[k], "common control discount")
+            joint -= reprice(j,f,g,left,right,children,cut[l])
+            check(joint>=0, "nonnegative joint price")
         if l==k:
             rad = (a-b)**2+4*joint
             # Strict upward rounding of the square root is conservative.
