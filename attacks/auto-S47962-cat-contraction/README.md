@@ -1,6 +1,6 @@
 # A smaller exact upper bound from a magic cat decomposition
 
-**Proposed proof, 15 December 2026.** **$c_T<0.39458714$ and $c_{\rm sym}<0.3954738$** follow from the two identities in Section 1 and Sections 8–16. Section 16.1 proves **$c_F\le(\log_2 63)/16<0.37358$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
+**Proposed proof, 15 December 2026.** **$c_T<0.394580563$ and $c_{\rm sym}<0.3954738$** follow from the two identities in Section 1 and Sections 8–17. Section 16.1 proves **$c_F\le(\log_2 63)/16<0.37358$** for the face state independently. For the short proof of $c_{\rm sym}<0.3957$, read just Section 13.1 and Sections 15.1–15.4. Section 9 already gives $c_T<0.394965$ without a search. Section 12 gives $c_T<0.3946513$ with a single table and no use of masks or symmetric-state bounds.
 
 The construction uses the six-qubit decomposition of [Qassim, Pashayan and Gosset](https://arxiv.org/abs/2106.07740) (QPG). It saves 682,417,152 terms out of $3^{27}$ in their expansion of the magic cat on 110 qubits. In particular,
 $$
@@ -877,3 +877,48 @@ $$
  c_T&\le\log_2(B_{16})/192=0.39458713836974\ldots <0.39458714 .
  \end{aligned}
 $$
+
+## 17. Splitting a label among several partners
+
+The restriction to disjoint **labels** in Section 14 costs something. For instance, we may use some of the first words with one partner and the rest with another. We only need disjoint **terms**. This gives
+$$
+                        c_T<0.394580563 .
+$$
+
+### 17.1. Making smaller alternatives
+
+Use the unmasked expansion and notation of Section 14, with $q=13153747/10^7$ as in Section 16. For each pair $(z,t)$ take $i$ first words of label $z$ and $j$ first words of label $t$. A word can be used in at most one pair. In particular we can take the words in lexicographic order as we read the table.
+
+We can split the second block as well. Given the two changes $D,E$ in Section 14.2, set
+$$
+ \tilde r_z(w)=
+ \begin{cases}
+  0&\text{if }D(w)=0\text{ and }w\cdot E(v)=0\text{ for every }v,\\
+  r_z(w)&\text{otherwise}.
+ \end{cases}
+$$
+Use the same rule for $\tilde r_t$ with $D,E$ exchanged. Expand $L(r_z-\tilde r_z)$ on its own in the original word basis. Group only $L(\tilde r_z)+H(F(z))$ with the $i$ words. Its cost per word is
+$$
+ a=P_{25}p(F(z))+\sum_{w:\tilde r_z(w)\ne0}n_w.
+$$
+Together with the terms left out, this still costs $b_z$ per word. Write $b$ for the corresponding reduced cost on the other side. Apply Section 14.2 with the two smaller residuals everywhere, including in the row and column directions. That expansion is an identity for arbitrary residuals. Let $J$ denote its cost for one word on each side. The saving for this pair from Section 14.1 is
+$$
+               \left(1-\frac{J}{ab}\right)\min(ia,jb).
+$$
+The separate terms, the unused first words and the corrections outside the pairs retain their original prices.
+
+### 17.2. Count
+
+The table **GROUPS** in [verify.py](verify.py) consists of 44 rows $(z,i,t,j,D,E)$. The labels are stored at scale 16 and the direction changes at scale 16384. An absent change is zero. The groups use 39,858,604,466 first words from 46 labels. For each label the verifier checks the total demand against its exact multiplicity. It then checks every $J<ab$ and rounds each saving down in units of $3^{48}/10^{12}$. Their sum in these units is 2,158,669,261. We obtain
+$$
+\begin{aligned}
+ B_{17}&=62100497942464676189443+1540529742949037530176q
+          -2158669261\cdot3^{48}/10^{12},\\
+ c_T&\le\log_2(B_{17})/192=0.39458056290085\ldots .
+\end{aligned}
+$$
+The factor $2^{44}$ in Section 14.1 is independent of the length. No rounding of a cost to an integer number of stabilizers is needed because the repeated controls are charged as in Section 13.1.
+
+For a shorter proof, start with $q=13160741/10^7$ from Section 13.1. The **same groups** give a total of 2,158,267,677 units and $c_T<0.394580694$, without any use of Sections 15 and 16. This is already strong enough to use directly as input to the second row of Section 16.2. Thus only the bound on the face state in Section 16.1 and one interpolation are needed for the last step.
+
+To find the groups, we generated candidate pairs as in Section 14.2. Once the two changes of a candidate are fixed, introduce a variable $h\ge0$ for the cost matched on each side. Each endpoint uses $h/a$ or $h/b$ words. Maximize the sum of $h(1-J/(ab))$ subject to the word budgets, then round down the counts and recheck. Only the resulting integer table enters the proof.
