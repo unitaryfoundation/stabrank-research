@@ -1,0 +1,390 @@
+# Exact lower bounds from tensor inequalities
+
+These results study the scope of specific methods. They leave the best lower exponent for unrestricted T powers unchanged.
+
+[Configurations and shared labels](#configurations-and-shared-labels) · [Small blocks](#small-blocks) · [Pencils](#pencils) · [Products of pencils](#products-of-pencils) · [Mixed flattenings](#mixed-flattenings) · [Four input qubits](#four-input-qubits)
+
+These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
+
+## Configurations and shared labels
+
+### S48082
+
+**CUT holds for every Pauli subset by adding one shared register**
+
+For $`b\ge1`$, every nonempty $`S\subseteq G=\mathbb Z_4^b`$ and every spectral point $`\phi`$ on $`A,B,C`$, with $`t=d_\phi(B,C)`$, the configuration of [S44023](../../ledger/cards/S44023-the-Pauli-configuration-of-T-powers-lies-in-one-Z4-orbit.md) satisfies
+
+~~~math
+\phi(\Theta_S)\le\phi(L_T)^b(|S|/4^b)^t.
+~~~
+
+This proves the statement of [S46744](../../ledger/cards/S46744-Conj-CUT-every-cut-of-the-T-configuration-is-worth-at-most-the-cut-fraction-to-the-power-d-BC-times-the-full-one.md). The same inequality holds for a multiset with a separate label for each occurrence.
+
+[Ledger card](../../ledger/cards/S48082-CUT-by-a-replicated-label.md) · [Proof](README.md)
+
+<!-- S48082 c7d250ef2e3e1ba3 -->
+
+### S48083
+
+**Every CONF witness forces FULL at every spectral point**
+
+A positive answer to [S43146](../../ledger/cards/S43146-Q-CONF-Pauli-configuration-of-T-powers-degenerates-to-matrix-multiplication.md) implies a positive answer to [S46743](../../ledger/cards/S46743-Q-FULL-does-every-spectral-point-place-L-T-squared-above-2-by-2-by-2-to-the-91-over-32-matrix-multiplication.md). In detail, a CONF witness would give
+
+~~~math
+2\log_2\phi(L_T)\ge d_\phi(A,B)+d_\phi(A,C)+\tfrac{91}{32}d_\phi(B,C)
+~~~
+
+at every three-party spectral point.
+
+[Ledger card](../../ledger/cards/S48083-CONF-implies-FULL.md) · [Proof](README.md)
+
+<!-- S48083 16f17cb96cc780d6 -->
+
+### S48084
+
+**The worst stabilizer for a Pauli configuration reaches the concavity bound within a factor of two**
+
+Let $`S`$ consist of $`m\ge1`$ distinct projective $`n`$-qubit Paulis, $`D=2^n`$, $`t=d_\phi(B,C)`$ and $`K_S=\max_{s\text{ stabilizer}}\phi(\Lambda_S s)`$ as in [S43147](../../ledger/cards/S43147-configuration-bound-rank-from-any-degeneration-of-a-Pauli-configuration-tensor.md). Then
+
+~~~math
+m^t\left(\frac{m(D+1)}{m+D}\right)^{1-t}\le K_S\le m^t\min(D,m)^{1-t}.
+~~~
+
+[Ledger card](../../ledger/cards/S48084-Pauli-configuration-price-by-collisions.md) · [Proof](README.md)
+
+<!-- S48084 d6eaf1bb9f093a72 -->
+
+### S48085
+
+**The full Pauli orbit attains the best asymptotic ratio even against the true worst stabilizer price**
+
+For $`n\ge1`$, every finite nonempty multiset $`S`$ of projective $`n`$-qubit Pauli labels with separate occurrence indices, and every $`\phi`$, put $`t=d_\phi(B,C)`$, $`\gamma=\log_2\phi(L_T)-1-t`$ and $`K_S=\max_{s\text{ stabilizer}}\phi(\Lambda_Ss)`$. Then
+
+~~~math
+\phi(\Lambda_S(T^{\otimes n}))/K_S\le(2n+1)2^{n\gamma+1-t}.
+~~~
+
+For distinct labels the factor $`2n+1`$ can be removed. For the full set the ratio equals $`2^{n\gamma}`$. Thus the optimal asymptotic exponent of this ratio is $`\sup_\phi\gamma`$.
+
+[Ledger card](../../ledger/cards/S48085-full-orbit-optimal-rate.md) · [Proof](README.md)
+
+<!-- S48085 c87f567069528525 -->
+
+### S48086
+
+**Keeping asymmetric wire prices in the Liu-Zhou split cannot raise its exponent under the AVZ upper bound**
+
+Assume the upper bound in Amanov, van den Berg and Zuiddam, arXiv:2610.30054, Theorem 1.2, over $`\mathbb C`$. Put $`u=d_\phi(A,C), v=d_\phi(A,B), t=d_\phi(B,C)`$ and $`a=\log_2(4/3)`$. Then at every spectral point
+
+~~~math
+t\log_2(2^{u/t}+2^{v/t})-1-t\log_2(3/2)\le a-1/2+1/(16a),
+~~~
+
+where the first term at $`t=0`$ means $`\max(u,v)`$.
+
+[Ledger card](../../ledger/cards/S48086-three-letter-asymmetric-ceiling.md) · [Proof](README.md)
+
+<!-- S48086 22cb51952ab433d0 -->
+
+### S48087
+
+**Bounds on the proposed extra BC wire in an asymptotic restriction of the three-letter pencil**
+
+Assume $`\omega_{\mathbb C}(1,k,1)=1+k+1/(4k)`$ for $`k>1/2`$ as in Vassilevska Williams, rectangularmultopt.pdf, Corollary 2. Let $`M_3=\sum_{j=1}^3 v_j\otimes e_j\otimes e_j`$ for three distinct qubit lines. An asymptotic restriction of $`M_3`$ to wires of binary rates $`(1/2,1/2,s)`$ on $`(AB,AC,BC)`$ with $`s\ge1`$ requires
+
+~~~math
+s\le(h+\sqrt{h^2-1/4})/2<1.023922740,\qquad h=\log_2 3-1/2.
+~~~
+
+If such a restriction held at $`s=1.007`$ then [S43147](../../ledger/cards/S43147-configuration-bound-rank-from-any-degeneration-of-a-Pauli-configuration-tensor.md) would give $`c_T>0.070128605`$.
+
+[Ledger card](../../ledger/cards/S48087-M3-wire-target-window.md) · [Proof](README.md)
+
+<!-- S48087 46eaf6ac53e75ad3 -->
+
+### S48088
+
+**No finite full-piece count beats the three-letter split on any power of a three-letter configuration**
+
+Let $`D=2^b`$, $`\dim A=D`$. If $`\sum_{g=1}^k v_g\otimes e_g\otimes e_g`$ degenerates to a sum sharing $`A`$ and split at $`B,C`$ of $`N`$ pieces $`E_{AB}(p_i)\otimes E_{AC}(q_i)`$ with $`p_iq_i=D`$ in arbitrary bases of $`A`$, then
+
+~~~math
+N\le\min_{0\ne f\in A^*}|\{g:f(v_g)\ne0\}|.
+~~~
+
+If the $`v_g`$ are products from at most three qubit lines per coordinate, $`N\le(2/3)^b k`$, sharp for the complete three-letter product.
+
+[Ledger card](../../ledger/cards/S48088-three-letter-slice-obstruction.md) · [Proof](README.md)
+
+<!-- S48088 0b4636126d06f3ab -->
+
+### S48089
+
+**Two-qubit full pieces cost at least 9/4 each in border rank for arbitrary identifications of the shared space**
+
+For $`\dim A=4`$, let a tensor be a sum sharing $`A`$ and split at $`B,C`$ of $`x`$ pieces $`E_{AB}(p)\otimes E_{AC}(q)`$ of shape $`(1,4)`$ or $`(4,1)`$ and $`y`$ of shape $`(2,2)`$. Each uses its own basis of $`A`$. Its border rank $`k`$ satisfies $`2k\ge\max(5x+4y,3x+6y)`$, hence $`k\ge9(x+y)/4`$.
+
+[Ledger card](../../ledger/cards/S48089-two-qubit-Koszul-all-bases.md) · [Proof](README.md)
+
+<!-- S48089 10d5359d7f8793f6 -->
+
+## Small blocks
+
+### S48090
+
+**CONF has no witness through twelve qubits by the square Koszul bound**
+
+Every degeneration from a configuration with $`k`$ labels to the sum along $`A`$ of $`2^Q`$ pieces $`E_{AB}(p)\otimes E_{AC}(p)`$ with $`p=2^P`$ requires $`k\ge(2p-1)2^Q`$, even with different bases at $`A`$. Consequently [S43146](../../ledger/cards/S43146-Q-CONF-Pauli-configuration-of-T-powers-degenerates-to-matrix-multiplication.md) has no witness for $`1\le P\le6`$.
+
+[Ledger card](../../ledger/cards/S48090-configuration-conf-small.md) · [small](SMALL.md)
+
+<!-- S48090 7202ff8dfb69a724 -->
+
+### S48091
+
+**Quadrics on product columns give a rank inequality for three-qubit configuration degenerations**
+
+Let $`A=(\mathbb C^2)^{\otimes3}`$ and let $`\sum_{i=1}^k v_i\otimes e_i\otimes e_i`$ with $`v_i`$ product vectors degenerate to pieces $`W_{p,q}`$ as in SMALL.md, each with independent first vectors and split at $`B,C`$. For counts $`n_{pq}`$, $`\sum n_{pq}J_{pq}\le k`$, where $`J_{pq}=J_{qp}`$, $`J_{1q}=2-2^{1-q}`$ for $`q<8`$, $`J_{1,8}=2`$, $`J_{2,2}=5/2`$, $`J_{2,3}=25/8`$ and $`J_{2,4}=15/4`$.
+
+[Ledger card](../../ledger/cards/S48091-quadric-Clifford-flattening.md) · [small](SMALL.md)
+
+<!-- S48091 7bae77de40829457 -->
+
+### S48092
+
+**Through three qubits the three-letter count is sharp even with partial rectangles at symmetric prices**
+
+For $`1\le b\le3`$, $`k\le4^b`$, suppose the configuration $`\sum_{i=1}^k v_i\otimes e_i\otimes e_i`$ with $`v_i`$ products of $`b`$ qubit vectors degenerates to a sum of rectangles $`W_{p,q}`$ split at $`B,C`$ with arbitrary independent first vectors in each rectangle. Then, for $`s\ge5/4`$,
+
+~~~math
+\sum_{p,q} n_{pq}(pq/2^b)^s\le (2/3)^b k .
+~~~
+
+Equality holds on powers of the three-letter split.
+
+[Ledger card](../../ledger/cards/S48092-three-qubit-rectangles.md) · [small](SMALL.md)
+
+<!-- S48092 7342a962520e37b5 -->
+
+### S48093
+
+**All wire prices and rectangular pieces through three qubits obey the Liu-Zhou ceiling under the rectangular upper bound**
+
+With the hypotheses and notation of [S48092](#s48092), let $`v=d(A,B)`$, $`u=d(A,C)`$, $`t=d(B,C)>0`$ at a spectral point. Under the rectangular upper bound in Amanov–van den Berg–Zuiddam, arXiv:2610.30054, Theorem 1.2,
+
+~~~math
+\left(\sum n_{pq}p^{v/t}q^{u/t}\right)^t
+       \le 2^{bc} 2^{b(1-t)} k^t,\qquad c=a-1/2+1/(16a),\quad a=\log_2(4/3).
+~~~
+
+[Ledger card](../../ledger/cards/S48093-asymmetric-price-ceiling.md) · [small](SMALL.md) · [asymmetric](ASYMMETRIC.md)
+
+<!-- S48093 43a9033bc0b64c59 -->
+
+## Pencils
+
+### S48094
+
+**Four-Pauli improvement at a fixed point is equivalent to a strict test on the four-entry polynomial multiplication tensor**
+
+For $`t=d(B,C)>0`$, put $`P_n=\sum_{j=0}^{n-1}(a_0 b_j c_j+a_1 b_j c_{j+1})`$, $`g_n=\phi(P_n)^{1/t}`$, $`h_n=\phi(P_n^\top)^{1/t}`$ with transpose exchanging $`B,C`$, $`K=(g_1+h_1)/3`$ and $`Z=\phi(L_T)^{1/t}/4`$ for the full one-copy orbit of [S48085](#s48085). Let $`d=\max(g_2-g_1-K,h_2-h_1-K)`$. Under AVZ Lemmas 4.6 and 4.10, $`0\le d/4\le Z-K\le\min(g_2-g_1-K,h_2-h_1-K)`$. Equivalently $`Z>K`$ iff some $`2\times b\times c`$ tensor $`S`$ has $`\phi(S)^{1/t}>(2K-g_1)b+(g_1-K)c`$.
+
+[Ledger card](../../ledger/cards/S48094-pencil-test.md) · [pencil](PENCIL.md)
+
+<!-- S48094 e1df4475c427ea71 -->
+
+### S48095
+
+**The exact T lower exponent at the Liu-Zhou point improves precisely above the linear polynomial multiplication threshold**
+
+Use the spectral point of [S48087](#s48087) with $`a=\log_2(4/3)`$, $`t=1-1/(16a^2)`$ and $`u=v=1/2+1/(8a)`$. The full-orbit exponent at that point is greater than $`a-1/2+1/(16a)`$ iff $`\log_2\phi(P_2)>u+t\log_2(5/3)=1.2707486468\ldots`$ with $`P_2`$ from [S48094](#s48094). A lower bound $`\log_2\phi(P_2)\ge1.278`$ would give exponent greater than $`0.07016509`$.
+
+[Ledger card](../../ledger/cards/S48095-pencil-threshold.md) · [pencil](PENCIL.md)
+
+<!-- S48095 6132fa7b7534eb0d -->
+
+### S48096
+
+**A symmetry of the multilinear product obstructs a split into univariate polynomial multiplications with short second inputs**
+
+Put $`D=2^n`$ and consider $`P_2^{\otimes n}\otimes E_{BC}(l)`$. A degeneration to a semidirect sum along $`A`$ of univariate polynomial multiplications with input sizes $`(D,b_j)`$ and $`\sum b_j=lD`$ must satisfy $`\sum_j\max(0,b_j-D+1)\ge l`$. This excludes sizes $`(4,2)`$ three times and $`(4,3)`$ twice at $`n=2,l=3`$.
+
+[Ledger card](../../ledger/cards/S48096-commutative-inputs.md) · [pencil](PENCIL.md)
+
+<!-- S48096 b2089f3e63149e41 -->
+
+### S48097
+
+**The dimension of commuting input and output map pairs multiplies on concise tensors**
+
+For $`R:A\times B\to C`$ let $`e(R)`$ be the dimension of the space of pairs $`(U,V)`$ with $`R(a,Ub)=V R(a,b)`$ for every $`a,b`$. With the last two dimensions unchanged this cannot decrease in a degeneration. For tensors of full flattening rank on these two legs it multiplies under tensor product.
+
+[Ledger card](../../ledger/cards/S48097-endomorphism-pair-dimension.md) · [pencil](PENCIL.md)
+
+<!-- S48097 0fd0040efd4f9599 -->
+
+### S48098
+
+**An equal-format wire exchange fails on all equal powers even with an arbitrary catalyst**
+
+Put $`P_n`$ for multiplication of polynomials of lengths $`2,n`$. Set $`S=P_2^{\otimes 2}\otimes E_{BC}(2)`$ and $`T=P_8\otimes E_{AC}(2)`$, both of format $`(4,8,18)`$. For any $`N\ge1`$ and nonzero $`J`$ there is no degeneration of $`S^{\otimes N}\otimes J`$ to $`T^{\otimes N}\otimes J`$. This still holds with different identifications of the shared input in the two pieces of the target.
+
+[Ledger card](../../ledger/cards/S48098-obstruction-to-exchanging-wires.md) · [pencil](PENCIL.md)
+
+<!-- S48098 dcd5b045ad4b6ef8 -->
+
+## Products of pencils
+
+### S48099
+
+**Koszul rank formula for the product of two matrix pencils**
+
+Let $`X,Y`$ be matrix pencils of formats $`(2,b,c)`$ and $`(2,d,e)`$, compressed on the last two legs. A generic projection of the first space of their product to dimension three gives Koszul rank $`3bd-(2b-c)(2d-e)`$.
+
+[Ledger card](../../ledger/cards/S48099-pencil-product-rank.md) · [products](PRODUCTS.md)
+
+<!-- S48099 db6fbd3c0f65fae2 -->
+
+### S48100
+
+**Two dimension charges multiply on pencil products and add over independent blocks**
+
+For any $`\alpha,\beta\ge0`$ assign to a compressed matrix pencil with final dimensions $`b,c`$ the number $`\alpha b+\beta c`$. Multiply the numbers for a pair and add them over sums of such pairs with independent spaces on the last two legs. No degeneration from such a sum to another can increase the total.
+
+[Ledger card](../../ledger/cards/S48100-pencil-product-cost.md) · [products](PRODUCTS.md)
+
+<!-- S48100 83a68d42514eaf85 -->
+
+### S48101
+
+**Projected rank obstruction for replicated label exchanges with smaller outputs**
+
+If $`P_2^{\otimes2}\otimes E_{BC}(l)`$ degenerates to $`j`$ independent blocks on $`B,C`$ of $`P_s\otimes E_{AC}(2)`$, then $`11l\ge3sj`$. This holds for arbitrary invertible identifications on the common length-$`s`$ input within a block.
+
+[Ledger card](../../ledger/cards/S48101-pencil-exchange-koszul.md) · [products](PRODUCTS.md)
+
+<!-- S48101 d77627c994f6c00a -->
+
+## Mixed flattenings
+
+### S48102
+
+**Mixed flattening test for a degeneration of diagonal configurations**
+
+For a diagonal configuration with vectors $`v_a`$ in $`n`$ qubits, suppose a sequence of local maps with first map $`L_j`$ tends to a sum of pieces $`Y_i`$ with independent spaces at $`B,C`$. Write $`r_S`$ for the rank across $`BA_S`$ versus $`CA_{S^c}`$, omitting absent legs. For all sufficiently large $`j`$ and all subsets $`S`$, $`\sum_i r_S(Y_i)\le\sum_a r_S(L_j v_a)`$.
+
+[Ledger card](../../ledger/cards/S48102-mixed-flattening-ranks.md) · [mixed](MIXED.md)
+
+<!-- S48102 9983dc2b923dc4b5 -->
+
+### S48103
+
+**The CONF target requires exponentially large average Schmidt rank**
+
+For the matrix multiplication target in S43146 on $`2P`$ qubits, $`m\le 2^{Q+37P/32}`$ diagonal labels require average Schmidt rank at least $`2^{27P/32}`$ of the mapped labels across the two $`P`$-qubit registers in the specified target basis. The same lower bound applies to the operator Schmidt rank of the first map for product inputs.
+
+[Ledger card](../../ledger/cards/S48103-configuration-average-rank.md) · [mixed](MIXED.md)
+
+<!-- S48103 cfc7f34a9706a484 -->
+
+### S48104
+
+**Paired and single bit pivots for any binary alternating subspace**
+
+Let $`U`$ be a binary subspace on $`n`$ Pauli sites with restricted form of rank $`2k`$ and radical of dimension $`z`$. Projection onto both bits of some $`k`$ sites and one bit on each of $`z`$ further sites is injective on $`U`$.
+
+[Ledger card](../../ledger/cards/S48104-symplectic-pivots.md) · [mixed](MIXED.md)
+
+<!-- S48104 c974166aa3d94176 -->
+
+### S48105
+
+**One placement of stabilizer pairs lower bounds every mixed rank**
+
+Suppose a tripartite stabilizer state on $`n`$ qubits at $`A`$ and arbitrary registers at $`B,C`$ has $`k,l,h`$ pairs on $`AB,AC,BC`$ and $`g`$ GHZ factors. There exist disjoint sets $`I,J`$ of sizes $`k,l`$ such that $`r_S\ge2^{h+g+|I\setminus S|+|J\cap S|}`$ for all $`S`$, in the original qubit coordinates.
+
+[Ledger card](../../ledger/cards/S48105-stabilizer-mixed-ranks.md) · [mixed](MIXED.md)
+
+<!-- S48105 61f1d5339fcac87d -->
+
+### S48106
+
+**First-map entanglement cost for pricing stabilizer pieces**
+
+For output stabilizer pieces with the assumptions of S48102 and $`m`$ input labels, put $`t=d(B,C)>0`$, $`U=2^{d(A,C)/t}`$, $`V=2^{d(A,B)/t}`$, $`K=(U+V)/3`$. Include each site in $`S`$ independently with probability $`2-V/K`$ and let $`R`$ be the average of $`r_S(L_jv_a)`$ over labels and cuts. Then $`(\sum_i\phi(Y_i)^{1/t})^t/(m^t2^{n(1-t)})\le R^t 2^{n\max(0,t\log_2 K+t-1)}`$ for all sufficiently large $`j`$.
+
+[Ledger card](../../ledger/cards/S48106-mixed-rank-price.md) · [mixed](MIXED.md)
+
+<!-- S48106 a105549ecb5c1457 -->
+
+### S48107
+
+**All-length monomial obstruction for full rectangles on products of paths or cycles**
+
+On a product of binary-labeled paths or cycles of the form in MIXED.md, use an arbitrary first map and monomial maps at $`B,C`$ in the indicated coordinates. In a limit of disjoint full rectangles with independent vectors per rectangle and sizes $`p_i,q_i`$, $`\sum_i p_i^{v/t}q_i^{u/t}\le m_0\prod_j(\alpha b_j+\beta c_j)`$. Here $`b_j,c_j`$ are the two factor dimensions, $`m_0`$ the shared multiplicity, $`2\alpha+\beta=2^{v/t}`$ and $`\alpha+2\beta=2^{u/t}`$ with both coefficients nonnegative.
+
+[Ledger card](../../ledger/cards/S48107-monomial-cycle-pieces.md) · [mixed](MIXED.md)
+
+<!-- S48107 bc1b473487ee7b83 -->
+
+### S48108
+
+**Cycle bound for partial rectangles under a product estimate on column norms**
+
+On products of cycles in S48107, allow disjoint partial rectangles with independent vectors within each. Assume the first-map column norms are uniformly comparable to a positive product of one-coordinate weights. Then $`\sum_i p_i^{v/t} q_i^{u/t}\le m\max(1,K)^n`$ with $`K=(2^{u/t}+2^{v/t})/3`$ and $`m`$ the input row count.
+
+[Ledger card](../../ledger/cards/S48108-monomial-partial-pieces.md) · [mixed](MIXED.md)
+
+<!-- S48108 9ca36915ddd90fde -->
+
+## Four input qubits
+
+### S48109
+
+**Disjoint input groups constrain the row relations of an isomorphism**
+
+For an isomorphism from a tensor product to $`B\otimes C`$ with $`\dim B=b`$, choose one row relation on each of $`b`$ disjoint input groups. The tensor determinant of their $`b`$ rows is zero. For $`b=2`$, if two disjoint groups have nonzero relations then all of these have a common one-dimensional direction in $`B^*`$. The ranks across $`B`$ and either input group are at least $`3/2`$ times that group's input dimension.
+
+[Ledger card](../../ledger/cards/S48109-disjoint-relations.md) · [fibers](FIBERS.md)
+
+<!-- S48109 95c89bfd0f3b354e -->
+
+### S48110
+
+**An injective evaluation propagates to all larger mixed cuts**
+
+Let $`r_S`$ be the flattening rank of a tensor across $`BA_S`$ and the remaining registers. For a qubit $`i`$ outside $`S`$, write $`z=r_{S\cup\{i\}}`$, $`q=r_S`$. The generic rank $`a`$ of evaluation at $`i`$ on the larger contraction space satisfies $`3a\ge z+q`$. If $`q\ge2z-2`$, then $`r_{R\cup\{i\}}\le r_R`$ for every $`R\supseteq S`$ omitting $`i`$.
+
+[Ledger card](../../ledger/cards/S48110-generic-evaluation.md) · [fibers](FIBERS.md)
+
+<!-- S48110 6756a309ea45ec9a -->
+
+### S48111
+
+**Small complementary ranks force an isomorphism to factor**
+
+For an isomorphism $`X\otimes Y\to B\otimes C`$, let $`r,s`$ be its tensor ranks across the bipartitions $`XB\mid YC`$ and $`XC\mid YB`$, respectively. If $`r\le\dim B`$ and $`s\le\dim C`$, then equality holds in both and the map is a tensor product on $`X,Y`$ up to basis changes at $`B,C`$. In particular $`\dim X`$ is a square. If $`r<\dim B`$, then $`s\ge\dim C+\lceil\dim C/(\dim X-1)\rceil`$.
+
+[Ledger card](../../ledger/cards/S48111-complementary-split.md) · [fibers](FIBERS.md)
+
+<!-- S48111 8eaf1bd82448be02 -->
+
+### S48112
+
+**The mixed ranks of any four-qubit isomorphism sum to at least 81**
+
+For $`n\le4`$ and arbitrary complex isomorphisms $`(\mathbb C^2)^{\otimes n}\to B\otimes C`$, the sum over all $`2^n`$ ranks across $`BA_S`$ and $`CA_{\bar S}`$ is at least $`3^n`$. The bound is sharp and tensorizes over disjoint input groups of size at most four.
+
+[Ledger card](../../ledger/cards/S48112-four-input-sum.md) · [fibers](FIBERS.md)
+
+<!-- S48112 c3a4a96dc190de16 -->
+
+### S48113
+
+**Four-qubit product columns give at most 16m/81 full pieces**
+
+Take $`m`$ product columns on $`n`$ qubits in a diagonal configuration as in [S48102](#s48102). In a degeneration with product columns after the first map, a sum of $`h`$ full rectangular pieces with independent spaces on the last two registers has $`h\le m(2/3)^n`$ for $`n\le4`$. Each piece may use a separate arbitrary first-register identification. The same holds in all lengths when each identification factors into groups of at most four inputs up to separate changes at the last two registers.
+
+[Ledger card](../../ledger/cards/S48113-four-input-pieces.md) · [fibers](FIBERS.md)
+
+<!-- S48113 5cf6ee7d78cf1f8b -->
