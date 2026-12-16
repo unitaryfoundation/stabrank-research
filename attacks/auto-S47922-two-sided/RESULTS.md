@@ -1,8 +1,8 @@
 # Approximate lower bounds for T powers
 
-[S47952](#s47952) gives the strongest bound here. The proof uses the planar comparison from *Arithmetic tensor geometry*. Earlier cards record the intermediate exponents.
+[S47957](#s47957) gives the strongest bound here. The proof uses the planar comparison from *Arithmetic tensor geometry*. Earlier cards record the intermediate exponents.
 
-[Reconstruction](#reconstruction) · [Code constructions](#code-constructions) · [Matching and return positions](#matching-and-return-positions) · [Counting marked positions](#counting-marked-positions) · [Choosing both lists together](#choosing-both-lists-together)
+[Reconstruction](#reconstruction) · [Code constructions](#code-constructions) · [Matching and return positions](#matching-and-return-positions) · [Counting marked positions](#counting-marked-positions) · [Choosing both lists together](#choosing-both-lists-together) · [Counting the selection steps](#counting-the-selection-steps)
 
 These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
 
@@ -532,3 +532,77 @@ At each fixed $`0\le\delta<1`$, rank is at least $`2^{0.00868412305n}`$ for all 
 [Ledger card](../../ledger/cards/S47952-joint-return-exponent.md) · [Proof](README.md) · [tilts](TILTS.md) · [average](AVERAGE.md)
 
 <!-- S47952 97ca0bd152cca78b -->
+
+## Counting the selection steps
+
+### S47953
+
+**Counting the information revealed at successive rectangles**
+
+Use the nested rectangles of [S47936](#s47936) and natural logs. Suppose each zero block may be supplied directly at a step of its choice, with saving $`ng_i`$ at step $`i`$ for a block of length $`n`$. For a fixed class of words and any conditional law of valid labels given the word, its log charge before transport is at most the supremum over word distributions of
+
+~~~math
+H(W)+\mathbb E |W|\ln q-\mathbb E\sum_{\rm selected} n g_i
+   +\sum_{j=1}^L(\alpha_j-\alpha_{j-1})I(W;Y_j).
+~~~
+
+Here $`\alpha_0=0`$, the other $`\alpha_j`$ are the relative increases of semiperimeter from the first rectangle, and $`Y_j`$ lists the selected blocks and step labels at levels $`j`$ and above.
+
+[Ledger card](../../ledger/cards/S47953-prefix-cover.md) · [Proof](README.md) · [entropy](ENTROPY.md)
+
+<!-- S47953 896e33f406927f80 -->
+
+### S47954
+
+**The matching reduces the entropy bound for the two lists**
+
+Take the uniform matching of [S47938](#s47938) with $`N=600m`$ edges. Classify the words by the block frequencies on both sides and the joint counts of zero neighbors on edges joining zero blocks, as in ENTROPY.md, Section 3. Independently label each zero block using a law depending on its side and number of zero neighbors. On a set of matchings of probability tending to one, the word count bound (2) there holds together with
+
+~~~math
+H(Y_j)/N\le H(\mathcal X_j)/25+H(\mathcal Y_j)/24
+       -I(\mathcal X_j;\mathcal Y_j)+o(1)
+~~~
+
+for every word distribution in each class. The script letters are the two endpoint labels of a uniform edge at level $`j`$. All entropies use natural logs.
+
+[Ledger card](../../ledger/cards/S47954-matched-prefixes.md) · [Proof](README.md) · [entropy](ENTROPY.md)
+
+<!-- S47954 0d36e1d5e1b3d5fe -->
+
+### S47955
+
+**Eliminating both empirical distributions of neighbor counts**
+
+In the interior of the box of ENTROPY.md, Section 6, use the positive reference tables and conditional label laws of Sections 4–5. When both side parameters $`\omega`$ are below one, an upper bound per edge for the charge of [S47953](#s47953) up to $`o(1)`$ is (2) of ENTROPY.md with the three degree and edge divergences omitted, plus $`K_0`$ and one copy of (7) per side. The binary penalty for the joint zero fractions remains.
+
+[Ledger card](../../ledger/cards/S47955-neighbor-entropy-cost.md) · [Proof](README.md) · [entropy](ENTROPY.md)
+
+<!-- S47955 cb3f967e30470af3 -->
+
+### S47956
+
+**Eight steps give an admissible swap rate of 0.161730835**
+
+For the uniform matching of [S47938](#s47938), take $`X`$ from $`(493,1710)`$ in the circle parametrization of [S47936](#s47936) and $`\rho=0.161730835`$. For every sufficiently large $`m`$ there is a triple code of length $`k=5072m`$ and dimension $`\lfloor\rho k\rfloor`$ for which the nonidentity signed swap sum has a uniform linear saving in all the compatible planar systems at $`X`$. The trace sum $`\sum_{z\ne0}2^{-|z|}`$ is exponentially small in $`k`$.
+
+[Ledger card](../../ledger/cards/S47956-eight-step-matching.md) · [Proof](README.md) · [entropy](ENTROPY.md)
+
+<!-- S47956 8f4b28cb350fb272 -->
+
+### S47957
+
+**Counting the selection steps gives the fixed-error T lower exponent 0.00868438653**
+
+Under [S47912](../../ledger/cards/S47912-ATG-quantitative-stability-of-two-crossing-wires.md), put $`c=4060987751010465853/467619414973200000000`$. For each $`n\ge1`$, nonzero $`n`$-qubit vector $`v`$ and $`0\le\delta<1`$,
+
+~~~math
+\chi(v)\ge 2^{cn}\frac{|\langle T^{\otimes n},v\rangle|^2}{\|v\|^2},
+ \qquad
+ \chi_\delta(T^{\otimes n})\ge (1-\delta^2)2^{cn}.
+~~~
+
+For each fixed $`0\le\delta<1`$ the approximate rank is at least $`2^{0.00868438653n}`$ for all sufficiently large $`n`$ ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0040](../../ledger/cards/S0040-capture-and-approximate-rank.md)).
+
+[Ledger card](../../ledger/cards/S47957-prefix-t-exponent.md) · [Proof](README.md) · [entropy](ENTROPY.md)
+
+<!-- S47957 ac63b05ddd22376e -->
