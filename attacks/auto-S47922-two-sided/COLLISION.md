@@ -1,6 +1,6 @@
 # What the residual phase costs
 
-The measured construction in [Sections 3–5](README.md) works without the triple condition on the code. The loss depends on the distribution of the measured syndrome. This gives a separate way to search for codes. The numerical example here does not improve the record in Section 18.
+The measured construction in [Sections 3–5](README.md) works without the triple condition on the code. The loss depends on the distribution of the measured syndrome. This gives a separate way to search for codes. The numerical example here does not improve the bound in [TILTS.md](TILTS.md).
 
 ## 1. Statement
 
