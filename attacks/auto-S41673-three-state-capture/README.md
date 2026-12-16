@@ -2,6 +2,8 @@
 
 Sections 1–5 address arbitrary triples. Sections 6–7 give exponential lower bounds for restricted decompositions of any length. Section 8 proves the sharp capture bound for any two choices per block, including all fifteen single-qubit pairs. Section 9 improves all three exponents from Section 7.
 
+[ORBITS.md](ORBITS.md) proves sharp capture for the span of any stabilizer under up to three commuting Hadamard masks. It handles arbitrarily many masks if the starting fidelity exceeds $0.4437 F^n$.
+
 **Further results.** [GENERATORS.md](GENERATORS.md) treats arbitrary overlapping bounded-weight generators and improves the matching and GHZ rates to 0.0609573476 and 0.0430199686. It includes an unconditional capture bound for stabilizer lists whose members may be entangled across every cut.
 
 **Proposed proof, 15 December 2026.** NORM-BASED. This resolves the three-dimensional case of S41673. Put $F=\cos^2(\pi/8)$. For every three-dimensional span $W$ of stabilizer states and every $n$,
