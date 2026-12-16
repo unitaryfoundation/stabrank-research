@@ -1,14 +1,14 @@
 # Fewer terms in approximate decompositions of T powers
 
-**Proposed results for S48042, 15 December 2026.** Write $F=\cos^2(\pi/8)$, $\xi=1/F$, $a=(1-\delta^2)/\delta^2$ and $\kappa=\log_2\xi=0.2284466968\ldots$. For each fixed Euclidean error $0<\delta<1$, the construction below gives
+**Proposed results for S48042, 15–16 December 2026.** Write $F=\cos^2(\pi/8)$, $\xi=1/F$, $a=(1-\delta^2)/\delta^2$ and $\kappa=\log_2\xi=0.2284466968\ldots$. For each fixed Euclidean error $0<\delta<1$, the construction below gives
 $$
  \boxed{\displaystyle
  \chi_\delta(T^{\otimes n})\le a(\xi^n-1)
-       -\Omega_\delta\!\left(n^{-\beta}2^{\sigma n}\right)}
+       -\Omega_\delta\!\left(n^{\gamma}2^{\sigma n}\right)}
  \quad
- \sigma=0.134307035\ldots,\qquad \beta=0.270472655\ldots .
+ \sigma=0.134307035\ldots,\qquad \gamma=0.188582033\ldots .
 $$
-The leading exponent remains $\kappa$. The new term measures the number of summands saved relative to independent sampling followed by rescaling. This is an unconditional bound on rank. No running-time guarantee is claimed.
+The [basis construction](BASIS.md) proves this form by removing many short words with the last parity check. Sections 1–4 below give the simpler saving with $n^{-0.270472655\ldots}$ in place of $n^\gamma$. The leading exponent remains $\kappa$. The new term measures the number of summands saved relative to independent sampling followed by rescaling. This is an unconditional bound on rank. No running-time guarantee is claimed.
 
 There is also a converse for the specific products used here. Let $R_n(\delta)$ count the fewest products of $|+\rangle$ and $|+i\rangle$ whose complex span contains an approximant at error $\delta$. Even for arbitrary complex coefficients,
 $$
@@ -151,7 +151,7 @@ One can evaluate this bound with $n+1$ distinct diagonal values. The choice $c=F
 
 ## 6. Finite bounds at Euclidean error $1/2$
 
-The [Hamming ball argument](BALLS.md) strengthens all 15 lower bounds below. For instance, at 50 copies it gives $6296\le R_{50}(1/2)\le7106$.
+The [basis construction](BASIS.md#examples-at-euclidean-error-12) lowers the upper bounds at 60 through 150 copies. For example it gives 39,328 at 60 and 22,541,515 at 100. The [Hamming ball argument](BALLS.md) strengthens all 15 lower bounds below. For instance, at 50 copies it gives $6296\le R_{50}(1/2)\le7106$.
 
 The two columns on the right are also upper bounds on **unrestricted** approximate rank. Only the lower bound is restricted to the two nearest products. The middle column gives an explicit comparison with rescaled independent samples. These are certificates of upper and lower bounds, with no optimality claim for any individual entry.
 
@@ -184,22 +184,22 @@ The search made single-column changes, minimizing the total weighted sum of the 
 ## 7. Starting with any stabilizer span
 
 Let $W$ have dimension $d$ and be spanned by stabilizers. Take $h=H^{\otimes n}$ as in Section 1 and write $c=\|P_W h\|^2>0$. In the eigenbasis of the single-qubit Hadamard, indexed by bits for eigenvalues $+1,-1$ in that order, write
-$
+$$
  y=P_W h/c=h+\sum_{z\ne0}y_z|z\rangle_H .
-$
+$$
 Here $|z\rangle_H$ uses the tensor product of this eigenbasis. Then $Z=\sum_{z\ne0}|y_z|^2=1/c-1$. Acting on $y$ by the Hadamards indexed by a binary word $x$ multiplies these coefficients by $(-1)^{x\cdot z}$ and fixes $h$. Each such translate costs at most $d$ stabilizers, since Hadamard is Clifford. Thus any distribution on $R$ words gives rank at most $dR$ and squared error $E/(1+E)$ after rescaling, now with $E=\sum_{z\ne0}|y_z|^2|\widehat\mu(z)|^2$.
 
 In particular independent sampling gives
-$
+$$
  \chi_\delta(h)\le d\max\{1,\lceil a(1/c-1)\rceil\}
        \le \max(1,a)d/c.                                             \tag{9}
-$
+$$
 This sharpens the upper constant in S41671. The second bound follows from $1+a(1/c-1)\le\max(1,a)/c$. One consequence is
-$
+$$
  \chi_\delta(T^{\otimes(m+n)})\le
  \left\lceil 1+\frac1{1-\delta^2}\right\rceil
  \chi_\delta(T^{\otimes m})\chi_\delta(T^{\otimes n}).                 \tag{10}
-$
+$$
 Indeed take the product of two approximating spans, which has capture at least $(1-\delta^2)^2$. Substitution into (9) gives (10). For $0<\delta\le1/\sqrt2$ the multiplier is three. For small errors the multiplier from applying the two bounds of S41671 to this product grows as $2/\delta^2$.
 
 The adaptive estimate applies too. Sort the $2^n-1$ numbers $|y_z|^2$ in nonincreasing order $b_1,\ldots,b_{2^n-1}$, append $b_{2^n}=0$ and take $V_j=j$, $d_j=b_j-b_{j+1}$ in (3)–(5). Each step kills the first remaining vector. If the first $j$ vectors have a survivor then that step kills one of them, so (2) applies to that prefix without change. The result follows by the same summation. This gives an explicit test for how much is saved for the given span.
@@ -208,13 +208,14 @@ The adaptive estimate applies too. Sort the $2^n-1$ numbers $|y_z|^2$ in nonincr
 
 The starting points are the random subspaces of [Bravyi and Gosset](https://arxiv.org/abs/1601.07601), the extent upper bound of [Bravyi et al.](https://arxiv.org/abs/1808.00128), and S41670. Correlated sampling also appears in [Kocia and Tulloch](https://arxiv.org/abs/2202.01233). The quantity studied here is the Euclidean error of a single vector after optimal rescaling. An algorithm estimating outcome probabilities from an ensemble has a different error criterion.
 
-S48043 proves (2)–(5), S48044 gives the exponential additive saving, S48045 gives the converse (6)–(8), and S48046 records the finite examples. S48047 extends the sampling argument to all stabilizer spans. S48048 and S48049 improve the restricted converse with a family of matrices. S48042 asks for the growth rate of the saving and remains open between the two exponents. This does not settle the unrestricted question S41673.
+S48043 proves (2)–(5), S48044 gives the exponential additive saving, S48045 gives the converse (6)–(8), and S48046 records the finite examples. S48047 extends the sampling argument to all stabilizer spans. S48048 and S48049 improve the restricted converse with a family of matrices. S48050–S48052 improve the weighted construction and the finite estimates in [BASIS.md](BASIS.md). S48042 asks for the growth rate of the saving and remains open between the two exponents. This does not settle the unrestricted question S41673.
 
 Run from the root of the research repository. Each program needs only the Python standard library.
 
 ~~~sh
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S48042-adaptive-sampling/verify.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S48042-adaptive-sampling/verify_balls.py
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S48042-adaptive-sampling/verify_basis.py
 ~~~
 
 **15 December log.** Checked the dossier for S41673 and the approximate-rank indexes of S0001 and S0040. I chose S48042 to quantify the gap left by S41670. Conditioning just the last row removes a single short character. Making the same choice at every row gives (2). The matrix calculation then improves the control of the opposite end of this gap. All arguments here await independent review.
