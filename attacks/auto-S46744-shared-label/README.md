@@ -220,6 +220,8 @@ For the target of S43146 each half of the first register has $P$ qubits. The out
 
 In the cycle basis there is a different obstruction allowing **arbitrary first maps** at every length. If both other maps are monomial, one can obtain at most $m(2/3)^n$ disjoint full rectangular blocks with independent vectors in each, from a product of cycles with $m$ rows. This gives a sharp bound on three-letter powers. Section 4 of [MIXED.md](MIXED.md) also treats unequal prices and products of paths.
 
+[Every length with one binary output](UNITARY.md) is now covered for unitary maps and permutations with arbitrary nonzero weights. The rank sum is at least $3^n$. Equality forces a single input to go independently to the binary output. In the unitary case the excess is bounded below using the Pauli coefficients on three or more sites.
+
 ## 11. Attaching wires to one pencil
 
 [REGISTERS.md](REGISTERS.md) shows that attaching arbitrary matrix wires to a single pencil and splitting it into full rectangular pieces cannot improve the estimate of Section 9 by pricing the pieces separately. This holds for every restriction, including when the two unshared dimensions drop, and for every degeneration keeping all dimensions. Any one of the three legs can be shared.
@@ -249,6 +251,7 @@ python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-l
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_six_binary.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_lifts.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_joint.py --all
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S46744-shared-label/verify_unitary.py --all
 ~~~
 
 The scripts test the shared-label partition, finite collision counts, the constants by rational intervals and the small flattenings. The analytical proofs do not require numerical optimization. The rectangular exponent formulas above are preprint inputs. No part of Sections 1–3 or 6–7 needs the rectangular formula.

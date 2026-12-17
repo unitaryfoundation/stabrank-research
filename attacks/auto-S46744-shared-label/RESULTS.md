@@ -2,7 +2,7 @@
 
 These results study the scope of specific methods. They leave the best lower exponent for unrestricted T powers unchanged.
 
-[Configurations and shared labels](#configurations-and-shared-labels) · [Small blocks](#small-blocks) · [Pencils](#pencils) · [Products of pencils](#products-of-pencils) · [Mixed flattenings](#mixed-flattenings) · [Four input qubits](#four-input-qubits) · [One input and three parties](#one-input-and-three-parties) · [Stabilizer maps on two or more inputs](#stabilizer-maps-on-two-or-more-inputs) · [Five inputs with a qubit output](#five-inputs-with-a-qubit-output) · [The other five-input split and the general count](#the-other-five-input-split-and-the-general-count) · [Six inputs with a binary output](#six-inputs-with-a-binary-output) · [Extra wires on a single pencil](#extra-wires-on-a-single-pencil) · [Pauli configurations with entangled columns](#pauli-configurations-with-entangled-columns)
+[Configurations and shared labels](#configurations-and-shared-labels) · [Small blocks](#small-blocks) · [Pencils](#pencils) · [Products of pencils](#products-of-pencils) · [Mixed flattenings](#mixed-flattenings) · [Four input qubits](#four-input-qubits) · [One input and three parties](#one-input-and-three-parties) · [Stabilizer maps on two or more inputs](#stabilizer-maps-on-two-or-more-inputs) · [Five inputs with a qubit output](#five-inputs-with-a-qubit-output) · [The other five-input split and the general count](#the-other-five-input-split-and-the-general-count) · [Six inputs with a binary output](#six-inputs-with-a-binary-output) · [Extra wires on a single pencil](#extra-wires-on-a-single-pencil) · [Pauli configurations with entangled columns](#pauli-configurations-with-entangled-columns) · [Unitaries with one binary output](#unitaries-with-one-binary-output)
 
 These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
 
@@ -744,3 +744,45 @@ Under the assumption of [S48182](#s48182), prepare one or two CCZ states with fo
 [Ledger card](../../ledger/cards/S48183-CCZ-rectangle-ceilings.md) · [rectangles](RECTANGLES.md) · [small](SMALL.md) · [asymmetric](ASYMMETRIC.md)
 
 <!-- S48183 54985dd70dca56ae -->
+
+## Unitaries with one binary output
+
+### S48184
+
+**A rank inequality for two complementary cuts of a bipartite unitary**
+
+Let $`W:B\otimes C\to Y\otimes X`$ be unitary in dimensions $`bc=ld`$. Let $r$ be its rank with row labels $`(Y,B)`$ and column labels $`(X,C)`$. In normalized Hilbert-Schmidt norm conjugate a traceless orthonormal basis at $B$ tensored with $`I_C`$ by $W$. Write $v$ for the total squared mass acting nontrivially on $X$ and $u$ for the part acting trivially on $Y$. Then $`br/l-1\ge (2/b^2)(v+blu/r)`$.
+
+[Ledger card](../../ledger/cards/S48184-unitary-cut.md) · [Proof](UNITARY.md) · [Check](verify_unitary.py)
+
+<!-- S48184 29a6e663040850de -->
+
+### S48185
+
+**The sum of mixed ranks of a unitary with one binary output is at least three to the n**
+
+For a unitary on $n$ qubits with output dimensions $2$ and $`2^{n-1}`$, write $`r_S`$ for its rank with the binary output and inputs in $S$ against the other legs. Conjugate the three Pauli operators at the binary output back to the inputs. If $m$ is their total squared coefficient mass on Pauli strings of weight at least three in normalized Hilbert-Schmidt norm, then $`\sum_S r_S\ge 3^n(1+m/54)`$. The sum is $`3^n`$ exactly when a single input goes to the binary output by a one-qubit unitary independently of all remaining inputs.
+
+[Ledger card](../../ledger/cards/S48185-unitary-mixed-sum.md) · [Proof](UNITARY.md) · [Check](verify_unitary.py)
+
+<!-- S48185 5e78f92cf5727ea4 -->
+
+### S48186
+
+**The same sharp rank sum for permutations with independent nonzero weights**
+
+For a permutation of the binary strings of length $n$ with arbitrary nonzero complex weights on the columns and output dimensions $2$ and $`2^{n-1}`$, the sum of the mixed ranks of [S48185](#s48185) is at least $`3^n`$. Equality holds exactly when the map factors into independent maps sending a single input to the binary output and the remaining inputs to the other output.
+
+[Ledger card](../../ledger/cards/S48186-weighted-permutation-sum.md) · [Proof](UNITARY.md) · [Check](verify_unitary.py)
+
+<!-- S48186 5df612883f77377f -->
+
+### S48187
+
+**An all-length count for full pieces with unitary or weighted permutation identifications**
+
+In the setting of [S48102](#s48102), suppose that the mapped source columns stay in product form. Allow full pieces on $n$ inputs that factor on disjoint groups, each with one binary output and identified by a unitary or an independently weighted permutation. The grouping, ordering of the outputs and identifications may differ between pieces. Arbitrary invertible basis changes at either output and within each single input are allowed. With $M$ source columns the number of such pieces is at most $`M(2/3)^n`$.
+
+[Ledger card](../../ledger/cards/S48187-unitary-pieces.md) · [Proof](UNITARY.md) · [Check](verify_unitary.py)
+
+<!-- S48187 d9b62f62d04a0418 -->
