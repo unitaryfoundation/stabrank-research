@@ -85,9 +85,9 @@ Use [the shuffle bound](REGULAR.md#2-the-effect-of-a-shuffle) with weights $`V,T
 The leaves now have mean $`p_V`$. For center $t$ and leaf pattern $z$ put $i=|z|$ and $`d=\#\{a:z_a\ne t\}`$. The sixth Pauli row hits exactly at $d=1$ if it was kept. Define
 ~~~math
  \begin{aligned}
- S&=\exp(C'(r)/5),\qquad e=(1-q)(1-\theta),\\
- g_t(z)&=p_V^i(1-p_V)^{5-i}(qS)^d(1-e{\bf1}_{d=1})
- \prod_{aj\in E}\left(1-cB_{15,1-t+7(z_a+z_j)}(p_T)\right),\\
+ S&=\exp(C'(r)/5),\qquad e=(1-q)(1-\theta),\\[2pt]
+ g_t(z)&=p_V^i(1-p_V)^{5-i}(qS)^d(1-e{\bf1}_{d=1})\\[1pt]
+ &\qquad \times \prod_{aj\in E}\left(1-cB_{15,1-t+7(z_a+z_j)}(p_T)\right),\\[2pt]
  Z_t&=\sum_z g_t(z),\qquad \pi_t(z)=g_t(z)/Z_t,\quad E=\{12,13,23,45\}.
  \end{aligned}
 ~~~
@@ -114,7 +114,7 @@ Indeed the difference from the maximum is half the relative entropy to the proba
 For $h=(k,l,r',n)$ in R write $`B_j=B_{k,j}(p_{W_h})`$ and $`P_h=y^2B_1+xy(B_{1+l}+B_{1+r'})+x^2B_{1+l+r'}`$. Counting masks by binary entropy $`H(x)=-x\ln x-y\ln y`$, the expected cost on this layer is at most $`\operatorname{poly}(m)\exp(mL)`$ with
 ~~~math
  \begin{aligned}
- L={}&H(x)+y\ln Z_0+x\ln Z_1+5J(V)+60J(T)+G\\
+ L={}&H(x)+y\ln Z_0+x\ln Z_1+5J(V)+60J(T)+G\\[2pt]
  &+\sum_{h=(k,l,r',n)}\left[D_hJ(W_h)+(n/M)\ln(1-cP_h)\right].
  \end{aligned}
 ~~~

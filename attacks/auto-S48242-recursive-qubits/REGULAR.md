@@ -19,7 +19,7 @@ The first program includes the graph checks. Both mask programs use the same lay
 Use [balanced interpolation](README.md#2-a-product-over-inverse-images) on the six Pauli and eight face rays. For each positive integer $`\ell`$ set
 ~~~math
  \begin{aligned}
- M&=10^9,\quad &m&=M\ell,\quad &U&=(M-1100)\ell,\\
+ M&=10^9,\quad &m&=M\ell,\quad &U&=(M-1100)\ell,\\[2pt]
  b&=0.386727, &q&=2^{-b}, &c&=1-2^{p_F-b}.
  \end{aligned}
 ~~~
@@ -76,7 +76,7 @@ For an additional entry the hit probability is
 There are $my$ centers with bit zero, $mx$ with bit one and at most $`\exp(mH(x))`$ masks in the layer, where $`H(x)=-x\ln x-y\ln y`$. Under the independent law all contributions from separate stars and additional rows multiply. Section 2 therefore bounds the expected cost of the layer by $`\operatorname{poly}(m)\exp(mL)`$ for
 ~~~math
  \begin{aligned}
- L={}& H(x)+y\ln Z_0+x\ln Z_1+5J(V)+60J(T)\\
+ L={}& H(x)+y\ln Z_0+x\ln Z_1+5J(V)+60J(T)\\[2pt]
  &+\sum_{h=(k,l,r,n)}
  \left[D_h J(W_h)+\frac nM\ln(1-cP_h)\right].
  \end{aligned}
