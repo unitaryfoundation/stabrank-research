@@ -19,8 +19,10 @@ The first command includes the graph proof. Each mask calculation uses 25 additi
 Use [balanced interpolation](README.md#2-a-product-over-inverse-images) with the six Pauli and eight face rays. Fix a positive integer $`\ell`$. Set
 
 ~~~math
- M=10^9,\quad m=M\ell,\quad U=(M-1100)\ell,\quad
- b=0.386745,\quad q=2^{-b},\quad c=1-2^{p_F-b}.
+ \begin{aligned}
+ M&=10^9,\qquad &m&=M\ell,\quad &U&=(M-1100)\ell,\\[2pt]
+ b&=0.386745, &q&=2^{-b}, &c&=1-2^{p_F-b}.
+ \end{aligned}
 ~~~
 
 The $m$ mask bits each serve once as the center of a star. Place five copies per bit into all $5m$ leaf positions by a uniform shuffle. A center $t$ with leaves $`z_1,\ldots,z_5`$ has five Pauli multipliers $`1-t-z_j`$ and one extra multiplier $`1-\sum_{j=1}^5 z_j+3t`$. Omit this last multiplier on a uniform subset of $`6600\ell`$ stars chosen independently of the shuffle. This gives $6U$ Pauli sites.
