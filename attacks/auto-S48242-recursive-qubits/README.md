@@ -1,8 +1,8 @@
-# An exact upper exponent below 0.38987 for every symmetric qubit state
+# An exact upper exponent below 0.38984 for every symmetric qubit state
 
 We give a common spanning set of stabilizers for the symmetric subspace. In the notation of S0300,
 ~~~math
- c_T\le c_{\rm sym}<0.38987.
+ c_T\le c_{\rm sym}<0.38984.
 ~~~
 This includes all Dicke states. We also get $`c_F<0.37095992412`$ for the face state.
 
@@ -12,13 +12,13 @@ We use their Boolean interpolation and their four-block identity. Three changes 
 
 * At the face state we count **two adjacent letters** in the identity. A fixed substitution then has a smaller growth rate than the average over the three rotations. The counting step also appears in [our work on shorter substitutions](https://github.com/unitaryfoundation/stabrank-research/pull/237).
 * For the symmetric subspace we take the product over inverse images of a rational map. This proves a spanning statement for two arbitrary sets of rays and removes the additive overhead in the Taylor order.
-* The new masks use six- and seven-slot rows in one shuffle. Two sorts of face rows draw only from the variables without singletons. This offsets part of the cost of an uneven split of the marked bits.
+* The masks use separate shuffles for each type of face row. A further shuffle gives six-slot Pauli rows to the bits without singletons. [S48246 and S48247](SHUFFLES.md) give the full calculation for **0.38984**. Sections 3–5 below first give the simpler **0.38987** proof.
 
 The proof concerns list size. It makes no claim of a useful crossover at small widths.
 
 ## Reproduction
 
-From the repository root, run the following with Python 3.10 or later. The first command checks the face calculation, the curvature bounds and the full scalar inequality. The second checks that inequality by a different formula with a second derivative. Both use python-flint 0.9.0. No optimizer is required.
+For **0.38984** run the [two shuffled-row verifiers](SHUFFLES.md#reproduction). For **0.38987** run the following from the repository root with Python 3.10 or later. The first command checks the face calculation, the curvature bounds and the full scalar inequality. The second checks that inequality by a different formula with a second derivative. Both use python-flint 0.9.0. No optimizer is required.
 
 ~~~sh
 uv run --with python-flint==0.9.0 python -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S48242-recursive-qubits/verify.py
