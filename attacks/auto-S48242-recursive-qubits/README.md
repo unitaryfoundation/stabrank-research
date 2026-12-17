@@ -1,24 +1,24 @@
-# An exact upper exponent below 0.38764 for every symmetric qubit state
+# An exact upper exponent below 0.387594 for every symmetric qubit state
 
 One stabilizer list spans the entire symmetric subspace, including every Dicke state. We obtain
 ~~~math
- c_T\le c_{\rm sym}<0.38764,\qquad
- c_F\le 0.367546519<0.367547 .
+ c_T\le c_{\rm sym}<0.387594,\qquad
+ c_F<0.367514723 .
 ~~~
 
 [Tang, Zhu, Bai and Wang](https://arxiv.org/pdf/2612.26983) prove $`c_{\rm sym}<0.390`$ and $`c_F\le(\log_2 1339)/28=0.3709621516\ldots`$. They give a strict inequality with an unspecified margin for the symmetric subspace.
 
 ## Shortest path through the proof
 
-1. [Disjoint directed cycles](CYCLES.md) give the new face bound using a six-letter identity from [#237](https://github.com/unitaryfoundation/stabrank-research/pull/237). A split at a vertex with two possible incoming edges cancels all nonempty configurations. [Counting visits to 13 pairs](PAIRS.md) gives the face exponent above. The word and graph calculations use rational arithmetic.
+1. [Disjoint directed cycles](CYCLES.md) give the new face bound using a six-letter identity from [#237](https://github.com/unitaryfoundation/stabrank-research/pull/237). A split at a vertex with two possible incoming edges cancels all nonempty configurations. [Counting visits to 40 pairs](FORTY.md#1-the-40-pair-pattern) gives the face exponent above. The word and graph calculations use rational arithmetic.
 2. [The product over inverse images](#2-a-product-over-inverse-images) gives balanced interpolation for two arbitrary finite sets of rays. [The Boolean recursion](#3-the-boolean-recursion) reduces the common spanning problem to a sum over masks.
-3. [An affine switch](SIGNED.md) lets a row fix a site at two different mark counts. The mask calculation uses the face bound in this recursion and proves the strict **0.38764** threshold. The same page gives the [reproduction commands](SIGNED.md#reproduction).
+3. [An affine switch](SIGNED.md) lets a row fix a site at two different mark counts. [The new mask calculation](FORTY.md#3-the-face-rows) uses the face bound in this recursion and proves the strict **0.387594** threshold. The same page gives the [reproduction commands](FORTY.md#reproduction).
 
 The graph argument proves existence. It gives an asymptotic list-size bound and does not require a fast search for the best graph. Independent mathematical review is pending.
 
 ## Earlier calculations
 
-Sections 1, 4 and 5 retain the first versions for comparison. They use the counting argument of [#237](https://github.com/unitaryfoundation/stabrank-research/pull/237) in the four-block identity of Tang et al. This gives **0.38987** with a simple mask distribution and **0.38984** with [separate face shuffles](SHUFFLES.md). The [first graph count](CYCLES.md#3-counting-words) gives [0.38832](CYCLE_MASKS.md). [A 19-pair walk count](WALKS.md) gives [0.38797](WALK_MASKS.md). [A 12-pair version](PAIRS.md#2-a-short-proof-with-twelve-pairs) improves just the face bound to **0.367616672** before the sharper 13-pair count.
+Sections 1, 4 and 5 retain the first versions for comparison. They use the counting argument of [#237](https://github.com/unitaryfoundation/stabrank-research/pull/237) in the four-block identity of Tang et al. This gives **0.38987** with a simple mask distribution and **0.38984** with [separate face shuffles](SHUFFLES.md). The [first graph count](CYCLES.md#3-counting-words) gives [0.38832](CYCLE_MASKS.md). [A 19-pair walk count](WALKS.md) gives [0.38797](WALK_MASKS.md). [A 12-pair version](PAIRS.md#2-a-short-proof-with-twelve-pairs) improves just the face bound to **0.367616672** before the [13-pair count](PAIRS.md). That gives the [0.38764 bound](SIGNED.md).
 
 ## Reproduction
 
