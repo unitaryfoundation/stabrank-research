@@ -4,6 +4,8 @@ Sections 1–5 address arbitrary triples. Sections 6–7 give exponential lower 
 
 [CHECKS.md](CHECKS.md) bounds stabilizer fidelity after projecting a magic product onto the common eigenspace of up to six Pauli checks. [FIVE.md](FIVE.md) extends its sharp capture bound to **five** independent Hadamard masks on any stabilizer. With full support in the Y basis, **six** are covered by CHECKS.md. [ORBITS.md](ORBITS.md) has a separate argument through three masks and handles arbitrarily many masks if the starting fidelity exceeds $0.4437 F^n$.
 
+**Three-site tests.** [THIRD.md](THIRD.md) improves the unconditional lower exponent for products of arbitrary single-qubit stabilizers from 0.16216436625 to **0.16283680550**. Projecting one more site onto the target preserves all surviving terms. The new estimate uses the extra constraint on the norm. The unrestricted bound is unchanged.
+
 **Two-qubit tests.** [ERASURE.md](ERASURE.md) raises the lower exponent for products of arbitrary one-qubit stabilizers from 0.15630997461 in Section 9 to **0.16216436625**. It counts exactly how often testing both sites kills the same word twice.
 
 **Further results.** [GENERATORS.md](GENERATORS.md) treats arbitrary overlapping bounded-weight generators and improves the matching and GHZ rates to 0.0609573476 and 0.0430199686. It includes an unconditional capture bound for stabilizer lists whose members may be entangled across every cut.
