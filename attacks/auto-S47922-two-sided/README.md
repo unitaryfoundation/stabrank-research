@@ -1,6 +1,6 @@
 # Two-sided reconstruction for approximate stabilizer rank
 
-**Proposed proof, 15–16 December 2026.** This is a direct modification of [Labib–Russo, arXiv:2612.22763](https://arxiv.org/abs/2612.22763) (LR). It uses the same planar stability input from *Arithmetic tensor geometry*. In particular the conclusion is conditional on the external results used for the planar comparison in LR. For three antipodal wires in Section 9 we apply the same external theorems directly. The argument requires neither the rectangular matrix multiplication formula nor a stability assertion about arbitrary spectral points.
+**Proposed proof, 15–17 December 2026.** This is a direct modification of [Labib–Russo, arXiv:2612.22763](https://arxiv.org/abs/2612.22763) (LR). It uses the same planar stability input from *Arithmetic tensor geometry*. In particular the conclusion is conditional on the external results used for the planar comparison in LR. For three antipodal wires in Section 9 we apply the same external theorems directly. The argument requires neither the rectangular matrix multiplication formula nor a stability assertion about arbitrary spectral points.
 
 ## Result
 
@@ -8,16 +8,16 @@ Let $\psi_m$ consist of $m$ copies of $T$ or $m$ copies of CCZ. For every nonzer
 ~~~math
  \chi(v) \ \ge\ 2^{cm}\frac{|\langle\psi_m,v\rangle|^2}{\|v\|_2^2}.
 ~~~
-Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\le\delta<1$. The exact fractions for T and CCZ appear in [NONZERO.md](NONZERO.md) and Section 6, respectively. The following rounded-down constants also work without the prefactor for all sufficiently large $m$ at fixed $\delta$.
+Consequently $\chi_\delta(\psi_m)\ge(1-\delta^2)2^{cm}$ for all $m\ge1$ and $0\le\delta<1$. The exact fractions for T and CCZ appear in [HITS.md](HITS.md) and Section 6, respectively. The following rounded-down constants also work without the prefactor for all sufficiently large $m$ at fixed $\delta$.
 
 | target | LR | proposed |
 |---|---:|---:|
-| T | 0.003403 | **0.00868523623** |
+| T | 0.003403 | **0.00868535196** |
 | CCZ | 0.013612 | **0.027226** |
 
 For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.00345230769\ldots$. Two independent reconstructions give **0.008523886** with one rectangle for the swaps. Most of the remaining gain comes from identifying blocks on which every swap acts as the identity. The final step also selects blocks that contain a few swaps.
 
-**Shortest path to the T bound.** Read Sections 1–7 and 10–16 for the construction. [ENTROPY.md](ENTROPY.md) counts the pairs of lists that the matching permits at each of eight steps. [COUPLING.md](COUPLING.md) lets each right block see when its neighbors on the left were selected. This increases the chance that selected blocks meet without changing the probability of selecting any one block. [SPLIT.md](SPLIT.md) uses 26 marks on the left and 23 on the right. [MIXTURE.md](MIXTURE.md) allows 25 or 26 marks on the left and counts both types in a single matching. [NONZERO.md](NONZERO.md) gives a selected block a short path that works even when some of its coordinates are swapped.
+**Shortest path to the T bound.** Read Sections 1–7 and 10–16 for the construction. [ENTROPY.md](ENTROPY.md) counts the pairs of lists that the matching permits at each of eight steps. [COUPLING.md](COUPLING.md) lets each right block see when its neighbors on the left were selected. This increases the chance that selected blocks meet without changing the probability of selecting any one block. [SPLIT.md](SPLIT.md) uses 26 marks on the left and 23 on the right. [MIXTURE.md](MIXTURE.md) allows 25 or 26 marks on the left and counts both types in a single matching. [NONZERO.md](NONZERO.md) gives a selected block a short path that works even when some of its coordinates are swapped. [HITS.md](HITS.md) uses the number of zero neighbors when deciding how often to select such a block.
 
 <details>
 <summary>Intermediate T exponents and where they come from</summary>
@@ -43,6 +43,7 @@ For T, [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1) give $561/162500=0.
 | 0.00868469116 | [Match 26 marks to 23](SPLIT.md) |
 | 0.00868510330 | [Use two block sizes on the left](MIXTURE.md) |
 | 0.00868523623 | [Allow swaps in selected blocks](NONZERO.md) |
+| 0.00868535196 | [Count the neighboring zero blocks](HITS.md) |
 
 </details>
 
@@ -944,12 +945,13 @@ uv run --with python-flint python -u scripts/run_capped.py --gib 1 --floor 10 at
 uv run --with python-flint python -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47922-two-sided/verify_split.py
 uv run --with python-flint python -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47922-two-sided/verify_mixture.py
 uv run --with python-flint python -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47922-two-sided/verify_nonzero.py
+uv run --with python-flint==0.9.0 python -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47922-two-sided/verify_hits.py
 ~~~
 
 The first verifier enumerates the two marked weight distributions in Sections 11 and 14, checks all seven sets of rectangle choices, all finite numerical inequalities, the binary phase calculation on every three-bit fault, a small compressed syndrome example, and the character identity for error Gram matrices. The second verifier enumerates the same two distributions and checks the conditional covers of Section 17. The third checks both cases of Section 18. The fourth checks the finite formulas in COLLISION.md. The fifth checks the four-step certificate in TILTS.md. The sixth uses a C++20 compiler to count signed marks and checks all 726 pieces in MATCHING.md. The seventh checks all 833 pieces in AVERAGE.md. The eighth checks 334 exterior tests and 82 quadratic forms with python-flint, plus 17 tail pieces with rational arithmetic. The ninth repeats those tests with the new directions and 18 rows of dependent labels. That tail calculation takes 19 pieces. The tenth verifier checks the 26 and 23 mark profiles, 507 exterior tests, 126 quadratic forms and 23 tail pieces. The eleventh enumerates all three profiles, then checks 597 exterior tests, 296 quadratic forms and 24 tail pieces. The last check covers the new direction, including 20 intervals with three nested boxes and 25 tail pieces. The finite checks do not verify the asymptotic proof or the ATG inputs.
 
 ## Scope and provenance
 
-This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The extensions S48202–S48203 and S48204–S48206 are in [SPLIT.md](SPLIT.md) and [MIXTURE.md](MIXTURE.md), respectively. S48207–S48210 are in [NONZERO.md](NONZERO.md). The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7, S47925 in Section 6, S47926 in Section 8, S47927–S47929 in Section 9, S47930–S47931 in Section 10, S47932 in Section 11, S47933–S47934 in Section 12, S47935 in Section 13, S47936 in Section 14, S47937 in Section 15, S47938 in Section 16, S47939 in Section 17, S47940–S47941 in Section 18, S47942–S47944 in [COLLISION.md](COLLISION.md), S47945–S47946 in [TILTS.md](TILTS.md), S47947–S47948 in [MATCHING.md](MATCHING.md), S47949–S47952 in [AVERAGE.md](AVERAGE.md), S47953–S47957 in [ENTROPY.md](ENTROPY.md) and S47958–S47961 in [COUPLING.md](COUPLING.md). S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
+This round uses S47922–S47961, the block immediately above S47921 at the time the draft was opened. The extensions S48202–S48203 and S48204–S48206 are in [SPLIT.md](SPLIT.md) and [MIXTURE.md](MIXTURE.md), respectively. S48207–S48210 are in [NONZERO.md](NONZERO.md). S48211–S48213 are in [HITS.md](HITS.md). The proof of S47922 is in Sections 3–5, S47923 in Sections 1, 2 and 5, S47924 in Sections 6–7, S47925 in Section 6, S47926 in Section 8, S47927–S47929 in Section 9, S47930–S47931 in Section 10, S47932 in Section 11, S47933–S47934 in Section 12, S47935 in Section 13, S47936 in Section 14, S47937 in Section 15, S47938 in Section 16, S47939 in Section 17, S47940–S47941 in Section 18, S47942–S47944 in [COLLISION.md](COLLISION.md), S47945–S47946 in [TILTS.md](TILTS.md), S47947–S47948 in [MATCHING.md](MATCHING.md), S47949–S47952 in [AVERAGE.md](AVERAGE.md), S47953–S47957 in [ENTROPY.md](ENTROPY.md) and S47958–S47961 in [COUPLING.md](COUPLING.md). S47912 (the planar comparison from *Arithmetic tensor geometry*) is an unchecked import. The deductions here are awaiting independent review.
 
 For comparison I checked [Liu–Zhou on approximate rank](https://hexagonmath.org/pdf/2612.01733v1), [Lu–Ding](https://hexagonmath.org/pdf/2612.01599v1), [Labib–Russo](https://arxiv.org/abs/2612.22763) and the ledger through S47921 for fixed-error rank. The exact-rank lower exponent in the [Liu–Zhou appendix](https://arxiv.org/abs/2612.02236) remains stronger at zero error.

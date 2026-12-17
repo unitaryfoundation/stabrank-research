@@ -1,8 +1,8 @@
 # Approximate lower bounds for T powers
 
-[S48210](#s48210) gives the strongest bound here. The proof uses the planar comparison from *Arithmetic tensor geometry*. Earlier cards record the intermediate exponents.
+[S48213](#s48213) gives the strongest bound here. The proof uses the planar comparison from *Arithmetic tensor geometry*. Earlier cards record the intermediate exponents.
 
-[Reconstruction](#reconstruction) · [Code constructions](#code-constructions) · [Matching and return positions](#matching-and-return-positions) · [Counting marked positions](#counting-marked-positions) · [Choosing both lists together](#choosing-both-lists-together) · [Counting the selection steps](#counting-the-selection-steps) · [Choosing neighboring blocks together](#choosing-neighboring-blocks-together) · [Matching 26 marks to 23](#matching-26-marks-to-23) · [One matching for three block sizes](#one-matching-for-three-block-sizes) · [Selecting blocks that contain swaps](#selecting-blocks-that-contain-swaps)
+[Reconstruction](#reconstruction) · [Code constructions](#code-constructions) · [Matching and return positions](#matching-and-return-positions) · [Counting marked positions](#counting-marked-positions) · [Choosing both lists together](#choosing-both-lists-together) · [Counting the selection steps](#counting-the-selection-steps) · [Choosing neighboring blocks together](#choosing-neighboring-blocks-together) · [Matching 26 marks to 23](#matching-26-marks-to-23) · [One matching for three block sizes](#one-matching-for-three-block-sizes) · [Selecting blocks that contain swaps](#selecting-blocks-that-contain-swaps) · [Using zero neighbors](#using-zero-neighbors)
 
 These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
 
@@ -801,3 +801,41 @@ For fixed $`0\le\delta<1`$ the approximate rank is at least $`2^{0.00868523623n}
 [Ledger card](../../ledger/cards/S48210-nonzero-t-exponent.md) · [Proof](README.md) · [entropy](ENTROPY.md) · [coupling](COUPLING.md) · [split](SPLIT.md) · [mixture](MIXTURE.md) · [nonzero](NONZERO.md)
 
 <!-- S48210 6e5193eeb1999f2f -->
+
+## Using zero neighbors
+
+### S48211
+
+**A nonzero block can choose its label using the number of zero neighbors**
+
+Use the matching in [S48204](#s48204) and the label paths in [S48207](#s48207). In the setting of HITS.md, Sections 1–3, a nonzero block of degree $D$, retained weight $H$ and $j$ marked ones can choose label probabilities after learning $`k=\min(K,10)`$, where $K$ counts marks that meet a zero block. Impose $`p_B\le0.024`$ at each such block. If $`\sum_B D_Bp_B/N\le0.0014`$ on each side, the multiplier on the nonzero word polynomial is bounded above by (4) of HITS.md with the charge (2). If one side violates its average bound, (5) on that side with the threshold raised by $`0.22\cdot0.0014`$ gives an upper bound using only labels on zero blocks.
+
+[Ledger card](../../ledger/cards/S48211-conditional-hit-count.md) · [Reconstruction](README.md) · [matching](MIXTURE.md) · [nonzero blocks](NONZERO.md) · [proof](HITS.md) · [verifier](verify_hits.py)
+
+<!-- S48211 614ede4ecb3eb2ca -->
+
+### S48212
+
+**A code rate of 0.162466063 for partial swaps with labels chosen from neighbor counts**
+
+Use the three block degrees of [S48205](#s48205) with outer direction $X$ given by the circle pair $(7853,27139)$ in [S47936](#s47936). For all sufficiently large $m$ there is a code satisfying the triple condition of length $k=7678m$ and dimension $`\lfloor0.162466063 k\rfloor`$. The signed sum of nonzero partial swaps has uniform planar price at most $`4k-\Omega(k)`$ at $X$, and the trace sum $`\sum_{z\ne0}2^{-|z|}`$ tends to zero.
+
+[Ledger card](../../ledger/cards/S48212-hit-count-swap-rate.md) · [Reconstruction](README.md) · [matching](MIXTURE.md) · [nonzero blocks](NONZERO.md) · [proof](HITS.md) · [verifier](verify_hits.py)
+
+<!-- S48212 a0bbfa2b3a4bd35b -->
+
+### S48213
+
+**A fixed-error T lower exponent of 0.00868535196 from the number of zero neighbors**
+
+Under [S47912](../../ledger/cards/S47912-ATG-quantitative-stability-of-two-crossing-wires.md), put $c=171880416928108795355779/19789689318761359920000000$. For every $`n\ge1`$, nonzero $n$-qubit vector $v$ and $`0\le\delta<1`$,
+~~~math
+\chi(v)\ge 2^{cn}\frac{|\langle T^{\otimes n},v\rangle|^2}{\|v\|_2^2},
+\qquad
+\chi_\delta(T^{\otimes n})\ge(1-\delta^2)2^{cn}.
+~~~
+For fixed $`0\le\delta<1`$ the approximate rank is at least $`2^{0.00868535196n}`$ for all sufficiently large $n$ ([S0001](../../ledger/cards/S0001-stabilizer-rank.md), [S0040](../../ledger/cards/S0040-capture-and-approximate-rank.md)).
+
+[Ledger card](../../ledger/cards/S48213-hit-count-t-exponent.md) · [Reconstruction](README.md) · [matching](MIXTURE.md) · [nonzero blocks](NONZERO.md) · [proof](HITS.md) · [verifier](verify_hits.py)
+
+<!-- S48213 f9f8b159c0e68e11 -->
