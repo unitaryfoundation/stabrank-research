@@ -4,16 +4,17 @@ This is the search behind [Section 19](README.md#19-a-second-24-word-identity). 
 
 We consider **only** [Bevins's three letters](https://arxiv.org/abs/2610.17500), as in S4315. A minimum in this dictionary bounds unrestricted stabilizer rank from above. The lower bounds here apply only to the word rank $R_n$.
 
-| Pairs of face states $n$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| $R_n$ | 2 | 3 | 6 | 9 | 15 | 24 | $\ge 38$ |
+| Pairs of face states $n$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| $R_n$ | 2 | 3 | 6 | 9 | 15 | 24 | $`\ge 39`$ | $`\ge 59`$ |
 
-There is one orbit of minimum supports at length five. There are **three** at length six. All three have an orthogonal array on 18 of the 24 words. This gives a short proof of the last entry once the six-letter search is done.
+There is one orbit of minimum supports at length five. There are **three** at length six. All three have an orthogonal array on 18 of the 24 words. Section 7 uses that array to exclude 37 words. The [25-word classification](FACE_25.md) excludes 38 and gives the last two entries.
 
-The verifier uses only the standard library of Python 3.10 or newer. All decisions are exact.
+The length-eight check includes the earlier classification. Each verifier uses only the standard library of Python 3.10 or newer. All decisions are exact.
 
 ```sh
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47962-cat-contraction/verify_face.py
+python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47962-cat-contraction/verify_25.py
 ```
 
 ## 1. Normalization and contractions

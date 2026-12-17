@@ -1,6 +1,6 @@
 # Exact upper bounds for T powers and symmetric states
 
-[S48151](#s48151) gives the strongest bound on T powers here. The earlier estimates show which savings enter the final calculation.
+[S48151](#s48151) gives the strongest bound on T powers here. The earlier estimates show which savings enter the final calculation. The separate [dictionary classification](#s48152) raises the seven-pair minimum to at least 39.
 
 [Magic cats](#magic-cats) · [Symmetric qubit states](#symmetric-qubit-states) · [Face states and repeated controls](#face-states-and-repeated-controls) · [Product inequalities](#product-inequalities) · [Projecting both endpoints](#projecting-both-endpoints) · [Corrections after fixing a prefix](#corrections-after-fixing-a-prefix) · [Changing the control coefficients](#changing-the-control-coefficients) · [Using the opposite word to choose a correction](#using-the-opposite-word-to-choose-a-correction) · [Grouping completions at the last site](#grouping-completions-at-the-last-site) · [Counting the surviving words in triples](#counting-the-surviving-words-in-triples) · [Factoring a grid and choosing which path to group](#factoring-a-grid-and-choosing-which-path-to-group) · [Grouping corrections with a common direction](#grouping-corrections-with-a-common-direction) · [General directions and overlapping masks](#general-directions-and-overlapping-masks)
 
@@ -841,3 +841,25 @@ The exact stabilizer rank exponent of the qubit $`T`$ state satisfies
 [Ledger card](../../ledger/cards/S48151-exact-t-mixed-masks.md) · [mixed masks](MIXED_MASKS.md) · [controls](CONTROLS.md) · [both](BOTH.md) · [offsets](OFFSETS.md)
 
 <!-- S48151 3c0bcdd0b532aa38 -->
+
+## The 25-word classification
+
+### S48152
+
+**The 54 classes one above the six-letter minimum**
+
+In the dictionary and under the symmetries of [S47985](#s47985) there are 54 classes of independent 25-word expansions at length six with all coefficients nonzero. Twenty classes have total score $-18$ and 34 have score $-15$, where a coefficient in $`\{1,z^2,z^4\}`$ scores $1$, its negative scores $-1$ and other coefficients score zero.
+
+[Ledger card](../../ledger/cards/S48152-face-size-25.md) · [size-25 classification](FACE_25.md) · [verifier](verify_25.py)
+
+<!-- S48152 bf9c8bad18d982a3 -->
+
+### S48153
+
+**Seven and eight face pairs need at least 39 and 59 product words**
+
+In Bevins's three-letter dictionary, $`R_7\ge39`$ and $`R_8\ge59`$ over arbitrary complex coefficients. These bounds apply only to the minimum number of product words.
+
+[Ledger card](../../ledger/cards/S48153-face-size-seven.md) · [size-25 classification](FACE_25.md) · [verifier](verify_25.py)
+
+<!-- S48153 c53d97b0accbdd33 -->
