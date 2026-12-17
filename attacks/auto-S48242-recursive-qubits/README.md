@@ -1,8 +1,8 @@
-# An exact upper exponent below 0.386727 for every symmetric qubit state
+# An exact upper exponent below 0.386723 for every symmetric qubit state
 
 One stabilizer list spans the entire symmetric subspace, including every Dicke state. We obtain
 ~~~math
- c_T\le c_{\rm sym}<0.386727,\qquad
+ c_T\le c_{\rm sym}<0.386723,\qquad
  c_F<0.36750482 .
 ~~~
 
@@ -12,13 +12,13 @@ One stabilizer list spans the entire symmetric subspace, including every Dicke s
 
 1. [Disjoint directed cycles](CYCLES.md) give the new face bound using a six-letter identity from [#237](https://github.com/unitaryfoundation/stabrank-research/pull/237). A split at a vertex with two possible incoming edges cancels all nonempty configurations. [Counting distinct words on 27 pairs](TWENTY_SEVEN.md#1-counting-distinct-outputs) gives the face exponent above. The word and graph calculations use rational arithmetic.
 2. [The product over inverse images](#2-a-product-over-inverse-images) gives balanced interpolation for two arbitrary finite sets of rays. [The Boolean recursion](#3-the-boolean-recursion) reduces the common spanning problem to a sum over masks.
-3. [Shuffling the ordinary face slots](REGULAR.md) gives the **0.386727** bound. Four face rows at each star use the same four pairs of leaf positions. Both [reproduction commands](REGULAR.md#reproduction) check the one-variable inequality.
+3. [Reusing the differences of paired bits](DIFFERENCES.md) gives the **0.386723** bound. The new face multipliers depend on the same pairs as the Pauli multipliers. A relative entropy estimate controls this dependence. The [two checks](DIFFERENCES.md#reproduction) use different formulas for the resulting one-variable inequality.
 
 The graph argument proves existence. It gives an asymptotic list-size bound and does not require a fast search for the best graph. Independent mathematical review is pending.
 
 ## Earlier calculations
 
-Sections 1, 4 and 5 retain the first versions for comparison. They use the counting argument of [#237](https://github.com/unitaryfoundation/stabrank-research/pull/237) in the four-block identity of Tang et al. This gives **0.38987** with a simple mask distribution and **0.38984** with [separate face shuffles](SHUFFLES.md). The [first graph count](CYCLES.md#3-counting-words) gives [0.38832](CYCLE_MASKS.md). [A 19-pair walk count](WALKS.md) gives [0.38797](WALK_MASKS.md). [A 12-pair version](PAIRS.md#2-a-short-proof-with-twelve-pairs) improves just the face bound to **0.367616672** before the [13-pair count](PAIRS.md). That gives the [0.38764 bound](SIGNED.md). The [two-population mask](FORTY.md#3-the-face-rows) gives 0.387594. The [first five-leaf stars](STARS.md) give 0.38685. [Two switches with the 40-pair graph](TWO.md) give 0.38678. The [same method on 27 pairs](TWENTY_SEVEN.md#4-from-the-face-state-to-all-symmetric-states) gives 0.38677. [Sharing Pauli and face bits](LINKED.md) gives 0.386745.
+Sections 1, 4 and 5 retain the first versions for comparison. They use the counting argument of [#237](https://github.com/unitaryfoundation/stabrank-research/pull/237) in the four-block identity of Tang et al. This gives **0.38987** with a simple mask distribution and **0.38984** with [separate face shuffles](SHUFFLES.md). The [first graph count](CYCLES.md#3-counting-words) gives [0.38832](CYCLE_MASKS.md). [A 19-pair walk count](WALKS.md) gives [0.38797](WALK_MASKS.md). [A 12-pair version](PAIRS.md#2-a-short-proof-with-twelve-pairs) improves just the face bound to **0.367616672** before the [13-pair count](PAIRS.md). That gives the [0.38764 bound](SIGNED.md). The [two-population mask](FORTY.md#3-the-face-rows) gives 0.387594. The [first five-leaf stars](STARS.md) give 0.38685. [Two switches with the 40-pair graph](TWO.md) give 0.38678. The [same method on 27 pairs](TWENTY_SEVEN.md#4-from-the-face-state-to-all-symmetric-states) gives 0.38677. [Sharing Pauli and face bits](LINKED.md) gives 0.386745. [Fixing the number of copies of each mask bit](REGULAR.md) gives 0.386727.
 
 ## Reproduction
 
