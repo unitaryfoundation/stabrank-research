@@ -6,7 +6,7 @@ Let $`R_n`$ be the minimum length of a sum of product words in the three letters
  R_7\ge39,\qquad R_8\ge59 .
 ~~~
 
-These are lower bounds in a fixed dictionary. Stabilizer rank allows other states. The result rules out one way of improving the exact upper exponent for the face state. A 38-word identity followed by the substitution of [Tang et al., Appendix E](https://arxiv.org/pdf/2612.26983#page=29) would give $`(\log_2(38/3))/10<0.366297`$. Direct substitution at 39 gives $0.370044$ to six places. The [graph construction in PR 241](https://github.com/unitaryfoundation/stabrank-research/pull/241) already gives $`c_F<0.36750482`$. It may still be useful to find a 39-word identity with short auxiliary expansions.
+These are lower bounds in a fixed dictionary. Stabilizer rank allows other states. The result rules out one way of improving the exact upper exponent for the face state. A 38-word identity followed by the substitution of [Tang et al., Appendix E](https://arxiv.org/pdf/2612.26983#page=29) would give $`(\log_2(38/3))/10<0.366297`$. Direct substitution at 39 gives $0.370044$ to six places. The [graph construction in PR 241](https://github.com/unitaryfoundation/stabrank-research/pull/241) already gives $`c_F<0.36750482`$. The [next classification](FACE_26.md) rules out both 39 and 40, giving 41 and 62 as lower bounds for seven and eight pairs.
 
 ## The obstruction
 

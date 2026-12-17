@@ -6,15 +6,16 @@ We consider **only** [Bevins's three letters](https://arxiv.org/abs/2610.17500),
 
 | Pairs of face states $n$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| $R_n$ | 2 | 3 | 6 | 9 | 15 | 24 | $`\ge 39`$ | $`\ge 59`$ |
+| $R_n$ | 2 | 3 | 6 | 9 | 15 | 24 | $`\ge 41`$ | $`\ge 62`$ |
 
-There is one orbit of minimum supports at length five. There are **three** at length six. All three have an orthogonal array on 18 of the 24 words. Section 7 uses that array to exclude 37 words. The [25-word classification](FACE_25.md) excludes 38 and gives the last two entries.
+There is one orbit of minimum supports at length five. There are **three** at length six. All three have an orthogonal array on 18 of the 24 words. Section 7 uses that array to exclude 37 words. The [25-word classification](FACE_25.md) excludes 38. The [26-word classification and counting argument](FACE_26.md) give the last two entries.
 
-The length-eight check includes the earlier classification. Each verifier uses only the standard library of Python 3.10 or newer. All decisions are exact.
+The last command includes the earlier classifications. It needs Python 3.10 or newer and a C++17 compiler. All decisions are exact.
 
 ```sh
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47962-cat-contraction/verify_face.py
 python3 -u scripts/run_capped.py --gib 1 --floor 10 attacks/auto-S47962-cat-contraction/verify_25.py
+bash attacks/auto-S47962-cat-contraction/seven/run.sh 3
 ```
 
 ## 1. Normalization and contractions

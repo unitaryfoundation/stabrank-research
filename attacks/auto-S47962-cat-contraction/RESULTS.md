@@ -1,8 +1,8 @@
 # Exact upper bounds for T powers and symmetric states
 
-[S48151](#s48151) gives the strongest bound on T powers here. The earlier estimates show which savings enter the final calculation. The separate [dictionary classification](#s48152) raises the seven-pair minimum to at least 39.
+[S48151](#s48151) gives the strongest bound on T powers here. The earlier estimates show which savings enter the final calculation. The separate [dictionary classification](#s48155) gives lower bounds of 41 and 62 words on seven and eight pairs.
 
-[Magic cats](#magic-cats) · [Symmetric qubit states](#symmetric-qubit-states) · [Face states and repeated controls](#face-states-and-repeated-controls) · [Product inequalities](#product-inequalities) · [Projecting both endpoints](#projecting-both-endpoints) · [Corrections after fixing a prefix](#corrections-after-fixing-a-prefix) · [Changing the control coefficients](#changing-the-control-coefficients) · [Using the opposite word to choose a correction](#using-the-opposite-word-to-choose-a-correction) · [Grouping completions at the last site](#grouping-completions-at-the-last-site) · [Counting the surviving words in triples](#counting-the-surviving-words-in-triples) · [Factoring a grid and choosing which path to group](#factoring-a-grid-and-choosing-which-path-to-group) · [Grouping corrections with a common direction](#grouping-corrections-with-a-common-direction) · [General directions and overlapping masks](#general-directions-and-overlapping-masks)
+[Magic cats](#magic-cats) · [Symmetric qubit states](#symmetric-qubit-states) · [Face states and repeated controls](#face-states-and-repeated-controls) · [Product inequalities](#product-inequalities) · [Projecting both endpoints](#projecting-both-endpoints) · [Corrections after fixing a prefix](#corrections-after-fixing-a-prefix) · [Changing the control coefficients](#changing-the-control-coefficients) · [Using the opposite word to choose a correction](#using-the-opposite-word-to-choose-a-correction) · [Grouping completions at the last site](#grouping-completions-at-the-last-site) · [Counting the surviving words in triples](#counting-the-surviving-words-in-triples) · [Factoring a grid and choosing which path to group](#factoring-a-grid-and-choosing-which-path-to-group) · [Grouping corrections with a common direction](#grouping-corrections-with-a-common-direction) · [General directions and overlapping masks](#general-directions-and-overlapping-masks) · [The 25-word classification](#the-25-word-classification) · [The 26-word classification](#the-26-word-classification)
 
 These draft statements are awaiting independent review. Each card link opens the sealed statement, dependencies and proof references in the ledger.
 
@@ -863,3 +863,25 @@ In Bevins's three-letter dictionary, $`R_7\ge39`$ and $`R_8\ge59`$ over arbitrar
 [Ledger card](../../ledger/cards/S48153-face-size-seven.md) · [size-25 classification](FACE_25.md) · [verifier](verify_25.py)
 
 <!-- S48153 c53d97b0accbdd33 -->
+
+## The 26-word classification
+
+### S48154
+
+**Six-letter expansions with 26 words in the face dictionary**
+
+Under the symmetries of [S47985](#s47985) there are 5,397 independent classes of 26-word expansions at length six, with every coefficient nonzero. The largest total score as in [S48152](#s48152) is $-12$. On a dependent support of 26 distinct words the largest score is $-15$.
+
+[Ledger card](../../ledger/cards/S48154-face-26-classes.md) · [classification and proof](FACE_26.md) · [CPU verifier](seven/)
+
+<!-- S48154 8f9be16e4184fe72 -->
+
+### S48155
+
+**Seven and eight face pairs need at least 41 and 62 product words**
+
+In Bevins’s dictionary of product words in $a,b,-a-b$, $`R_7\ge 41`$ and $`R_8\ge 62`$ with arbitrary complex coefficients. These are bounds for this fixed dictionary only.
+
+[Ledger card](../../ledger/cards/S48155-face-seven-41.md) · [classification and proof](FACE_26.md) · [CPU verifier](seven/)
+
+<!-- S48155 fcd7955e42cc33de -->
