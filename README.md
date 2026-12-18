@@ -31,3 +31,16 @@ Rebuild after editing cards: `uv run python ledger/build.py`
 | `attacks/` | attack rounds: `roundNN-*/00-brief.md` (task), route files `NN-*.md` (agent reports), `NN-referee-MM.md`, `REPORT.md` (coordinator verdicts), `README.md` (table, resume notes). Cards cite these as proofs. |
 | `lean-projector/` | Lean 4 formalization of the approximate-rank bounds of [arXiv:2612.22763](https://arxiv.org/abs/2612.22763) |
 | `scripts/` | verification scripts referenced by cards and papers |
+
+## License
+
+Copyright 2026 the stabrank-research contributors.
+
+Unless otherwise indicated, the project's original code, Lean formalizations,
+ledger entries, research notes, and documentation are licensed under the
+[Apache License, Version 2.0](LICENSE) (`Apache-2.0`). This grant excludes
+paper manuscripts and third-party material, which retain their own terms.
+
+Unless you explicitly state otherwise, contributions you intentionally submit
+for inclusion in the licensed work are covered by the same license, as
+described in Section 5.
