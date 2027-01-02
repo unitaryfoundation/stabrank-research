@@ -1,0 +1,1 @@
+- 2027-01-01 `attacks/auto-S43108-rank-three-floor/README.md` **partial**: the two projection probabilities after a pair merge give the uniform rank-three floor [[S48400]]. For longer lists the remaining terms need not span a single stabilizer line, so the argument gives no bound of degree five in general.
